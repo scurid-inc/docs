@@ -92,6 +92,6 @@ Give every device an identity you can verify, and use it to secure the device's 
 
 </div>
 
-!!! note "Need help?"
+## Need help?
 
-    [Contact support](https://support.scurid.cloud){ .md-button }
+[Contact support](https://support.scurid.cloud){ .md-button }

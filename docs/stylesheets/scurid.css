@@ -136,3 +136,28 @@
 /* The logo already carries the name: show "Docs" beside it instead of repeating "Scurid" */
 .md-header__title .md-header__topic:first-child .md-ellipsis { font-size: 0; }
 .md-header__title .md-header__topic:first-child .md-ellipsis::after { content: "Docs"; font-size: 0.8rem; font-weight: 400; opacity: 0.7; }
+
+/* Admonitions: outlined and neutral, tinted only with the site's own accents */
+.md-typeset .admonition, .md-typeset details {
+  --scurid-adm: var(--scurid-border);
+  border: 1px solid var(--scurid-adm);
+  background: transparent;
+}
+.md-typeset .admonition-title, .md-typeset summary {
+  background: transparent !important;
+  color: var(--scurid-heading);
+  font-weight: 600;
+  border-bottom: 1px solid var(--scurid-adm);
+}
+.md-typeset .admonition-title::before, .md-typeset summary::before { background-color: var(--scurid-adm-icon, var(--md-default-fg-color--light)) !important; }
+.md-typeset .admonition:focus-within, .md-typeset details:focus-within { box-shadow: none; }
+.md-typeset :is(.note, .info, .abstract, .tip, .success, .question, .example, .quote):is(.admonition, details) { --scurid-adm: var(--scurid-border); }
+.md-typeset :is(.warning, .caution, .attention):is(.admonition, details) { --scurid-adm: rgba(214, 155, 101, 0.6); --scurid-adm-icon: #d69b65; }
+.md-typeset :is(.danger, .error, .failure, .bug):is(.admonition, details) { --scurid-adm: rgba(255, 102, 102, 0.6); --scurid-adm-icon: #ff6666; }
+
+/* Override the framework's per-type colours on callouts and collapsible blocks */
+.md-typeset .admonition, .md-typeset details { border-color: var(--scurid-adm) !important; }
+.md-typeset .admonition-title, .md-typeset summary { border-bottom-color: var(--scurid-adm) !important; }
+.md-typeset details:not([open]) > summary { border-bottom: 0 !important; }
+.md-typeset summary::after { background-color: var(--md-default-fg-color--light) !important; }
+.md-typeset details:focus-within, .md-typeset .admonition:focus-within { box-shadow: none !important; }
