@@ -1,3 +1,5 @@
+# Team members and device users
+
 Using Scurid Server and App you can create and invite users in your organization to work with you.
 
 ### Pre-requisites

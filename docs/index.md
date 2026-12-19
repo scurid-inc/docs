@@ -46,9 +46,17 @@ Give every device an identity you can verify, and use it to secure the device's 
 
     ---
 
-    Edge Agent, approval, identity lifecycle, rotation, organizations, users and roles.
+    Edge Agent, approval, identity lifecycle, rotation and tags.
 
     [Devices & identity](devices/index.md)
+
+-   **Users & organizations**
+
+    ---
+
+    Organizations, team members, device users and roles.
+
+    [Users & organizations](access/index.md)
 
 -   **Data**
 

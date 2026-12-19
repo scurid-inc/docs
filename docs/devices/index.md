@@ -1,6 +1,6 @@
 # Devices and identity
 
-Give each device an identity, decide which devices you trust, and control who can reach them.
+Give each device an identity and decide which devices you trust.
 
 <div class="grid cards" markdown>
 

@@ -89,10 +89,11 @@ nav:
           - 'Identity lifecycle': 'devices/identity-lifecycle.md'
           - 'Rotate identities': 'devices/identity-rotation.md'
           - 'Tags': 'devices/tags.md'
-      - 'Access':
-          - 'Organizations': 'app/organisation.md'
-          - 'Users and device users': 'app/users.md'
-          - 'Roles': 'app/user_group_mgmt.md'
+  - 'Users & organizations':
+      - 'access/index.md'
+      - 'Organizations': 'app/organisation.md'
+      - 'Team members and device users': 'app/users.md'
+      - 'Roles': 'app/user_group_mgmt.md'
   - 'Data':
       - 'data/index.md'
       - 'Send data from a device': 'data/send-device-data.md'

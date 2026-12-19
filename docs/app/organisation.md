@@ -1,3 +1,5 @@
+# Organizations
+
 Using Scurid Server and App you can create organizations.
 
 ### Pre-requisites

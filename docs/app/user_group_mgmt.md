@@ -1,3 +1,5 @@
+# Roles
+
 The Scurid App now provides an easy way to create user groups and configure custom roles.
 
 1. Log in to the Scurid App.
