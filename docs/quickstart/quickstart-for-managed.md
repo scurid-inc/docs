@@ -13,7 +13,7 @@ This page covers how to get started with Scurid Platform with for Managed deploy
 
       1. Scurid [Edge Agent](https://www.scurid.com/products/edge-agent) and [MicroScurid-C SDK](https://www.scurid.com/products/micro-scurid-c)
       2. Scurid [Server](https://www.scurid.com/products/server)
-      3. Desktop [App](https://www.scurid.com/products/app) (mobile app coming soon)   
+      3. Desktop [App](https://www.scurid.com/products/app)   
 
 
 

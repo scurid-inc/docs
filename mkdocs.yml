@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 site_name: Scurid
 theme:
-  logo: img/scurid/logo/scurid-logo.png
+  logo: img/scurid/logo/scurid-logo-white.svg
   favicon: img/scurid/logo/favicon.png
   font:
     text: 'Roboto'
@@ -9,19 +9,30 @@ theme:
   # currently used theme for the docs
   name: material
   palette:
-    # Palette toggle for light mode
-    - scheme: blue grey
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    # Palette toggle for dark mode
+    # Dark mode (default), matching www.scurid.com
     - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+    # Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
   features:
     # used for defining the navigation configuration
-    - navigation.expand
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
     - navigation.indexes
     - navigation.tracking
     - content.tabs.link
@@ -40,6 +51,8 @@ plugins:
   - tags
   # enables the search bar, with search functionality
   - search
+extra_css:
+  - stylesheets/scurid.css
 markdown_extensions:
   # enables the tabs options on the pag
   - admonition
@@ -56,58 +69,114 @@ nav:
   - Home: 'index.md'
   - 'Get started':
       - 'Overview': 'quickstart-overview.md'
-      - 'Deployment Options': 'deployment-options.md'
+      - 'How Scurid works': 'get-started/how-scurid-works.md'
+      - 'Deployment options': 'deployment-options.md'
       - 'Quickstart':
-        - 'On Premise': 'quickstart/quickstart-on-premise.md'
-        - 'Managed': 'quickstart/quickstart-for-managed.md'
-      - 'App':
-        - 'Startup Configuration': 'app/update_app_startup_config.md'
-        - 'File Management': 'app/file_management.md'
-        - 'Remote Access': 'app/ssh.md'
-        - Access Management:
-          - User Group: 'app/user_group_mgmt.md'
-          - User Management: 'app/users.md'
-        - 'Logging':
-           - 'Overview': 'app/logs.md'
-           - 'Features': 'app/log_features.md'
-      - 'Server':
-          - 'Flags': 'server/flags.md'
-      - 'Agent':
-          - 'Flags': 'agent/flags.md'
+          - 'On-premise': 'quickstart/quickstart-on-premise.md'
+          - 'Managed': 'quickstart/quickstart-for-managed.md'
+      - 'Connect the App to a server': 'app/update_app_startup_config.md'
+      - 'Use the App on iPhone and iPad': 'get-started/mobile-app.md'
       - 'Glossary': 'glossary.md'
-  - Monitoring: 'monitoring.md'
-  - 'For Edge':
-      - 'Scurid Edge Agent':
-        - 'Zero-trust to trusted Device Identity': 'zero-trusttotrustedIdentityforyourIoTDevice.md'
-        - 'Autonomous Device and agent setup': 'app/autonomousDeviceOnboarding.md'
-        - 'Identity Context enabled file transfer': 'identityContextEnabledFileTransfer.md'
-      - 'MicroScurid-C SDK':
-        - 'How to Get Started with MicroScurid-C SDK': 'microscurid/gettingStartedMicroscurid.md'
-        - 'Create Identity Using MicroScurid-C SDK': 'microscurid/createIdentity.md'
-        - 'How to Setup TLS Using MicroScurid-C SDK': 'microscurid/setupTLS.md'
-        - 'Handling the Registration Request of Identity on the Scurid App': 'microscurid/registrationRequestOfIdentity.md'
+  - 'Devices & identity':
+      - 'devices/index.md'
+      - 'Edge Agent':
+          - 'Install the Edge Agent': 'devices/install-edge-agent.md'
+          - 'Create and register an identity': 'zero-trusttotrustedIdentityforyourIoTDevice.md'
+          - 'Onboard devices automatically': 'app/autonomousDeviceOnboarding.md'
+          - 'View runtime flags': 'devices/runtime-flags.md'
+      - 'Identity':
+          - 'Approve, revoke and re-verify': 'devices/approve-devices.md'
+          - 'Identity lifecycle': 'devices/identity-lifecycle.md'
+          - 'Rotate identities': 'devices/identity-rotation.md'
+          - 'Tags': 'devices/tags.md'
+      - 'Access':
+          - 'Organizations': 'app/organisation.md'
+          - 'Users and device users': 'app/users.md'
+          - 'Roles': 'app/user_group_mgmt.md'
+  - 'Data':
+      - 'data/index.md'
+      - 'Send data from a device': 'data/send-device-data.md'
+      - 'Define data structures': 'data/schemas.md'
+      - 'Choose where data goes': 'data/storage-destinations.md'
+      - 'View stored data': 'data/view-device-data.md'
+      - 'Receive data over MQTT':
+          - 'data/mqtt/index.md'
+          - 'Add a subscriber': 'data/mqtt/add-subscriber.md'
+          - 'Connect an MQTT client': 'data/mqtt/connect-client.md'
+          - 'Message format': 'data/mqtt/message-format.md'
+          - 'Verify signatures': 'data/mqtt/verify-signatures.md'
+          - 'Delivery and retention': 'data/mqtt/delivery-and-retention.md'
+      - 'Monitor data flow': 'data/monitor-data-flow.md'
+  - 'Video':
+      - 'video/index.md'
+      - 'Connect a camera': 'video/camera-setup.md'
+      - 'Verify video evidence': 'video/evidence.md'
+      - 'Play recorded sessions': 'video/playback.md'
+      - 'Watch live video': 'video/live-view.md'
+      - 'Give another system access': 'video/rtsps-access.md'
+      - 'Publish to another RTSP server': 'video/publish.md'
+  - 'Operations':
+      - 'operations/index.md'
+      - 'Remote access':
+          - 'SSH to a device': 'app/ssh.md'
+      - 'Files':
+          - 'File management': 'app/file_management.md'
+          - 'Send files to many agents': 'operations/bulk-file-transfer.md'
+          - 'Download files on the device': 'identityContextEnabledFileTransfer.md'
+      - 'Updates':
+          - 'Over-the-air updates': 'operations/ota-updates.md'
+      - 'Logs':
+          - 'App and identity logs': 'app/logs.md'
+          - 'Search and filter logs': 'app/log_features.md'
+          - 'Agent logs': 'operations/agent-logs.md'
+      - 'Monitoring':
+          - 'Device monitoring (Autonomous Edge)': 'operations/device-monitoring.md'
+          - 'Server metrics': 'monitoring.md'
+          - 'Server load and limits': 'operations/server-performance.md'
+          - 'Notifications': 'operations/notifications.md'
+      - 'Back up the server': 'operations/backups.md'
   - 'Integrate':
-      - 'Scurid Distributed ID for PTC ThingWorx IoT platform': 'integration/integration-thingworx.md'
-  - 'Blogs':
-      - 'An end-to-end example of how to integrate MicroScurid-C with your STMicrocontroller board.': 'blog/blog-microscurid.md'
-  - 'APIs':
-      - 'gRPC':
-          - 'For Edge':
-            - 'Scurid Edge Agent': 'api/grpc/edgeAgent.md'
-            - 'MicroScurid-C SDK' : 'api/grpc/microscurid.md'
+      - 'integrate/index.md'
+      - 'PTC ThingWorx': 'integration/integration-thingworx.md'
+      - 'Eclipse hawkBit': 'integrate/hawkbit.md'
+      - 'Microsoft Azure IoT': 'integrate/azure-iot.md'
+      - 'MicroScurid-C SDK':
+          - 'Get started': 'microscurid/gettingStartedMicroscurid.md'
+          - 'Create an identity': 'microscurid/createIdentity.md'
+          - 'Set up TLS': 'microscurid/setupTLS.md'
+          - 'Approve the registration request': 'microscurid/registrationRequestOfIdentity.md'
+          - 'Example: STM32 end to end': 'blog/blog-microscurid.md'
+      - 'Scurid Appliance': 'integrate/appliance.md'
+  - 'Reference':
+      - 'reference/index.md'
+      - 'API':
+          - 'Overview': 'api/index.md'
+          - 'Authentication': 'api/authentication.md'
+          - 'Errors': 'api/errors.md'
+          - 'Edge Agent':
+              - 'Scurid Edge Agent': 'api/grpc/edgeAgent.md'
+              - 'MicroScurid-C SDK': 'api/grpc/microscurid.md'
           - 'Server':
-              - 'Auth' : 'api/grpc/auth.md'
-              - 'Platform API' : 'api/grpc/platformapi.md'
-              - 'Platform API v2' : 'api/grpc/platformapiv2.md'
-              - 'Device Context' : 'api/grpc/deviceContext.md'
-              - 'Device Data' : 'api/grpc/deviceData.md'
-              - 'Logs' : 'api/grpc/logapi.md'
-              - 'Certificate' : 'api/grpc/certificate.md'
-              - 'Integration' : 'api/grpc/integration.md'
-              - 'Platform Internal' : 'api/grpc/platform-internals.md'
-              - 'Signature' : 'api/grpc/signature.md'
-  - 'Releases':
-      - 'Scurid Release Notes': 'releasenotes/releasenotes.md'
+              - 'Auth': 'api/grpc/auth.md'
+              - 'Platform API': 'api/grpc/platformapi.md'
+              - 'Platform API v2': 'api/grpc/platformapiv2.md'
+              - 'Device Context': 'api/grpc/deviceContext.md'
+              - 'Device Data': 'api/grpc/deviceData.md'
+              - 'Logs': 'api/grpc/logapi.md'
+              - 'Certificate': 'api/grpc/certificate.md'
+              - 'Integration': 'api/grpc/integration.md'
+              - 'Platform Internal': 'api/grpc/platform-internals.md'
+              - 'Signature': 'api/grpc/signature.md'
+      - 'MQTT':
+          - 'Topics': 'reference/mqtt-topics.md'
+          - 'Event catalogue': 'reference/events.md'
+      - 'Configuration':
+          - 'Server flags': 'server/flags.md'
+          - 'Server configuration file': 'reference/server-config.md'
+          - 'Agent flags': 'agent/flags.md'
+          - 'Ports': 'reference/ports.md'
+  - 'Changelog':
+      - 'Release notes': 'releasenotes/releasenotes.md'
 extra:
   analytics:
     provider: google
@@ -126,4 +195,4 @@ extra:
     default: latest
   # disables the footer with mkdocs info
   generator: true
-copyright: Copyright &copy; 2022 Scurid Inc. and others
+copyright: Copyright &copy; 2022–2026 Scurid Inc. and others

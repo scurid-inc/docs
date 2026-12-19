@@ -25,7 +25,7 @@ Once the agent is installed and successfully run on an IoT hardware, it will sen
 
 
 ### Scurid backend's APIs
-Backend exposes following set of Agent ID related workflow APIs under `PlatformAPIv2` which can be integered into your own IoT platform or Analytics platform 
+Backend exposes following set of Agent ID related workflow APIs under `PlatformAPIv2` which can be integrated into your own IoT platform or Analytics platform 
 
 #### Related APIs
 1. `GetAgentsList` : Provides list of all the agent related identities on the backend server

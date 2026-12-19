@@ -1,0 +1,103 @@
+# Update agents over the air
+
+!!! warning "Experimental"
+    This feature is experimental and can change without notice.
+
+Roll out a new Edge Agent release to devices from the App. You choose the agents and the target release, and each agent downloads the release, replaces its own binary and restarts.
+
+## Before you begin
+
+- The agents run in the default mode, `-mode auto`. In this mode the agent starts an upgrade manager next to itself, which carries out the update.
+- The agent's `-store`, `-pkg` and `-log` paths are on storage that is writable and survives a restart.
+- The agents are connected to the server. An agent that is offline receives the update the next time it synchronizes.
+
+## How over-the-air updates work
+
+1. In the App, you assign a target release to one or more agents. The server keeps this as the agent's update configuration.
+2. The agent reads the update configuration when it synchronizes with the server.
+3. If you scheduled the deployment, the agent waits until that time.
+4. The agent downloads the release through the Scurid Server and stages it under its `-pkg` path.
+5. The agent backs up its store, its logs and its update files to an `upgrade-backups` folder next to the `-store` path.
+6. The agent stops, archives its current binary, puts the new binary in place and starts again.
+7. The agent reports its status to the server, and the App shows it.
+
+If the update fails while it is being applied, the agent tries to go back to the binary it archived in step 6.
+
+After the first update, the agent runs from `<pkg>/managed/<binary name>`. To use a different location, start the agent with `-managedbin`.
+
+## Check agent versions
+
+1. In the App, go to **Settings > Over the air update**.
+
+    **Latest Agent Release** at the top shows the newest release the server knows about. To load the release list again, click **Refresh**.
+
+2. Read the table. Each row is one agent.
+
+    | Column | Shows |
+    |---|---|
+    | **Agent Name** | The agent's name. |
+    | **Organization** | The organization the agent belongs to. |
+    | **Version** | The version the agent runs now, and the version it registered with. |
+    | **Last Seen** | When the agent last connected. |
+    | **Target Version** | The releases you can deploy to this agent, or its update status. |
+
+3. To narrow the list, use **Find and Scope**. Type in **Search by agent, DID, organization or version**, or filter by **Organizations**. To remove all filters, click **Reset filters**.
+
+**Target Version** shows one of the following:
+
+| Value | Meaning |
+|---|---|
+| **Up to date** | No newer release exists for this agent. |
+| A list of versions | Newer releases that match the agent's operating system and architecture. |
+| **Configured** | An update is assigned and the agent has not started it yet. |
+| **OTA in progress** | The agent is applying an update or going back to the previous version. |
+
+A status badge in the row shows what the agent last reported: **OTA configured**, **OTA applying**, **OTA applied**, **OTA rolling back**, **OTA rolled back** or **OTA failed**. Hover over **OTA failed** to read the error.
+
+If the App cannot tell which operating system and architecture an agent runs, it lists all newer releases and asks you to select the right one yourself.
+
+## Deploy a release
+
+1. Go to **Settings > Over the air update**.
+2. Select the checkbox of each agent to update. To select every agent in the list, click **Select all**.
+3. Optional: in **Target Version**, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent.
+4. Click **Apply**.
+
+The App confirms with **OTA configuration applied to N agent(s).** and then reports progress as the agents start, finish or fail.
+
+Agents that already have an update assigned, or are in the middle of one, are skipped. Agents with no matching release are skipped too.
+
+When an agent has finished, its row shows **OTA applied** and **Version** shows the new version.
+
+## Schedule a deployment
+
+By default, **Deployment Workflow** shows **Deployment: Immediate** and agents start the update as soon as they read it.
+
+1. In **Deployment Workflow**, click **Schedule**.
+2. Choose a date, then a time.
+3. Select the agents and click **Apply**.
+
+The agents receive the update configuration now and start the update at the scheduled time.
+
+To go back to an immediate deployment before you click **Apply**, click **Clear** next to **Schedule**.
+
+## Clear an update configuration
+
+You can withdraw an update that an agent has not started. The row shows **Configured**.
+
+1. In the agent's row, click the clear icon next to **Configured**.
+2. In **Clear OTA Configuration**, click **Clear**.
+
+The agent no longer receives the update instruction. You cannot clear an update while the row shows **OTA in progress**.
+
+## Rollback
+
+**Rollback to Previous Version** is shown in **Deployment Workflow** but is temporarily unavailable. You cannot start a rollback from the App.
+
+An agent still goes back on its own when an update fails while it is being applied. The row then shows **OTA rolled back** or **OTA failed**.
+
+To move an agent to an older release yourself, install that release on the device. See [Install the Edge Agent](../devices/install-edge-agent.md).
+
+## Related
+
+- [Agent flags](../agent/flags.md)

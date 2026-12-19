@@ -9,7 +9,7 @@ This page covers how to get started with Scurid Platform with on-premise deploym
 
       1. Scurid [Edge Agent](https://www.scurid.com/products/edge-agent) and [MicroScurid-C SDK](https://www.scurid.com/products/micro-scurid-c)
       2. Scurid [Server](https://www.scurid.com/products/server)
-      3. Desktop [App](https://www.scurid.com/products/app) (mobile app coming soon)   
+      3. Desktop [App](https://www.scurid.com/products/app)   
 
 
 ??? tip "Interested in Managed deployment ?"
@@ -56,20 +56,20 @@ Download the appropriate build for your platform from the downloads page. There 
     ```
 2. Open a terminal and execute the downloaded Server binary, ensure that the terminal is not closed
     ```shell
-    ./<binary name> -config config/config.yaml
+    ./<binary name> -serverconfig config/config.yaml
     ```
 === "linux"
     ```shell
-    ./<binary name-linux> -config config/config.yaml
+    ./<binary name-linux> -serverconfig config/config.yaml
     ``` 
 === "macos"
     ```shell
-    ./<binary name-darwin> -config config/config.yaml
+    ./<binary name-darwin> -serverconfig config/config.yaml
     ```
 
 === "windows"
     ```shell
-    .\<binary name-windows> -config config/config.yaml
+    .\<binary name-windows> -serverconfig config/config.yaml
     ```
 
 ## Step 2 : Launching Scurid Server and App
