@@ -161,3 +161,8 @@
 .md-typeset details:not([open]) > summary { border-bottom: 0 !important; }
 .md-typeset summary::after { background-color: var(--md-default-fg-color--light) !important; }
 .md-typeset details:focus-within, .md-typeset .admonition:focus-within { box-shadow: none !important; }
+
+/* Japanese and Korean: the site fonts have no CJK glyphs, so name suitable system fonts */
+:lang(ja) { --md-text-font: "Aileron", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Meiryo"; --scurid-serif: "Happy Times", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+:lang(ko) { --md-text-font: "Aileron", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR"; --scurid-serif: "Happy Times", "AppleMyungjo", "Noto Serif KR", "Batang", serif; }
+:lang(ja) .md-typeset, :lang(ko) .md-typeset { letter-spacing: 0; line-height: 1.8; }

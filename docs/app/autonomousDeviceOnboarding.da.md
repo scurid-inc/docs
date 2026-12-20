@@ -1,0 +1,56 @@
+Agent-frameworket gør det som en del af kernefunktionaliteten muligt for dine enheder selv at generere en identitet og anmode om handlinger i identitetsworkflowet.
+
+## Funktioner { #features }
+1. Gør det nemmere at holde styr på alle agenter, der er udrullet i dit IoT-netværk
+2. Udvider sporingen af enhedsidentiteter, så den ikke kun omfatter hver enhed, men også hver agent
+3. Mulighed for automatisk at godkende en identitet, når den kommer fra betroede agenter, hvilket forenkler workflowet for den enkelte identitet yderligere
+
+## Trin 1 – Kør Scurid Edge Agent på IoT-enheden { #step-1-executing-scurid-edge-agent-on-iot-device }
+1. Kør agenten `./scuridedgeagent` 
+   1. Den har flaget `-syncrate` `./scuridedgeagent -syncrate 90s`
+   2. `-syncrate` bestemmer, hvor ofte Edge Agent kontrollerer den afventende agents status hos Scurid-backenden
+   3. Agenten begynder at bruge `-syncrate` ved opstart. Når agentens status er bekræftet, bruger den fortsat `-syncrate` som intervallet for sit heartbeat til serveren
+2. Når agenten er startet korrekt, opretter den automatisk filen `config.yaml` på den placering, der er angivet med flaget `-store`, med en ny agentidentitet, hvis der ikke allerede er oprettet en, og forsøger at kontakte den server, der er angivet til agenten med flaget `-spaaddr`, for at informere serveren om den nye agents identitet
+3. Når brugeren har gennemgået identiteten, henter agenten afhængigt af beslutningen (dvs. godkendt / tilbagekaldt) godkendelsesnøglen, som tilføjes til `config.yaml`
+
+## Trin 2 – Agent-workflow via Scurid App eller API'er { #step-2-agent-workflow-via-scurid-app-or-apis }
+
+Når agenten er installeret og kører korrekt på IoT-hardware, sender den en onboarding-anmodning, som kan gennemgås enten via `Scurid App` eller `Scurid Backend's APIs`  
+
+### Scurid App { #scurid-app }
+1. Start appen for at gennemgå de afventende agenter ![afventende agenter](../img/pendingagents.png){ width=800 }
+2. Vælg den agent, der skal gennemgås og godkendes. Bemærk, at agenten sammen med sin identitet også sender de tilhørende hardwareoplysninger ![afventende agenter](../img/pendingAgentDetails.png){ width=800 } 
+3. Når agenten er godkendt, er den klar til brug på listen over godkendte agenter ![afventende agenter](../img/approvedagent.png){ width=800 }
+
+
+### Scurid-backendens API'er { #scurid-backends-apis }
+Backenden stiller følgende workflow-API'er for agent-id'er til rådighed under `PlatformAPIv2`, som kan integreres i din egen IoT-platform eller analyseplatform 
+
+#### Relaterede API'er { #related-apis }
+1. `GetAgentsList` : Returnerer en liste over alle agentrelaterede identiteter på backendserveren
+
+2. `GetAgentInfo` : Returnerer detaljerede oplysninger om en agent
+
+3. `RegisterAgent` : Bruges til at godkende en afventende agentidentitet. Kaldet til Scurid SSI-tjenesten er indkapslet heri, så data på den DLT, der administreres under SSI, håndteres korrekt
+
+4. `RevokeAgent`: Tilbagekalder adgangen for en agent. Det er en global tilbagekaldelse af agentens identitet. Kaldet til Scurid SSI-tjenesten er indkapslet heri, så data på den DLT, der administreres under SSI, håndteres korrekt
+
+5. `VerifyAgent` : Genverificerer en allerede godkendt agentidentitet. Kaldet til Scurid SSI-tjenesten er indkapslet heri, så data på den DLT, der administreres under SSI, håndteres korrekt
+
+## Automatisering af enhedsidentiteter { #automating-device-identity }
+Når opsætningen af agenten er gennemført, kan du vælge at slå automatisk godkendelse til for enhedsidentiteter, der kommer fra den godkendte agent.
+Som standard er dette slået fra, så identiteterne skal godkendes manuelt. 
+
+For at slå automatisk godkendelse af identiteter til skal du aktivere den nødvendige konfiguration i ID-subsystemet, som kan tilgås via 
+#### Mulighed 1 : Aktivér via appens brugerflade { #option-1-enable-via-apps-ui }
+1. Gå til siden `Settings` ![generelle indstillinger](../img/generalsettings.png){ width=800 }
+2. Skift til Identity, og slå indstillingen `Auto Approve` til ![id-indstillinger](../img/identitiesAutoApproveOn.png){ width=800 } 
+
+#### Mulighed 2 : Aktivér via backendens API'er { #option-2-enable-via-backend-apis }
+1. API-endpointgruppen `Subsystems`, som indeholder to API'er
+2. `GetIDSettings` : Lader kalderen hente de indstillinger, der aktuelt kan konfigureres for `Subsystem`
+   1. `autoApproveDeviceID`, som slår automatisk godkendelse af enhedsidentiteter til eller fra
+   2. For at give brugerne fuld kontrol er denne indstilling som standard sat til `false`, dvs. brugerne kan vælge at gennemgå hver identitet, selvom det er en godkendt agent, der opretter identiteterne.
+   3. `SetIDSettings` : Lader kalderen sætte den ønskede tilstand for konfigurerbare indstillinger som `autoApproveDeviceID`
+
+Når agenten er godkendt, og så længe `autoApproveDeviceID` er slået til, bliver alle kommende nye identiteter fra de godkendte agenter godkendt automatisk!
