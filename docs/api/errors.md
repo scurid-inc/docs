@@ -8,7 +8,7 @@ Every failed call returns a status code and a message. Use the code to decide wh
 
 | Code | When the server returns it | What to do |
 |---|---|---|
-| `UNAUTHENTICATED` | The call has no token, or the token is expired, revoked, or was issued before the server restarted. | [Log in](authentication.md#log-in) again, then repeat the call. |
+| `UNAUTHENTICATED` | The call has no token, or the token is expired, revoked, or was issued before the server restarted (servers older than v26.1.3.0). | [Log in](authentication.md#log-in) again, then repeat the call. |
 | `PERMISSION_DENIED` | The token is valid but may not make this call: the user's role does not allow the operation, the method is for administrators only, or an agent's token was used for a call that is not an agent call. Also returned by `Login` for a wrong password or an identity that is not approved. | Do not retry. Use an account with the right [role](../app/user_group_mgmt.md), or correct the credentials. |
 | `INVALID_ARGUMENT` | A required field is missing or a value is malformed. | Fix the request. Do not retry unchanged. |
 | `NOT_FOUND` | The agent, identity, file or other resource does not exist. Also returned when the permissions of your role changed after your token was issued. | Check the identifier. If your role changed, log in again. |
@@ -24,7 +24,7 @@ Every failed call returns a status code and a message. Use the code to decide wh
 | Situation | Code |
 |---|---|
 | No `authorization` metadata on a call that needs it | `UNAUTHENTICATED` |
-| Token expired, revoked by `Logout`, or issued before a server restart | `UNAUTHENTICATED` |
+| Token expired, revoked by `Logout`, or issued before a server restart (servers older than v26.1.3.0) | `UNAUTHENTICATED` |
 | Role does not allow the method | `PERMISSION_DENIED` |
 | Method is for administrators only | `PERMISSION_DENIED` |
 | Agent token used for a call that is not an agent call | `PERMISSION_DENIED` |
@@ -38,14 +38,12 @@ Every failed call returns a status code and a message. Use the code to decide wh
 
 **Requests per token**
 
-The server limits how fast each token can make calls.
+The server limits how fast each token can make calls. Short bursts are allowed; sustained high call rates are not.
 
 | | |
 |---|---|
-| Sustained rate | 10 calls per second |
-| Burst | 100 calls |
 | Counted | Each unary call and each stream that is opened. Messages inside an open stream are not counted |
-| Scope | One limit for each token. Calls made without a token share a single limit |
+| Scope | One limit for each token. Calls made without a token are limited separately for each caller |
 
 When you exceed the limit, the call returns `RESOURCE_EXHAUSTED` with the message `too many requests from your session`. The limit is fixed and cannot be changed.
 

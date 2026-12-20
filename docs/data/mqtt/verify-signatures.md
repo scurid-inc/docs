@@ -47,14 +47,26 @@ The payload is covered through its digest in item 10, so you must also check tha
 2. The signature is 65 bytes: `r` (32), `s` (32), `v` (1), with `v` equal to 27 or 28.
 3. The record verifies when the address recovered from `hash` and the signature equals the `identifier` of `agent`. The identifier is an `0x` address. Compare without regard to case.
 
-`key_id` is optional. When set, it is a DID URL of the agent's own DID. The recovered address must still equal the agent's identifier.
+`key_id` is optional. When it is not set, the recovered address must equal the agent's identifier. When it is set, see [After a key rotation](#after-a-key-rotation).
+
+### After a key rotation
+
+When an agent's identity has a [rotation policy](../../devices/identity-rotation.md), the agent signs with a new key after each rotation. Its DID stays the same. Records signed with a key other than the one the identifier names carry `key_id`: the agent's DID with the address of the signing key as fragment, for example `did:scurid:0x2c75…5c23#0x9703…89d5`.
+
+For such a record:
+
+1. Check that `key_id` names the same DID as `agent`.
+2. Check that the address recovered from the signature equals the fragment of `key_id`. Compare without regard to case.
+3. Check that this key belongs to the agent. The agent's keys are listed in its DID document. To copy it, open the agent in the App, select the **General info** tab and click **Copy JSON** in the **DID DOCUMENT** panel. See [DID document](../../devices/identity-rotation.md#did-document).
+
+The Scurid Server checks every record against the agent's keys before it delivers it.
 
 ## Verify a record
 
 1. Check that `envelope_version` is 1.
 2. Check that the SHA-256 of `payload` equals `payload_sha256`.
 3. If `signature_algorithm` is `SIGNATURE_ALGORITHM_NONE`, the record is unsigned. Accept or reject it by your own policy, but do not treat it as verified.
-4. Otherwise build the signing input, recover the address from the signature and compare it with the agent's identifier.
+4. Otherwise build the signing input, recover the address from the signature and compare it with the agent's identifier, or with the key named in `key_id` when it is set.
 
 The examples take one MQTT message in the JSON format. For the Protobuf format, decode the message first and use the same fields.
 

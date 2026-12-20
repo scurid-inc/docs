@@ -81,7 +81,7 @@ In the App, a revoked agent is listed under **Revoked**. A revoked device identi
 
 ## Deactivated and compromised
 
-**Deactivated** is the normal end of an identity that was replaced on schedule. When an agent rotates, the server deactivates the identity being replaced and approves the new one. See [Rotate device identities](identity-rotation.md).
+**Deactivated** is the end of an identity that an agent replaced with a new identity. A rotation from a policy changes the key of the agent's identity and keeps the identity, so it does not deactivate it. See [Rotate device identities](identity-rotation.md).
 
 **Compromised** means the private key can no longer be trusted. It is set through the server API, not from the App.
 

@@ -14,7 +14,7 @@
 
 ??? tip "マネージドデプロイに興味がありますか?"
 
-    マネージドデプロイに興味がある場合は、こちらからリクエストをお送りください [サポート](https://support.scurid.cloud){ .md-button }
+    マネージドデプロイに興味がある場合は、こちらからリクエストをお送りください [サポート](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 
 ### ダウンロード { #downloads }

@@ -3,21 +3,23 @@
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Set a rotation policy so an agent replaces its identity on a schedule, and follow the lineage from the original identity to the current one.
+Set a rotation policy so an agent gives its identity a new key on a schedule, and follow the identity's keys from the first one to the one in use.
 
 ## How rotation works
 
-A rotation policy belongs to one agent and applies to the agent's own identity. An agent without a policy keeps its identity and never rotates.
+A rotation policy belongs to one agent and applies to the agent's own identity. An agent without a policy keeps its key and never rotates.
+
+A rotation changes the key of the agent's identity, not the identity. The agent keeps its DID, and with it its place in the **Approved** list, its organization, its data settings and streams, and its place in each subscriber's list of agents.
 
 Once a policy is saved, this happens without further action from you:
 
 1. The server delivers the policy to the agent. The agent receives it when it connects and again whenever you change it.
-2. When the rotation is due to start, the agent creates a new identity and registers it with the server, naming the identity it replaces.
-3. The server checks that the request comes from the holder of both identities, deactivates the replaced identity and approves the new one.
-4. The server moves the policy to the new identity, so the next rotation is scheduled from this one.
-5. The agent switches to the new identity and restarts.
+2. When the rotation is due to start, the agent creates a new key and asks the server to add it to its identity.
+3. The server accepts the new key only from the agent that holds the identity's current key. It adds the new key to the identity's DID document and marks the previous key as replaced.
+4. The server restarts the schedule from the time of the rotation and sends the agent its policy again.
+5. The agent signs with the new key from then on.
 
-The agent stays in the **Approved** list throughout. You do not approve the new identity by hand.
+You do not approve anything by hand.
 
 The schedule counts from the time the policy was first saved for the current identity. Editing the policy later does not move that starting point. After a rotation, the schedule counts from the rotation.
 
@@ -60,8 +62,8 @@ All durations are whole days.
 | **Rotate every** | How long an identity is used before the agent replaces it. | 1 or more |
 | **Start rotation before** | How early the agent starts the replacement, so the new identity is ready in time. | 0 or more, and less than **Rotate every** |
 | **Force rotation after overdue** | How long an identity may stay in use past its due date before the replacement is forced. | 0 or more |
-| **Algorithm** | Key algorithm of the identity created at the next rotation. | **ECDSA** |
-| **Accept replaced identity for** | How long the replaced identity can still be used after a rotation. | 0 or more |
+| **Algorithm** | Key algorithm of the key created at the next rotation. | **ECDSA** |
+| **Accept replaced identity for** | How long the server still accepts signatures made with the replaced key after a rotation. | 0 or more |
 | **Next rotation** | Read-only. The start, due and forced dates, counted from when the policy was first saved for this identity. Dates in the past mean the rotation is already due. Shows "Not set" when no policy is saved. | |
 
 The App reports these errors next to a field:
@@ -76,23 +78,40 @@ If saving fails with "Only an administrator can change identity rotation", sign 
 
 ## View identity lineage
 
-The **Identity lineage** panel shows where the agent's current identity came from and when it will be replaced.
+The **Identity lineage** panel shows the agent's identity, its keys and when the next rotation is due.
 
 1. Go to **Agents** and open the agent.
 2. Select the **General info** tab and scroll below the **IDENTITY ROTATION** fields.
 
-The panel appears once a policy is saved. It contains up to four boxes:
+The panel appears once a policy is saved. Below its title, it shows the agent's DID. After the first rotation, it also shows the number of rotations and when the last one happened, for example `2 rotations · Last rotated 01/04/2027 10:00 UTC`.
+
+It contains up to four boxes:
 
 | Box | Shows |
 |---|---|
 | **POLICY** | The rotation interval, when the policy was saved and by whom. |
-| **ORIGINAL IDENTITY** | The identity that the current one replaced, marked **Deactivated**, with the time of the rotation. Shown only after a rotation has happened. |
-| **CURRENT IDENTITY** | The identity the agent uses now, marked **Active**, and since when. |
+| **PREVIOUS IDENTITY KEY** | The key that the current one replaced, marked **Replaced**, with the time it was replaced and the time until which its signatures are accepted. Shown only after a rotation has happened. |
+| **CURRENT IDENTITY KEY** | The key the identity signs with now, marked **Active**, and since when. |
 | **NEXT ROTATION** | The due date of the next rotation, marked **Scheduled**, with its start and forced dates. Shown only while the start date is in the future. |
 
-Identities are shortened in the panel. Hover over one to see the full DID.
+Keys are shortened in the panel. Hover over one to see it in full.
 
-Data that the replaced identity signed before it was deactivated still verifies. See [Identity lifecycle](identity-lifecycle.md#deactivated-and-compromised).
+### DID document
+
+Below the boxes, **DID DOCUMENT** lists the identity's keys as recorded by the server.
+
+| Item | Shows |
+|---|---|
+| **Updated** | When the document last changed. |
+| `id`, `controller` | The agent's DID. |
+| `created` | When the identity was created. |
+| Key table | The most recent keys, newest first, with the columns **KEY**, **USE**, **ADDED**, **REPLACED** and **ACCEPTED UNTIL**. **USE** shows **Active** for the key in use and **Replaced** for earlier keys. |
+
+To copy the document, click **Copy JSON**.
+
+If the identity has more keys than the table shows, click **Show all** *N* **keys**. The **IDENTITY KEYS** dialog lists them. To find one, type in **Search key address**.
+
+Records that the agent signed with a replaced key before the rotation still verify. The server accepts such records until the **Accept replaced identity for** period ends. To check signatures in your own system after a rotation, see [Verify record signatures](../data/mqtt/verify-signatures.md#after-a-key-rotation).
 
 ## Rotation after a compromise
 

@@ -18,6 +18,7 @@ The agent applies the setting the next time it synchronizes with the server, and
 ### What the agent uploads
 
 - The agent uploads log files that it has finished writing, oldest first. It skips the newest file, because it is still writing to it. That file is uploaded after the agent starts a newer one.
+- In `-mode auto`, the upgrade manager writes its own log file next to the agent's. It holds the download and install steps of an over-the-air update. The agent does not upload it while the upgrade manager is still writing it. After an update, the whole file is uploaded once the new agent has started.
 - The first time, the agent uploads the 2 most recent finished files and ignores older ones. To change the number, start the agent with `-loguploadbacktrack`.
 - After that, the agent uploads again every 6 hours. To change the interval, start the agent with `-loguploadinterval`.
 - The agent skips an upload when the device is busy: CPU or memory usage is at 80% or more, or an SSH session, a file download or a signing operation is in progress. It tries again at the next interval.

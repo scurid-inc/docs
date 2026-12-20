@@ -5,7 +5,7 @@ Denne side gennemgår, hvordan du kommer i gang med Scurid Platform som administ
 
 !!! note "Brug for hjælp til konfigurationsdetaljerne for en administreret instans?"
 
-    Opret din anmodning her [Support](https://support.scurid.cloud){ .md-button }
+    Opret din anmodning her [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

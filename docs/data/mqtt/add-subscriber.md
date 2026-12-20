@@ -56,7 +56,8 @@ In both cases, choose how long the certificate is valid in **Valid for**: **30 d
 1. On the receiving system, create a private key and a certificate signing request (CSR):
 
     ```shell
-    openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 -nodes \
+    openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 \
+      -pkeyopt ec_param_enc:named_curve -nodes \
       -keyout client.key -out client.csr -subj "/CN=my-system"
     ```
 

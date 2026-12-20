@@ -5,7 +5,7 @@
 
 !!! note "マネージドインスタンスの設定内容についてお困りですか?"
 
-    こちらからリクエストをお送りください [サポート](https://support.scurid.cloud){ .md-button }
+    こちらからリクエストをお送りください [サポート](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

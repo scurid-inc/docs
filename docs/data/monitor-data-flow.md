@@ -92,6 +92,23 @@ The header shows whether the subscriber is connected, the state of its certifica
 
 Click a record to see its full payload and topic.
 
+## One agent's delivery
+
+For an agent whose data destination is MQTT, the agent's **Overview** tab follows its records from the device to each subscriber. The tab calls subscribers **Customer systems**.
+
+1. Open **Devices > Agents** and select the agent.
+2. Select the **Overview** tab.
+
+The tab refreshes every 10 seconds while it is open. It shows one of three views:
+
+| Heading | Shown when | What you see |
+|---|---|---|
+| **Data is flowing.** or **Online, no new data.** | The agent is online: the server stored a record from it in the last minute, or the agent reported its outbox in the last 90 seconds. | **Now**, the records stored per second. **Delivered today**. **Waiting**, the records on the agent and on the server together. Below, the path from the agent through the server to each subscriber, the **Streams** list and **Stored · last 24 hours**. |
+| *N* **records not yet delivered.** | The agent is offline and records wait on the agent or on the server. | **On the device** and **On the server**, the records waiting in each place. **Expires**, the time until the first waiting record expires. Below, where the records wait, for the agent and for each subscriber. |
+| **All caught up.** | The agent is offline and no record waits. | **Stored · last 24 hours**, **Last record stored**, **Customer systems** and **Kept for customers**, the retention period. |
+
+The two offline views also show the number of records **lost**. A record is lost when the agent dropped it before the server confirmed it, when the agent refused it because its outbox was full, or when a subscriber can no longer receive it because it expired first or the server refused it at upload.
+
 ## Alerts
 
 The server raises an alert when a stream enters one of these conditions and clears it when the condition ends. Each change appears once as a notification in the Scurid App, with **Device Data** as its source.

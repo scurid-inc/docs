@@ -7,24 +7,24 @@ Ensure that you have successfully installed and configured Scurid Server and App
 
 ## Creating and inviting a user
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
-2. Click on `Settings` then `Users` and click on Add new user. ![onboarding process](../img/v23-0-2/invite-user.png)
+2. Click on `Settings` then `Users` and click on **Add team member**. ![onboarding process](../img/v23-0-2/invite-user.png)
 3. Fill in the required details and click on `Invite`. ![onboarding process](../img/v23-0-2/invite-form.png)
 4. The user will receive an email with an invite code valid for 24hrs. If the user fails to complete the invitation process within 24hrs, you can resend the invite code by filling up the invite form.
 
 ## Accepting an invite
 1. Download the app from [Downloads](https://scurid.com/downloads)
-2. Launch the app and toggle to `Sign into an existing server`
+2. Launch the app and toggle to `Sign in`
 3. Click on ![Accept your invitation](../img/v23-0-2/scurid-launch.png)
 4. Enter the server and port your were invited to and click on `Next`. ![Accept your invitation](../img/v23-0-2/existing-server-info.png)
 5. Complete the form, including the invite code you received in your email and click on `Next`. ![Accept your invitation](../img/v23-0-2/accept-user-invite-form.png)
-6. Once done, app will reload to show the login page. Click on `Sign into an existing server` and login with your email and password you just created. ![Accept your invitation](../img/v23-0-2/invited-user-login.png)
+6. Once done, app will reload to show the login page. Click on `Sign in` and login with your email and password you just created. ![Accept your invitation](../img/v23-0-2/invited-user-login.png)
 
 ## Add a Device User
 
 ### Add a Device User with Username and Password
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
 2. Click on `Users`. ![onboarding process](../img/v26-1-2/devusertwo.png)
-3. Click on `Add User` button, a pop up box will appear.
+3. Click on `Add user` button, a pop up box will appear.
 4. Select `With Username and Password`. ![device user registration](../img/v26-1-2/devuserone.png)
 5. Fill up the user details and click on `Enroll` ![device user registration](../img/v26-1-2/devuserthree.png)
 6. A confirmation message will appear and the user is enrolled. ![device user registration](../img/v26-1-2/devuserfour.png)
@@ -33,8 +33,8 @@ Ensure that you have successfully installed and configured Scurid Server and App
 ### Add a Device User with Biometrics
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user registration](../img/v23-0-2/login.png)
 2. Click on `Users`. ![device user registration](../img/v26-1-2/devusertwo.png)
-3. Click on `Add User` button, a pop up box will appear.
-4. Select `With Facial Biometrics`. ![device user registration](../img/v26-1-2/devuserone.png)
+3. Click on `Add user` button, a pop up box will appear.
+4. Select `With Facial Biometric`. ![device user registration](../img/v26-1-2/devuserone.png)
 5. Fill up the form with details of the user and click `Enroll` . ![device user registration](../img/v26-1-2/devuserthirteen.png)
 6. An invite will be delivered on the provided email. ![device user registration](../img/v26-1-2/devuserfifteen.png).
 7. Go to the link provided in the email and click on `Continue` . ![device user registration](../img/v26-1-2/devusersixteen.png).
@@ -49,10 +49,10 @@ Ensure that you have successfully installed and configured Scurid Server and App
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user password reset](../img/v23-0-2/login.png)
 2. Click on `Users`. ![device user password reset](../img/v26-1-2/devusertwo.png)
 3. Select the user from the list of registered users.
-4. Click on Reset Password. ![device user password reset](../img/v26-1-2/devusersix.png)
-5. Click on Send Code. ![device user password reset](../img/v26-1-2/devuserseven.png)
+4. Click on Reset password. ![device user password reset](../img/v26-1-2/devusersix.png)
+5. Click on Send code. ![device user password reset](../img/v26-1-2/devuserseven.png)
 6. A code will be delivered on the registered email of the user.
-7. Fill up the password reset form with new password and received code, and click on `Update Password` button. ![device user password reset](../img/v26-1-2/devusernine.png)
+7. Fill up the password reset form with new password and received code, and click on `Update password` button. ![device user password reset](../img/v26-1-2/devusernine.png)
 8. The password is reset now!
 
 ## Delete a Device User

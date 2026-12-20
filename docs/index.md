@@ -102,4 +102,4 @@ Give every device an identity you can verify, and use it to secure the device's 
 
 ## Need help?
 
-[Contact support](https://support.scurid.cloud){ .md-button }
+[Contact support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }

@@ -14,11 +14,11 @@ When SSH is requested or stopped, it transitions through the following states:
 ### When Started
 - **Requested**: Indicates that the Agent has received a request to start an SSH connection.
 - **Starting**: Negotiations begin between the Scurid Server and the Agent to determine the port and set up reverse SSH.
-- **Running**: Negotiations are complete and the SSH connection has been successfully established.
+- **Tunnel ready**: Negotiations are complete and the SSH connection has been successfully established.
 
 ### When Stopping
-- **Stopping**: When the user requests to shut down the SSH connection, internal workflows and state updates initiate the shutdown process.
-- **Stopped**: The SSH connection is fully closed.
+- **Closing**: When the user requests to shut down the SSH connection, internal workflows and state updates initiate the shutdown process.
+- **Disconnected**: The SSH connection is fully closed.
 
 ## Security and Control
 While users initiate SSH requests from the Agent, it is the Agent that establishes the reverse SSH connection with the server. This approach ensures complete control and security, as the device's IP is never exposed over the internet.
@@ -27,10 +27,10 @@ While users initiate SSH requests from the Agent, it is the Agent that establish
 1. Start the Scurid app.
 2. Navigate to the Agent card ![page4](../img/v25-1-2-x/img4.png)
 3. Ensure that the Agent is online and connected to the Scurid Server. This can be checked on the Agent card which shows the last connection state.
-4. Click on the SSH icon at the top; an SSH terminal will open showing the current state. ![page5](../img/v25-1-2-x/img5.png)
+4. Click on the SSH icon at the top; a dialog opens showing the current state. Click **Connect**. ![page5](../img/v25-1-2-x/img5.png)
 5. Once the SSH tunnel is ready, a CLI will be presented to you. ![page6](../img/v25-1-2-x/img6.png)
 6. You can close and reopen the agent card without closing the SSH connection.
-7. To properly close the SSH connection, click on "Close SSH connection".![page7](../img/v25-1-2-x/img7.png)
+7. To properly close the SSH connection, click on **Disconnect**.![page7](../img/v25-1-2-x/img7.png)
 
 ## Additional configuration and notifications
 
@@ -43,4 +43,4 @@ While users initiate SSH requests from the Agent, it is the Agent that establish
 
 ## Troubleshooting SSH Connections
 - If SSH is taking a while to establish, possible reasons include agent unavailability, the agent being offline, or unstable network connection.
-- Simply click on "Close SSH connection" and attempt to reinitiate the connection.
+- Simply click on **Disconnect** and attempt to reinitiate the connection.

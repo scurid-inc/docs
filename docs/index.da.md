@@ -102,4 +102,4 @@ Giv hver enhed en identitet, du kan verificere, og brug den til at sikre enheden
 
 ## Brug for hjælp? { #need-help }
 
-[Kontakt support](https://support.scurid.cloud){ .md-button }
+[Kontakt support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }

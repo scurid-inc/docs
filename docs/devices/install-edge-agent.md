@@ -64,6 +64,8 @@ By downloading Scurid software you agree to the [Service Agreement](https://www.
 
 3. Keep the terminal open. The agent stops when you close it, unless you run it as a service.
 
+In the default mode, `-mode auto`, the upgrade manager that runs next to the agent starts the agent again if it stops unexpectedly, for example after a crash. An agent that you stop yourself is not started again. This does not apply on Windows.
+
 These are the flags you are most likely to set. See [Agent flags](../agent/flags.md) for the rest.
 
 | Flag | Default | Description |

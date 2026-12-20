@@ -11,12 +11,12 @@ Logs are divided into two major categories :
 ## Access App Logs
 
 1. Launch the app, and access the Logs menu from the left ![Logs](../img/v25-1-1-0/log_home.png)
-2. Click on the App Log ![AppLogs](../img/v25-1-1-0/app_log.png)
+2. Click on **App** ![AppLogs](../img/v25-1-1-0/app_log.png)
 3. App Logs are categorized under following log levels ![LogLevels](../img/v25-1-1-0/log_level.png)
-4. Log are automatically filtered with moving 24hours window which can be adjusted from the datetime widget ![widget](../img/v25-1-1-0/log_daterange_filter.png)
+4. Log are automatically filtered with moving 7 day window which can be adjusted from the datetime widget ![widget](../img/v25-1-1-0/log_daterange_filter.png)
 5. Search with free text search bar ![search](../img/v25-1-1-0/log_search.png)
 
 ## Access Identity Logs 
-1. Click on the Identity option under Logs menu to list identity logs from 24hrs ![IdentityLog](../img/v25-1-1-0/identity_log.png)
+1. Click on the Identity option under Logs menu to list identity logs from the last 14 days ![IdentityLog](../img/v25-1-1-0/identity_log.png)
 2. Identity log contains all the identity workflow action performed on the identity. Each of these actions are signed using the Platform identity, which is the unique identity bound to each customer's deployment of Scurid backend. Search through the log using ![SearchBox](../img/v25-1-1-0/search_in_id_log.png)
-3. Each page currently limits maximum 100 entries, view more simply by navigating to the next ![page](../img/v25-1-1-0/log_pagination.png) 
+3. Each page shows 100 entries unless you choose a larger page size. View more by navigating to the next ![page](../img/v25-1-1-0/log_pagination.png) 

@@ -6,7 +6,7 @@ Quickstart is designed to help you get started with Scurid platform. It covers t
 
 !!! note "Need help with managed instance configuration details ?"
 
-    We're always there to help! Raise your request here [Support](https://support.scurid.cloud){ .md-button }
+    We're always there to help! Raise your request here [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

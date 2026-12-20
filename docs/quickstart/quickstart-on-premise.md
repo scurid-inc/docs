@@ -14,7 +14,7 @@ This page covers how to get started with Scurid Platform with on-premise deploym
 
 ??? tip "Interested in Managed deployment ?"
 
-    If you are interested in Managed deployment, raise your request here [Support](https://support.scurid.cloud){ .md-button }
+    If you are interested in Managed deployment, raise your request here [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 
 ### Downloads

@@ -15,7 +15,7 @@ How the Scurid Server delivers records to a subscriber, and how long records wai
 
 If you subscribe at QoS 0, delivery is at most once: a record counts as delivered when it is sent.
 
-The server sends up to 64 records ahead of your acknowledgements on one connection.
+The server sends up to 1024 records ahead of your acknowledgements on one connection. If your MQTT 5 client announces a lower Receive Maximum, the server uses that value.
 
 ## Retention
 

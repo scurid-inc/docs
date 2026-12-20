@@ -102,4 +102,4 @@ hide:
 
 ## 도움이 필요하신가요? { #need-help }
 
-[지원팀에 문의](https://support.scurid.cloud){ .md-button }
+[지원팀에 문의](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }

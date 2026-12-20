@@ -66,9 +66,9 @@ Each of these notifications names the agent. A second notification follows when 
 
 | Notification | Sent when |
 |---|---|
-| *Agent* **stopped uploading** | Records are waiting on the agent and the server has confirmed none for 5 minutes. |
+| *Agent* **stopped uploading** | Records are waiting on the agent and the server has confirmed none for 5 minutes, or the agent has not reported for 2 minutes. |
 | *Agent* **data refused** | The server is refusing the agent's records, for example because of their signature or data structure. |
-| *Agent* **outbox nearly full** | The agent's buffer of unsent records is more than 80% full. |
+| *Agent* **outbox nearly full** | The agent's buffer of unsent records is at least 80% full. |
 | *Subscriber* **is behind on** *agent* | A subscriber is more than 5 minutes behind on the agent's data. |
 | *Agent* **records expire unread** | Records waiting for a subscriber have used more than 80% of the retention period. |
 

@@ -14,7 +14,7 @@
 
 ??? tip "관리형 배포에 관심이 있으신가요?"
 
-    관리형 배포에 관심이 있다면 여기에서 요청을 등록하세요 [지원](https://support.scurid.cloud){ .md-button }
+    관리형 배포에 관심이 있다면 여기에서 요청을 등록하세요 [지원](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 
 ### 다운로드 { #downloads }

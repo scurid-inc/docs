@@ -16,7 +16,7 @@ Using Scurid Server and App you can create organizations.
 1. Select an Organization from list of Organizations. ![organization](../img/v26-1-2/orgfour.png)
 2. Click on `Add Device` ![organization](../img/v26-1-2/orgfive.png)
 3. Search the device to be added through the search box.
-4. Select the device. ![organization](../img/v26-1-2/orgsix.png)
+4. Select the device and click `Add Selected`. ![organization](../img/v26-1-2/orgsix.png)
 5. The device is now added to the Organization. ![organization](../img/v26-1-2/orgseven.png)!
 
 ## Check Identities allotment status

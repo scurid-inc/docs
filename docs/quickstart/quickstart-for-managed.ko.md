@@ -5,7 +5,7 @@
 
 !!! note "관리형 인스턴스 구성 정보와 관련해 도움이 필요하신가요?"
 
-    여기에서 요청을 등록하세요 [지원](https://support.scurid.cloud){ .md-button }
+    여기에서 요청을 등록하세요 [지원](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

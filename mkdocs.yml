@@ -70,6 +70,7 @@ plugins:
             "Managed": "マネージド"
             "Connect the App to a server": "App をサーバーに接続する"
             "Use the App on iPhone and iPad": "iPhone と iPad で App を使う"
+            "Change the App language": "App の言語を変更する"
             "Glossary": "用語集"
             "Devices & identity": "デバイスとアイデンティティ"
             "Install the Edge Agent": "Edge Agent をインストールする"
@@ -155,6 +156,7 @@ plugins:
             "Managed": "관리형"
             "Connect the App to a server": "App을 서버에 연결"
             "Use the App on iPhone and iPad": "iPhone 및 iPad에서 App 사용"
+            "Change the App language": "App 언어 변경"
             "Glossary": "용어집"
             "Devices & identity": "디바이스 및 ID"
             "Install the Edge Agent": "Edge Agent 설치"
@@ -239,6 +241,7 @@ plugins:
             "Managed": "Administreret"
             "Connect the App to a server": "Forbind appen til en server"
             "Use the App on iPhone and iPad": "Brug appen på iPhone og iPad"
+            "Change the App language": "Skift appens sprog"
             "Glossary": "Ordliste"
             "Devices & identity": "Enheder og identitet"
             "Install the Edge Agent": "Installér Edge Agent"
@@ -333,6 +336,7 @@ nav:
           - 'Managed': 'quickstart/quickstart-for-managed.md'
       - 'Connect the App to a server': 'app/update_app_startup_config.md'
       - 'Use the App on iPhone and iPad': 'get-started/mobile-app.md'
+      - 'Change the App language': 'get-started/app-language.md'
       - 'Glossary': 'glossary.md'
   - 'Devices & identity':
       - 'devices/index.md'

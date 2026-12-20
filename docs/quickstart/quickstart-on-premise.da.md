@@ -14,7 +14,7 @@ Denne side gennemgår, hvordan du kommer i gang med Scurid Platform som on-premi
 
 ??? tip "Interesseret i en administreret installation?"
 
-    Hvis du er interesseret i en administreret installation, kan du oprette din anmodning her [Support](https://support.scurid.cloud){ .md-button }
+    Hvis du er interesseret i en administreret installation, kan du oprette din anmodning her [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 
 ### Downloads { #downloads }

@@ -5,7 +5,7 @@ Hurtig start hjælper dig i gang med Scurid-platformen. Den dækker følgende em
 
 !!! note "Brug for hjælp til konfigurationsdetaljerne for en administreret instans?"
 
-    Vi er altid klar til at hjælpe! Opret din anmodning her [Support](https://support.scurid.cloud){ .md-button }
+    Vi er altid klar til at hjælpe! Opret din anmodning her [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

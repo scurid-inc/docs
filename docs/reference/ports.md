@@ -25,8 +25,8 @@ The server also listens on the following ports. Nothing outside the server host 
 
 | Port | Protocol | Notes |
 |---|---|---|
-| 8080 | TCP, HTTP | Internal diagnostics. No authentication |
-| 8443 | TCP, HTTPS | Internal diagnostics |
+| 8080 | TCP, HTTP | Internal use only. Keep it closed to the network |
+| 8443 | TCP, HTTPS | Internal use only. Keep it closed to the network |
 | Assigned by the operating system | TCP, SSH | One port for each agent with an SSH connection. The App reaches agents through port 2201 instead |
 
 ### Port 443

@@ -1,6 +1,47 @@
 # Release Notes
 
 
+## December 2026 (v26.1.3.0)
+
+## General changes
+* Before you upgrade, make sure agents and the App can reach the server's MQTT port, 8883 by default. It carries live events and identity rotation policies. See [Ports](../reference/ports.md).
+* v26.1.3 of the App, Server and Edge Agent is available as beta builds. Details can change before general availability.
+* Receive signed device data in your own systems over MQTT. See [Receive data over MQTT](../data/mqtt/index.md).
+* Capture, play back and verify video from cameras connected to an agent. See [Video](../video/index.md).
+* Rotate the key of a device identity on a schedule. The device keeps its identity. See [Rotate identities](../devices/identity-rotation.md).
+* Security hardening across the Server, App and Edge Agent, including tighter access to management operations.
+* Various bugfixes and stability improvements.
+
+### Scurid App
+* Choose the App language: English (UK), Japanese, Korean or Danish. See [Change the App language](../get-started/app-language.md).
+* Use the App on iPhone and iPad. See [Use the App on iPhone and iPad](../get-started/mobile-app.md).
+* Follow data from each agent to each subscriber, with alerts when delivery falls behind. See [Monitor data flow](../data/monitor-data-flow.md).
+* The agent **Overview** shows whether the agent is online, when it was last seen, and records that will not be delivered.
+* Manage MQTT subscribers and data retention. See [Add a subscriber](../data/mqtt/add-subscriber.md).
+* View the identity lineage and DID document of an agent on its **General info** tab.
+* View server load and set performance limits. See [Server load and limits](../operations/server-performance.md).
+* View an agent's runtime flags and request its recent log lines. See [View runtime flags](../devices/runtime-flags.md) and [Agent logs](../operations/agent-logs.md).
+* Live notifications in the App for agent, identity and data flow events. See [Notifications](../operations/notifications.md).
+* Over-the-air updates offer only releases that match the agent's operating system and architecture.
+* Refreshed light and dark themes, and consistent labels across screens.
+
+### Scurid Server
+* Delivers device data to MQTT subscribers on port 443, and keeps undelivered records for a retention period you choose.
+* Data flow statistics, alerts and Prometheus metrics.
+* Session tokens stay valid when the server restarts.
+* Hardened request limits and access checks.
+* Video evidence storage, playback over RTSPS and publishing to another RTSP server.
+
+### Scurid Edge Agent
+* Keeps device data on the device while the server cannot be reached, and uploads it when the connection returns.
+* Signs each data record with its identity key.
+* Rotates its identity key on schedule, without a restart.
+* More reliable over-the-air updates: failed attempts are retried, a rollback restores the version that was running, and on every operating system except Windows the device keeps running the updated version after a reboot.
+* Starts again on its own after an unexpected stop, except on Windows.
+* The upgrade manager's log, with the steps of an update, is uploaded once the update is done.
+* Lower memory use.
+* Camera capture with signed video evidence.
+
 ## August 2025
 
 ## General changes

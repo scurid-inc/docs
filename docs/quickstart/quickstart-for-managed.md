@@ -5,7 +5,7 @@ This page covers how to get started with Scurid Platform with for Managed deploy
 
 !!! note "Need help with managed instance configuration details ?"
 
-    Raise your request here [Support](https://support.scurid.cloud){ .md-button }
+    Raise your request here [Support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
 
 !!! info
    

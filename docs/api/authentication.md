@@ -140,7 +140,7 @@ Software that runs next to the agent does not log in to the server itself. It ca
 |---|---|
 | Lifetime | 8 hours from the time the token is issued by `Login` or `RefreshToken` |
 | Configurable | No. The lifetime is fixed by the server |
-| After a server restart | All tokens issued before the restart are invalid. Log in again |
+| After a server restart | Tokens stay valid until they expire or are revoked. On a server older than v26.1.3.0, all tokens issued before the restart are invalid. Log in again |
 | After `Logout` | The token is revoked immediately |
 
 A call with an expired or invalid token returns `UNAUTHENTICATED`. Handle it by logging in again. See [Errors](errors.md).

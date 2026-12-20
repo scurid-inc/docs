@@ -18,12 +18,21 @@ Roll out a new Edge Agent release to devices from the App. You choose the agents
 3. If you scheduled the deployment, the agent waits until that time.
 4. The agent downloads the release through the Scurid Server and stages it under its `-pkg` path.
 5. The agent backs up its store, its logs and its update files to an `upgrade-backups` folder next to the `-store` path.
-6. The agent stops, archives its current binary, puts the new binary in place and starts again.
+6. The agent stops, archives the version that is running, puts the new binary in place and starts again.
 7. The agent reports its status to the server, and the App shows it.
 
-If the update fails while it is being applied, the agent tries to go back to the binary it archived in step 6.
+If the update fails while it is being applied, the agent tries to go back to the version it archived in step 6.
+
+If an update does not complete, the agent tries again when it synchronizes. It waits longer after each attempt, up to 30 minutes between attempts.
 
 After the first update, the agent runs from `<pkg>/managed/<binary name>`. To use a different location, start the agent with `-managedbin`.
+
+On every operating system except Windows:
+
+- When the device starts the file you installed the agent with, for example after a reboot, the agent switches to the managed binary if an update put a newer version there.
+- Once an update is confirmed, the agent also replaces the file you installed it with, if that file holds an older version. It keeps the old file in `<pkg>/archive/launcher`.
+
+On Windows, the file you installed the agent with is not replaced.
 
 ## Check agent versions
 
@@ -54,18 +63,18 @@ After the first update, the agent runs from `<pkg>/managed/<binary name>`. To us
 
 A status badge in the row shows what the agent last reported: **OTA configured**, **OTA applying**, **OTA applied**, **OTA rolling back**, **OTA rolled back** or **OTA failed**. Hover over **OTA failed** to read the error.
 
-If the App cannot tell which operating system and architecture an agent runs, it lists all newer releases and asks you to select the right one yourself.
+If the App cannot tell which operating system and architecture an agent runs, it lists all newer releases and asks you to select the right one yourself. **Select all** does not select such an agent.
 
 ## Deploy a release
 
 1. Go to **Settings > Over the air update**.
 2. Select the checkbox of each agent to update. To select every agent in the list, click **Select all**.
-3. Optional: in **Target Version**, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent.
+3. Optional: in **Target Version**, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent. For an agent whose operating system and architecture the App cannot tell, you must choose the release.
 4. Click **Apply**.
 
 The App confirms with **OTA configuration applied to N agent(s).** and then reports progress as the agents start, finish or fail.
 
-Agents that already have an update assigned, or are in the middle of one, are skipped. Agents with no matching release are skipped too.
+Agents that already have an update assigned, or are in the middle of one, are skipped. Agents with no matching release are skipped too, and so are agents whose operating system and architecture the App cannot tell when you chose no release for them. The App reports them with **Skipped N agent(s) due to binary mismatch.**
 
 When an agent has finished, its row shows **OTA applied** and **Version** shows the new version.
 
