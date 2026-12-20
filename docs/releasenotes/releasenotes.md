@@ -5,7 +5,6 @@
 
 ## General changes
 * Before you upgrade, make sure agents and the App can reach the server's MQTT port, 8883 by default. It carries live events and identity rotation policies. See [Ports](../reference/ports.md).
-* v26.1.3 of the App, Server and Edge Agent is available as beta builds. Details can change before general availability.
 * Receive signed device data in your own systems over MQTT. See [Receive data over MQTT](../data/mqtt/index.md).
 * Capture, play back and verify video from cameras connected to an agent. See [Video](../video/index.md).
 * Rotate the key of a device identity on a schedule. The device keeps its identity. See [Rotate identities](../devices/identity-rotation.md).
