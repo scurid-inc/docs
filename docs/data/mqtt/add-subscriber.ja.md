@@ -58,19 +58,19 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
     ```shell
     openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 \
       -pkeyopt ec_param_enc:named_curve -nodes \
-      -keyout client.key -out client.csr -subj "/CN=my-system"
+      -keyout my-system.key -out my-system.csr -subj "/CN=my-system"
     ```
 
     サーバーは CSR のサブジェクトを置き換えるため、そこに指定する名前は何でもかまいません。使用できる鍵は、ECDSA P-256、P-384、P-521、2048 ビット以上の RSA、および Ed25519 です。
 
 2. App で **Upload a CSR** を選択します。
-3. **Choose file** をクリックして `client.csr` を選択するか、その内容を貼り付けます。
+3. **Choose file** をクリックして `my-system.csr` を選択するか、その内容を貼り付けます。
 4. **Valid for** を選択します。
 5. **Issue certificate** をクリックします。
 6. **Save certificate** と **Save Scurid CA** をクリックします。
 7. **Done** をクリックします。
 
-証明書と `scurid-ca.pem` を受信側システムの所有者に送ります。秘密鍵 `client.key` は受信側システムに残ります。
+証明書と `scurid-ca.pem` を受信側システムの所有者に送ります。秘密鍵 `my-system.key` は受信側システムに残ります。
 
 ## 鍵と証明書を生成する { #generate-a-key-and-certificate }
 
@@ -95,7 +95,7 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
 | トピック | 画面の **Topic**。例: `scurid/v1/data/<organization>/#`。 |
 | Scurid CA 証明書 | `scurid-ca.pem`。**Settings > General** の **Scurid CA certificate** の行からもダウンロードできます。 |
 | クライアント証明書 | 保存した `.crt` ファイル。 |
-| 秘密鍵 | CSR の手順で作成した `client.key`、または保存した `.key` ファイル。 |
+| 秘密鍵 | CSR の手順で作成した `my-system.key`、または保存した `.key` ファイル。 |
 
 続けて [MQTT クライアントを接続する](connect-client.md)に進みます。
 

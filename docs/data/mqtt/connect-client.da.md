@@ -42,7 +42,7 @@ Abonnér på dit topic med QoS 1. Erstat `<organization>` med navnet på din org
 
     ```shell
     mosquitto_sub -h scurid.example.com -p 443 --tls-alpn mqtt \
-      --cafile scurid-ca.pem --cert subscriber.crt --key subscriber.key \
+      --cafile scurid-ca.pem --cert my-system.crt --key my-system.key \
       -q 1 -v -t "scurid/v1/data/<organization>/#"
     ```
 
@@ -58,7 +58,7 @@ Abonnér på dit topic med QoS 1. Erstat `<organization>` med navnet på din org
     TOPIC = "scurid/v1/data/<organization>/#"
 
     tls = ssl.create_default_context(cafile="scurid-ca.pem")
-    tls.load_cert_chain("subscriber.crt", "subscriber.key")
+    tls.load_cert_chain("my-system.crt", "my-system.key")
     tls.set_alpn_protocols(["mqtt"])
 
 
@@ -109,7 +109,7 @@ Abonnér på dit topic med QoS 1. Erstat `<organization>` med navnet på din org
     	if !roots.AppendCertsFromPEM(ca) {
     		log.Fatal("scurid-ca.pem holds no certificate")
     	}
-    	cert, err := tls.LoadX509KeyPair("subscriber.crt", "subscriber.key")
+    	cert, err := tls.LoadX509KeyPair("my-system.crt", "my-system.key")
     	if err != nil {
     		log.Fatal(err)
     	}

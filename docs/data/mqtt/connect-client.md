@@ -5,6 +5,8 @@
 
 Connect your system to the Scurid Server and receive device data.
 
+To set up everything from the agent to the first message, follow [Receive your first record](first-record.md).
+
 ## Before you begin
 
 Get these from your Scurid administrator (see [Add a subscriber](add-subscriber.md)):
@@ -36,15 +38,19 @@ You do not need a persistent MQTT session. The server keeps your position for ea
 
 ## Subscribe
 
-Subscribe at QoS 1 to your topic. Replace `<organization>` with your organization name, and the file names with your own.
+Subscribe at QoS 1 to your topic. Replace `<organization>` with your organization name, and `my-system` with the name of your certificate and key files.
 
 === "mosquitto_sub"
 
     ```shell
     mosquitto_sub -h scurid.example.com -p 443 --tls-alpn mqtt \
-      --cafile scurid-ca.pem --cert subscriber.crt --key subscriber.key \
+      --cafile scurid-ca.pem --cert my-system.crt --key my-system.key \
       -q 1 -v -t "scurid/v1/data/<organization>/#"
     ```
+
+    `mosquitto_sub` is part of [Mosquitto](https://mosquitto.org/download/). You need version 1.6 or later. Install it with `brew install mosquitto` on macOS or `sudo apt install mosquitto-clients` on Debian and Ubuntu.
+
+    The command shown in the App also has `-i <name> -c`, which asks for a persistent session. Both commands work, and the server continues after the last record you acknowledged in either case.
 
 === "Python"
 
@@ -58,7 +64,7 @@ Subscribe at QoS 1 to your topic. Replace `<organization>` with your organizatio
     TOPIC = "scurid/v1/data/<organization>/#"
 
     tls = ssl.create_default_context(cafile="scurid-ca.pem")
-    tls.load_cert_chain("subscriber.crt", "subscriber.key")
+    tls.load_cert_chain("my-system.crt", "my-system.key")
     tls.set_alpn_protocols(["mqtt"])
 
 
@@ -109,7 +115,7 @@ Subscribe at QoS 1 to your topic. Replace `<organization>` with your organizatio
     	if !roots.AppendCertsFromPEM(ca) {
     		log.Fatal("scurid-ca.pem holds no certificate")
     	}
-    	cert, err := tls.LoadX509KeyPair("subscriber.crt", "subscriber.key")
+    	cert, err := tls.LoadX509KeyPair("my-system.crt", "my-system.key")
     	if err != nil {
     		log.Fatal(err)
     	}

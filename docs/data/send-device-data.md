@@ -21,7 +21,7 @@ Call `SendDeviceDataWithCustomFields` on the `ScuridEdgeAgentAPI` service. Each 
 | `data` | One or more rows. Each row is a JSON object in a string. |
 | `influxData` | For an InfluxDB destination only: `tags` and `fields` instead of `data`. |
 
-This example sends one row with [grpcurl](https://github.com/fullstorydev/grpcurl):
+This example sends one row with [grpcurl](https://github.com/fullstorydev/grpcurl#installation). On macOS, install it with `brew install grpcurl`:
 
 ```shell
 grpcurl -plaintext -d '{

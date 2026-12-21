@@ -58,19 +58,19 @@ I begge tilfælde vælger du, hvor længe certifikatet er gyldigt, i **Valid for
     ```shell
     openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 \
       -pkeyopt ec_param_enc:named_curve -nodes \
-      -keyout client.key -out client.csr -subj "/CN=my-system"
+      -keyout my-system.key -out my-system.csr -subj "/CN=my-system"
     ```
 
     Serveren erstatter CSR'ens subject, så det navn, du angiver der, er uden betydning. Accepterede nøgler er ECDSA P-256, P-384 og P-521, RSA med 2048 bit eller mere samt Ed25519.
 
 2. Vælg **Upload a CSR** i appen.
-3. Klik på **Choose file**, og vælg `client.csr`, eller indsæt dens indhold.
+3. Klik på **Choose file**, og vælg `my-system.csr`, eller indsæt dens indhold.
 4. Vælg **Valid for**.
 5. Klik på **Issue certificate**.
 6. Klik på **Save certificate** og **Save Scurid CA**.
 7. Klik på **Done**.
 
-Send certifikatet og `scurid-ca.pem` til ejeren af det modtagende system. Den private nøgle `client.key` bliver der.
+Send certifikatet og `scurid-ca.pem` til ejeren af det modtagende system. Den private nøgle `my-system.key` bliver der.
 
 ## Generér en nøgle og et certifikat { #generate-a-key-and-certificate }
 
@@ -95,7 +95,7 @@ Skærmbilledet **Certificate issued** viser det hele under **Connect**:
 | Topic | **Topic** på skærmbilledet, for eksempel `scurid/v1/data/<organization>/#`. |
 | Scurid CA-certifikat | `scurid-ca.pem`. Du kan også hente det i **Settings > General** i rækken **Scurid CA certificate**. |
 | Klientcertifikat | Den `.crt`-fil, du gemte. |
-| Privat nøgle | `client.key` fra CSR-trinnet eller den `.key`-fil, du gemte. |
+| Privat nøgle | `my-system.key` fra CSR-trinnet eller den `.key`-fil, du gemte. |
 
 Fortsæt med [Forbind en MQTT-klient](connect-client.md).
 

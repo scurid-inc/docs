@@ -22,6 +22,8 @@ Delivery is at least once and in order for each agent and data structure. A subs
 
 ## Set it up
 
+To try it from start to finish with one agent, follow [Receive your first record](first-record.md).
+
 <div class="grid cards" markdown>
 
 -   **Choose MQTT as the destination**

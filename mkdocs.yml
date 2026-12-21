@@ -92,6 +92,7 @@ plugins:
             "Choose where data goes": "データの保存先を選ぶ"
             "View stored data": "保存されたデータを表示する"
             "Receive data over MQTT": "MQTT でデータを受信する"
+            "Receive your first record": "最初のレコードを受信する"
             "Add a subscriber": "サブスクライバーを追加する"
             "Connect an MQTT client": "MQTT クライアントを接続する"
             "Message format": "メッセージ形式"
@@ -178,6 +179,7 @@ plugins:
             "Choose where data goes": "데이터 대상 선택"
             "View stored data": "저장된 데이터 보기"
             "Receive data over MQTT": "MQTT로 데이터 수신"
+            "Receive your first record": "첫 번째 레코드 수신"
             "Add a subscriber": "구독자 추가"
             "Connect an MQTT client": "MQTT 클라이언트 연결"
             "Message format": "메시지 형식"
@@ -261,6 +263,7 @@ plugins:
             "Choose where data goes": "Vælg hvor data sendes hen"
             "View stored data": "Se gemte data"
             "Receive data over MQTT": "Modtag data via MQTT"
+            "Receive your first record": "Modtag din første post"
             "Add a subscriber": "Tilføj en abonnent"
             "Connect an MQTT client": "Forbind en MQTT-klient"
             "Message format": "Meddelelsesformat"
@@ -363,6 +366,7 @@ nav:
       - 'View stored data': 'data/view-device-data.md'
       - 'Receive data over MQTT':
           - 'data/mqtt/index.md'
+          - 'Receive your first record': 'data/mqtt/first-record.md'
           - 'Add a subscriber': 'data/mqtt/add-subscriber.md'
           - 'Connect an MQTT client': 'data/mqtt/connect-client.md'
           - 'Message format': 'data/mqtt/message-format.md'

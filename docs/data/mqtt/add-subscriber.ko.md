@@ -58,19 +58,19 @@ App이 구독자를 생성하고 **Client certificate** 단계를 엽니다.
     ```shell
     openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 \
       -pkeyopt ec_param_enc:named_curve -nodes \
-      -keyout client.key -out client.csr -subj "/CN=my-system"
+      -keyout my-system.key -out my-system.csr -subj "/CN=my-system"
     ```
 
     서버가 CSR의 주체(subject)를 교체하므로 여기에 어떤 이름을 넣어도 상관없습니다. 허용되는 키는 ECDSA P-256, P-384, P-521, 2048비트 이상의 RSA, Ed25519입니다.
 
 2. App에서 **Upload a CSR**을 선택합니다.
-3. **Choose file**을 클릭하고 `client.csr`을 선택하거나 그 내용을 붙여 넣습니다.
+3. **Choose file**을 클릭하고 `my-system.csr`을 선택하거나 그 내용을 붙여 넣습니다.
 4. **Valid for**를 선택합니다.
 5. **Issue certificate**를 클릭합니다.
 6. **Save certificate**와 **Save Scurid CA**를 클릭합니다.
 7. **Done**을 클릭합니다.
 
-인증서와 `scurid-ca.pem`을 수신 시스템의 소유자에게 보냅니다. 개인 키 `client.key`는 수신 시스템에 그대로 남습니다.
+인증서와 `scurid-ca.pem`을 수신 시스템의 소유자에게 보냅니다. 개인 키 `my-system.key`는 수신 시스템에 그대로 남습니다.
 
 ## 키와 인증서 생성 { #generate-a-key-and-certificate }
 
@@ -95,7 +95,7 @@ App이 구독자를 생성하고 **Client certificate** 단계를 엽니다.
 | 토픽 | 화면의 **Topic**. 예: `scurid/v1/data/<organization>/#`. |
 | Scurid CA 인증서 | `scurid-ca.pem`. **Settings > General**의 **Scurid CA certificate** 행에서도 다운로드할 수 있습니다. |
 | 클라이언트 인증서 | 저장한 `.crt` 파일. |
-| 개인 키 | CSR 단계의 `client.key`, 또는 저장한 `.key` 파일. |
+| 개인 키 | CSR 단계의 `my-system.key`, 또는 저장한 `.key` 파일. |
 
 [MQTT 클라이언트 연결](connect-client.md)로 계속 진행하세요.
 

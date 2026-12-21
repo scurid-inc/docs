@@ -9,6 +9,7 @@ Create a subscriber for each system that should receive device data, and issue i
 
 - You are signed in to the Scurid App as an administrator. Other users do not see these settings.
 - At least one approved agent has **MQTT** as its data destination. See [Choose where device data goes](../storage-destinations.md).
+- The agents are in the organization the subscriber is for. See [Add device to Organization](../../app/organisation.md#add-device-to-organization).
 - **Settings > General** shows the **Customer data address** row. If it does not, the server does not offer MQTT delivery.
 
 A subscriber receives data from agents of one organization. To deliver agents of several organizations to the same system, create one subscriber per organization.
@@ -18,11 +19,13 @@ A subscriber receives data from agents of one organization. To deliver agents of
 1. Open **Settings > General**.
 2. In the **Subscribers** row, click **Manage**.
 3. Click **Add subscriber**.
-4. Enter a **Name** of up to 100 characters, for example the name of the receiving system.
+4. Enter a **Name** of up to 100 characters, for example the name of the receiving system. The App names the certificate files after it: `my-system` gives `my-system.crt`.
 5. Choose the **Organisation**. The list holds the organizations that have MQTT agents. Choose **No organisation** for agents that belong to none.
 6. Under **Agents**, select every agent whose data the subscriber receives.
 7. Choose the **Message format**.
 8. Click **Continue**.
+
+If an agent is missing from the list, check that its data destination is **MQTT** and that it is in the organization you chose. Then open **Devices > Agents** so that the App loads all agents, and add the subscriber again.
 
 The App creates the subscriber and opens the **Client certificate** step.
 
@@ -58,19 +61,19 @@ In both cases, choose how long the certificate is valid in **Valid for**: **30 d
     ```shell
     openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-256 \
       -pkeyopt ec_param_enc:named_curve -nodes \
-      -keyout client.key -out client.csr -subj "/CN=my-system"
+      -keyout my-system.key -out my-system.csr -subj "/CN=my-system"
     ```
 
-    The server replaces the subject of the CSR, so the name you put there does not matter. Accepted keys are ECDSA P-256, P-384 and P-521, RSA with 2048 bits or more, and Ed25519.
+    Replace `my-system` with the name of your subscriber, so that the key file matches the certificate file and the command the App shows. The server replaces the subject of the CSR, so the name after `CN=` does not matter. Accepted keys are ECDSA P-256, P-384 and P-521, RSA with 2048 bits or more, and Ed25519.
 
 2. In the App, select **Upload a CSR**.
-3. Click **Choose file** and select `client.csr`, or paste its contents.
+3. Click **Choose file** and select `my-system.csr`, or paste its contents.
 4. Choose **Valid for**.
 5. Click **Issue certificate**.
 6. Click **Save certificate** and **Save Scurid CA**.
 7. Click **Done**.
 
-Send the certificate and `scurid-ca.pem` to the owner of the receiving system. The private key `client.key` stays there.
+Send the certificate and `scurid-ca.pem` to the owner of the receiving system. The private key `my-system.key` stays there.
 
 ## Generate a key and certificate
 
@@ -95,7 +98,7 @@ The **Certificate issued** screen lists everything under **Connect**:
 | Topic | **Topic** on the screen, for example `scurid/v1/data/<organization>/#`. |
 | Scurid CA certificate | `scurid-ca.pem`. You can also download it in **Settings > General**, in the **Scurid CA certificate** row. |
 | Client certificate | The `.crt` file you saved. |
-| Private key | `client.key` from the CSR step, or the `.key` file you saved. |
+| Private key | `my-system.key` from the CSR step, or the `.key` file you saved. |
 
 Continue with [Connect an MQTT client](connect-client.md).
 
