@@ -1766,6 +1766,8 @@
       
         
       
+        
+      
     
     
     
@@ -1821,6 +1823,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modtag din første post
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4842,7 +4872,7 @@
 <div class="tabbed-content">
 <div class="tabbed-block">
 <div class="highlight"><pre><span></span><code>mosquitto_sub<span class="w"> </span>-h<span class="w"> </span>scurid.example.com<span class="w"> </span>-p<span class="w"> </span><span class="m">443</span><span class="w"> </span>--tls-alpn<span class="w"> </span>mqtt<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--cafile<span class="w"> </span>scurid-ca.pem<span class="w"> </span>--cert<span class="w"> </span>subscriber.crt<span class="w"> </span>--key<span class="w"> </span>subscriber.key<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--cafile<span class="w"> </span>scurid-ca.pem<span class="w"> </span>--cert<span class="w"> </span>my-system.crt<span class="w"> </span>--key<span class="w"> </span>my-system.key<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-q<span class="w"> </span><span class="m">1</span><span class="w"> </span>-v<span class="w"> </span>-t<span class="w"> </span><span class="s2">"scurid/v1/data/&lt;organization&gt;/#"</span>
 </code></pre></div>
 </div>
@@ -4855,7 +4885,7 @@
 <span class="n">TOPIC</span> <span class="o">=</span> <span class="s2">"scurid/v1/data/&lt;organization&gt;/#"</span>
 
 <span class="n">tls</span> <span class="o">=</span> <span class="n">ssl</span><span class="o">.</span><span class="n">create_default_context</span><span class="p">(</span><span class="n">cafile</span><span class="o">=</span><span class="s2">"scurid-ca.pem"</span><span class="p">)</span>
-<span class="n">tls</span><span class="o">.</span><span class="n">load_cert_chain</span><span class="p">(</span><span class="s2">"subscriber.crt"</span><span class="p">,</span> <span class="s2">"subscriber.key"</span><span class="p">)</span>
+<span class="n">tls</span><span class="o">.</span><span class="n">load_cert_chain</span><span class="p">(</span><span class="s2">"my-system.crt"</span><span class="p">,</span> <span class="s2">"my-system.key"</span><span class="p">)</span>
 <span class="n">tls</span><span class="o">.</span><span class="n">set_alpn_protocols</span><span class="p">([</span><span class="s2">"mqtt"</span><span class="p">])</span>
 
 
@@ -4903,7 +4933,7 @@
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="o">!</span><span class="nx">roots</span><span class="p">.</span><span class="nx">AppendCertsFromPEM</span><span class="p">(</span><span class="nx">ca</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nx">log</span><span class="p">.</span><span class="nx">Fatal</span><span class="p">(</span><span class="s">"scurid-ca.pem holds no certificate"</span><span class="p">)</span>
 <span class="w">    </span><span class="p">}</span>
-<span class="w">    </span><span class="nx">cert</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">tls</span><span class="p">.</span><span class="nx">LoadX509KeyPair</span><span class="p">(</span><span class="s">"subscriber.crt"</span><span class="p">,</span><span class="w"> </span><span class="s">"subscriber.key"</span><span class="p">)</span>
+<span class="w">    </span><span class="nx">cert</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">tls</span><span class="p">.</span><span class="nx">LoadX509KeyPair</span><span class="p">(</span><span class="s">"my-system.crt"</span><span class="p">,</span><span class="w"> </span><span class="s">"my-system.key"</span><span class="p">)</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nx">log</span><span class="p">.</span><span class="nx">Fatal</span><span class="p">(</span><span class="nx">err</span><span class="p">)</span>
 <span class="w">    </span><span class="p">}</span>

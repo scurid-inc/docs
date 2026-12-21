@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>None./</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="None"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/"/>
@@ -11,7 +11,7 @@
     </url>
     <url>
         <loc>Nonedeployment-options/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedeployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/deployment-options/"/>
@@ -20,7 +20,7 @@
     </url>
     <url>
         <loc>Noneglossary/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneglossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/glossary/"/>
@@ -29,7 +29,7 @@
     </url>
     <url>
         <loc>NoneidentityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="NoneidentityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/identityContextEnabledFileTransfer/"/>
@@ -38,7 +38,7 @@
     </url>
     <url>
         <loc>Nonemonitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemonitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/monitoring/"/>
@@ -47,7 +47,7 @@
     </url>
     <url>
         <loc>Nonequickstart-overview/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart-overview/"/>
@@ -56,7 +56,7 @@
     </url>
     <url>
         <loc>Nonezero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonezero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -65,7 +65,7 @@
     </url>
     <url>
         <loc>Noneaccess/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneaccess/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/access/"/>
@@ -74,7 +74,7 @@
     </url>
     <url>
         <loc>Noneagent/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneagent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/agent/flags/"/>
@@ -83,7 +83,7 @@
     </url>
     <url>
         <loc>Noneapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/"/>
@@ -92,7 +92,7 @@
     </url>
     <url>
         <loc>Noneapi/authentication/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/authentication/"/>
@@ -101,7 +101,7 @@
     </url>
     <url>
         <loc>Noneapi/errors/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/errors/"/>
@@ -110,7 +110,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/auth/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/auth/"/>
@@ -119,7 +119,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/certificate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/certificate/"/>
@@ -128,7 +128,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/deviceContext/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceContext/"/>
@@ -137,7 +137,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/deviceData/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceData/"/>
@@ -146,7 +146,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/edgeAgent/"/>
@@ -155,7 +155,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/integration/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/integration/"/>
@@ -164,7 +164,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/logapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/logapi/"/>
@@ -173,7 +173,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/microscurid/"/>
@@ -182,7 +182,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/platform-internals/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platform-internals/"/>
@@ -191,7 +191,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/platformapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapi/"/>
@@ -200,7 +200,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapiv2/"/>
@@ -209,7 +209,7 @@
     </url>
     <url>
         <loc>Noneapi/grpc/signature/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/signature/"/>
@@ -218,7 +218,7 @@
     </url>
     <url>
         <loc>Noneapp/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/autonomousDeviceOnboarding/"/>
@@ -227,7 +227,7 @@
     </url>
     <url>
         <loc>Noneapp/file_management/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/file_management/"/>
@@ -236,7 +236,7 @@
     </url>
     <url>
         <loc>Noneapp/log_features/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/log_features/"/>
@@ -245,7 +245,7 @@
     </url>
     <url>
         <loc>Noneapp/logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/logs/"/>
@@ -254,7 +254,7 @@
     </url>
     <url>
         <loc>Noneapp/organisation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/organisation/"/>
@@ -263,7 +263,7 @@
     </url>
     <url>
         <loc>Noneapp/ssh/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/ssh/"/>
@@ -272,7 +272,7 @@
     </url>
     <url>
         <loc>Noneapp/update_app_startup_config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/update_app_startup_config/"/>
@@ -281,7 +281,7 @@
     </url>
     <url>
         <loc>Noneapp/user_group_mgmt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/user_group_mgmt/"/>
@@ -290,7 +290,7 @@
     </url>
     <url>
         <loc>Noneapp/users/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/users/"/>
@@ -299,7 +299,7 @@
     </url>
     <url>
         <loc>Noneblog/blog-microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneblog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/blog/blog-microscurid/"/>
@@ -308,7 +308,7 @@
     </url>
     <url>
         <loc>Nonedata/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/"/>
@@ -317,7 +317,7 @@
     </url>
     <url>
         <loc>Nonedata/monitor-data-flow/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/monitor-data-flow/"/>
@@ -326,7 +326,7 @@
     </url>
     <url>
         <loc>Nonedata/schemas/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/schemas/"/>
@@ -335,7 +335,7 @@
     </url>
     <url>
         <loc>Nonedata/send-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/send-device-data/"/>
@@ -344,7 +344,7 @@
     </url>
     <url>
         <loc>Nonedata/storage-destinations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/storage-destinations/"/>
@@ -353,7 +353,7 @@
     </url>
     <url>
         <loc>Nonedata/view-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/view-device-data/"/>
@@ -362,7 +362,7 @@
     </url>
     <url>
         <loc>Nonedata/mqtt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/"/>
@@ -371,7 +371,7 @@
     </url>
     <url>
         <loc>Nonedata/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/add-subscriber/"/>
@@ -380,7 +380,7 @@
     </url>
     <url>
         <loc>Nonedata/mqtt/connect-client/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/connect-client/"/>
@@ -389,7 +389,7 @@
     </url>
     <url>
         <loc>Nonedata/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/delivery-and-retention/"/>
@@ -397,8 +397,17 @@
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/delivery-and-retention/"/>
     </url>
     <url>
+        <loc>Nonedata/mqtt/first-record/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/first-record/"/>
+    </url>
+    <url>
         <loc>Nonedata/mqtt/message-format/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/message-format/"/>
@@ -407,7 +416,7 @@
     </url>
     <url>
         <loc>Nonedata/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/verify-signatures/"/>
@@ -416,7 +425,7 @@
     </url>
     <url>
         <loc>Nonedevices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/"/>
@@ -425,7 +434,7 @@
     </url>
     <url>
         <loc>Nonedevices/approve-devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/approve-devices/"/>
@@ -434,7 +443,7 @@
     </url>
     <url>
         <loc>Nonedevices/identity-lifecycle/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-lifecycle/"/>
@@ -443,7 +452,7 @@
     </url>
     <url>
         <loc>Nonedevices/identity-rotation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-rotation/"/>
@@ -452,7 +461,7 @@
     </url>
     <url>
         <loc>Nonedevices/install-edge-agent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/install-edge-agent/"/>
@@ -461,7 +470,7 @@
     </url>
     <url>
         <loc>Nonedevices/runtime-flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/runtime-flags/"/>
@@ -470,7 +479,7 @@
     </url>
     <url>
         <loc>Nonedevices/tags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/tags/"/>
@@ -479,7 +488,7 @@
     </url>
     <url>
         <loc>Noneget-started/app-language/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/app-language/"/>
@@ -488,7 +497,7 @@
     </url>
     <url>
         <loc>Noneget-started/how-scurid-works/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/how-scurid-works/"/>
@@ -497,7 +506,7 @@
     </url>
     <url>
         <loc>Noneget-started/mobile-app/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/mobile-app/"/>
@@ -506,7 +515,7 @@
     </url>
     <url>
         <loc>Noneintegrate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/"/>
@@ -515,7 +524,7 @@
     </url>
     <url>
         <loc>Noneintegrate/appliance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/appliance/"/>
@@ -524,7 +533,7 @@
     </url>
     <url>
         <loc>Noneintegrate/azure-iot/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/azure-iot/"/>
@@ -533,7 +542,7 @@
     </url>
     <url>
         <loc>Noneintegrate/hawkbit/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/hawkbit/"/>
@@ -542,7 +551,7 @@
     </url>
     <url>
         <loc>Noneintegration/integration-thingworx/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integration/integration-thingworx/"/>
@@ -551,7 +560,7 @@
     </url>
     <url>
         <loc>Nonemicroscurid/createIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/createIdentity/"/>
@@ -560,7 +569,7 @@
     </url>
     <url>
         <loc>Nonemicroscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/gettingStartedMicroscurid/"/>
@@ -569,7 +578,7 @@
     </url>
     <url>
         <loc>Nonemicroscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/registrationRequestOfIdentity/"/>
@@ -578,7 +587,7 @@
     </url>
     <url>
         <loc>Nonemicroscurid/setupTLS/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/setupTLS/"/>
@@ -587,7 +596,7 @@
     </url>
     <url>
         <loc>Noneoperations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/"/>
@@ -596,7 +605,7 @@
     </url>
     <url>
         <loc>Noneoperations/agent-logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/agent-logs/"/>
@@ -605,7 +614,7 @@
     </url>
     <url>
         <loc>Noneoperations/backups/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/backups/"/>
@@ -614,7 +623,7 @@
     </url>
     <url>
         <loc>Noneoperations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/bulk-file-transfer/"/>
@@ -623,7 +632,7 @@
     </url>
     <url>
         <loc>Noneoperations/device-monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/device-monitoring/"/>
@@ -632,7 +641,7 @@
     </url>
     <url>
         <loc>Noneoperations/notifications/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/notifications/"/>
@@ -641,7 +650,7 @@
     </url>
     <url>
         <loc>Noneoperations/ota-updates/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/ota-updates/"/>
@@ -650,7 +659,7 @@
     </url>
     <url>
         <loc>Noneoperations/server-performance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/server-performance/"/>
@@ -659,7 +668,7 @@
     </url>
     <url>
         <loc>Nonequickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-for-managed/"/>
@@ -668,7 +677,7 @@
     </url>
     <url>
         <loc>Nonequickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-on-premise/"/>
@@ -677,7 +686,7 @@
     </url>
     <url>
         <loc>Nonereference/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/"/>
@@ -686,7 +695,7 @@
     </url>
     <url>
         <loc>Nonereference/events/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/events/"/>
@@ -695,7 +704,7 @@
     </url>
     <url>
         <loc>Nonereference/mqtt-topics/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/mqtt-topics/"/>
@@ -704,7 +713,7 @@
     </url>
     <url>
         <loc>Nonereference/ports/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/ports/"/>
@@ -713,7 +722,7 @@
     </url>
     <url>
         <loc>Nonereference/server-config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/server-config/"/>
@@ -722,7 +731,7 @@
     </url>
     <url>
         <loc>Nonereleasenotes/releasenotes/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereleasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/releasenotes/releasenotes/"/>
@@ -731,7 +740,7 @@
     </url>
     <url>
         <loc>Noneserver/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Noneserver/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/server/flags/"/>
@@ -740,7 +749,7 @@
     </url>
     <url>
         <loc>Nonevideo/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/"/>
@@ -749,7 +758,7 @@
     </url>
     <url>
         <loc>Nonevideo/camera-setup/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/camera-setup/"/>
@@ -758,7 +767,7 @@
     </url>
     <url>
         <loc>Nonevideo/evidence/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/evidence/"/>
@@ -767,7 +776,7 @@
     </url>
     <url>
         <loc>Nonevideo/live-view/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/live-view/"/>
@@ -776,7 +785,7 @@
     </url>
     <url>
         <loc>Nonevideo/playback/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/playback/"/>
@@ -785,7 +794,7 @@
     </url>
     <url>
         <loc>Nonevideo/publish/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/publish/"/>
@@ -794,7 +803,7 @@
     </url>
     <url>
         <loc>Nonevideo/rtsps-access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/rtsps-access/"/>
@@ -803,7 +812,7 @@
     </url>
     <url>
         <loc>Noneja/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/"/>
@@ -812,7 +821,7 @@
     </url>
     <url>
         <loc>Noneja/deployment-options/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/deployment-options/"/>
@@ -821,7 +830,7 @@
     </url>
     <url>
         <loc>Noneja/glossary/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/glossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/glossary/"/>
@@ -830,7 +839,7 @@
     </url>
     <url>
         <loc>Noneja/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/identityContextEnabledFileTransfer/"/>
@@ -839,7 +848,7 @@
     </url>
     <url>
         <loc>Noneja/monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/monitoring/"/>
@@ -848,7 +857,7 @@
     </url>
     <url>
         <loc>Noneja/quickstart-overview/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart-overview/"/>
@@ -857,7 +866,7 @@
     </url>
     <url>
         <loc>Noneja/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -866,7 +875,7 @@
     </url>
     <url>
         <loc>Noneja/access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/access/"/>
@@ -875,7 +884,7 @@
     </url>
     <url>
         <loc>Noneja/agent/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/agent/flags/"/>
@@ -884,7 +893,7 @@
     </url>
     <url>
         <loc>Noneja/api/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/"/>
@@ -893,7 +902,7 @@
     </url>
     <url>
         <loc>Noneja/api/authentication/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/authentication/"/>
@@ -902,7 +911,7 @@
     </url>
     <url>
         <loc>Noneja/api/errors/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/errors/"/>
@@ -911,7 +920,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/auth/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/auth/"/>
@@ -920,7 +929,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/certificate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/certificate/"/>
@@ -929,7 +938,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceContext/"/>
@@ -938,7 +947,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceData/"/>
@@ -947,7 +956,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/edgeAgent/"/>
@@ -956,7 +965,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/integration/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/integration/"/>
@@ -965,7 +974,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/logapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/logapi/"/>
@@ -974,7 +983,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/microscurid/"/>
@@ -983,7 +992,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platform-internals/"/>
@@ -992,7 +1001,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapi/"/>
@@ -1001,7 +1010,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapiv2/"/>
@@ -1010,7 +1019,7 @@
     </url>
     <url>
         <loc>Noneja/api/grpc/signature/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/signature/"/>
@@ -1019,7 +1028,7 @@
     </url>
     <url>
         <loc>Noneja/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/autonomousDeviceOnboarding/"/>
@@ -1028,7 +1037,7 @@
     </url>
     <url>
         <loc>Noneja/app/file_management/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/file_management/"/>
@@ -1037,7 +1046,7 @@
     </url>
     <url>
         <loc>Noneja/app/log_features/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/log_features/"/>
@@ -1046,7 +1055,7 @@
     </url>
     <url>
         <loc>Noneja/app/logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/logs/"/>
@@ -1055,7 +1064,7 @@
     </url>
     <url>
         <loc>Noneja/app/organisation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/organisation/"/>
@@ -1064,7 +1073,7 @@
     </url>
     <url>
         <loc>Noneja/app/ssh/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/ssh/"/>
@@ -1073,7 +1082,7 @@
     </url>
     <url>
         <loc>Noneja/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/update_app_startup_config/"/>
@@ -1082,7 +1091,7 @@
     </url>
     <url>
         <loc>Noneja/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/user_group_mgmt/"/>
@@ -1091,7 +1100,7 @@
     </url>
     <url>
         <loc>Noneja/app/users/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/app/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/users/"/>
@@ -1100,7 +1109,7 @@
     </url>
     <url>
         <loc>Noneja/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/blog/blog-microscurid/"/>
@@ -1109,7 +1118,7 @@
     </url>
     <url>
         <loc>Noneja/data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/"/>
@@ -1118,7 +1127,7 @@
     </url>
     <url>
         <loc>Noneja/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/monitor-data-flow/"/>
@@ -1127,7 +1136,7 @@
     </url>
     <url>
         <loc>Noneja/data/schemas/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/schemas/"/>
@@ -1136,7 +1145,7 @@
     </url>
     <url>
         <loc>Noneja/data/send-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/send-device-data/"/>
@@ -1145,7 +1154,7 @@
     </url>
     <url>
         <loc>Noneja/data/storage-destinations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/storage-destinations/"/>
@@ -1154,7 +1163,7 @@
     </url>
     <url>
         <loc>Noneja/data/view-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/view-device-data/"/>
@@ -1163,7 +1172,7 @@
     </url>
     <url>
         <loc>Noneja/data/mqtt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/"/>
@@ -1172,7 +1181,7 @@
     </url>
     <url>
         <loc>Noneja/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/add-subscriber/"/>
@@ -1181,7 +1190,7 @@
     </url>
     <url>
         <loc>Noneja/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/connect-client/"/>
@@ -1190,7 +1199,7 @@
     </url>
     <url>
         <loc>Noneja/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/delivery-and-retention/"/>
@@ -1198,8 +1207,17 @@
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/delivery-and-retention/"/>
     </url>
     <url>
+        <loc>Noneja/data/mqtt/first-record/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/first-record/"/>
+    </url>
+    <url>
         <loc>Noneja/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/message-format/"/>
@@ -1208,7 +1226,7 @@
     </url>
     <url>
         <loc>Noneja/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/verify-signatures/"/>
@@ -1217,7 +1235,7 @@
     </url>
     <url>
         <loc>Noneja/devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/"/>
@@ -1226,7 +1244,7 @@
     </url>
     <url>
         <loc>Noneja/devices/approve-devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/approve-devices/"/>
@@ -1235,7 +1253,7 @@
     </url>
     <url>
         <loc>Noneja/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-lifecycle/"/>
@@ -1244,7 +1262,7 @@
     </url>
     <url>
         <loc>Noneja/devices/identity-rotation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-rotation/"/>
@@ -1253,7 +1271,7 @@
     </url>
     <url>
         <loc>Noneja/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/install-edge-agent/"/>
@@ -1262,7 +1280,7 @@
     </url>
     <url>
         <loc>Noneja/devices/runtime-flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/runtime-flags/"/>
@@ -1271,7 +1289,7 @@
     </url>
     <url>
         <loc>Noneja/devices/tags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/tags/"/>
@@ -1280,7 +1298,7 @@
     </url>
     <url>
         <loc>Noneja/get-started/app-language/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/app-language/"/>
@@ -1289,7 +1307,7 @@
     </url>
     <url>
         <loc>Noneja/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/how-scurid-works/"/>
@@ -1298,7 +1316,7 @@
     </url>
     <url>
         <loc>Noneja/get-started/mobile-app/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/mobile-app/"/>
@@ -1307,7 +1325,7 @@
     </url>
     <url>
         <loc>Noneja/integrate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/"/>
@@ -1316,7 +1334,7 @@
     </url>
     <url>
         <loc>Noneja/integrate/appliance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/appliance/"/>
@@ -1325,7 +1343,7 @@
     </url>
     <url>
         <loc>Noneja/integrate/azure-iot/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/azure-iot/"/>
@@ -1334,7 +1352,7 @@
     </url>
     <url>
         <loc>Noneja/integrate/hawkbit/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/hawkbit/"/>
@@ -1343,7 +1361,7 @@
     </url>
     <url>
         <loc>Noneja/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integration/integration-thingworx/"/>
@@ -1352,7 +1370,7 @@
     </url>
     <url>
         <loc>Noneja/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/createIdentity/"/>
@@ -1361,7 +1379,7 @@
     </url>
     <url>
         <loc>Noneja/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/gettingStartedMicroscurid/"/>
@@ -1370,7 +1388,7 @@
     </url>
     <url>
         <loc>Noneja/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/registrationRequestOfIdentity/"/>
@@ -1379,7 +1397,7 @@
     </url>
     <url>
         <loc>Noneja/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/setupTLS/"/>
@@ -1388,7 +1406,7 @@
     </url>
     <url>
         <loc>Noneja/operations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/"/>
@@ -1397,7 +1415,7 @@
     </url>
     <url>
         <loc>Noneja/operations/agent-logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/agent-logs/"/>
@@ -1406,7 +1424,7 @@
     </url>
     <url>
         <loc>Noneja/operations/backups/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/backups/"/>
@@ -1415,7 +1433,7 @@
     </url>
     <url>
         <loc>Noneja/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/bulk-file-transfer/"/>
@@ -1424,7 +1442,7 @@
     </url>
     <url>
         <loc>Noneja/operations/device-monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/device-monitoring/"/>
@@ -1433,7 +1451,7 @@
     </url>
     <url>
         <loc>Noneja/operations/notifications/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/notifications/"/>
@@ -1442,7 +1460,7 @@
     </url>
     <url>
         <loc>Noneja/operations/ota-updates/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/ota-updates/"/>
@@ -1451,7 +1469,7 @@
     </url>
     <url>
         <loc>Noneja/operations/server-performance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/server-performance/"/>
@@ -1460,7 +1478,7 @@
     </url>
     <url>
         <loc>Noneja/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-for-managed/"/>
@@ -1469,7 +1487,7 @@
     </url>
     <url>
         <loc>Noneja/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-on-premise/"/>
@@ -1478,7 +1496,7 @@
     </url>
     <url>
         <loc>Noneja/reference/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/reference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/"/>
@@ -1487,7 +1505,7 @@
     </url>
     <url>
         <loc>Noneja/reference/events/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/events/"/>
@@ -1496,7 +1514,7 @@
     </url>
     <url>
         <loc>Noneja/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/mqtt-topics/"/>
@@ -1505,7 +1523,7 @@
     </url>
     <url>
         <loc>Noneja/reference/ports/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/ports/"/>
@@ -1514,7 +1532,7 @@
     </url>
     <url>
         <loc>Noneja/reference/server-config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/server-config/"/>
@@ -1523,7 +1541,7 @@
     </url>
     <url>
         <loc>Noneja/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/releasenotes/releasenotes/"/>
@@ -1532,7 +1550,7 @@
     </url>
     <url>
         <loc>Noneja/server/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/server/flags/"/>
@@ -1541,7 +1559,7 @@
     </url>
     <url>
         <loc>Noneja/video/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/"/>
@@ -1550,7 +1568,7 @@
     </url>
     <url>
         <loc>Noneja/video/camera-setup/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/camera-setup/"/>
@@ -1559,7 +1577,7 @@
     </url>
     <url>
         <loc>Noneja/video/evidence/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/evidence/"/>
@@ -1568,7 +1586,7 @@
     </url>
     <url>
         <loc>Noneja/video/live-view/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/live-view/"/>
@@ -1577,7 +1595,7 @@
     </url>
     <url>
         <loc>Noneja/video/playback/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/playback/"/>
@@ -1586,7 +1604,7 @@
     </url>
     <url>
         <loc>Noneja/video/publish/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/publish/"/>
@@ -1595,7 +1613,7 @@
     </url>
     <url>
         <loc>Noneja/video/rtsps-access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/rtsps-access/"/>
@@ -1604,7 +1622,7 @@
     </url>
     <url>
         <loc>Noneko/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/"/>
@@ -1613,7 +1631,7 @@
     </url>
     <url>
         <loc>Noneko/deployment-options/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/deployment-options/"/>
@@ -1622,7 +1640,7 @@
     </url>
     <url>
         <loc>Noneko/glossary/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/glossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/glossary/"/>
@@ -1631,7 +1649,7 @@
     </url>
     <url>
         <loc>Noneko/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/identityContextEnabledFileTransfer/"/>
@@ -1640,7 +1658,7 @@
     </url>
     <url>
         <loc>Noneko/monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/monitoring/"/>
@@ -1649,7 +1667,7 @@
     </url>
     <url>
         <loc>Noneko/quickstart-overview/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart-overview/"/>
@@ -1658,7 +1676,7 @@
     </url>
     <url>
         <loc>Noneko/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -1667,7 +1685,7 @@
     </url>
     <url>
         <loc>Noneko/access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/access/"/>
@@ -1676,7 +1694,7 @@
     </url>
     <url>
         <loc>Noneko/agent/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/agent/flags/"/>
@@ -1685,7 +1703,7 @@
     </url>
     <url>
         <loc>Noneko/api/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/"/>
@@ -1694,7 +1712,7 @@
     </url>
     <url>
         <loc>Noneko/api/authentication/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/authentication/"/>
@@ -1703,7 +1721,7 @@
     </url>
     <url>
         <loc>Noneko/api/errors/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/errors/"/>
@@ -1712,7 +1730,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/auth/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/auth/"/>
@@ -1721,7 +1739,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/certificate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/certificate/"/>
@@ -1730,7 +1748,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceContext/"/>
@@ -1739,7 +1757,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceData/"/>
@@ -1748,7 +1766,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/edgeAgent/"/>
@@ -1757,7 +1775,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/integration/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/integration/"/>
@@ -1766,7 +1784,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/logapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/logapi/"/>
@@ -1775,7 +1793,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/microscurid/"/>
@@ -1784,7 +1802,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platform-internals/"/>
@@ -1793,7 +1811,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapi/"/>
@@ -1802,7 +1820,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapiv2/"/>
@@ -1811,7 +1829,7 @@
     </url>
     <url>
         <loc>Noneko/api/grpc/signature/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/signature/"/>
@@ -1820,7 +1838,7 @@
     </url>
     <url>
         <loc>Noneko/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/autonomousDeviceOnboarding/"/>
@@ -1829,7 +1847,7 @@
     </url>
     <url>
         <loc>Noneko/app/file_management/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/file_management/"/>
@@ -1838,7 +1856,7 @@
     </url>
     <url>
         <loc>Noneko/app/log_features/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/log_features/"/>
@@ -1847,7 +1865,7 @@
     </url>
     <url>
         <loc>Noneko/app/logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/logs/"/>
@@ -1856,7 +1874,7 @@
     </url>
     <url>
         <loc>Noneko/app/organisation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/organisation/"/>
@@ -1865,7 +1883,7 @@
     </url>
     <url>
         <loc>Noneko/app/ssh/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/ssh/"/>
@@ -1874,7 +1892,7 @@
     </url>
     <url>
         <loc>Noneko/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/update_app_startup_config/"/>
@@ -1883,7 +1901,7 @@
     </url>
     <url>
         <loc>Noneko/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/user_group_mgmt/"/>
@@ -1892,7 +1910,7 @@
     </url>
     <url>
         <loc>Noneko/app/users/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/app/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/users/"/>
@@ -1901,7 +1919,7 @@
     </url>
     <url>
         <loc>Noneko/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/blog/blog-microscurid/"/>
@@ -1910,7 +1928,7 @@
     </url>
     <url>
         <loc>Noneko/data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/"/>
@@ -1919,7 +1937,7 @@
     </url>
     <url>
         <loc>Noneko/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/monitor-data-flow/"/>
@@ -1928,7 +1946,7 @@
     </url>
     <url>
         <loc>Noneko/data/schemas/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/schemas/"/>
@@ -1937,7 +1955,7 @@
     </url>
     <url>
         <loc>Noneko/data/send-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/send-device-data/"/>
@@ -1946,7 +1964,7 @@
     </url>
     <url>
         <loc>Noneko/data/storage-destinations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/storage-destinations/"/>
@@ -1955,7 +1973,7 @@
     </url>
     <url>
         <loc>Noneko/data/view-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/view-device-data/"/>
@@ -1964,7 +1982,7 @@
     </url>
     <url>
         <loc>Noneko/data/mqtt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/"/>
@@ -1973,7 +1991,7 @@
     </url>
     <url>
         <loc>Noneko/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/add-subscriber/"/>
@@ -1982,7 +2000,7 @@
     </url>
     <url>
         <loc>Noneko/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/connect-client/"/>
@@ -1991,7 +2009,7 @@
     </url>
     <url>
         <loc>Noneko/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/delivery-and-retention/"/>
@@ -1999,8 +2017,17 @@
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/delivery-and-retention/"/>
     </url>
     <url>
+        <loc>Noneko/data/mqtt/first-record/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/first-record/"/>
+    </url>
+    <url>
         <loc>Noneko/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/message-format/"/>
@@ -2009,7 +2036,7 @@
     </url>
     <url>
         <loc>Noneko/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/verify-signatures/"/>
@@ -2018,7 +2045,7 @@
     </url>
     <url>
         <loc>Noneko/devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/"/>
@@ -2027,7 +2054,7 @@
     </url>
     <url>
         <loc>Noneko/devices/approve-devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/approve-devices/"/>
@@ -2036,7 +2063,7 @@
     </url>
     <url>
         <loc>Noneko/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-lifecycle/"/>
@@ -2045,7 +2072,7 @@
     </url>
     <url>
         <loc>Noneko/devices/identity-rotation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-rotation/"/>
@@ -2054,7 +2081,7 @@
     </url>
     <url>
         <loc>Noneko/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/install-edge-agent/"/>
@@ -2063,7 +2090,7 @@
     </url>
     <url>
         <loc>Noneko/devices/runtime-flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/runtime-flags/"/>
@@ -2072,7 +2099,7 @@
     </url>
     <url>
         <loc>Noneko/devices/tags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/tags/"/>
@@ -2081,7 +2108,7 @@
     </url>
     <url>
         <loc>Noneko/get-started/app-language/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/app-language/"/>
@@ -2090,7 +2117,7 @@
     </url>
     <url>
         <loc>Noneko/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/how-scurid-works/"/>
@@ -2099,7 +2126,7 @@
     </url>
     <url>
         <loc>Noneko/get-started/mobile-app/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/mobile-app/"/>
@@ -2108,7 +2135,7 @@
     </url>
     <url>
         <loc>Noneko/integrate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/"/>
@@ -2117,7 +2144,7 @@
     </url>
     <url>
         <loc>Noneko/integrate/appliance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/appliance/"/>
@@ -2126,7 +2153,7 @@
     </url>
     <url>
         <loc>Noneko/integrate/azure-iot/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/azure-iot/"/>
@@ -2135,7 +2162,7 @@
     </url>
     <url>
         <loc>Noneko/integrate/hawkbit/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/hawkbit/"/>
@@ -2144,7 +2171,7 @@
     </url>
     <url>
         <loc>Noneko/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integration/integration-thingworx/"/>
@@ -2153,7 +2180,7 @@
     </url>
     <url>
         <loc>Noneko/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/createIdentity/"/>
@@ -2162,7 +2189,7 @@
     </url>
     <url>
         <loc>Noneko/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/gettingStartedMicroscurid/"/>
@@ -2171,7 +2198,7 @@
     </url>
     <url>
         <loc>Noneko/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/registrationRequestOfIdentity/"/>
@@ -2180,7 +2207,7 @@
     </url>
     <url>
         <loc>Noneko/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/setupTLS/"/>
@@ -2189,7 +2216,7 @@
     </url>
     <url>
         <loc>Noneko/operations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/"/>
@@ -2198,7 +2225,7 @@
     </url>
     <url>
         <loc>Noneko/operations/agent-logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/agent-logs/"/>
@@ -2207,7 +2234,7 @@
     </url>
     <url>
         <loc>Noneko/operations/backups/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/backups/"/>
@@ -2216,7 +2243,7 @@
     </url>
     <url>
         <loc>Noneko/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/bulk-file-transfer/"/>
@@ -2225,7 +2252,7 @@
     </url>
     <url>
         <loc>Noneko/operations/device-monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/device-monitoring/"/>
@@ -2234,7 +2261,7 @@
     </url>
     <url>
         <loc>Noneko/operations/notifications/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/notifications/"/>
@@ -2243,7 +2270,7 @@
     </url>
     <url>
         <loc>Noneko/operations/ota-updates/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/ota-updates/"/>
@@ -2252,7 +2279,7 @@
     </url>
     <url>
         <loc>Noneko/operations/server-performance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/server-performance/"/>
@@ -2261,7 +2288,7 @@
     </url>
     <url>
         <loc>Noneko/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-for-managed/"/>
@@ -2270,7 +2297,7 @@
     </url>
     <url>
         <loc>Noneko/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-on-premise/"/>
@@ -2279,7 +2306,7 @@
     </url>
     <url>
         <loc>Noneko/reference/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/reference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/"/>
@@ -2288,7 +2315,7 @@
     </url>
     <url>
         <loc>Noneko/reference/events/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/events/"/>
@@ -2297,7 +2324,7 @@
     </url>
     <url>
         <loc>Noneko/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/mqtt-topics/"/>
@@ -2306,7 +2333,7 @@
     </url>
     <url>
         <loc>Noneko/reference/ports/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/ports/"/>
@@ -2315,7 +2342,7 @@
     </url>
     <url>
         <loc>Noneko/reference/server-config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/server-config/"/>
@@ -2324,7 +2351,7 @@
     </url>
     <url>
         <loc>Noneko/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/releasenotes/releasenotes/"/>
@@ -2333,7 +2360,7 @@
     </url>
     <url>
         <loc>Noneko/server/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/server/flags/"/>
@@ -2342,7 +2369,7 @@
     </url>
     <url>
         <loc>Noneko/video/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/"/>
@@ -2351,7 +2378,7 @@
     </url>
     <url>
         <loc>Noneko/video/camera-setup/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/camera-setup/"/>
@@ -2360,7 +2387,7 @@
     </url>
     <url>
         <loc>Noneko/video/evidence/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/evidence/"/>
@@ -2369,7 +2396,7 @@
     </url>
     <url>
         <loc>Noneko/video/live-view/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/live-view/"/>
@@ -2378,7 +2405,7 @@
     </url>
     <url>
         <loc>Noneko/video/playback/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/playback/"/>
@@ -2387,7 +2414,7 @@
     </url>
     <url>
         <loc>Noneko/video/publish/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/publish/"/>
@@ -2396,7 +2423,7 @@
     </url>
     <url>
         <loc>Noneko/video/rtsps-access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/rtsps-access/"/>
@@ -2405,7 +2432,7 @@
     </url>
     <url>
         <loc>Noneda/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/"/>
         <xhtml:link rel="alternate" hreflang="en" href="None"/>
@@ -2414,7 +2441,7 @@
     </url>
     <url>
         <loc>Noneda/deployment-options/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedeployment-options/"/>
@@ -2423,7 +2450,7 @@
     </url>
     <url>
         <loc>Noneda/glossary/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/glossary/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneglossary/"/>
@@ -2432,7 +2459,7 @@
     </url>
     <url>
         <loc>Noneda/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="en" href="NoneidentityContextEnabledFileTransfer/"/>
@@ -2441,7 +2468,7 @@
     </url>
     <url>
         <loc>Noneda/monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemonitoring/"/>
@@ -2450,7 +2477,7 @@
     </url>
     <url>
         <loc>Noneda/quickstart-overview/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart-overview/"/>
@@ -2459,7 +2486,7 @@
     </url>
     <url>
         <loc>Noneda/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonezero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -2468,7 +2495,7 @@
     </url>
     <url>
         <loc>Noneda/access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/access/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneaccess/"/>
@@ -2477,7 +2504,7 @@
     </url>
     <url>
         <loc>Noneda/agent/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneagent/flags/"/>
@@ -2486,7 +2513,7 @@
     </url>
     <url>
         <loc>Noneda/api/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/"/>
@@ -2495,7 +2522,7 @@
     </url>
     <url>
         <loc>Noneda/api/authentication/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/authentication/"/>
@@ -2504,7 +2531,7 @@
     </url>
     <url>
         <loc>Noneda/api/errors/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/errors/"/>
@@ -2513,7 +2540,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/auth/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/auth/"/>
@@ -2522,7 +2549,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/certificate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/certificate/"/>
@@ -2531,7 +2558,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/deviceContext/"/>
@@ -2540,7 +2567,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/deviceData/"/>
@@ -2549,7 +2576,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/edgeAgent/"/>
@@ -2558,7 +2585,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/integration/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/integration/"/>
@@ -2567,7 +2594,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/logapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/logapi/"/>
@@ -2576,7 +2603,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/microscurid/"/>
@@ -2585,7 +2612,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platform-internals/"/>
@@ -2594,7 +2621,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platformapi/"/>
@@ -2603,7 +2630,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/platformapiv2/"/>
@@ -2612,7 +2639,7 @@
     </url>
     <url>
         <loc>Noneda/api/grpc/signature/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapi/grpc/signature/"/>
@@ -2621,7 +2648,7 @@
     </url>
     <url>
         <loc>Noneda/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/autonomousDeviceOnboarding/"/>
@@ -2630,7 +2657,7 @@
     </url>
     <url>
         <loc>Noneda/app/file_management/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/file_management/"/>
@@ -2639,7 +2666,7 @@
     </url>
     <url>
         <loc>Noneda/app/log_features/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/log_features/"/>
@@ -2648,7 +2675,7 @@
     </url>
     <url>
         <loc>Noneda/app/logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/logs/"/>
@@ -2657,7 +2684,7 @@
     </url>
     <url>
         <loc>Noneda/app/organisation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/organisation/"/>
@@ -2666,7 +2693,7 @@
     </url>
     <url>
         <loc>Noneda/app/ssh/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/ssh/"/>
@@ -2675,7 +2702,7 @@
     </url>
     <url>
         <loc>Noneda/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/update_app_startup_config/"/>
@@ -2684,7 +2711,7 @@
     </url>
     <url>
         <loc>Noneda/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/user_group_mgmt/"/>
@@ -2693,7 +2720,7 @@
     </url>
     <url>
         <loc>Noneda/app/users/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/app/users/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneapp/users/"/>
@@ -2702,7 +2729,7 @@
     </url>
     <url>
         <loc>Noneda/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneblog/blog-microscurid/"/>
@@ -2711,7 +2738,7 @@
     </url>
     <url>
         <loc>Noneda/data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/"/>
@@ -2720,7 +2747,7 @@
     </url>
     <url>
         <loc>Noneda/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/monitor-data-flow/"/>
@@ -2729,7 +2756,7 @@
     </url>
     <url>
         <loc>Noneda/data/schemas/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/schemas/"/>
@@ -2738,7 +2765,7 @@
     </url>
     <url>
         <loc>Noneda/data/send-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/send-device-data/"/>
@@ -2747,7 +2774,7 @@
     </url>
     <url>
         <loc>Noneda/data/storage-destinations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/storage-destinations/"/>
@@ -2756,7 +2783,7 @@
     </url>
     <url>
         <loc>Noneda/data/view-device-data/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/view-device-data/"/>
@@ -2765,7 +2792,7 @@
     </url>
     <url>
         <loc>Noneda/data/mqtt/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/"/>
@@ -2774,7 +2801,7 @@
     </url>
     <url>
         <loc>Noneda/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/add-subscriber/"/>
@@ -2783,7 +2810,7 @@
     </url>
     <url>
         <loc>Noneda/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/connect-client/"/>
@@ -2792,7 +2819,7 @@
     </url>
     <url>
         <loc>Noneda/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/delivery-and-retention/"/>
@@ -2800,8 +2827,17 @@
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/delivery-and-retention/"/>
     </url>
     <url>
+        <loc>Noneda/data/mqtt/first-record/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/data/mqtt/first-record/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/data/mqtt/first-record/"/>
+    </url>
+    <url>
         <loc>Noneda/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/message-format/"/>
@@ -2810,7 +2846,7 @@
     </url>
     <url>
         <loc>Noneda/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedata/mqtt/verify-signatures/"/>
@@ -2819,7 +2855,7 @@
     </url>
     <url>
         <loc>Noneda/devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/"/>
@@ -2828,7 +2864,7 @@
     </url>
     <url>
         <loc>Noneda/devices/approve-devices/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/approve-devices/"/>
@@ -2837,7 +2873,7 @@
     </url>
     <url>
         <loc>Noneda/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/identity-lifecycle/"/>
@@ -2846,7 +2882,7 @@
     </url>
     <url>
         <loc>Noneda/devices/identity-rotation/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/identity-rotation/"/>
@@ -2855,7 +2891,7 @@
     </url>
     <url>
         <loc>Noneda/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/install-edge-agent/"/>
@@ -2864,7 +2900,7 @@
     </url>
     <url>
         <loc>Noneda/devices/runtime-flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/runtime-flags/"/>
@@ -2873,7 +2909,7 @@
     </url>
     <url>
         <loc>Noneda/devices/tags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonedevices/tags/"/>
@@ -2882,7 +2918,7 @@
     </url>
     <url>
         <loc>Noneda/get-started/app-language/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/app-language/"/>
@@ -2891,7 +2927,7 @@
     </url>
     <url>
         <loc>Noneda/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/how-scurid-works/"/>
@@ -2900,7 +2936,7 @@
     </url>
     <url>
         <loc>Noneda/get-started/mobile-app/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneget-started/mobile-app/"/>
@@ -2909,7 +2945,7 @@
     </url>
     <url>
         <loc>Noneda/integrate/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/"/>
@@ -2918,7 +2954,7 @@
     </url>
     <url>
         <loc>Noneda/integrate/appliance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/appliance/"/>
@@ -2927,7 +2963,7 @@
     </url>
     <url>
         <loc>Noneda/integrate/azure-iot/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/azure-iot/"/>
@@ -2936,7 +2972,7 @@
     </url>
     <url>
         <loc>Noneda/integrate/hawkbit/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/hawkbit/"/>
@@ -2945,7 +2981,7 @@
     </url>
     <url>
         <loc>Noneda/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegration/integration-thingworx/"/>
@@ -2954,7 +2990,7 @@
     </url>
     <url>
         <loc>Noneda/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/createIdentity/"/>
@@ -2963,7 +2999,7 @@
     </url>
     <url>
         <loc>Noneda/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/gettingStartedMicroscurid/"/>
@@ -2972,7 +3008,7 @@
     </url>
     <url>
         <loc>Noneda/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/registrationRequestOfIdentity/"/>
@@ -2981,7 +3017,7 @@
     </url>
     <url>
         <loc>Noneda/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonemicroscurid/setupTLS/"/>
@@ -2990,7 +3026,7 @@
     </url>
     <url>
         <loc>Noneda/operations/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/"/>
@@ -2999,7 +3035,7 @@
     </url>
     <url>
         <loc>Noneda/operations/agent-logs/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/agent-logs/"/>
@@ -3008,7 +3044,7 @@
     </url>
     <url>
         <loc>Noneda/operations/backups/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/backups/"/>
@@ -3017,7 +3053,7 @@
     </url>
     <url>
         <loc>Noneda/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/bulk-file-transfer/"/>
@@ -3026,7 +3062,7 @@
     </url>
     <url>
         <loc>Noneda/operations/device-monitoring/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/device-monitoring/"/>
@@ -3035,7 +3071,7 @@
     </url>
     <url>
         <loc>Noneda/operations/notifications/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/notifications/"/>
@@ -3044,7 +3080,7 @@
     </url>
     <url>
         <loc>Noneda/operations/ota-updates/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/ota-updates/"/>
@@ -3053,7 +3089,7 @@
     </url>
     <url>
         <loc>Noneda/operations/server-performance/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneoperations/server-performance/"/>
@@ -3062,7 +3098,7 @@
     </url>
     <url>
         <loc>Noneda/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart/quickstart-for-managed/"/>
@@ -3071,7 +3107,7 @@
     </url>
     <url>
         <loc>Noneda/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonequickstart/quickstart-on-premise/"/>
@@ -3080,7 +3116,7 @@
     </url>
     <url>
         <loc>Noneda/reference/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/"/>
@@ -3089,7 +3125,7 @@
     </url>
     <url>
         <loc>Noneda/reference/events/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/events/"/>
@@ -3098,7 +3134,7 @@
     </url>
     <url>
         <loc>Noneda/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/mqtt-topics/"/>
@@ -3107,7 +3143,7 @@
     </url>
     <url>
         <loc>Noneda/reference/ports/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/ports/"/>
@@ -3116,7 +3152,7 @@
     </url>
     <url>
         <loc>Noneda/reference/server-config/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereference/server-config/"/>
@@ -3125,7 +3161,7 @@
     </url>
     <url>
         <loc>Noneda/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonereleasenotes/releasenotes/"/>
@@ -3134,7 +3170,7 @@
     </url>
     <url>
         <loc>Noneda/server/flags/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneserver/flags/"/>
@@ -3143,7 +3179,7 @@
     </url>
     <url>
         <loc>Noneda/video/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/"/>
@@ -3152,7 +3188,7 @@
     </url>
     <url>
         <loc>Noneda/video/camera-setup/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/camera-setup/"/>
@@ -3161,7 +3197,7 @@
     </url>
     <url>
         <loc>Noneda/video/evidence/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/evidence/"/>
@@ -3170,7 +3206,7 @@
     </url>
     <url>
         <loc>Noneda/video/live-view/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/live-view/"/>
@@ -3179,7 +3215,7 @@
     </url>
     <url>
         <loc>Noneda/video/playback/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/playback/"/>
@@ -3188,7 +3224,7 @@
     </url>
     <url>
         <loc>Noneda/video/publish/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/publish/"/>
@@ -3197,7 +3233,7 @@
     </url>
     <url>
         <loc>Noneda/video/rtsps-access/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonevideo/rtsps-access/"/>

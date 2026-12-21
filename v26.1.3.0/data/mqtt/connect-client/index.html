@@ -1766,6 +1766,8 @@
       
         
       
+        
+      
     
     
     
@@ -1821,6 +1823,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Receive your first record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4778,6 +4808,7 @@
 <p>Available in v26.1.3 beta builds. Details can change before general availability.</p>
 </div>
 <p>Connect your system to the Scurid Server and receive device data.</p>
+<p>To set up everything from the agent to the first message, follow <a href="../first-record/">Receive your first record</a>.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <p>Get these from your Scurid administrator (see <a href="../add-subscriber/">Add a subscriber</a>):</p>
 <ul>
@@ -4837,14 +4868,16 @@
 <p>One connection is allowed per subscriber. A new connection with the same subscriber's certificate replaces the earlier one.</p>
 <p>You do not need a persistent MQTT session. The server keeps your position for each stream and continues after the last record you acknowledged. See <a href="../delivery-and-retention/">Delivery and retention</a>.</p>
 <h2 id="subscribe">Subscribe</h2>
-<p>Subscribe at QoS 1 to your topic. Replace <code>&lt;organization&gt;</code> with your organization name, and the file names with your own.</p>
+<p>Subscribe at QoS 1 to your topic. Replace <code>&lt;organization&gt;</code> with your organization name, and <code>my-system</code> with the name of your certificate and key files.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">mosquitto_sub</label><label for="__tabbed_1_2">Python</label><label for="__tabbed_1_3">Go</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <div class="highlight"><pre><span></span><code>mosquitto_sub<span class="w"> </span>-h<span class="w"> </span>scurid.example.com<span class="w"> </span>-p<span class="w"> </span><span class="m">443</span><span class="w"> </span>--tls-alpn<span class="w"> </span>mqtt<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--cafile<span class="w"> </span>scurid-ca.pem<span class="w"> </span>--cert<span class="w"> </span>subscriber.crt<span class="w"> </span>--key<span class="w"> </span>subscriber.key<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--cafile<span class="w"> </span>scurid-ca.pem<span class="w"> </span>--cert<span class="w"> </span>my-system.crt<span class="w"> </span>--key<span class="w"> </span>my-system.key<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-q<span class="w"> </span><span class="m">1</span><span class="w"> </span>-v<span class="w"> </span>-t<span class="w"> </span><span class="s2">"scurid/v1/data/&lt;organization&gt;/#"</span>
 </code></pre></div>
+<p><code>mosquitto_sub</code> is part of <a href="https://mosquitto.org/download/">Mosquitto</a>. You need version 1.6 or later. Install it with <code>brew install mosquitto</code> on macOS or <code>sudo apt install mosquitto-clients</code> on Debian and Ubuntu.</p>
+<p>The command shown in the App also has <code>-i &lt;name&gt; -c</code>, which asks for a persistent session. Both commands work, and the server continues after the last record you acknowledged in either case.</p>
 </div>
 <div class="tabbed-block">
 <p>With <a href="https://pypi.org/project/paho-mqtt/">paho-mqtt</a> 2.0 or later (<code>pip install paho-mqtt</code>):</p>
@@ -4855,7 +4888,7 @@
 <span class="n">TOPIC</span> <span class="o">=</span> <span class="s2">"scurid/v1/data/&lt;organization&gt;/#"</span>
 
 <span class="n">tls</span> <span class="o">=</span> <span class="n">ssl</span><span class="o">.</span><span class="n">create_default_context</span><span class="p">(</span><span class="n">cafile</span><span class="o">=</span><span class="s2">"scurid-ca.pem"</span><span class="p">)</span>
-<span class="n">tls</span><span class="o">.</span><span class="n">load_cert_chain</span><span class="p">(</span><span class="s2">"subscriber.crt"</span><span class="p">,</span> <span class="s2">"subscriber.key"</span><span class="p">)</span>
+<span class="n">tls</span><span class="o">.</span><span class="n">load_cert_chain</span><span class="p">(</span><span class="s2">"my-system.crt"</span><span class="p">,</span> <span class="s2">"my-system.key"</span><span class="p">)</span>
 <span class="n">tls</span><span class="o">.</span><span class="n">set_alpn_protocols</span><span class="p">([</span><span class="s2">"mqtt"</span><span class="p">])</span>
 
 
@@ -4903,7 +4936,7 @@
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="o">!</span><span class="nx">roots</span><span class="p">.</span><span class="nx">AppendCertsFromPEM</span><span class="p">(</span><span class="nx">ca</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nx">log</span><span class="p">.</span><span class="nx">Fatal</span><span class="p">(</span><span class="s">"scurid-ca.pem holds no certificate"</span><span class="p">)</span>
 <span class="w">    </span><span class="p">}</span>
-<span class="w">    </span><span class="nx">cert</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">tls</span><span class="p">.</span><span class="nx">LoadX509KeyPair</span><span class="p">(</span><span class="s">"subscriber.crt"</span><span class="p">,</span><span class="w"> </span><span class="s">"subscriber.key"</span><span class="p">)</span>
+<span class="w">    </span><span class="nx">cert</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">tls</span><span class="p">.</span><span class="nx">LoadX509KeyPair</span><span class="p">(</span><span class="s">"my-system.crt"</span><span class="p">,</span><span class="w"> </span><span class="s">"my-system.key"</span><span class="p">)</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="kc">nil</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nx">log</span><span class="p">.</span><span class="nx">Fatal</span><span class="p">(</span><span class="nx">err</span><span class="p">)</span>
 <span class="w">    </span><span class="p">}</span>

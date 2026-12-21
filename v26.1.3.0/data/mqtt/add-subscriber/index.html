@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../first-record/">
       
       
         <link rel="next" href="../connect-client/">
@@ -1766,6 +1766,8 @@
       
         
       
+        
+      
     
     
     
@@ -1821,6 +1823,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Receive your first record
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4882,6 +4912,7 @@
 <ul>
 <li>You are signed in to the Scurid App as an administrator. Other users do not see these settings.</li>
 <li>At least one approved agent has <strong>MQTT</strong> as its data destination. See <a href="../../storage-destinations/">Choose where device data goes</a>.</li>
+<li>The agents are in the organization the subscriber is for. See <a href="../../../app/organisation/#add-device-to-organization">Add device to Organization</a>.</li>
 <li><strong>Settings &gt; General</strong> shows the <strong>Customer data address</strong> row. If it does not, the server does not offer MQTT delivery.</li>
 </ul>
 <p>A subscriber receives data from agents of one organization. To deliver agents of several organizations to the same system, create one subscriber per organization.</p>
@@ -4890,12 +4921,13 @@
 <li>Open <strong>Settings &gt; General</strong>.</li>
 <li>In the <strong>Subscribers</strong> row, click <strong>Manage</strong>.</li>
 <li>Click <strong>Add subscriber</strong>.</li>
-<li>Enter a <strong>Name</strong> of up to 100 characters, for example the name of the receiving system.</li>
+<li>Enter a <strong>Name</strong> of up to 100 characters, for example the name of the receiving system. The App names the certificate files after it: <code>my-system</code> gives <code>my-system.crt</code>.</li>
 <li>Choose the <strong>Organisation</strong>. The list holds the organizations that have MQTT agents. Choose <strong>No organisation</strong> for agents that belong to none.</li>
 <li>Under <strong>Agents</strong>, select every agent whose data the subscriber receives.</li>
 <li>Choose the <strong>Message format</strong>.</li>
 <li>Click <strong>Continue</strong>.</li>
 </ol>
+<p>If an agent is missing from the list, check that its data destination is <strong>MQTT</strong> and that it is in the organization you chose. Then open <strong>Devices &gt; Agents</strong> so that the App loads all agents, and add the subscriber again.</p>
 <p>The App creates the subscriber and opens the <strong>Client certificate</strong> step.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -4955,20 +4987,20 @@
 <p>On the receiving system, create a private key and a certificate signing request (CSR):</p>
 <div class="highlight"><pre><span></span><code>openssl<span class="w"> </span>req<span class="w"> </span>-new<span class="w"> </span>-newkey<span class="w"> </span>ec<span class="w"> </span>-pkeyopt<span class="w"> </span>ec_paramgen_curve:P-256<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-pkeyopt<span class="w"> </span>ec_param_enc:named_curve<span class="w"> </span>-nodes<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-keyout<span class="w"> </span>client.key<span class="w"> </span>-out<span class="w"> </span>client.csr<span class="w"> </span>-subj<span class="w"> </span><span class="s2">"/CN=my-system"</span>
+<span class="w">  </span>-keyout<span class="w"> </span>my-system.key<span class="w"> </span>-out<span class="w"> </span>my-system.csr<span class="w"> </span>-subj<span class="w"> </span><span class="s2">"/CN=my-system"</span>
 </code></pre></div>
-<p>The server replaces the subject of the CSR, so the name you put there does not matter. Accepted keys are ECDSA P-256, P-384 and P-521, RSA with 2048 bits or more, and Ed25519.</p>
+<p>Replace <code>my-system</code> with the name of your subscriber, so that the key file matches the certificate file and the command the App shows. The server replaces the subject of the CSR, so the name after <code>CN=</code> does not matter. Accepted keys are ECDSA P-256, P-384 and P-521, RSA with 2048 bits or more, and Ed25519.</p>
 </li>
 <li>
 <p>In the App, select <strong>Upload a CSR</strong>.</p>
 </li>
-<li>Click <strong>Choose file</strong> and select <code>client.csr</code>, or paste its contents.</li>
+<li>Click <strong>Choose file</strong> and select <code>my-system.csr</code>, or paste its contents.</li>
 <li>Choose <strong>Valid for</strong>.</li>
 <li>Click <strong>Issue certificate</strong>.</li>
 <li>Click <strong>Save certificate</strong> and <strong>Save Scurid CA</strong>.</li>
 <li>Click <strong>Done</strong>.</li>
 </ol>
-<p>Send the certificate and <code>scurid-ca.pem</code> to the owner of the receiving system. The private key <code>client.key</code> stays there.</p>
+<p>Send the certificate and <code>scurid-ca.pem</code> to the owner of the receiving system. The private key <code>my-system.key</code> stays there.</p>
 <h2 id="generate-a-key-and-certificate">Generate a key and certificate</h2>
 <ol>
 <li>Select <strong>Generate key and certificate</strong>.</li>
@@ -5010,7 +5042,7 @@
 </tr>
 <tr>
 <td>Private key</td>
-<td><code>client.key</code> from the CSR step, or the <code>.key</code> file you saved.</td>
+<td><code>my-system.key</code> from the CSR step, or the <code>.key</code> file you saved.</td>
 </tr>
 </tbody>
 </table>
@@ -5090,7 +5122,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Receive device data over MQTT">
+          <a href="../first-record/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Receive your first record">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -5100,7 +5132,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Receive device data over MQTT
+                Receive your first record
               </div>
             </div>
           </a>

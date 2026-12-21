@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../first-record/">
       
       
         <link rel="next" href="../connect-client/">
@@ -1766,6 +1766,8 @@
       
         
       
+        
+      
     
     
     
@@ -1821,6 +1823,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../first-record/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    첫 번째 레코드 수신
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -4955,20 +4985,20 @@
 <p>수신 시스템에서 개인 키와 인증서 서명 요청(CSR)을 생성합니다.</p>
 <div class="highlight"><pre><span></span><code>openssl<span class="w"> </span>req<span class="w"> </span>-new<span class="w"> </span>-newkey<span class="w"> </span>ec<span class="w"> </span>-pkeyopt<span class="w"> </span>ec_paramgen_curve:P-256<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-pkeyopt<span class="w"> </span>ec_param_enc:named_curve<span class="w"> </span>-nodes<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>-keyout<span class="w"> </span>client.key<span class="w"> </span>-out<span class="w"> </span>client.csr<span class="w"> </span>-subj<span class="w"> </span><span class="s2">"/CN=my-system"</span>
+<span class="w">  </span>-keyout<span class="w"> </span>my-system.key<span class="w"> </span>-out<span class="w"> </span>my-system.csr<span class="w"> </span>-subj<span class="w"> </span><span class="s2">"/CN=my-system"</span>
 </code></pre></div>
 <p>서버가 CSR의 주체(subject)를 교체하므로 여기에 어떤 이름을 넣어도 상관없습니다. 허용되는 키는 ECDSA P-256, P-384, P-521, 2048비트 이상의 RSA, Ed25519입니다.</p>
 </li>
 <li>
 <p>App에서 <strong>Upload a CSR</strong>을 선택합니다.</p>
 </li>
-<li><strong>Choose file</strong>을 클릭하고 <code>client.csr</code>을 선택하거나 그 내용을 붙여 넣습니다.</li>
+<li><strong>Choose file</strong>을 클릭하고 <code>my-system.csr</code>을 선택하거나 그 내용을 붙여 넣습니다.</li>
 <li><strong>Valid for</strong>를 선택합니다.</li>
 <li><strong>Issue certificate</strong>를 클릭합니다.</li>
 <li><strong>Save certificate</strong>와 <strong>Save Scurid CA</strong>를 클릭합니다.</li>
 <li><strong>Done</strong>을 클릭합니다.</li>
 </ol>
-<p>인증서와 <code>scurid-ca.pem</code>을 수신 시스템의 소유자에게 보냅니다. 개인 키 <code>client.key</code>는 수신 시스템에 그대로 남습니다.</p>
+<p>인증서와 <code>scurid-ca.pem</code>을 수신 시스템의 소유자에게 보냅니다. 개인 키 <code>my-system.key</code>는 수신 시스템에 그대로 남습니다.</p>
 <h2 id="generate-a-key-and-certificate">키와 인증서 생성</h2>
 <ol>
 <li><strong>Generate key and certificate</strong>를 선택합니다.</li>
@@ -5010,7 +5040,7 @@
 </tr>
 <tr>
 <td>개인 키</td>
-<td>CSR 단계의 <code>client.key</code>, 또는 저장한 <code>.key</code> 파일.</td>
+<td>CSR 단계의 <code>my-system.key</code>, 또는 저장한 <code>.key</code> 파일.</td>
 </tr>
 </tbody>
 </table>
@@ -5090,7 +5120,7 @@
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="이전: MQTT로 디바이스 데이터 수신">
+          <a href="../first-record/" class="md-footer__link md-footer__link--prev" aria-label="이전: 첫 번째 레코드 수신">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -5100,7 +5130,7 @@
                 이전
               </span>
               <div class="md-ellipsis">
-                MQTT로 디바이스 데이터 수신
+                첫 번째 레코드 수신
               </div>
             </div>
           </a>
