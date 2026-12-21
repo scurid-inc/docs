@@ -1,5 +1,191 @@
 # Release Notes
 
+
+## December 2026 (v26.1.3.0)
+
+## General changes
+* Before you upgrade, make sure agents and the App can reach the server's MQTT port, 8883 by default. It carries live events and identity rotation policies. See [Ports](../reference/ports.md).
+* Receive signed device data in your own systems over MQTT. See [Receive data over MQTT](../data/mqtt/index.md).
+* Capture, play back and verify video from cameras connected to an agent. See [Video](../video/index.md).
+* Rotate the key of a device identity on a schedule. The device keeps its identity. See [Rotate identities](../devices/identity-rotation.md).
+* Security hardening across the Server, App and Edge Agent, including tighter access to management operations.
+* Various bugfixes and stability improvements.
+
+### Scurid App
+* Choose the App language: English (UK), Japanese, Korean or Danish. See [Change the App language](../get-started/app-language.md).
+* Use the App on iPhone and iPad. See [Use the App on iPhone and iPad](../get-started/mobile-app.md).
+* Follow data from each agent to each subscriber, with alerts when delivery falls behind. See [Monitor data flow](../data/monitor-data-flow.md).
+* The agent **Overview** shows whether the agent is online, when it was last seen, and records that will not be delivered.
+* Manage MQTT subscribers and data retention. See [Add a subscriber](../data/mqtt/add-subscriber.md).
+* View the identity lineage and DID document of an agent on its **General info** tab.
+* View server load and set performance limits. See [Server load and limits](../operations/server-performance.md).
+* View an agent's runtime flags and request its recent log lines. See [View runtime flags](../devices/runtime-flags.md) and [Agent logs](../operations/agent-logs.md).
+* Live notifications in the App for agent, identity and data flow events. See [Notifications](../operations/notifications.md).
+* Over-the-air updates offer only releases that match the agent's operating system and architecture.
+* Refreshed light and dark themes, and consistent labels across screens.
+
+### Scurid Server
+* Delivers device data to MQTT subscribers on port 443, and keeps undelivered records for a retention period you choose.
+* Data flow statistics, alerts and Prometheus metrics.
+* Session tokens stay valid when the server restarts.
+* Hardened request limits and access checks.
+* Video evidence storage, playback over RTSPS and publishing to another RTSP server.
+
+### Scurid Edge Agent
+* Keeps device data on the device while the server cannot be reached, and uploads it when the connection returns.
+* Signs each data record with its identity key.
+* Rotates its identity key on schedule, without a restart.
+* More reliable over-the-air updates: failed attempts are retried, a rollback restores the version that was running, and on every operating system except Windows the device keeps running the updated version after a reboot.
+* Starts again on its own after an unexpected stop, except on Windows.
+* The upgrade manager's log, with the steps of an update, is uploaded once the update is done.
+* Lower memory use.
+* Camera capture with signed video evidence.
+
+## August 2025
+
+## General changes
+* Improved reliability of file upload and download handling in unstable or persistence-off scenarios.  
+* SSH usability improvements.  
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* Added configuration option for SSH font size. 
+* Fixed missing file paths for first file in upload sequence.
+
+### Scurid Server
+* Logging enhancements for file upload and download processes.
+* Empty file path check, leading to server instability.
+
+### Scurid Edge Agent 
+* Resolved partial download issues in unstable networks with persistence off.  
+* Fixed upload termination after network reconnection.  
+
+## July 2025
+
+## General changes
+* Enhancements to file upload and download mechanisms across server and agents.  
+* Improvements to SSH tunnel stability and authentication.  
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* Fixed regression where starting SSH window crashed the app.  
+* Fixed issue where update button was disabled despite valid paths.  
+* Corrected agent total count display.  
+* Fixed role visibility issue after creation.  
+* Restored agent details visibility in About page.  
+
+### Scurid Server
+* Enhanced file upload process.  
+* Removed dependency on GetAgentConfig in server-to-app logic.  
+
+### Scurid Edge Agent
+* Fixed regression in file download producing incorrect names.  
+* Implemented temporary file download naming.  
+* Ensured agentDownloadPath and userUploadPath are handled correctly per chunk.  
+* Fixed issue preventing SSH tunnel start with username/password login.  
+
+New releases will now be published on [Scurid Downloads](https://scurid.com/downloads) page.
+
+## May 2025
+
+## General changes
+* Improved file transfer reliability across agents (download path, upload path, and duplicate download fixes).  
+* Added visibility into agent heartbeat and last seen.  
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* Fixed incorrect data shown for last seen across all agents.  
+* Resolved Windows DLL crash causing failed uploads.  
+* Fixed upload progress counter issue.  
+* Investigation and fixes for high memory usage on Windows.  
+
+### Scurid Server
+* Improved GetAgentConfig error handling.  
+* Enhanced file download logs with agent name.  
+* Validation added to prevent illegal values in file paths.  
+
+### Scurid Edge Agent
+* Fixed issues with duplicate file downloads.  
+* Ensured agentDownloadPath and userUploadPath are correctly handled per chunk.  
+
+New releases will now be published on [Scurid Downloads](https://scurid.com/downloads) page.
+
+## April 2025
+
+## General changes
+* Introduced file management across server and agent (upload, download, staging, and persistence).  
+* Introduced secure and traceable file upload to agents.  
+* Added SSH tunneling support between app, server, and edge agent (alpha).  
+* Removed legacy `scurid_config` file and redefined onboarding process.  
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* Added logging when user starts SSH.  
+* Fixed invalid updates display.  
+* Improved input validation for server and port.  
+* Prevented API calls if required fields are empty during upload setup.  
+
+### Scurid Server
+* Enhanced file stage mechanism handling.  
+* Updates received from edge when errors occur during downloads.  
+* Input validation improvements.  
+* Handling Codemagic build issues.  
+
+### Scurid Edge Agent
+* Added upload setting flags for file management.  
+* Enhanced download mechanism with auto-directory creation.  
+* Proper error handling when auto create folder is disabled.  
+* Fixed table not found error when opening agent card.  
+* Secure SSH key exchange with server for authentication.  
+
+New releases will now be published on [Scurid Downloads](https://scurid.com/downloads) page.
+
+## June 2024
+
+## General changes 
+* Implemented API for Device-to-User mapping.  
+* Exposed device data via new APIs.  
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* UI enhancement for User Access tab.  
+* Fixed issues with logs, About page, and DB credentials display post-upgrade.  
+* Prevented API calls without a valid token.  
+* Fixed multiple onboarding errors and permission handling issues.  
+
+### Scurid Server
+* Fixed crashes on onboarding, upgrades, and duplicate invites.  
+* Resolved server crashes and error handling for permission failures.  
+* Bugfixes for role visibility, user role updates, and identity search with tags.  
+
+### Scurid Edge Agent
+* Fixed issues uploading data from edge to database.  
+
+New releases will now be published on [Scurid Downloads](https://scurid.com/downloads) page.
+
+## April 2024
+
+## General changes
+* Work started on internal eventing.  
+* Introduced RBAC APIs with role creation and assignment.   
+* Various bugfixes and stability improvements.  
+
+### Scurid App
+* Enhanced user invite flow with role info and passphrase enforcement.  
+* UI/UX update to map users to devices.  
+* Improved software update widget version handling.  
+* Enabled Stripe self-account management.  
+
+### Scurid Server
+* Fixed multiple onboarding and installation panics (GetRoles, UpsertRole, RegisterAPI).  
+* Added gRPC GetRoles and API authorization checks.  
+* Enhanced TCP API for signature verification.  
+* Server now pushes agent name to config for traceability.  
+
+### Scurid Edge Agent
+* Bugfixes in device identity handling and TLS connectivity.  
+* Support for user-defined agent names and device_user association.
+
 ## October 29, 2023
 
 ## General changes

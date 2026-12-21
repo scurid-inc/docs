@@ -126,7 +126,7 @@ Identity generation produces following public key e.g. `did:scurid:0xe8051e21cBa
 
 1. Navigate to the Scurid App's `Identities` > `Pending` list to review the pending identities 
 2. Select the pending identity for the approval ![pending identity](img/pendingId_UI.png){ width=800 }
-3. Notice you can review the device context attached to the identity, click Allow
+3. Notice you can review the device context attached to the identity, click **Approve**
 4. Once approved this identity can be viewed in the approved list ![approved identity](img/approvedID.png){ width=800 }
 5. Device context, recorded together with the identity, is hashed and bound with each identity serving as identity's genesis information. ![Device context for approved ID](img/approvedid-devicectx.png){ width=800 }
 

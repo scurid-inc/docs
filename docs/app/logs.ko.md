@@ -1,0 +1,23 @@
+다른 모든 애플리케이션과 마찬가지로 Scurid에서도 로깅은 필수적인 부분입니다. 특히 ID의 승인, 거부 등 ID에 대한 중요한 작업을 기록하는 데 각별히 신경을 썼습니다.  
+
+로그는 App 안에서 바로 제공되며 Scurid Backend에 저장됩니다. 중요한 작업을 기록하는 것에 더해, 로그는 서명되며 어떤 종류의 변조도 방지할 수 있도록 필요할 때 검증할 수 있습니다.
+
+로그는 크게 두 가지 범주로 나뉩니다.
+
+* 애플리케이션(App) 로그: Scurid Platform App 애플리케이션의 운영 기록 모음입니다.
+* ID 로그: 사용자 또는 백엔드가 ID 워크플로 처리를 수행할 때 별도로 기록됩니다.
+
+
+## App 로그에 액세스 { #access-app-logs }
+
+1. App을 실행하고 왼쪽에서 Logs 메뉴에 액세스합니다 ![로그](../img/logs_menu.png)
+2. **App**을 클릭합니다 ![App 로그](../img/app_log.png)
+3. App 로그는 다음 로그 수준으로 분류됩니다 ![로그 수준](../img/app_log_options.png)
+4. 로그는 이동하는 7일 범위로 자동 필터링되며, 날짜/시간 위젯에서 범위를 조정할 수 있습니다 ![위젯](../img/logdatetime_widget.png)
+
+## ID 로그에 액세스 { #access-identity-logs }
+1. App을 실행하고 왼쪽에서 Logs 메뉴에 액세스합니다 ![로그](../img/logs_menu.png)
+2. Logs 메뉴 아래의 Identity 옵션을 클릭하여 최근 14일의 ID 로그를 나열합니다 ![ID 로그](../img/identity_log.png)
+3. 날짜/시간 위젯을 사용하여 로그 범위를 조정할 수 있습니다 ![위젯](../img/logdatetime_widget.png)
+4. ID 로그에는 ID에 대해 수행된 모든 ID 워크플로 작업이 포함됩니다. 각 작업은 Platform ID로 서명되며, Platform ID는 각 고객의 Scurid 백엔드 배포에 바인딩된 고유한 ID입니다.
+5. 따라서 ID 로그는 별도의 구성 없이도 기본적으로 변조 여부를 확인할 수 있습니다! 

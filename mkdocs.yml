@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 site_name: Scurid
 theme:
-  logo: img/scurid/logo/scurid-logo.png
+  logo: img/scurid/logo/scurid-logo-white.svg
   favicon: img/scurid/logo/favicon.png
   font:
     text: 'Roboto'
@@ -9,25 +9,34 @@ theme:
   # currently used theme for the docs
   name: material
   palette:
-    # Palette toggle for light mode
-    - scheme: blue grey
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    # Palette toggle for dark mode
+    # Dark mode (default), matching www.scurid.com
     - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+    # Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
   features:
     # used for defining the navigation configuration
-    - navigation.expand
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
     - navigation.indexes
     - navigation.tracking
     - content.tabs.link
     - content.code.copy
-    - navigation.instant
-    - navigation.instant.progress
 plugins:
   - mike:
       # these fields are all optional; the defaults are as below...
@@ -36,10 +45,277 @@ plugins:
       javascript_dir: js       # the directory to put the version selector's JS
       canonical_version: null  # the version for <link rel="canonical">; `null`
       # uses the version specified via `mike deploy`
+  - i18n:
+      # Translations sit beside each page as page.<locale>.md; pages without one fall back to English
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: ja
+          name: 日本語
+          build: true
+          nav_translations:
+            "Home": "ホーム"
+            "Get started": "はじめに"
+            "Overview": "概要"
+            "How Scurid works": "Scurid の仕組み"
+            "Deployment options": "デプロイ方式"
+            "Quickstart": "クイックスタート"
+            "On-premise": "オンプレミス"
+            "Managed": "マネージド"
+            "Connect the App to a server": "App をサーバーに接続する"
+            "Use the App on iPhone and iPad": "iPhone と iPad で App を使う"
+            "Change the App language": "App の言語を変更する"
+            "Glossary": "用語集"
+            "Devices & identity": "デバイスとアイデンティティ"
+            "Install the Edge Agent": "Edge Agent をインストールする"
+            "Create and register an identity": "アイデンティティを作成して登録する"
+            "Onboard devices automatically": "デバイスを自動でオンボーディングする"
+            "View runtime flags": "ランタイムフラグを表示する"
+            "Identity": "アイデンティティ"
+            "Approve, revoke and re-verify": "承認・失効・再検証"
+            "Identity lifecycle": "アイデンティティのライフサイクル"
+            "Rotate identities": "アイデンティティをローテーションする"
+            "Tags": "タグ"
+            "Users & organizations": "ユーザーと組織"
+            "Organizations": "組織"
+            "Team members and device users": "チームメンバーとデバイスユーザー"
+            "Roles": "ロール"
+            "Data": "データ"
+            "Send data from a device": "デバイスからデータを送信する"
+            "Define data structures": "データ構造を定義する"
+            "Choose where data goes": "データの保存先を選ぶ"
+            "View stored data": "保存されたデータを表示する"
+            "Receive data over MQTT": "MQTT でデータを受信する"
+            "Receive your first record": "最初のレコードを受信する"
+            "Add a subscriber": "サブスクライバーを追加する"
+            "Connect an MQTT client": "MQTT クライアントを接続する"
+            "Message format": "メッセージ形式"
+            "Verify signatures": "署名を検証する"
+            "Delivery and retention": "配信と保持期間"
+            "Monitor data flow": "データフローを監視する"
+            "Video": "ビデオ"
+            "Connect a camera": "カメラを接続する"
+            "Verify video evidence": "ビデオ証拠を検証する"
+            "Play recorded sessions": "録画セッションを再生する"
+            "Watch live video": "ライブビデオを見る"
+            "Give another system access": "別のシステムにアクセスを許可する"
+            "Publish to another RTSP server": "別の RTSP サーバーに配信する"
+            "Operations": "運用"
+            "Remote access": "リモートアクセス"
+            "SSH to a device": "デバイスに SSH 接続する"
+            "Files": "ファイル"
+            "File management": "ファイル管理"
+            "Send files to many agents": "複数のエージェントにファイルを送信する"
+            "Download files on the device": "デバイスでファイルをダウンロードする"
+            "Updates": "アップデート"
+            "Over-the-air updates": "OTA アップデート"
+            "Logs": "ログ"
+            "App and identity logs": "App ログとアイデンティティログ"
+            "Search and filter logs": "ログの検索とフィルター"
+            "Agent logs": "エージェントログ"
+            "Monitoring": "監視"
+            "Device monitoring (Autonomous Edge)": "デバイス監視 (Autonomous Edge)"
+            "Server metrics": "サーバーメトリクス"
+            "Server load and limits": "サーバー負荷と制限"
+            "Notifications": "通知"
+            "Back up the server": "サーバーをバックアップする"
+            "Integrate": "連携"
+            "Create an identity": "アイデンティティを作成する"
+            "Set up TLS": "TLS を設定する"
+            "Approve the registration request": "登録リクエストを承認する"
+            "Example: STM32 end to end": "例: STM32 エンドツーエンド"
+            "Reference": "リファレンス"
+            "Authentication": "認証"
+            "Errors": "エラー"
+            "Server": "サーバー"
+            "Topics": "トピック"
+            "Event catalogue": "イベントカタログ"
+            "Configuration": "設定"
+            "Server flags": "サーバーフラグ"
+            "Server configuration file": "サーバー設定ファイル"
+            "Agent flags": "エージェントフラグ"
+            "Ports": "ポート"
+            "Changelog": "変更履歴"
+            "Release notes": "リリースノート"
+        - locale: ko
+          name: 한국어
+          build: true
+          nav_translations:
+            "Home": "홈"
+            "Get started": "시작하기"
+            "Overview": "개요"
+            "How Scurid works": "Scurid 작동 방식"
+            "Deployment options": "배포 옵션"
+            "Quickstart": "빠른 시작"
+            "On-premise": "온프레미스"
+            "Managed": "관리형"
+            "Connect the App to a server": "App을 서버에 연결"
+            "Use the App on iPhone and iPad": "iPhone 및 iPad에서 App 사용"
+            "Change the App language": "App 언어 변경"
+            "Glossary": "용어집"
+            "Devices & identity": "디바이스 및 ID"
+            "Install the Edge Agent": "Edge Agent 설치"
+            "Create and register an identity": "ID 생성 및 등록"
+            "Onboard devices automatically": "디바이스 자동 온보딩"
+            "View runtime flags": "런타임 플래그 보기"
+            "Identity": "ID"
+            "Approve, revoke and re-verify": "승인, 폐기 및 재검증"
+            "Identity lifecycle": "ID 수명 주기"
+            "Rotate identities": "ID 교체"
+            "Tags": "태그"
+            "Users & organizations": "사용자 및 조직"
+            "Organizations": "조직"
+            "Team members and device users": "팀 구성원 및 디바이스 사용자"
+            "Roles": "역할"
+            "Data": "데이터"
+            "Send data from a device": "디바이스에서 데이터 전송"
+            "Define data structures": "데이터 구조 정의"
+            "Choose where data goes": "데이터 대상 선택"
+            "View stored data": "저장된 데이터 보기"
+            "Receive data over MQTT": "MQTT로 데이터 수신"
+            "Receive your first record": "첫 번째 레코드 수신"
+            "Add a subscriber": "구독자 추가"
+            "Connect an MQTT client": "MQTT 클라이언트 연결"
+            "Message format": "메시지 형식"
+            "Verify signatures": "서명 검증"
+            "Delivery and retention": "전달 및 보존"
+            "Monitor data flow": "데이터 흐름 모니터링"
+            "Video": "비디오"
+            "Connect a camera": "카메라 연결"
+            "Verify video evidence": "비디오 증거 검증"
+            "Play recorded sessions": "녹화된 세션 재생"
+            "Watch live video": "라이브 비디오 보기"
+            "Give another system access": "다른 시스템에 액세스 권한 부여"
+            "Publish to another RTSP server": "다른 RTSP 서버로 게시"
+            "Operations": "운영"
+            "Remote access": "원격 액세스"
+            "SSH to a device": "디바이스에 SSH 연결"
+            "Files": "파일"
+            "File management": "파일 관리"
+            "Send files to many agents": "여러 에이전트에 파일 전송"
+            "Download files on the device": "디바이스에서 파일 다운로드"
+            "Updates": "업데이트"
+            "Over-the-air updates": "OTA 업데이트"
+            "Logs": "로그"
+            "App and identity logs": "App 및 ID 로그"
+            "Search and filter logs": "로그 검색 및 필터링"
+            "Agent logs": "에이전트 로그"
+            "Monitoring": "모니터링"
+            "Device monitoring (Autonomous Edge)": "디바이스 모니터링 (Autonomous Edge)"
+            "Server metrics": "서버 메트릭"
+            "Server load and limits": "서버 부하 및 제한"
+            "Notifications": "알림"
+            "Back up the server": "서버 백업"
+            "Integrate": "연동"
+            "Create an identity": "ID 생성"
+            "Set up TLS": "TLS 설정"
+            "Approve the registration request": "등록 요청 승인"
+            "Example: STM32 end to end": "예제: STM32 엔드투엔드"
+            "Reference": "레퍼런스"
+            "Authentication": "인증"
+            "Errors": "오류"
+            "Server": "서버"
+            "Topics": "토픽"
+            "Event catalogue": "이벤트 카탈로그"
+            "Configuration": "구성"
+            "Server flags": "서버 플래그"
+            "Server configuration file": "서버 구성 파일"
+            "Agent flags": "에이전트 플래그"
+            "Ports": "포트"
+            "Changelog": "변경 로그"
+            "Release notes": "릴리스 노트"
+        - locale: da
+          name: Dansk
+          build: true
+          nav_translations:
+            "Home": "Forside"
+            "Get started": "Kom i gang"
+            "Overview": "Oversigt"
+            "How Scurid works": "Sådan fungerer Scurid"
+            "Deployment options": "Installationsmuligheder"
+            "Quickstart": "Hurtig start"
+            "Managed": "Administreret"
+            "Connect the App to a server": "Forbind appen til en server"
+            "Use the App on iPhone and iPad": "Brug appen på iPhone og iPad"
+            "Change the App language": "Skift appens sprog"
+            "Glossary": "Ordliste"
+            "Devices & identity": "Enheder og identitet"
+            "Install the Edge Agent": "Installér Edge Agent"
+            "Create and register an identity": "Opret og registrér en identitet"
+            "Onboard devices automatically": "Onboard enheder automatisk"
+            "View runtime flags": "Se runtime-flag"
+            "Identity": "Identitet"
+            "Approve, revoke and re-verify": "Godkend, tilbagekald og genverificér"
+            "Identity lifecycle": "Identitetens livscyklus"
+            "Rotate identities": "Rotér identiteter"
+            "Users & organizations": "Brugere og organisationer"
+            "Organizations": "Organisationer"
+            "Team members and device users": "Teammedlemmer og enhedsbrugere"
+            "Roles": "Roller"
+            "Send data from a device": "Send data fra en enhed"
+            "Define data structures": "Definér datastrukturer"
+            "Choose where data goes": "Vælg hvor data sendes hen"
+            "View stored data": "Se gemte data"
+            "Receive data over MQTT": "Modtag data via MQTT"
+            "Receive your first record": "Modtag din første post"
+            "Add a subscriber": "Tilføj en abonnent"
+            "Connect an MQTT client": "Forbind en MQTT-klient"
+            "Message format": "Meddelelsesformat"
+            "Verify signatures": "Verificér signaturer"
+            "Delivery and retention": "Levering og opbevaring"
+            "Monitor data flow": "Overvåg dataflow"
+            "Connect a camera": "Tilslut et kamera"
+            "Verify video evidence": "Verificér videobevis"
+            "Play recorded sessions": "Afspil optagede sessioner"
+            "Watch live video": "Se live-video"
+            "Give another system access": "Giv et andet system adgang"
+            "Publish to another RTSP server": "Publicér til en anden RTSP-server"
+            "Operations": "Drift"
+            "Remote access": "Fjernadgang"
+            "SSH to a device": "SSH til en enhed"
+            "Files": "Filer"
+            "File management": "Filhåndtering"
+            "Send files to many agents": "Send filer til mange agenter"
+            "Download files on the device": "Hent filer på enheden"
+            "Updates": "Opdateringer"
+            "Over-the-air updates": "Over-the-air-opdateringer"
+            "Logs": "Logge"
+            "App and identity logs": "App- og identitetslogge"
+            "Search and filter logs": "Søg og filtrér i logge"
+            "Agent logs": "Agentlogge"
+            "Monitoring": "Overvågning"
+            "Device monitoring (Autonomous Edge)": "Enhedsovervågning (Autonomous Edge)"
+            "Server metrics": "Servermetrikker"
+            "Server load and limits": "Serverbelastning og grænser"
+            "Notifications": "Notifikationer"
+            "Back up the server": "Sikkerhedskopiér serveren"
+            "Integrate": "Integrér"
+            "Create an identity": "Opret en identitet"
+            "Set up TLS": "Opsæt TLS"
+            "Approve the registration request": "Godkend registreringsanmodningen"
+            "Example: STM32 end to end": "Eksempel: STM32 fra start til slut"
+            "Authentication": "Autentificering"
+            "Errors": "Fejl"
+            "Event catalogue": "Hændelseskatalog"
+            "Configuration": "Konfiguration"
+            "Server flags": "Serverflag"
+            "Server configuration file": "Serverens konfigurationsfil"
+            "Agent flags": "Agentflag"
+            "Ports": "Porte"
+            "Changelog": "Ændringslog"
+            "Release notes": "Udgivelsesnoter"
   # enables the tags on every page
   - tags
   # enables the search bar, with search functionality
   - search
+extra_css:
+  - stylesheets/scurid.css
 markdown_extensions:
   # enables the tabs options on the pag
   - admonition
@@ -56,54 +332,117 @@ nav:
   - Home: 'index.md'
   - 'Get started':
       - 'Overview': 'quickstart-overview.md'
-      - 'Deployment Options': 'deployment-options.md'
+      - 'How Scurid works': 'get-started/how-scurid-works.md'
+      - 'Deployment options': 'deployment-options.md'
       - 'Quickstart':
-        - 'On Premise': 'quickstart/quickstart-on-premise.md'
-        - 'Managed': 'quickstart/quickstart-for-managed.md'
-      - 'App':
-        - 'Startup Configuration': 'app/update_app_startup_config.md'
-        - Access Management:
-          - User Group: 'app/user_group_mgmt.md'
-          - User Management: 'app/users.md'
-        - 'Logging':
-           - 'Overview': 'app/logs.md'
-           - 'Features': 'app/log_features.md'
-      - 'Server':
-          - 'Flags': 'server/flags.md'
+          - 'On-premise': 'quickstart/quickstart-on-premise.md'
+          - 'Managed': 'quickstart/quickstart-for-managed.md'
+      - 'Connect the App to a server': 'app/update_app_startup_config.md'
+      - 'Use the App on iPhone and iPad': 'get-started/mobile-app.md'
+      - 'Change the App language': 'get-started/app-language.md'
       - 'Glossary': 'glossary.md'
-  - Monitoring: 'monitoring.md'
-  - 'For Edge':
-      - 'Scurid Edge Agent':
-        - 'Zero-trust to trusted Device Identity': 'zero-trusttotrustedIdentityforyourIoTDevice.md'
-        - 'Autonomous Device and agent setup': 'app/autonomousDeviceOnboarding.md'
-        - 'Identity Context enabled file transfer': 'identityContextEnabledFileTransfer.md'
-      - 'MicroScurid-C SDK':
-        - 'How to Get Started with MicroScurid-C SDK': 'microscurid/gettingStartedMicroscurid.md'
-        - 'Create Identity Using MicroScurid-C SDK': 'microscurid/createIdentity.md'
-        - 'How to Setup TLS Using MicroScurid-C SDK': 'microscurid/setupTLS.md'
-        - 'Handling the Registration Request of Identity on the Scurid App': 'microscurid/registrationRequestOfIdentity.md'
+  - 'Devices & identity':
+      - 'devices/index.md'
+      - 'Edge Agent':
+          - 'Install the Edge Agent': 'devices/install-edge-agent.md'
+          - 'Create and register an identity': 'zero-trusttotrustedIdentityforyourIoTDevice.md'
+          - 'Onboard devices automatically': 'app/autonomousDeviceOnboarding.md'
+          - 'View runtime flags': 'devices/runtime-flags.md'
+      - 'Identity':
+          - 'Approve, revoke and re-verify': 'devices/approve-devices.md'
+          - 'Identity lifecycle': 'devices/identity-lifecycle.md'
+          - 'Rotate identities': 'devices/identity-rotation.md'
+          - 'Tags': 'devices/tags.md'
+  - 'Users & organizations':
+      - 'access/index.md'
+      - 'Organizations': 'app/organisation.md'
+      - 'Team members and device users': 'app/users.md'
+      - 'Roles': 'app/user_group_mgmt.md'
+  - 'Data':
+      - 'data/index.md'
+      - 'Send data from a device': 'data/send-device-data.md'
+      - 'Define data structures': 'data/schemas.md'
+      - 'Choose where data goes': 'data/storage-destinations.md'
+      - 'View stored data': 'data/view-device-data.md'
+      - 'Receive data over MQTT':
+          - 'data/mqtt/index.md'
+          - 'Receive your first record': 'data/mqtt/first-record.md'
+          - 'Add a subscriber': 'data/mqtt/add-subscriber.md'
+          - 'Connect an MQTT client': 'data/mqtt/connect-client.md'
+          - 'Message format': 'data/mqtt/message-format.md'
+          - 'Verify signatures': 'data/mqtt/verify-signatures.md'
+          - 'Delivery and retention': 'data/mqtt/delivery-and-retention.md'
+      - 'Monitor data flow': 'data/monitor-data-flow.md'
+  - 'Video':
+      - 'video/index.md'
+      - 'Connect a camera': 'video/camera-setup.md'
+      - 'Verify video evidence': 'video/evidence.md'
+      - 'Play recorded sessions': 'video/playback.md'
+      - 'Watch live video': 'video/live-view.md'
+      - 'Give another system access': 'video/rtsps-access.md'
+      - 'Publish to another RTSP server': 'video/publish.md'
+  - 'Operations':
+      - 'operations/index.md'
+      - 'Remote access':
+          - 'SSH to a device': 'app/ssh.md'
+      - 'Files':
+          - 'File management': 'app/file_management.md'
+          - 'Send files to many agents': 'operations/bulk-file-transfer.md'
+          - 'Download files on the device': 'identityContextEnabledFileTransfer.md'
+      - 'Updates':
+          - 'Over-the-air updates': 'operations/ota-updates.md'
+      - 'Logs':
+          - 'App and identity logs': 'app/logs.md'
+          - 'Search and filter logs': 'app/log_features.md'
+          - 'Agent logs': 'operations/agent-logs.md'
+      - 'Monitoring':
+          - 'Device monitoring (Autonomous Edge)': 'operations/device-monitoring.md'
+          - 'Server metrics': 'monitoring.md'
+          - 'Server load and limits': 'operations/server-performance.md'
+          - 'Notifications': 'operations/notifications.md'
+      - 'Back up the server': 'operations/backups.md'
   - 'Integrate':
-      - 'Scurid Distributed ID for PTC ThingWorx IoT platform': 'integration/integration-thingworx.md'
-  - 'Blogs':
-      - 'An end-to-end example of how to integrate MicroScurid-C with your STMicrocontroller board.': 'blog/blog-microscurid.md'
-  - 'APIs':
-      - 'gRPC':
-          - 'For Edge':
-            - 'Scurid Edge Agent': 'api/grpc/edgeAgent.md'
-            - 'MicroScurid-C SDK' : 'api/grpc/microscurid.md'
+      - 'integrate/index.md'
+      - 'PTC ThingWorx': 'integration/integration-thingworx.md'
+      - 'Eclipse hawkBit': 'integrate/hawkbit.md'
+      - 'Microsoft Azure IoT': 'integrate/azure-iot.md'
+      - 'MicroScurid-C SDK':
+          - 'Get started': 'microscurid/gettingStartedMicroscurid.md'
+          - 'Create an identity': 'microscurid/createIdentity.md'
+          - 'Set up TLS': 'microscurid/setupTLS.md'
+          - 'Approve the registration request': 'microscurid/registrationRequestOfIdentity.md'
+          - 'Example: STM32 end to end': 'blog/blog-microscurid.md'
+      - 'Scurid Appliance': 'integrate/appliance.md'
+  - 'Reference':
+      - 'reference/index.md'
+      - 'API':
+          - 'Overview': 'api/index.md'
+          - 'Authentication': 'api/authentication.md'
+          - 'Errors': 'api/errors.md'
+          - 'Edge Agent':
+              - 'Scurid Edge Agent': 'api/grpc/edgeAgent.md'
+              - 'MicroScurid-C SDK': 'api/grpc/microscurid.md'
           - 'Server':
-              - 'Auth' : 'api/grpc/auth.md'
-              - 'Platform API' : 'api/grpc/platformapi.md'
-              - 'Platform API v2' : 'api/grpc/platformapiv2.md'
-              - 'Device Context' : 'api/grpc/deviceContext.md'
-              - 'Device Data' : 'api/grpc/deviceData.md'
-              - 'Logs' : 'api/grpc/logapi.md'
-              - 'Certificate' : 'api/grpc/certificate.md'
-              - 'Integration' : 'api/grpc/integration.md'
-              - 'Platform Internal' : 'api/grpc/platform-internals.md'
-              - 'Signature' : 'api/grpc/signature.md'
-  - 'Releases':
-      - 'Scurid Release Notes': 'releasenotes/releasenotes.md'
+              - 'Auth': 'api/grpc/auth.md'
+              - 'Platform API': 'api/grpc/platformapi.md'
+              - 'Platform API v2': 'api/grpc/platformapiv2.md'
+              - 'Device Context': 'api/grpc/deviceContext.md'
+              - 'Device Data': 'api/grpc/deviceData.md'
+              - 'Logs': 'api/grpc/logapi.md'
+              - 'Certificate': 'api/grpc/certificate.md'
+              - 'Integration': 'api/grpc/integration.md'
+              - 'Platform Internal': 'api/grpc/platform-internals.md'
+              - 'Signature': 'api/grpc/signature.md'
+      - 'MQTT':
+          - 'Topics': 'reference/mqtt-topics.md'
+          - 'Event catalogue': 'reference/events.md'
+      - 'Configuration':
+          - 'Server flags': 'server/flags.md'
+          - 'Server configuration file': 'reference/server-config.md'
+          - 'Agent flags': 'agent/flags.md'
+          - 'Ports': 'reference/ports.md'
+  - 'Changelog':
+      - 'Release notes': 'releasenotes/releasenotes.md'
 extra:
   analytics:
     provider: google
@@ -122,4 +461,4 @@ extra:
     default: latest
   # disables the footer with mkdocs info
   generator: true
-copyright: Copyright &copy; 2022 Scurid Inc. and others
+copyright: Copyright &copy; 2022–2026 Scurid Inc. and others

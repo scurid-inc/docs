@@ -1,0 +1,15 @@
+{
+  "syncedAt": "2026-12-20",
+  "baseline": {
+    "scuridplatformagent": "v26.1.2.1",
+    "grpcserverplatformagent": "v26.1.2.1",
+    "scuridedgeagent": "v26.1.2.0",
+    "scurid-apis": "v26.1.2.0"
+  },
+  "repos": {
+    "scuridplatformagent": "5bfb4e905b6b791b996c98df98b8783ad9c85868",
+    "grpcserverplatformagent": "f2bc9cbae7f3937a7e6148d9bb3e795f2799d841",
+    "scuridedgeagent": "dae56c28d973192c06ef88cb27070be5461b1826",
+    "scurid-apis": "d699b0074bc8b0dd278c1d047811e23b90c2d7a9"
+  }
+}

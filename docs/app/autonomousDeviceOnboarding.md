@@ -9,8 +9,7 @@ Agent framework, as part of the core functionality, enables you to have your dev
 1. Run agent `./scuridedgeagent` 
    1. It exposes `-syncrate` flag `./scuridedgeagent -syncrate 90s`
    2. `-syncrate` defines how often the Edge agent will check for the pending agent's status with the Scurid backend
-   3. Agent will start using `-syncrate` on agent startup, and continue to reference it until agent's status is confirmed
-   4. Once completed agent will not use it any further, until restart of the agent, where steps 1.2 to 1.3 will be repeated
+   3. Agent starts using `-syncrate` on agent startup. After the agent's status is confirmed, it keeps using `-syncrate` as the rate of its heartbeat to the server
 2. Post successful run of the agent, it will automatically set up `config.yaml` at location defined with the flag `-store` file with a new agent identity, if none created so far, and will attempt to contact the server passed to the agent using `-spaaddr` flag to inform the server about new agent's identity
 3. Post user's review of the identity, depending on the decision (i.e. approved / revoked ) agent will download the approval key which will be appended to `config.yaml`
 
@@ -25,7 +24,7 @@ Once the agent is installed and successfully run on an IoT hardware, it will sen
 
 
 ### Scurid backend's APIs
-Backend exposes following set of Agent ID related workflow APIs under `PlatformAPIv2` which can be integered into your own IoT platform or Analytics platform 
+Backend exposes following set of Agent ID related workflow APIs under `PlatformAPIv2` which can be integrated into your own IoT platform or Analytics platform 
 
 #### Related APIs
 1. `GetAgentsList` : Provides list of all the agent related identities on the backend server
@@ -45,7 +44,7 @@ By default, this is disabled - requiring manual approval of the identities.
 To enable automatic identity approval, enable required configuration in the ID subsystem, which can be accessed via 
 #### Option 1 : Enable via App's UI
 1. Navigate to the `Settings` page ![general settings](../img/generalsettings.png){ width=800 }
-2. Switch to Identities and enable the `Auto Approve` setting ![id settings](../img/identitiesAutoApproveOn.png){ width=800 } 
+2. Switch to Identity and enable the `Auto Approve` setting ![id settings](../img/identitiesAutoApproveOn.png){ width=800 } 
 
 #### Option 2 : Enable via Backend APIs
 1. API endpoint group named `Subsystems` which contains two APIs
