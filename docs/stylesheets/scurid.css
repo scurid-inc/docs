@@ -271,3 +271,7 @@
 }
 .md-content:not(:has(.scurid-home)) .md-typeset .md-button::after { content: "\00a0\2197"; font-weight: 400; display: inline-block; text-decoration: none; }
 .md-content:not(:has(.scurid-home)) .md-typeset .md-button:hover { text-decoration-color: currentColor; }
+
+/* A page's opening statement, set large in the heading face */
+.md-typeset .scurid-lead { font-family: var(--scurid-serif); font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.01em; color: var(--scurid-heading); margin: 0.4em 0 1em; max-width: 26em; }
+.md-typeset .scurid-lead strong { font-weight: 400; }

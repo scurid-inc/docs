@@ -4,6 +4,14 @@ Forbind Scurid-identiteter med de platforme og den hardware, du allerede bruger.
 
 <div class="grid cards" markdown>
 
+-   **Universal Robots**
+
+    ---
+
+    Signér live robotsignaler ved controlleren, og levér dem til dine systemer.
+
+    [Universal Robots](universal-robots.md)
+
 -   **PTC ThingWorx**
 
     ---

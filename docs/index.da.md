@@ -94,6 +94,7 @@ Giv hver enhed en identitet, du kan verificere, og brug den til at sikre enheden
 
 ### [Integrér](integrate/index.md)
 
+- [Universal Robots](integrate/universal-robots.md)
 - [PTC ThingWorx](integration/integration-thingworx.md)
 - [Eclipse hawkBit](integrate/hawkbit.md)
 - [Microsoft Azure IoT](integrate/azure-iot.md)

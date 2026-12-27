@@ -4,6 +4,14 @@ Scurid のアイデンティティを、すでにお使いのプラットフォ�
 
 <div class="grid cards" markdown>
 
+-   **Universal Robots**
+
+    ---
+
+    ロボットのライブ信号をコントローラーで署名し、自社システムに配信します。
+
+    [Universal Robots](universal-robots.md)
+
 -   **PTC ThingWorx**
 
     ---

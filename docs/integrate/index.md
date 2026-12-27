@@ -4,6 +4,14 @@ Connect Scurid identities to the platforms and hardware you already use.
 
 <div class="grid cards" markdown>
 
+-   **Universal Robots**
+
+    ---
+
+    Sign live robot signals at the controller and deliver them to your systems.
+
+    [Universal Robots](universal-robots.md)
+
 -   **PTC ThingWorx**
 
     ---
