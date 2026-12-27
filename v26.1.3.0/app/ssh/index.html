@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2521,6 +2523,28 @@
     <span class="md-ellipsis">
       
         When Stopping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When the connection fails
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you connect
       
     </span>
   </a>
@@ -4790,7 +4814,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4836,6 +4862,28 @@
     <span class="md-ellipsis">
       
         When Stopping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When the connection fails
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you connect
       
     </span>
   </a>
@@ -4933,10 +4981,57 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="ssh-feature-in-scurid">SSH Feature in Scurid</h1>
+<p>Open an SSH terminal on a device from its agent page in the Scurid App.</p>
+<ol>
+<li><strong>Open the agent.</strong> In <strong>Agents</strong>, open an approved agent. Check that it is online: the agent page shows when it last connected.</li>
+<li><strong>Start SSH.</strong> Click the SSH icon in the agent's header. The App starts the SSH connection and opens a dialog that shows the current state.</li>
+<li><strong>Use the terminal.</strong> When the state is <strong>Connected</strong>, the terminal opens in the dialog.</li>
+<li><strong>Hide the dialog.</strong> Click <strong>Hide</strong> to close the dialog and keep the SSH connection. Click the SSH icon to open the terminal again.</li>
+<li><strong>Disconnect.</strong> To close the SSH connection, click <strong>Disconnect</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "buttons", "items": [{"label": "Not connected", "hl": true}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "buttons", "items": [{"label": "Connected"}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "SSH Terminal - Line 01 Rover   ·   Font Size: 16", "muted": true},
+     {"t": "text", "text": "Opening terminal...", "mono": true, "hl": true}],
+    "actions": [{"label": "Hide"}, {"label": "Check status"}, {"label": "Disconnect"}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "buttons", "items": [{"label": "Connected"}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "Opening terminal...", "mono": true},
+     {"t": "text", "text": "Hide keeps this connection available. Disconnect closes it.", "muted": true}],
+    "actions": [{"label": "Hide", "hl": true}, {"label": "Check status"}, {"label": "Disconnect"}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "buttons", "items": [{"label": "Connected"}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "Opening terminal...", "mono": true},
+     {"t": "text", "text": "Hide keeps this connection available. Disconnect closes it.", "muted": true}],
+    "actions": [{"label": "Hide"}, {"label": "Check status"}, {"label": "Disconnect", "hl": true}]}}
+]}
+</script>
+
 <p>Scurid provides a built-in SSH feature that can be started directly from the Agent. This capability is native to Scurid and does not rely on any third-party integrations, ensuring a secure and streamlined experience.</p>
 <div class="admonition info">
 <p class="admonition-title">Connection and Authentication Details</p>
@@ -4947,30 +5042,72 @@
 </ul>
 </div>
 <h2 id="ssh-state-flow">SSH State Flow</h2>
-<p>When SSH is requested or stopped, it transitions through the following states:</p>
+<p>The SSH dialog and the label next to the SSH icon show the state of the SSH connection.</p>
 <h3 id="when-started">When Started</h3>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Checking status</strong></td>
+<td>The App checks the current tunnel before it connects.</td>
+</tr>
+<tr>
+<td><strong>Requesting SSH</strong></td>
+<td>The App requests a tunnel from the Scurid Server.</td>
+</tr>
+<tr>
+<td><strong>Waiting for agent</strong></td>
+<td>The App waits for the Agent to open its tunnel.</td>
+</tr>
+<tr>
+<td><strong>Connecting</strong></td>
+<td>The App connects to the SSH gateway.</td>
+</tr>
+<tr>
+<td><strong>Authenticating</strong></td>
+<td>The SSH connection is being authenticated.</td>
+</tr>
+<tr>
+<td><strong>Opening terminal</strong></td>
+<td>The terminal shell is being opened.</td>
+</tr>
+<tr>
+<td><strong>Connected</strong></td>
+<td>The terminal is open.</td>
+</tr>
+</tbody>
+</table>
+<p>While the App connects, the dialog shows the state and the number of seconds it has lasted.</p>
+<h3 id="when-stopping">When Stopping</h3>
+<ul>
+<li><strong>Disconnecting</strong>: The App waits for the Scurid Server to confirm the disconnection.</li>
+<li><strong>Disconnected</strong>: The SSH connection is closed.</li>
+</ul>
+<h3 id="when-the-connection-fails">When the connection fails</h3>
+<p>The state is <strong>Connection failed</strong> or <strong>Timed out</strong>. Click <strong>Check status</strong>, then <strong>Retry</strong>.</p>
+<h3 id="before-you-connect">Before you connect</h3>
+<p>Before you start a connection from this App, the label shows the state that the Scurid Server reports for the Agent's tunnel: <strong>Not connected</strong>, <strong>Requested</strong>, <strong>Starting</strong>, <strong>Tunnel ready</strong>, <strong>Closing</strong>, <strong>Disconnected</strong> or <strong>Connection failed</strong>.</p>
 <ul>
 <li><strong>Requested</strong>: Indicates that the Agent has received a request to start an SSH connection.</li>
 <li><strong>Starting</strong>: Negotiations begin between the Scurid Server and the Agent to determine the port and set up reverse SSH.</li>
-<li><strong>Tunnel ready</strong>: Negotiations are complete and the SSH connection has been successfully established.</li>
-</ul>
-<h3 id="when-stopping">When Stopping</h3>
-<ul>
+<li><strong>Tunnel ready</strong>: The tunnel on the server is ready. Click <strong>Connect</strong> to open a terminal.</li>
 <li><strong>Closing</strong>: When the user requests to shut down the SSH connection, internal workflows and state updates initiate the shutdown process.</li>
-<li><strong>Disconnected</strong>: The SSH connection is fully closed.</li>
 </ul>
 <h2 id="security-and-control">Security and Control</h2>
 <p>While users initiate SSH requests from the Agent, it is the Agent that establishes the reverse SSH connection with the server. This approach ensures complete control and security, as the device's IP is never exposed over the internet.</p>
 <h2 id="how-to-start-an-ssh-tunnel">How to Start an SSH Tunnel</h2>
-<ol>
-<li>Start the Scurid app.</li>
-<li>Navigate to the Agent card <img alt="page4" src="../../img/v26-1-3/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../img/v26-1-3/agents-card-light.png#only-light" /></li>
-<li>Ensure that the Agent is online and connected to the Scurid Server. This can be checked on the Agent card which shows the last connection state.</li>
-<li>Click on the SSH icon at the top. The App starts the SSH connection and opens a dialog showing the current state. <img alt="page5" src="../../img/v25-1-2-x/img5.png" /></li>
-<li>Once the SSH tunnel is ready, a CLI will be presented to you. <img alt="page6" src="../../img/v25-1-2-x/img6.png" /></li>
-<li>You can close and reopen the agent card without closing the SSH connection.</li>
-<li>To properly close the SSH connection, click on <strong>Disconnect</strong>.<img alt="page7" src="../../img/v25-1-2-x/img7.png" /></li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p><img alt="page4" src="../../img/v26-1-3/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../img/v26-1-3/agents-card-light.png#only-light" /></p>
+<p><img alt="page5" src="../../img/v25-1-2-x/img5.png" /></p>
+<p><img alt="page6" src="../../img/v25-1-2-x/img6.png" /></p>
+<p><img alt="page7" src="../../img/v25-1-2-x/img7.png" /></p>
+<p>The SSH icon is shown for approved agents only.</p>
+<p>While the App connects or the terminal is open, the dialog has a <strong>Hide</strong> button. <strong>Hide</strong> keeps the connection available, so you can close and reopen the agent card without closing the SSH connection. <strong>Disconnect</strong> closes it.</p>
 <h2 id="additional-configuration-and-notifications">Additional configuration and notifications</h2>
 <h3 id="notification">Notification</h3>
 <ul>
@@ -4993,10 +5130,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5163,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

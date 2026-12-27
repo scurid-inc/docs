@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#access-app-logs" class="md-skip">
+        <a href="#search-and-filter-logs" class="md-skip">
           Skip to content
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2817,6 +2819,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2858,6 +2862,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4697,7 +4703,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4705,6 +4713,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4749,10 +4759,29 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>Search and filter logs</h1>
+
+<div class="sg">
+<h1 id="search-and-filter-logs">Search and filter logs</h1>
+<p>Filter the App log by level and time range, and search it.</p>
+<ol>
+<li><strong>Open the App log.</strong> Launch the app, and in the <strong>Logs</strong> menu on the left, click <strong>App</strong>.</li>
+<li><strong>Choose a log level.</strong> In <strong>Sort by Type</strong>, choose a log level: <strong>All</strong>, <strong>Info</strong>, <strong>Warn</strong>, <strong>Debug</strong>, <strong>Trace</strong> or <strong>Error</strong>.</li>
+<li><strong>Adjust the time range.</strong> The log is filtered to a moving 7 day window. Click <strong>Edit time</strong> to adjust it.</li>
+<li><strong>Search the log.</strong> Type in <strong>Search for log message</strong> to search with free text.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Edit time  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "Sort by Type", "value": "All"}, {"t": "table", "mono": false, "head": ["Type", "Date", "Message"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Edit time  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "Sort by Type", "value": "Error", "hl": true}, {"t": "table", "mono": false, "head": ["Type", "Date", "Message"], "rows": [["Error", "2026-12-26 09:38:02 UTC", "Connection lost"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Edit time  2026-12-19 - 2026-12-26  (UTC)", "hl": true}]}, {"t": "select", "label": "Sort by Type", "value": "All"}, {"t": "table", "mono": false, "head": ["Type", "Date", "Message"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Edit time  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "field", "value": "connection", "hl": true}, {"t": "table", "mono": false, "head": ["Type", "Date", "Message"], "rows": [["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"], ["Error", "2026-12-26 09:38:02 UTC", "Connection lost"]]}]}
+]}
+</script>
 
 <p>Like any other application, logging is an essential part within Scurid. It is also given special attention when it comes to logging critical operations on the identity, e.g. approving, rejecting, etc. an identity  </p>
 <p>Logs are delivered right within the app and are stored in the Scurid Backend. In addition to logging critical operations, they are also signed and can be verified on demand to prevent any kind of tampering.</p>
@@ -4762,13 +4791,17 @@
 <li>Identity log, which is specifically recorded as user or as backend automates the identity workflow processing</li>
 </ul>
 <h2 id="access-app-logs">Access App Logs</h2>
-<ol>
-<li>Launch the app, and access the Logs menu from the left <img alt="Logs" src="../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="Logs" src="../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
-<li>Click on <strong>App</strong> <img alt="AppLogs" src="../../img/v26-1-3/app-log-dark.png#only-dark" /> <img alt="AppLogs" src="../../img/v26-1-3/app-log-light.png#only-light" /></li>
-<li>App Logs are categorized under following log levels <img alt="LogLevels" src="../../img/v26-1-3/app-log-levels-dark.png#only-dark" /> <img alt="LogLevels" src="../../img/v26-1-3/app-log-levels-light.png#only-light" /></li>
-<li>Log are automatically filtered with moving 7 day window which can be adjusted from the datetime widget <img alt="widget" src="../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="widget" src="../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
-<li>Search with free text search bar <img alt="search" src="../../img/v26-1-3/log-search-dark.png#only-dark" /> <img alt="search" src="../../img/v26-1-3/log-search-light.png#only-light" /></li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p>The Logs menu on the left:</p>
+<p><img alt="Logs" src="../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="Logs" src="../../img/v26-1-3/logs-menu-light.png#only-light" /></p>
+<p>The <strong>App</strong> log:</p>
+<p><img alt="AppLogs" src="../../img/v26-1-3/app-log-dark.png#only-dark" /> <img alt="AppLogs" src="../../img/v26-1-3/app-log-light.png#only-light" /></p>
+<p>App Logs are categorized under following log levels:</p>
+<p><img alt="LogLevels" src="../../img/v26-1-3/app-log-levels-dark.png#only-dark" /> <img alt="LogLevels" src="../../img/v26-1-3/app-log-levels-light.png#only-light" /></p>
+<p>Log are automatically filtered with moving 7 day window which can be adjusted from the datetime widget:</p>
+<p><img alt="widget" src="../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="widget" src="../../img/v26-1-3/log-edit-time-light.png#only-light" /></p>
+<p>Search with free text search bar:</p>
+<p><img alt="search" src="../../img/v26-1-3/log-search-dark.png#only-dark" /> <img alt="search" src="../../img/v26-1-3/log-search-light.png#only-light" /></p>
 <h2 id="access-identity-logs">Access Identity Logs</h2>
 <ol>
 <li>Click on the Identity option under Logs menu to list identity logs from the last 14 days <img alt="IdentityLog" src="../../img/v26-1-3/identity-log-dark.png#only-dark" /> <img alt="IdentityLog" src="../../img/v26-1-3/identity-log-light.png#only-light" /></li>
@@ -4782,10 +4815,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4810,6 +4848,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4777,7 +4779,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4919,15 +4923,43 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="receive-your-first-record">Receive your first record</h1>
+<p>Follow one record from a device to an MQTT client, from start to finish. The guide covers the first three parts, which you do in the Scurid App.</p>
+<ol>
+<li><strong>Open the organization.</strong> Open <strong>Organizations</strong> and select the organization.</li>
+<li><strong>Add the agent.</strong> Click <strong>Add Device</strong>, select the agent and click <strong>Add Selected</strong>.</li>
+<li><strong>Start a data structure.</strong> Open <strong>Data &gt; Storage Metadata</strong> and click <strong>New data structure</strong>.</li>
+<li><strong>Define it.</strong> In <strong>Name</strong>, enter <code>my_sensor</code>. In <strong>Fields</strong>, keep the four reserved fields and add <code>temperature</code> and <code>status</code>. Click <strong>Create</strong>.</li>
+<li><strong>Open Data Storage.</strong> Open <strong>Devices &gt; Agents</strong>, select the agent and open the <strong>Data Storage</strong> tab.</li>
+<li><strong>Choose MQTT.</strong> Under <strong>Data Destination</strong>, choose <strong>MQTT</strong>.</li>
+<li><strong>Select the structure.</strong> Under <strong>Data Schema Template</strong>, select <code>my_sensor</code> and its <strong>Version</strong>. Leave <strong>Sign records</strong> on.</li>
+<li><strong>Save.</strong> Click <strong>Update</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [{"t": "text", "text": "Manage your organizations.", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "AssemblyFloor", "value": "Agents 2/100 · Max/Agent 10", "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "AssemblyFloor", "body": [{"t": "tabs", "items": ["Devices", "Identities Overview", "Settings"], "on": 0}, {"t": "buttons", "items": [{"label": "Add Device", "primary": true}]}], "dialog": {"title": "Select Devices", "body": [{"t": "check", "label": "Line 01 Rover", "on": true}, {"t": "check", "label": "Inspection arm", "on": false}], "actions": [{"label": "Cancel"}, {"label": "Add Selected (1)", "primary": true, "hl": true}]}},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [{"t": "select", "label": "Data structure", "value": "line_status"}, {"t": "buttons", "items": [{"label": "New data structure", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [{"t": "text", "text": "New data structure"}, {"t": "field", "label": "Name", "value": "my_sensor"}, {"t": "text", "text": "Fields", "muted": true}, {"t": "text", "text": "{… \"temperature\": \"FLOAT\", \"status\": \"STRING\"}", "mono": true}, {"t": "buttons", "items": [{"label": "Cancel"}, {"label": "Create", "primary": true, "hl": true}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor", "hl": true}, {"t": "select", "label": "Version", "value": "v1 · latest"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor"}, {"t": "switch", "label": "Sign records", "on": true}, {"t": "buttons", "items": [{"label": "Update", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Available in v26.1.3 beta builds. Details can change before general availability.</p>
 </div>
-<p>Follow one record from a device to an MQTT client, from start to finish. The steps use one agent, one subscriber named <code>my-system</code> and the JSON format.</p>
+<p>The steps use one agent, one subscriber named <code>my-system</code> and the JSON format.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>You are signed in to the Scurid App as an administrator.</li>
@@ -4954,17 +4986,10 @@
 </ul>
 <h2 id="1-put-the-agent-in-an-organization">1. Put the agent in an organization</h2>
 <p>A subscriber receives data from the agents of one organization, so do this first.</p>
-<ol>
-<li>Open <strong>Organizations</strong> and select the organization.</li>
-<li>Click <strong>Add Device</strong>, select the agent and click <strong>Add Selected</strong>.</li>
-</ol>
+<p>Steps 1 and 2 of the guide at the top of this page.</p>
 <p>You can skip this step. The agent is then listed under <strong>No organisation</strong>, and the organization segment of its topic is <code>_</code>.</p>
 <h2 id="2-create-a-data-structure">2. Create a data structure</h2>
-<ol>
-<li>Open <strong>Data &gt; Storage Metadata</strong> and click <strong>New data structure</strong>.</li>
-<li>In <strong>Name</strong>, enter <code>my_sensor</code>.</li>
-<li>
-<p>In <strong>Fields</strong>, keep the four reserved fields and add <code>temperature</code> and <code>status</code>:</p>
+<p>Steps 3 and 4 of the guide at the top of this page. With <code>temperature</code> and <code>status</code> added, <strong>Fields</strong> reads:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"agent_did"</span><span class="p">:</span><span class="w"> </span><span class="s2">"STRING"</span><span class="p">,</span>
 <span class="w">  </span><span class="nt">"agent_timestamp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"INT"</span><span class="p">,</span>
@@ -4974,19 +4999,8 @@
 <span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"STRING"</span>
 <span class="p">}</span>
 </code></pre></div>
-</li>
-<li>
-<p>Click <strong>Create</strong>.</p>
-</li>
-</ol>
 <h2 id="3-set-the-agent-to-mqtt">3. Set the agent to MQTT</h2>
-<ol>
-<li>Open <strong>Devices &gt; Agents</strong> and select the agent.</li>
-<li>Open the <strong>Data Storage</strong> tab.</li>
-<li>Under <strong>Data Destination</strong>, choose <strong>MQTT</strong>.</li>
-<li>Under <strong>Data Schema Template</strong>, select <code>my_sensor</code> and its <strong>Version</strong>. Leave <strong>Sign records</strong> on.</li>
-<li>Click <strong>Update</strong>.</li>
-</ol>
+<p>Steps 5 to 8 of the guide at the top of this page.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>You cannot change the destination type of an agent after you save it. Use an agent that does not have to store data in a database.</p>
@@ -5025,7 +5039,7 @@
 <span class="s1">  "data": ["{\"temperature\": 21.5, \"status\": \"ok\"}"]</span>
 <span class="s1">}'</span><span class="w"> </span>localhost:4040<span class="w"> </span>edgeagentapis.v1.ScuridEdgeAgentAPI/SendDeviceDataWithCustomFields
 </code></pre></div>
-<p>The call returns <code>"result": true</code>. If it returns an error right after step 3, wait until the agent has checked in with the server, 10 seconds by default, and try again.</p>
+<p>The call returns <code>"result": true</code>. If it returns an error right after you set the agent to MQTT, wait until the agent has checked in with the server, 10 seconds by default, and try again.</p>
 <h2 id="8-check-the-result">8. Check the result</h2>
 <p><code>mosquitto_sub</code> prints the topic and the record:</p>
 <div class="highlight"><pre><span></span><code>scurid/v1/data/&lt;organization&gt;/&lt;agent DID&gt;/my_sensor/1 {"envelopeVersion":1, ...}
@@ -5048,10 +5062,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5076,6 +5095,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

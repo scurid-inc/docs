@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4728,7 +4730,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4826,30 +4830,136 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="organizations">Organizations</h1>
-<p>Using Scurid Server and App you can create organizations.</p>
+<p>Create an organization to group devices and limit the identities each agent can hold.</p>
+<ol>
+<li><strong>Open Organizations.</strong> <span class="sg-d">In the <strong>Settings</strong> menu, click <strong>Organizations</strong>.</span><span class="sg-p">On the <strong>Manage</strong> tab, tap <strong>Organizations</strong>.</span></li>
+<li><strong>Add an organization.</strong> <span class="sg-d">Click <strong>Add Organization</strong>.</span><span class="sg-p">Tap <strong>New organization</strong>.</span></li>
+<li><strong>Name it.</strong> Enter the <span class="sg-d"><strong>Organization Name</strong></span><span class="sg-p"><strong>Name</strong></span>. Use letters and numbers only.</li>
+<li><strong>Limit each agent.</strong> In <span class="sg-d"><strong>Max Identities per Agent</strong></span><span class="sg-p"><strong>Max identities per Agent</strong></span>, enter the maximum number of identities that can be created for a single agent.</li>
+<li><strong>Limit the organization.</strong> In <strong>Max number of identities</strong>, enter the maximum number of identities that can be created in this organization.</li>
+<li><strong>Create it.</strong> <span class="sg-d">Click <strong>Create Organization</strong>.</span><span class="sg-p">Tap <strong>Create organization</strong>.</span> The organization is created and can be seen in the list of existing organizations.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agents 2/100 · Max/Agent 10"}]}],
+   "phone": {"title": "Manage", "status": null, "body": [
+    {"t": "text", "text": "People & permissions", "muted": true},
+    {"t": "rows", "items": [{"label": "Users"}, {"label": "Roles"}]},
+    {"t": "text", "text": "Workspace", "muted": true},
+    {"t": "rows", "items": [{"label": "Organizations", "hl": true}]}]}},
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true, "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agents 2/100 · Max/Agent 10"}]}],
+   "phone": {"crumb": "Manage", "status": null, "body": [
+    {"t": "field", "placeholder": "Search organizations"},
+    {"t": "rows", "items": [{"label": "TestSite"}]},
+    {"t": "buttons", "items": [{"label": "New organization", "primary": true, "hl": true}]}]}},
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
+   "dialog": {"title": "Create a new organization", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organization Name", "hl": true},
+    {"t": "field", "placeholder": "Max Identities per Agent"},
+    {"t": "field", "placeholder": "Max number of identities"}],
+    "actions": [{"label": "Cancel"}, {"label": "Create Organization", "primary": true}]},
+   "phone": {"crumb": "Manage   /   Organizations", "title": "New organization", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Name", "value": "AssemblyFloor", "hl": true},
+    {"t": "field", "label": "Max identities per Agent"},
+    {"t": "field", "label": "Max number of identities"},
+    {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
+   "dialog": {"title": "Create a new organization", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organization Name"},
+    {"t": "field", "value": "10", "placeholder": "Max Identities per Agent", "hl": true},
+    {"t": "field", "placeholder": "Max number of identities"}],
+    "actions": [{"label": "Cancel"}, {"label": "Create Organization", "primary": true}]},
+   "phone": {"crumb": "Manage   /   Organizations", "title": "New organization", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Name", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Max identities per Agent", "value": "10", "hl": true},
+    {"t": "field", "label": "Max number of identities"},
+    {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
+   "dialog": {"title": "Create a new organization", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organization Name"},
+    {"t": "field", "value": "10", "placeholder": "Max Identities per Agent"},
+    {"t": "field", "value": "100", "placeholder": "Max number of identities", "hl": true}],
+    "actions": [{"label": "Cancel"}, {"label": "Create Organization", "primary": true}]},
+   "phone": {"crumb": "Manage   /   Organizations", "title": "New organization", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Name", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Max identities per Agent", "value": "10"},
+    {"t": "field", "label": "Max number of identities", "value": "100", "hl": true},
+    {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+    {"t": "text", "text": "Manage your organizations.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
+   "dialog": {"title": "Create a new organization", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organization Name"},
+    {"t": "field", "value": "10", "placeholder": "Max Identities per Agent"},
+    {"t": "field", "value": "100", "placeholder": "Max number of identities"}],
+    "actions": [{"label": "Cancel"}, {"label": "Create Organization", "primary": true, "hl": true}]},
+   "phone": {"crumb": "Manage   /   Organizations", "title": "New organization", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Name", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Max identities per Agent", "value": "10"},
+    {"t": "field", "label": "Max number of identities", "value": "100"},
+    {"t": "buttons", "items": [{"label": "Create organization", "primary": true, "hl": true}]}]}}
+]}
+</script>
+
 <h3 id="pre-requisites">Pre-requisites</h3>
 <ol>
 <li>Ensure that you have successfully installed and configured Scurid Server and App.</li>
 <li>Ensure that you have successfully onboarded the user.</li>
 </ol>
 <h2 id="creating-an-organization">Creating an Organization</h2>
-<ol>
-<li>Open Scurid App and login with your passphrase created during the onboarding process. <img alt="onboarding process" src="../../img/v23-0-2/login.png" /></li>
-<li>Click on <code>Organizations</code> then click on <code>Add Organization</code> <img alt="onboarding process" src="../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="onboarding process" src="../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-<li>Fill in the required details and click on <code>Create Organization</code>. <img alt="organization" src="../../img/v26-1-3/org-add-dialog-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-add-dialog-light.png#only-light" /></li>
-<li>The organization is created and can be seen in the list of existing organizations. <img alt="organization" src="../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-</ol>
+<p>The steps are in the guide at the top of this page. Before you start, open Scurid App and login with your passphrase created during the onboarding process.</p>
+<p><img alt="onboarding process" src="../../img/v23-0-2/login.png" /></p>
+<p><img alt="onboarding process" src="../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="onboarding process" src="../../img/v26-1-3/orgs-list-light.png#only-light" /></p>
+<p><img alt="organization" src="../../img/v26-1-3/org-add-dialog-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-add-dialog-light.png#only-light" /></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Accepted value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Organization Name</strong></td>
+<td>Letters and numbers only, without spaces.</td>
+</tr>
+<tr>
+<td><strong>Max Identities per Agent</strong></td>
+<td>A whole number greater than 0, not more than <strong>Max number of identities</strong>.</td>
+</tr>
+<tr>
+<td><strong>Max number of identities</strong></td>
+<td>A whole number greater than 0, not less than <strong>Max Identities per Agent</strong>.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="add-device-to-organization">Add device to Organization</h2>
 <ol>
 <li>Select an Organization from list of Organizations. <img alt="organization" src="../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
 <li>Click on <code>Add Device</code> <img alt="organization" src="../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-devices-light.png#only-light" /></li>
 <li>Search the device to be added through the search box.</li>
 <li>Select the device and click <code>Add Selected</code>. <img alt="organization" src="../../img/v26-1-3/org-add-device-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-add-device-light.png#only-light" /></li>
-<li>The device is now added to the Organization. <img alt="organization" src="../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-devices-light.png#only-light" />!</li>
+<li>The device is now added to the Organization. <img alt="organization" src="../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="organization" src="../../img/v26-1-3/org-devices-light.png#only-light" /></li>
 </ol>
 <h2 id="check-identities-allotment-status">Check Identities allotment status</h2>
 <ol>
@@ -4879,10 +4989,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4907,6 +5022,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

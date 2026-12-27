@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#features" class="md-skip">
+        <a href="#onboard-devices-automatically" class="md-skip">
           Skip to content
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1153,6 +1155,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1194,6 +1198,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4783,7 +4789,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4791,6 +4799,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4930,10 +4940,56 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>Onboard devices automatically</h1>
+
+<div class="sg">
+<h1 id="onboard-devices-automatically">Onboard devices automatically</h1>
+<p>Approve a new Edge Agent in the App, then let the server approve the identities that the agent registers.</p>
+<ol>
+<li><strong>Show pending agents.</strong> After the agent has started on the device, go to <strong>Agents</strong> and select <strong>Pending</strong>.</li>
+<li><strong>Open the agent.</strong> Select the agent to review. Along with its identity, the agent sends the related hardware details.</li>
+<li><strong>Approve the agent.</strong> <span class="sg-d">Click <strong>Approve</strong>.</span><span class="sg-p">Tap <strong>Agent actions</strong>, then <strong>Approve</strong>.</span> The agent is then available in the <strong>Approved</strong> list.</li>
+<li><strong>Open Identity settings.</strong> <span class="sg-d">Go to <strong>Settings &gt; Identity</strong>.</span><span class="sg-p">Open the <strong>Settings</strong> tab and tap <strong>Identity approval</strong>.</span></li>
+<li><strong>Turn on Auto Approve.</strong> Turn on <strong>Auto Approve</strong>. New identities from approved agents are then approved without a manual review.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Revoked: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Approved"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · Approved"}]}]}},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Revoked: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "No organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Pending", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Pending", "body": [
+    {"t": "buttons", "items": [{"label": "Approve", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Context"], "on": 0}],
+   "phone": {"crumb": "Agents   /   Line 01 Rover", "title": "Agent actions", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Approve", "hl": true}]}]}},
+  {"nav": "Identity", "title": "Identity", "body": [
+    {"t": "switch", "label": "Auto Approve", "on": false}],
+   "phone": {"title": "Settings", "body": [
+    {"t": "rows", "items": [{"label": "Server connection"}, {"label": "Identity approval", "hl": true}, {"label": "Server"}]}]}},
+  {"nav": "Identity", "title": "Identity", "body": [
+    {"t": "switch", "label": "Auto Approve", "on": true, "hl": true}],
+   "phone": {"crumb": "Settings", "title": "Identity approval"}}
+]}
+</script>
 
 <p>Agent framework, as part of the core functionality, enables you to have your devices generate identity and reach out for identity workflow actions.</p>
 <h2 id="features">Features</h2>
@@ -4954,11 +5010,10 @@
 <h2 id="step-2-agent-workflow-via-scurid-app-or-apis">Step 2 - Agent workflow via Scurid App or APIs</h2>
 <p>Once the agent is installed and successfully run on an IoT hardware, it will send out on-boarding request which can be reviewed either via <code>Scurid App</code> or <code>Scurid Backend's APIs</code>  </p>
 <h3 id="scurid-app">Scurid App</h3>
-<ol>
-<li>Launch the app to review the pending agents <img alt="pending agents" src="../../img/v26-1-3/agents-pending-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-pending-light.png#only-light" width="800" /></li>
-<li>Select the agent to review and approve. Notice along with the agent identity - it also sends out the related hardware details <img alt="pending agents" src="../../img/pendingAgentDetails.png" width="800" /> </li>
-<li>Once approved, agent will be available for use via the approved list <img alt="pending agents" src="../../img/v26-1-3/agents-card-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-card-light.png#only-light" width="800" /></li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p><img alt="pending agents" src="../../img/v26-1-3/agents-pending-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-pending-light.png#only-light" width="800" /></p>
+<p><img alt="pending agents" src="../../img/pendingAgentDetails.png" width="800" /></p>
+<p><img alt="pending agents" src="../../img/v26-1-3/agents-card-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-card-light.png#only-light" width="800" /></p>
 <h3 id="scurid-backends-apis">Scurid backend's APIs</h3>
 <p>Backend exposes following set of Agent ID related workflow APIs under <code>PlatformAPIv2</code> which can be integrated into your own IoT platform or Analytics platform </p>
 <h4 id="related-apis">Related APIs</h4>
@@ -4984,10 +5039,9 @@
 By default, this is disabled - requiring manual approval of the identities. </p>
 <p>To enable automatic identity approval, enable required configuration in the ID subsystem, which can be accessed via </p>
 <h4 id="option-1-enable-via-apps-ui">Option 1 : Enable via App's UI</h4>
-<ol>
-<li>Navigate to the <code>Settings</code> page <img alt="general settings" src="../../img/v26-1-3/settings-general-dark.png#only-dark" width="800" /> <img alt="general settings" src="../../img/v26-1-3/settings-general-light.png#only-light" width="800" /></li>
-<li>Switch to Identity and enable the <code>Auto Approve</code> setting <img alt="id settings" src="../../img/v26-1-3/settings-identity-dark.png#only-dark" width="800" /> <img alt="id settings" src="../../img/v26-1-3/settings-identity-light.png#only-light" width="800" /> </li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p><img alt="general settings" src="../../img/v26-1-3/settings-general-dark.png#only-dark" width="800" /> <img alt="general settings" src="../../img/v26-1-3/settings-general-light.png#only-light" width="800" /></p>
+<p><img alt="id settings" src="../../img/v26-1-3/settings-identity-dark.png#only-dark" width="800" /> <img alt="id settings" src="../../img/v26-1-3/settings-identity-light.png#only-light" width="800" /></p>
 <h4 id="option-2-enable-via-backend-apis">Option 2 : Enable via Backend APIs</h4>
 <ol>
 <li>API endpoint group named <code>Subsystems</code> which contains two APIs</li>
@@ -5004,10 +5058,15 @@ By default, this is disabled - requiring manual approval of the identities. </p>
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5032,6 +5091,8 @@ By default, this is disabled - requiring manual approval of the identities. </p>
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

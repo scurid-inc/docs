@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4734,7 +4736,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4838,15 +4842,41 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="play-recorded-sessions">Play recorded sessions</h1>
+<p>Find a recording by time range and play it back from the App.</p>
+<ol>
+<li><strong>Open Device Data.</strong> In the App, open <strong>Device Data</strong>.</li>
+<li><strong>Choose the agent.</strong> Under <strong>Agent</strong>, choose the agent that owns the camera.</li>
+<li><strong>Open Recorded sessions.</strong> Open the <strong>Recorded sessions</strong> tab. The App lists all recorded sessions for the agent.</li>
+<li><strong>Set the range.</strong> To narrow the list, enter a start in <strong>From · UTC</strong> and an end in <strong>Until · UTC (exclusive)</strong>. Leave a field empty for no bound on that side.</li>
+<li><strong>Apply the range.</strong> Click <strong>Apply range</strong>. The list shows every session that overlaps the range.</li>
+<li><strong>Open a session.</strong> Click <strong>Open session</strong> on the session row.</li>
+<li><strong>Play the session.</strong> Click <strong>Play session</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "field", "label": "From · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS", "hl": true}, {"t": "field", "label": "Until · UTC (exclusive)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Apply range", "primary": true}, {"label": "Clear range"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "field", "label": "From · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "field", "label": "Until · UTC (exclusive)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Apply range", "primary": true, "hl": true}, {"label": "Clear range"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "text", "text": "Applied range: 02 Mar 2026, 08:00:00 – 02 Mar 2026, 12:00:00 · UTC", "muted": true}, {"t": "text", "text": "2 matching sessions"}, {"t": "rows", "chevron": false, "items": [{"label": "Session cam-0412", "action": "Open session", "hl": true}, {"label": "Session cam-0413", "action": "Open session"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "text", "text": "Session cam-0412"}, {"t": "text", "text": "Recorded playback", "muted": true}, {"t": "buttons", "items": [{"label": "Play session", "primary": true, "hl": true}]}, {"t": "rows", "chevron": false, "items": [{"label": "Session state", "value": "Ended"}, {"label": "Continuity", "value": "No gaps reported"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Available in v26.1.3 beta builds. Details can change before general availability.</p>
 </div>
-<p>Find a recording by time range and play it back from the App. A recorded session is one continuous recording from a camera. A new session starts each time the agent connects to the camera.</p>
+<p>A recorded session is one continuous recording from a camera. A new session starts each time the agent connects to the camera.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>A camera is connected and <strong>Forward captured video</strong> is on. See <a href="../camera-setup/">Connect a camera</a>.</li>
@@ -4854,18 +4884,8 @@
 <li>The camera uses H.264, H.265 or MJPEG. Recordings in other codecs are listed but cannot be played.</li>
 </ul>
 <h2 id="find-a-session">Find a session</h2>
-<ol>
-<li>In the App, open <strong>Device Data</strong>.</li>
-<li>Under <strong>Agent</strong>, choose the agent that owns the camera.</li>
-<li>
-<p>Open the <strong>Recorded sessions</strong> tab.</p>
-<p>The App lists all recorded sessions for the agent.</p>
-</li>
-<li>
-<p>To narrow the list, enter a start in <strong>From · UTC</strong> and an end in <strong>Until · UTC (exclusive)</strong>. Use the format <code>YYYY-MM-DD HH:MM:SS</code>, or click the calendar icon to pick a date and time. Leave a field empty for no bound on that side.</p>
-</li>
-<li>Click <strong>Apply range</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p>Enter each time in the format <code>YYYY-MM-DD HH:MM:SS</code>, or click the calendar icon to pick a date and time.</p>
 <p>All times are UTC. The list shows every session that overlaps the range, and <strong>Applied range</strong> shows the range in use. Click <strong>Clear range</strong> to list all sessions again.</p>
 <p>Each session row shows:</p>
 <ul>
@@ -4877,11 +4897,7 @@
 <h3 id="older-sessions-with-no-known-end">Older sessions with no known end</h3>
 <p>If a session started before <strong>From</strong> and has not reported an end time, the App cannot confirm that it recorded inside your range. These sessions are listed separately under <strong>Older sessions · end not known</strong>. They are excluded from range matches and from range playback. You can still open them one at a time.</p>
 <h2 id="play-a-session-or-a-range">Play a session or a range</h2>
-<p>To play one session:</p>
-<ol>
-<li>Click <strong>Open session</strong> on the session row.</li>
-<li>Click <strong>Play session</strong>.</li>
-</ol>
+<p>To play one session, follow steps 6 and 7 of the guide at the top of this page.</p>
 <p>To play everything in the applied range:</p>
 <ol>
 <li>Wait until the list shows <strong>All matching sessions received</strong>.</li>
@@ -5003,10 +5019,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5031,6 +5052,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

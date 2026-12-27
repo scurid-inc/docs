@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4783,7 +4785,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4931,15 +4935,68 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="add-a-subscriber">Add a subscriber</h1>
+<p>Create a subscriber for each system that should receive device data, and issue it a client certificate.</p>
+<ol>
+<li><strong>Open General settings.</strong> Open <strong>Settings &gt; General</strong>.</li>
+<li><strong>Manage subscribers.</strong> In the <strong>Subscribers</strong> row, click <strong>Manage</strong>.</li>
+<li><strong>Add a subscriber.</strong> Click <strong>Add subscriber</strong>.</li>
+<li><strong>Name it.</strong> Enter a <strong>Name</strong> of up to 100 characters, for example the name of the receiving system.</li>
+<li><strong>Choose the organization.</strong> Choose the <strong>Organisation</strong>. Choose <strong>No organisation</strong> for agents that belong to none.</li>
+<li><strong>Select the agents.</strong> Under <strong>Agents</strong>, select every agent whose data the subscriber receives.</li>
+<li><strong>Choose the format.</strong> Choose the <strong>Message format</strong>.</li>
+<li><strong>Continue.</strong> Click <strong>Continue</strong>. The App creates the subscriber and opens the <strong>Client certificate</strong> step.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Subscribers", "action": "Manage"}]}]},
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Subscribers", "action": "Manage", "hl": true}]}]},
+  {"nav": "General", "crumb": "General", "title": "Subscribers", "body": [
+    {"t": "buttons", "items": [{"label": "Add subscriber", "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Plant historian", "value": "Assembly floor · 2 agents"}]}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system", "hl": true},
+    {"t": "select", "label": "Organisation", "placeholder": "Select"},
+    {"t": "select", "label": "Message format", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor", "hl": true},
+    {"t": "select", "label": "Message format", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "text", "text": "Agents", "muted": true},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Message format", "value": "Protobuf", "hl": true}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Message format", "value": "Protobuf"},
+    {"t": "buttons", "items": [{"label": "Continue", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Available in v26.1.3 beta builds. Details can change before general availability.</p>
 </div>
-<p>Create a subscriber for each system that should receive device data, and issue it a client certificate. At the end you have the files and settings that system needs to connect.</p>
+<p>At the end you have the files and settings that system needs to connect.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>You are signed in to the Scurid App as an administrator. Other users do not see these settings.</li>
@@ -4949,16 +5006,10 @@
 </ul>
 <p>A subscriber receives data from agents of one organization. To deliver agents of several organizations to the same system, create one subscriber per organization.</p>
 <h2 id="create-the-subscriber">Create the subscriber</h2>
-<ol>
-<li>Open <strong>Settings &gt; General</strong>.</li>
-<li>In the <strong>Subscribers</strong> row, click <strong>Manage</strong>. <img alt="Subscribers row in General settings" src="../../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../img/v26-1-3/settings-data-subscribers-light.png#only-light" /></li>
-<li>Click <strong>Add subscriber</strong>. <img alt="Subscribers list" src="../../../img/v26-1-3/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../img/v26-1-3/subscribers-list-light.png#only-light" /></li>
-<li>Enter a <strong>Name</strong> of up to 100 characters, for example the name of the receiving system. The App names the certificate files after it: <code>my-system</code> gives <code>my-system.crt</code>.</li>
-<li>Choose the <strong>Organisation</strong>. The list holds the organizations that have MQTT agents. Choose <strong>No organisation</strong> for agents that belong to none.</li>
-<li>Under <strong>Agents</strong>, select every agent whose data the subscriber receives.</li>
-<li>Choose the <strong>Message format</strong>.</li>
-<li>Click <strong>Continue</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page. In the App, the <strong>Subscribers</strong> row and the subscribers list look like this:</p>
+<p><img alt="Subscribers row in General settings" src="../../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../img/v26-1-3/settings-data-subscribers-light.png#only-light" /></p>
+<p><img alt="Subscribers list" src="../../../img/v26-1-3/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../img/v26-1-3/subscribers-list-light.png#only-light" /></p>
+<p>The App names the certificate files after the subscriber's name: <code>my-system</code> gives <code>my-system.crt</code>. The <strong>Organisation</strong> list holds the organizations that have MQTT agents.</p>
 <p>If an agent is missing from the list, check that its data destination is <strong>MQTT</strong> and that it is in the organization you chose. Then open <strong>Devices &gt; Agents</strong> so that the App loads all agents, and add the subscriber again.</p>
 <p>The App creates the subscriber and opens the <strong>Client certificate</strong> step.</p>
 <div class="admonition note">
@@ -5122,10 +5173,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5150,6 +5206,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

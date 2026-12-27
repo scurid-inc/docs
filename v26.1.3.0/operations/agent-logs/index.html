@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4773,7 +4775,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4899,22 +4903,46 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="collect-logs-from-an-agent">Collect logs from an agent</h1>
-<p>Have an agent upload its log files to the server, then search and read them in the App. You can also request the most recent lines from a running agent without waiting for the next upload.</p>
+<p>Have an agent upload its log files to the server, then search and read them in the App.</p>
+<ol>
+<li><strong>Open the agent.</strong> In the App, go to <strong>Agents</strong> and open the agent.</li>
+<li><strong>Open the Logs tab.</strong> Open the <strong>Logs</strong> tab.</li>
+<li><strong>Enable log upload.</strong> Turn on <strong>Enable log uploads</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 2},
+    {"t": "switch", "label": "Enable log uploads", "on": true, "hl": true},
+    {"t": "switch", "label": "Delete logs after upload", "on": false},
+    {"t": "field", "label": "Log count", "value": "50"}]}
+]}
+</script>
+
+<p>You can also request the most recent lines from a running agent without waiting for the next upload.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>The agent is approved and connected to the server.</li>
 <li>The agent writes its logs to a folder. The default is <code>./log</code>. To change it, start the agent with <code>-log</code>.</li>
 </ul>
 <h2 id="enable-log-upload">Enable log upload</h2>
-<ol>
-<li>In the App, go to <strong>Agents</strong> and open the agent.</li>
-<li>Open the <strong>Logs</strong> tab.</li>
-<li>Turn on <strong>Enable log uploads</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
 <p>The agent applies the setting the next time it synchronizes with the server, and then starts an upload.</p>
 <h3 id="what-the-agent-uploads">What the agent uploads</h3>
 <ul>
@@ -4989,10 +5017,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5017,6 +5050,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4918,7 +4920,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -5189,10 +5193,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-devices-with-autonomous-edge">Monitor devices with Autonomous Edge</h1>
+<p>Turn on Autonomous Edge for an organization, so that its devices report anomalies to the Device Monitoring dashboard in the App.</p>
+<ol>
+<li><strong>Open the organization.</strong> In the App, go to <strong>Settings &gt; Organizations</strong> and open the organization.</li>
+<li><strong>Check the devices.</strong> On the <strong>Devices</strong> tab, check that the devices you want to monitor are listed. To add one, click <strong>Add Device</strong>.</li>
+<li><strong>Open AutonomousEdge.</strong> Open the <strong>AutonomousEdge</strong> tab.</li>
+<li><strong>Turn it on.</strong> Turn on <strong>Autonomous Edge Intelligence</strong>.</li>
+<li><strong>Save.</strong> Click <strong>Save</strong>.</li>
+<li><strong>Confirm.</strong> In <strong>Enable Autonomous Edge Intelligence</strong>, click <strong>Confirm</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
+    {"t": "rows", "items": [{"label": "Assembly floor", "hl": true}, {"label": "Test site"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 0},
+    {"t": "buttons", "items": [{"label": "Add Device"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover", "hl": true}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 0, "hl": 3},
+    {"t": "buttons", "items": [{"label": "Add Device"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover"}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true, "hl": true},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true, "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true}],
+   "dialog": {"title": "Enable Autonomous Edge Intelligence", "body": [
+     {"t": "text", "text": "Are you sure you want to enable Autonomous Edge Intelligence for Organization \"Assembly floor\"?"}],
+    "actions": [{"label": "Confirm", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Experimental</p>
 <p>This feature is experimental and can change without notice.</p>
@@ -5237,14 +5283,7 @@
 <p>One unusual sample does not raise an anomaly. Each detector looks at its most recent samples, and an anomaly is raised when the share of unusual samples reaches the detector's threshold. The dashboard shows this share as the anomaly ratio.</p>
 <p>When it first starts, Autonomous Edge samples the device to learn a baseline, then begins detecting. It can retrain later and switch to the new model without stopping.</p>
 <h2 id="enable-autonomous-edge">Enable Autonomous Edge</h2>
-<ol>
-<li>In the App, go to <strong>Settings &gt; Organizations</strong> and open the organization.</li>
-<li>On the <strong>Devices</strong> tab, check that the devices you want to monitor are listed. To add one, click <strong>Add Device</strong>.</li>
-<li>Open the <strong>AutonomousEdge</strong> tab.</li>
-<li>Turn on <strong>Autonomous Edge Intelligence</strong>.</li>
-<li>Click <strong>Save</strong>.</li>
-<li>In <strong>Enable Autonomous Edge Intelligence</strong>, click <strong>Confirm</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
 <p>Each agent in the organization picks up the setting the next time it synchronizes with the server and starts the <code>autonomous-edge</code> service on its device. The <strong>AutonomousEdge</strong> tab now lists the organization's devices with their <strong>Retrain</strong> and <strong>Reset</strong> controls.</p>
 <div class="admonition note">
 <p class="admonition-title">Devices you add later</p>
@@ -5452,10 +5491,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5480,6 +5524,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

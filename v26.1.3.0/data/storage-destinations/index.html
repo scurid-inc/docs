@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4753,7 +4755,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4873,11 +4877,33 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="choose-where-device-data-goes">Choose where device data goes</h1>
-<p>Each agent sends its data to one destination: a SQL database, a NoSQL database, or MQTT subscribers. You set the destination per agent in the Scurid App.</p>
+<p>Set where an agent sends its data: a SQL database, a NoSQL database, or MQTT subscribers.</p>
+<ol>
+<li><strong>Open an agent.</strong> Open <strong>Devices &gt; Agents</strong> and select the agent.</li>
+<li><strong>Open Data Storage.</strong> Open the <strong>Data Storage</strong> tab.</li>
+<li><strong>Choose the destination.</strong> Under <strong>Data Destination</strong>, choose <strong>SQL</strong>, <strong>NoSQL</strong> or <strong>MQTT</strong>.</li>
+<li><strong>Fill in the fields.</strong> Fill in the fields for your choice. For <strong>MQTT</strong>, select the <strong>Data Schema Template</strong> and its <strong>Version</strong>.</li>
+<li><strong>Save.</strong> Click <strong>Update</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [{"t": "chips", "items": ["Approved   3", "Pending   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor", "hl": true}, {"t": "select", "label": "Version", "value": "v1 · latest"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor"}, {"t": "switch", "label": "Sign records", "on": true}, {"t": "buttons", "items": [{"label": "Update", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>You set the destination per agent in the Scurid App.</p>
 <h2 id="destinations-at-a-glance">Destinations at a glance</h2>
 <table>
 <thead>
@@ -5045,13 +5071,9 @@
 <p>This section is being written.</p>
 </div>
 <h2 id="set-the-destination-for-an-agent">Set the destination for an agent</h2>
-<ol>
-<li><a href="../schemas/">Define a data structure</a> for the agent's data. InfluxDB does not use one.</li>
-<li>Open <strong>Devices &gt; Agents</strong> and select the agent.</li>
-<li>Open the <strong>Data Storage</strong> tab.</li>
-<li>Under <strong>Data Destination</strong>, choose <strong>SQL</strong>, <strong>NoSQL</strong> or <strong>MQTT</strong>.</li>
-<li>
-<p>Fill in the fields for your choice:</p>
+<p>The steps are in the guide at the top of this page.</p>
+<p>Before you set the destination, <a href="../schemas/">define a data structure</a> for the agent's data. InfluxDB does not use one.</p>
+<p>The fields depend on the destination you choose:</p>
 <table>
 <thead>
 <tr>
@@ -5078,11 +5100,6 @@
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p>Click <strong>Update</strong>.</p>
-</li>
-</ol>
 <p>A <strong>Data Storage Name</strong> can contain letters, digits and <code>_</code>.</p>
 <p>For a database destination, the settings cannot be changed after you click <strong>Update</strong>. For MQTT, you can later choose another structure or version and turn <strong>Sign records</strong> on or off. The agent picks up the change without a restart.</p>
 <p>After you set an agent to MQTT, <a href="../mqtt/add-subscriber/">add a subscriber</a> to receive its data.</p>
@@ -5096,10 +5113,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5124,6 +5146,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

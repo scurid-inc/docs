@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#uploading-files" class="md-skip">
+        <a href="#file-management" class="md-skip">
           Skip to content
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2539,6 +2541,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2580,6 +2584,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4747,7 +4753,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4755,6 +4763,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4849,10 +4859,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>File management</h1>
+
+<div class="sg">
+<h1 id="file-management">File management</h1>
+<p>Send a folder of files from your computer to one or more agents.</p>
+<ol>
+<li><strong>Open File Transfer.</strong> Open <strong>File Transfer</strong> under <strong>Data</strong> in the menu on the left.</li>
+<li><strong>Choose the folder.</strong> Click <strong>Browse</strong> to set the <strong>File location</strong>.</li>
+<li><strong>Set the download path.</strong> Enter the <strong>Download path on agent</strong>, and set <strong>Automatic path creation</strong> and <strong>File persistence</strong> as needed.</li>
+<li><strong>Select the agents.</strong> Under <strong>Select Agents for Bulk Transfer:</strong>, select the agents.</li>
+<li><strong>Start the transfer.</strong> Click <strong>Start Bulk File Transfer</strong>. An <strong>Upload queued</strong> card counts down 3 seconds, then the upload begins.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "field", "placeholder": "Download path on agent"},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "buttons", "items": [{"label": "Browse", "hl": true}]},
+    {"t": "field", "placeholder": "Download path on agent"}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "Automatic path creation", "on": true},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "field", "placeholder": "Search for agent via DID or name"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "Start Bulk File Transfer", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 <p>Scurid allows you to manage files on the device, including downloading, uploading, and deleting files. The file management APIs are designed to be simple and efficient, allowing you to interact with files on the device seamlessly.
 Scurid Edge Agent will automatically download files from the server to the device, managed through a synchronization rate.</p>
@@ -4871,12 +4923,11 @@ Scurid Edge Agent will automatically download files from the server to the devic
 </ul>
 </div>
 <h2 id="uploading-files">Uploading Files</h2>
-<ol>
-<li>Open <strong>File Transfer</strong> under <strong>Data</strong> in the menu on the left <img alt="Logs" src="../../img/v26-1-3/file-transfer-dark.png#only-dark" /> <img alt="Logs" src="../../img/v26-1-3/file-transfer-light.png#only-light" /></li>
-<li>Click <strong>Browse</strong> to set the <strong>File location</strong>, enter the <strong>Download path on agent</strong>, and set <strong>Automatic path creation</strong> and <strong>File persistence</strong> as needed.</li>
-<li>Under <strong>Select Agents for Bulk Transfer:</strong>, select the agents and click <strong>Start Bulk File Transfer</strong>.</li>
-<li>As the upload begins, the progress can be tracked both in the logs and also visually in the UI <img alt="Logs" src="../../img/v25-1-2-x/page3.png" /></li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p><img alt="Logs" src="../../img/v26-1-3/file-transfer-dark.png#only-dark" /> <img alt="Logs" src="../../img/v26-1-3/file-transfer-light.png#only-light" /></p>
+<p>As the upload begins, the progress can be tracked both in the logs and also visually in the UI.</p>
+<p><img alt="Logs" src="../../img/v25-1-2-x/page3.png" /></p>
+<p>For every option and message of the <strong>File Transfer</strong> page, see <a href="../../operations/bulk-file-transfer/">Send files to many agents</a>.</p>
 <h2 id="how-does-the-behaviour-change-with-different-configurations">How does the behaviour change with different configurations?</h2>
 <h3 id="file-persistence-flag-behaviour">File Persistence Flag Behaviour</h3>
 <table>
@@ -4927,10 +4978,15 @@ Scurid Edge Agent will automatically download files from the server to the devic
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4955,6 +5011,8 @@ Scurid Edge Agent will automatically download files from the server to the devic
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

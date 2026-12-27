@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4709,7 +4711,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4785,19 +4789,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="view-stored-device-data">View stored device data</h1>
 <p>See how many records are stored in the database for an agent, and which ones failed signature verification.</p>
+<ol>
+<li><strong>Open Device Data.</strong> Open <strong>Data &gt; Device Data</strong>.</li>
+<li><strong>Open Database entries.</strong> Select the <strong>Database entries</strong> tab.</li>
+<li><strong>Choose the agent.</strong> Choose the agent from the list on the right.</li>
+<li><strong>Choose the period.</strong> Choose the period with the date range picker on the left.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true}]},
+    {"t": "select", "value": "Line 01 Rover", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Total Database Entries:", "value": "1204"},
+      {"label": "Valid Entries:", "value": "1204"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true, "hl": true}]},
+    {"t": "select", "value": "Line 01 Rover"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Total Database Entries:", "value": "1204"},
+      {"label": "Valid Entries:", "value": "1204"}]}]}
+]}
+</script>
+
 <p>This page covers agents that store data in a SQL or NoSQL database. For agents that deliver to MQTT, see <a href="../monitor-data-flow/">Monitor data flow</a>.</p>
 <h2 id="open-device-data">Open Device Data</h2>
-<ol>
-<li>Open <strong>Data &gt; Device Data</strong>.</li>
-<li>Select the <strong>Database entries</strong> tab.</li>
-<li>Choose the agent from the list on the right.</li>
-<li>Choose the period with the date range picker on the left.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
 <p>To load new entries, click the refresh button next to the agent list.</p>
 <h2 id="database-entries">Database entries</h2>
 <p>The counters cover the chosen agent and period.</p>
@@ -4868,10 +4900,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4896,6 +4933,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

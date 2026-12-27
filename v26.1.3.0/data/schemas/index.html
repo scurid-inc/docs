@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4748,7 +4750,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4863,11 +4867,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="define-data-structures">Define data structures</h1>
-<p>A data structure describes the fields a device sends. You create it once in the Scurid App, assign it to agents, and save a new version when the fields change.</p>
+<p>Create a data structure that describes the fields a device sends.</p>
+<ol>
+<li><strong>Open Storage Metadata.</strong> Open <strong>Data &gt; Storage Metadata</strong>.</li>
+<li><strong>Start a structure.</strong> Click <strong>New data structure</strong>.</li>
+<li><strong>Name it.</strong> Enter a <strong>Name</strong>. The App has no way to rename a structure later.</li>
+<li><strong>Add the fields.</strong> In <strong>Fields</strong>, add your fields to the template. Leave it unchanged for a free-form structure.</li>
+<li><strong>Create it.</strong> Click <strong>Create</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [
+    {"t": "select", "label": "Data structure", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "New data structure", "primary": true}]}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [
+    {"t": "select", "label": "Data structure", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "New data structure", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [
+    {"t": "text", "text": "New data structure"},
+    {"t": "field", "label": "Name", "value": "my_sensor", "hl": true},
+    {"t": "text", "text": "Fields", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", …}", "mono": true}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [
+    {"t": "text", "text": "New data structure"},
+    {"t": "field", "label": "Name", "value": "my_sensor"},
+    {"t": "text", "text": "Fields", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true, "hl": true},
+    {"t": "text", "text": "INT · STRING · DECIMAL · BOOL · FLOAT", "muted": true}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [
+    {"t": "text", "text": "New data structure"},
+    {"t": "field", "label": "Name", "value": "my_sensor"},
+    {"t": "text", "text": "Fields", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true},
+    {"t": "buttons", "items": [{"label": "Cancel"}, {"label": "Create", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>You create a data structure once in the Scurid App, assign it to agents, and save a new version when the fields change.</p>
 <p>In the App, data structures are on the <strong>Storage Metadata</strong> page.</p>
 <h2 id="typed-and-free-form-structures">Typed and free-form structures</h2>
 <p>A data structure is a JSON object that maps each field name to a type:</p>
@@ -4937,13 +4981,8 @@
 <h3 id="field-names">Field names</h3>
 <p>A field name starts with a letter or <code>_</code> and contains only letters, digits, <code>_</code> and <code>$</code>. Two names must not differ only in case.</p>
 <h2 id="create-a-structure">Create a structure</h2>
-<ol>
-<li>Open <strong>Data &gt; Storage Metadata</strong>.</li>
-<li>Click <strong>New data structure</strong>.</li>
-<li>Enter a <strong>Name</strong>. The App has no way to rename a structure later.</li>
-<li>In <strong>Fields</strong>, add your fields to the template. The template already holds the four reserved fields. Leave it unchanged for a free-form structure.</li>
-<li>Click <strong>Create</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p>The template in <strong>Fields</strong> already holds the four reserved fields.</p>
 <p>The App confirms that the structure was saved as version 1 and shows it with a <strong>Typed</strong> or <strong>Free-form</strong> badge.</p>
 <h2 id="edit-fields-and-save-a-new-version">Edit fields and save a new version</h2>
 <p>A saved version never changes. Editing the fields creates the next version under the same name.</p>
@@ -4993,10 +5032,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5065,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

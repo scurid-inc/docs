@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4745,7 +4747,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4843,11 +4847,69 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="send-files-to-many-agents">Send files to many agents</h1>
-<p>Transfer a local folder to several agents in one step. Each selected agent downloads the same files to the same path on its device.</p>
+<p>Transfer a local folder to several agents in one step.</p>
+<ol>
+<li><strong>Open File Transfer.</strong> In the App, go to <strong>Data &gt; File Transfer</strong>.</li>
+<li><strong>Choose the folder.</strong> Next to <strong>File location</strong>, click <strong>Browse</strong> and choose the folder to send. You can also type the path.</li>
+<li><strong>Enter the download path.</strong> In <strong>Download path on agent</strong>, enter the path on the device where the agent saves the files.</li>
+<li><strong>Set the switches.</strong> Set <strong>Automatic path creation</strong> and <strong>File persistence</strong>. Both are off by default.</li>
+<li><strong>Select the agents.</strong> Under <strong>Select Agents for Bulk Transfer:</strong>, select the checkbox of each agent that receives the files.</li>
+<li><strong>Start the transfer.</strong> Click <strong>Start Bulk File Transfer</strong>. An <strong>Upload queued</strong> card appears with a 3 second countdown, then the App uploads the folder.</li>
+<li><strong>Read the result.</strong> When the transfer ends, a dialog shows <strong>Transfer Complete</strong> or <strong>Transfer Finished with Errors</strong>. Click <strong>Ok</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "field", "placeholder": "Download path on agent"},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "buttons", "items": [{"label": "Browse", "hl": true}]},
+    {"t": "field", "placeholder": "Download path on agent"}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages"},
+    {"t": "switch", "label": "Automatic path creation", "on": true, "hl": true},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "field", "placeholder": "Search for agent via DID or name"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "Start Bulk File Transfer", "primary": true, "hl": true}]}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}],
+   "dialog": {"title": "Transfer Complete", "body": [
+     {"t": "text", "text": "Successfully uploaded files to 2 agent(s)."}],
+    "actions": [{"label": "Ok", "hl": true}]}}
+]}
+</script>
+
+<p>Each selected agent downloads the same files to the same path on its device.</p>
 <p>To send files to one agent, or to learn how file synchronization works, see <a href="../../app/file_management/">File management</a>.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
@@ -4861,11 +4923,7 @@
 <p>The download path, <strong>Automatic path creation</strong> and <strong>File persistence</strong> you choose here replace the file settings saved for every agent you select.</p>
 </div>
 <h2 id="choose-the-folder-and-download-path">Choose the folder and download path</h2>
-<ol>
-<li>In the App, go to <strong>Data &gt; File Transfer</strong>.</li>
-<li>Next to <strong>File location</strong>, click <strong>Browse</strong> and choose the folder to send. You can also type the path.</li>
-<li>In <strong>Download path on agent</strong>, enter the path on the device where the agent saves the files.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
 <p>Both fields are required.</p>
 <h2 id="automatic-path-creation-and-file-persistence">Automatic path creation and file persistence</h2>
 <p>Two switches control how the agents handle the files. Both are off by default.</p>
@@ -4892,21 +4950,13 @@
 </table>
 <p>For devices on unreliable networks, turn on <strong>File persistence</strong>.</p>
 <h2 id="select-agents">Select agents</h2>
-<ol>
-<li>Under <strong>Select Agents for Bulk Transfer:</strong>, find the agents. To narrow the list, type a name or DID in <strong>Search for agent via DID or name</strong>.</li>
-<li>Select the checkbox of each agent that receives the files.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p>To narrow the list under <strong>Select Agents for Bulk Transfer:</strong>, type a name or DID in <strong>Search for agent via DID or name</strong>.</p>
 <p>Each row shows the agent name, its DID, when it was approved and its <strong>Current download path on agent</strong>. The most recently approved agents are listed first.</p>
 <h2 id="follow-the-transfer">Follow the transfer</h2>
-<ol>
-<li>
-<p>Click <strong>Start Bulk File Transfer</strong>.</p>
-<p>An <strong>Upload queued</strong> card appears with a 3 second countdown. It shows the number of devices and the <strong>Per-device payload</strong>, which is the total size of the folder.</p>
-</li>
-<li>
+<p>The steps are in the guide at the top of this page.</p>
+<p>After you click <strong>Start Bulk File Transfer</strong>, an <strong>Upload queued</strong> card appears with a 3 second countdown. It shows the number of devices and the <strong>Per-device payload</strong>, which is the total size of the folder.</p>
 <p>To stop before anything is sent, click <strong>Cancel</strong> on the card.</p>
-</li>
-</ol>
 <p>After the countdown, the App uploads the folder for one agent after the other. The form is locked until the last upload ends.</p>
 <p>When the transfer ends, you see one of these dialogs:</p>
 <table>
@@ -4971,10 +5021,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4999,6 +5054,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         

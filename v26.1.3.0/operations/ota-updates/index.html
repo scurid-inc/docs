@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4767,7 +4769,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4887,15 +4891,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="update-agents-over-the-air">Update agents over the air</h1>
+<p>Roll out a new Edge Agent release to devices from the App.</p>
+<ol>
+<li><strong>Open the update page.</strong> Go to <strong>Settings &gt; Over the air update</strong>.</li>
+<li><strong>Select the agents.</strong> Select the checkbox of each agent to update. To select every agent in the list, click <strong>Select all</strong>.</li>
+<li><strong>Choose the release.</strong> Optional: in <strong>Target Version</strong>, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent.</li>
+<li><strong>Apply.</strong> Click <strong>Apply</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Latest Agent Release: v26.1.3.0"},
+    {"t": "table", "mono": false, "head": ["Agent Name", "Version", "Target Version"], "rows": [
+      ["Line 01 Rover", "v26.1.2.0", "v26.1.3.0"],
+      ["Inspection arm", "v26.1.2.0", "v26.1.3.0"],
+      ["Ground station", "v26.1.3.0", "Up to date"]]}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "buttons", "items": [{"label": "Select all"}], "note": "2 agents selected"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "select", "label": "Target Version", "value": "v26.1.3.0", "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "select", "label": "Target Version", "value": "v26.1.3.0"}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Deployment Workflow"},
+    {"t": "text", "text": "Deployment: Immediate", "muted": true},
+    {"t": "buttons", "items": [{"label": "Schedule"}, {"label": "Apply", "primary": true, "hl": true}], "note": "2 agents selected"}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Experimental</p>
 <p>This feature is experimental and can change without notice.</p>
 </div>
-<p>Roll out a new Edge Agent release to devices from the App. You choose the agents and the target release, and each agent downloads the release, replaces its own binary and restarts.</p>
+<p>You choose the agents and the target release, and each agent downloads the release, replaces its own binary and restarts.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>The agents run in the default mode, <code>-mode auto</code>. In this mode the agent starts an upgrade manager next to itself, which carries out the update.</li>
@@ -4994,12 +5034,8 @@
 <p>A status badge in the row shows what the agent last reported: <strong>OTA configured</strong>, <strong>OTA applying</strong>, <strong>OTA applied</strong>, <strong>OTA rolling back</strong>, <strong>OTA rolled back</strong> or <strong>OTA failed</strong>. Hover over <strong>OTA failed</strong> to read the error.</p>
 <p>If the App cannot tell which operating system and architecture an agent runs, it lists all newer releases and asks you to select the right one yourself. <strong>Select all</strong> does not select such an agent.</p>
 <h2 id="deploy-a-release">Deploy a release</h2>
-<ol>
-<li>Go to <strong>Settings &gt; Over the air update</strong>.</li>
-<li>Select the checkbox of each agent to update. To select every agent in the list, click <strong>Select all</strong>.</li>
-<li>Optional: in <strong>Target Version</strong>, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent. For an agent whose operating system and architecture the App cannot tell, you must choose the release.</li>
-<li>Click <strong>Apply</strong>.</li>
-</ol>
+<p>The steps are in the guide at the top of this page.</p>
+<p>For an agent whose operating system and architecture the App cannot tell, you must choose the release in <strong>Target Version</strong>.</p>
 <p>The App confirms with <strong>OTA configuration applied to N agent(s).</strong> and then reports progress as the agents start, finish or fail.</p>
 <p>Agents that already have an update assigned, or are in the middle of one, are skipped. Agents with no matching release are skipped too, and so are agents whose operating system and architecture the App cannot tell when you chose no release for them. The App reports them with <strong>Skipped N agent(s) due to binary mismatch.</strong></p>
 <p>When an agent has finished, its row shows <strong>OTA applied</strong> and <strong>Version</strong> shows the new version.</p>
@@ -5034,10 +5070,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5062,6 +5103,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
