@@ -41,9 +41,6 @@ How the Scurid Server delivers records to a subscriber, and how to set how long 
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The steps above set the retention period. See [Retention](#retention) for what it does.
 
 ## Delivery guarantees

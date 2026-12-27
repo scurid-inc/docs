@@ -1,8 +1,5 @@
 # Event catalogue
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The events the Scurid Server, Edge Agents and the Scurid App exchange over MQTT.
 
 !!! warning "Internal interface"

@@ -50,9 +50,6 @@ See the server's machine, memory, connections and capacity health, and set limit
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 ## Before you begin
 
 - You are signed in to the App as an administrator. Other users see **For administrators** instead of the page.

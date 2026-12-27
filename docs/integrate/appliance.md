@@ -1,8 +1,5 @@
 # Scurid Appliance
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The Scurid Appliance is a hardened Linux image with the Edge Agent built in.
 
 Use it when you want a device that runs the Edge Agent out of the box, instead of installing the agent on your own operating system. The appliance connects to your Scurid Server like any other agent: it creates its identity on first start and waits for [approval](../devices/approve-devices.md).

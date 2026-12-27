@@ -58,9 +58,6 @@ Create a subscriber for each system that should receive device data, and issue i
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 At the end you have the files and settings that system needs to connect.
 
 ## Before you begin

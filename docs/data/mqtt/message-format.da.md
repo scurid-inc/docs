@@ -1,8 +1,5 @@
 # Meddelelsesformat { #message-format }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Hver MQTT-meddelelse indeholder én datapost. En abonnent modtager poster som binær Protobuf eller som JSON. Administratoren vælger formatet, når abonnenten oprettes.
 
 ## Topic { #topic }

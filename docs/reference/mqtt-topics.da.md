@@ -1,8 +1,5 @@
 # MQTT-topics { #mqtt-topics }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Topic-layoutet for levering af kundedata. Se [Forbind en MQTT-klient](../data/mqtt/connect-client.md) for, hvordan du forbinder og abonnerer.
 
 ## Topics for kundedata { #customer-data-topics }

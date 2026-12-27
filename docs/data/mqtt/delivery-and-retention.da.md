@@ -41,9 +41,6 @@ Hvordan Scurid Server leverer poster til en abonnent, og hvordan du angiver, hvo
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Trinnene ovenfor angiver opbevaringsperioden. Se [Opbevaring](#retention) for, hvad den gør.
 
 ## Leveringsgarantier { #delivery-guarantees }

@@ -29,9 +29,6 @@ Lad Scurid Server sende en agents video til en RTSP-server, du selv driver, for 
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Det er Scurid Server, der åbner forbindelsen. Agenten uploader ikke videoen en gang til, og serveren gemmer ikke endnu en kopi.
 
 Hver agent kan have én destination.

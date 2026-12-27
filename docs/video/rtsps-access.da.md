@@ -31,9 +31,6 @@ Lad en tredjepartsafspiller eller -optager hente en agents video via RTSPS.
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Det andet system forbinder til Scurid Server, ikke til kameraet eller enheden. Hver agent har én live-kilde med en stabil adresse.
 
 ## Før du begynder { #before-you-begin }

@@ -1,8 +1,5 @@
 # MQTT 토픽 { #mqtt-topics }
 
-!!! warning "베타"
-    v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
-
 고객 데이터 전달을 위한 토픽 구조입니다. 연결 및 구독 방법은 [MQTT 클라이언트 연결](../data/mqtt/connect-client.md)을 참조하세요.
 
 ## 고객 데이터 토픽 { #customer-data-topics }

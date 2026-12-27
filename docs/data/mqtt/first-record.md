@@ -33,9 +33,6 @@ Follow one record from a device to an MQTT client, from start to finish. The gui
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The steps use one agent, one subscriber named `my-system` and the JSON format.
 
 ## Before you begin

@@ -1,8 +1,5 @@
 # 이벤트 카탈로그 { #event-catalogue }
 
-!!! warning "베타"
-    v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
-
 Scurid Server, Edge Agent, Scurid App이 MQTT를 통해 주고받는 이벤트입니다.
 
 !!! warning "내부 인터페이스"

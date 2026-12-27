@@ -58,9 +58,6 @@ Opret en abonnent for hvert system, der skal modtage enhedsdata, og udsted et kl
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Til sidst har du de filer og indstillinger, som systemet skal bruge for at forbinde.
 
 ## Før du begynder { #before-you-begin }

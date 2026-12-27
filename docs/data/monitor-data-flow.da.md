@@ -39,9 +39,6 @@ Se, om hver agents data når frem til serveren og dens abonnenter, og hvor de bl
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Dataflow dækker agenter, hvis destination er MQTT. En **strøm** er én agents poster for én version af en datastruktur. For agenter, der gemmer data i en database, se [Se gemte enhedsdata](view-device-data.md).
 
 ## Åbn Dataflow { #open-data-flow }

@@ -1,8 +1,5 @@
 # 비디오 { #video }
 
-!!! warning "베타"
-    v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
-
 Edge Agent를 통해 RTSP 카메라의 비디오를 캡처하고, 변조되지 않았음을 증명하며, 재생하거나 전달합니다.
 
 <div class="grid cards" markdown>

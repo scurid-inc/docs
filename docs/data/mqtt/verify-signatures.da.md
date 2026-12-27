@@ -1,8 +1,5 @@
 # Verificér postsignaturer { #verify-record-signatures }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Kontrollér, at en post er signeret af den agent, der er angivet i den, og ikke er blevet ændret siden. Det kan du gøre i et hvilket som helst sprog uden Scurid-biblioteker.
 
 ## Hvad der signeres { #what-is-signed }

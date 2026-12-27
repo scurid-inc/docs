@@ -57,9 +57,6 @@ Opsæt en rotationspolitik, så en agent giver sin identitet en ny nøgle efter 
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i v26.1.3 beta-builds. Detaljer kan ændre sig inden den generelle udgivelse.
-
 ## Sådan fungerer rotation { #how-rotation-works }
 
 En rotationspolitik tilhører én agent og gælder for agentens egen identitet. En agent uden politik beholder sin nøgle og roterer aldrig.

@@ -50,9 +50,6 @@ Se tilstanden for serverens maskine, hukommelse, forbindelser og kapacitet, og s
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 ## Før du begynder { #before-you-begin }
 
 - Du er logget ind i appen som administrator. Andre brugere ser **For administratorer** i stedet for siden.

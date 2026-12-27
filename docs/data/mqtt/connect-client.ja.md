@@ -1,8 +1,5 @@
 # MQTT クライアントを接続する { #connect-an-mqtt-client }
 
-!!! warning "ベータ"
-    v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。
-
 自社のシステムを Scurid Server に接続し、デバイスデータを受信します。
 
 ## 始める前に { #before-you-begin }

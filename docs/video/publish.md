@@ -29,9 +29,6 @@ Have the Scurid Server push an agent's video to an RTSP server you run, such as 
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The Scurid Server opens the connection. The agent does not upload the video a second time, and the server does not store another copy.
 
 Each agent can have one destination.

@@ -35,7 +35,7 @@ Scurid App은 디바이스에 대한 결정을 내리는 곳입니다. App에서
 - 각 에이전트의 데이터가 저장될 위치 선택
 - SSH 세션 열기, 파일 전송 및 로그 확인
 
-App은 한 번에 하나의 서버에 연결됩니다. [App을 서버에 연결](../app/update_app_startup_config.md)을 참조하세요. App은 iPhone 및 iPad용 베타 버전으로도 제공됩니다. [iPhone 및 iPad에서 App 사용](mobile-app.md)을 참조하세요.
+App은 한 번에 하나의 서버에 연결됩니다. [App을 서버에 연결](../app/update_app_startup_config.md)을 참조하세요. App은 iPhone 및 iPad용으로도 제공됩니다. [iPhone 및 iPad에서 App 사용](mobile-app.md)을 참조하세요.
 
 ## 디바이스가 신뢰를 얻는 과정 { #how-a-device-becomes-trusted }
 

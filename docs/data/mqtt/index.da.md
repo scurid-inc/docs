@@ -1,8 +1,5 @@
 # Modtag enhedsdata via MQTT { #receive-device-data-over-mqtt }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Scurid kan levere enhedsdata direkte til dine egne systemer via MQTT. Hvert system, der modtager data, er en **abonnent**. En abonnent forbinder til Scurid Server med et klientcertifikat og modtager posterne fra de agenter, den har fået tildelt, i rækkefølge. Hver post er signeret af agenten på enheden, medmindre du slår signering fra for den agent.
 
 ## Sådan fungerer det { #how-it-works }

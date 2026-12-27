@@ -57,9 +57,6 @@ Set a rotation policy so an agent gives its identity a new key on a schedule, an
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 ## How rotation works
 
 A rotation policy belongs to one agent and applies to the agent's own identity. An agent without a policy keeps its key and never rotates.

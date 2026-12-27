@@ -1,8 +1,5 @@
 # Forbind en MQTT-klient { #connect-an-mqtt-client }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Forbind dit system til Scurid Server, og modtag enhedsdata.
 
 ## Før du begynder { #before-you-begin }

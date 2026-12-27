@@ -38,9 +38,6 @@ Check how an approved Edge Agent started without signing in to the device.
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The flags are reported by the agent itself, so you see how the device was started.
 
 ## Before you begin

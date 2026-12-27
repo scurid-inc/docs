@@ -1,8 +1,5 @@
 # MQTT topics
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The topic layout for customer data delivery. To connect and subscribe, see [Connect an MQTT client](../data/mqtt/connect-client.md).
 
 ## Customer data topics

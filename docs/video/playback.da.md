@@ -31,9 +31,6 @@ Find en optagelse ud fra et tidsinterval, og afspil den fra appen.
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 En optaget session er én sammenhængende optagelse fra et kamera. En ny session starter, hver gang agenten forbinder til kameraet.
 
 ## Før du begynder { #before-you-begin }

@@ -61,9 +61,6 @@ Læs appens live-notifikationer i notifikationscenteret, og gå til den agent el
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Appen viser live-notifikationer om enheder, der venter på gennemgang, om ændringer i fjernadgang og om problemer med enhedsdata og serveren. Hver notifikation vises kortvarigt som et banner og bliver liggende i notifikationscenteret.
 
 ## Krav { #requirements }

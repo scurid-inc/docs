@@ -1,8 +1,5 @@
 # Change the App language
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Choose the language the Scurid App uses for its screens. You can change it before you sign in and at any time after.
 
 The App is available in these languages. Each is listed in its own language:

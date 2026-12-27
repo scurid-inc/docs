@@ -29,9 +29,6 @@ Point an Edge Agent at an RTSP camera so it captures, signs and forwards video.
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 When you finish, the agent pulls video from the camera, signs each picture with the device identity, and sends it to the Scurid Server.
 
 ## Before you begin

@@ -29,9 +29,6 @@ Peg en Edge Agent mod et RTSP-kamera, så den optager, signerer og videresender 
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Når du er færdig, henter agenten video fra kameraet, signerer hvert billede med enhedens identitet og sender det til Scurid Server.
 
 ## Før du begynder { #before-you-begin }

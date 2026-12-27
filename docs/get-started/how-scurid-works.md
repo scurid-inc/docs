@@ -35,7 +35,7 @@ The Scurid App is where you make decisions about devices. In the App you:
 - choose where each agent's data is stored
 - open SSH sessions, transfer files and read logs
 
-The App connects to one server at a time. See [Connect the App to a server](../app/update_app_startup_config.md). The App is also available for iPhone and iPad as a beta. See [Use the App on iPhone and iPad](mobile-app.md).
+The App connects to one server at a time. See [Connect the App to a server](../app/update_app_startup_config.md). The App is also available for iPhone and iPad. See [Use the App on iPhone and iPad](mobile-app.md).
 
 ## How a device becomes trusted
 

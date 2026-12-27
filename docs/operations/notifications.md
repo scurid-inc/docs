@@ -61,9 +61,6 @@ Read the App's live notifications in the notification center and go to the agent
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The App shows live notifications for devices waiting for review, for remote-access changes, and for problems with device data and the server. Each notification appears briefly as a banner and stays in the notification center.
 
 ## Requirements

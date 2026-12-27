@@ -1,8 +1,5 @@
 # Receive device data over MQTT
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Scurid can deliver device data straight to your own systems over MQTT. Each system that receives data is a **subscriber**. A subscriber connects to the Scurid Server with a client certificate and receives the records of the agents it was given, in order. Each record is signed by the agent on the device, unless you turn signing off for that agent.
 
 ## How it works

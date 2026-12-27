@@ -35,7 +35,7 @@ Scurid App は、デバイスに関する判断を行う場所です。App で�
 - 各エージェントのデータの保存先を選ぶ
 - SSH セッションを開き、ファイルを転送し、ログを読む
 
-App は一度に 1 つのサーバーに接続します。[App をサーバーに接続する](../app/update_app_startup_config.md)を参照してください。App は iPhone と iPad 向けにもベータ版として提供されています。[iPhone と iPad で App を使う](mobile-app.md)を参照してください。
+App は一度に 1 つのサーバーに接続します。[App をサーバーに接続する](../app/update_app_startup_config.md)を参照してください。App は iPhone と iPad 向けにも提供されています。[iPhone と iPad で App を使う](mobile-app.md)を参照してください。
 
 ## デバイスが信頼されるまで { #how-a-device-becomes-trusted }
 

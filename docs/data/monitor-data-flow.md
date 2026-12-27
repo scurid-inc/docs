@@ -39,9 +39,6 @@ See whether each agent's data is reaching the server and its subscribers, and wh
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Data flow covers agents whose destination is MQTT. A **stream** is one agent's records for one version of a data structure. For agents that store data in a database, see [View stored device data](view-device-data.md).
 
 ## Open Data flow

@@ -27,9 +27,6 @@ Se en agents kamera live fra appen.
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Appen afspiller den video, som Scurid Server har modtaget fra agenten og verificeret, ikke en direkte forbindelse til kameraet. Regn med en forsinkelse på et par sekunder.
 
 ## Før du begynder { #before-you-begin }

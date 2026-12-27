@@ -31,9 +31,6 @@ Find en batch, inspicér en frame og dens signerede bevis, og læs det Merkle-be
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Optagede frames signeres på enheden og committes i batches med en Merkle-rod, så du kan bevise, at en frame blev optaget og ikke er blevet ændret.
 
 ## Før du begynder { #before-you-begin }

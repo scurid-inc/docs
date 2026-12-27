@@ -38,9 +38,6 @@ Kontrollér, hvordan en godkendt Edge Agent blev startet, uden at logge ind på 
 ]}
 </script>
 
-!!! warning "Beta"
-    Tilgængelig i v26.1.3 beta-builds. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Flagene rapporteres af agenten selv, så du ser, hvordan enheden blev startet.
 
 ## Før du begynder { #before-you-begin }

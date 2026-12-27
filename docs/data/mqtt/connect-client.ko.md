@@ -1,8 +1,5 @@
 # MQTT 클라이언트 연결 { #connect-an-mqtt-client }
 
-!!! warning "베타"
-    v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
-
 시스템을 Scurid Server에 연결하여 디바이스 데이터를 수신합니다.
 
 ## 시작하기 전에 { #before-you-begin }

@@ -1,8 +1,5 @@
 # Scurid Appliance { #scurid-appliance }
 
-!!! warning "베타"
-    v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
-
 Scurid Appliance는 Edge Agent가 내장된 보안 강화 Linux 이미지입니다.
 
 자체 운영 체제에 에이전트를 설치하는 대신, 별도 설정 없이 바로 Edge Agent를 실행하는 디바이스가 필요할 때 사용합니다. 어플라이언스는 다른 에이전트와 마찬가지로 Scurid Server에 연결됩니다. 처음 시작할 때 ID를 생성하고 [승인](../devices/approve-devices.md)을 기다립니다.

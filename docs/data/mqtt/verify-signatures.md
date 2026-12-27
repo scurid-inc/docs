@@ -1,8 +1,5 @@
 # Verify record signatures
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Check that a record was signed by the agent named in it and has not been changed since. You can do this in any language, without Scurid libraries.
 
 ## What is signed

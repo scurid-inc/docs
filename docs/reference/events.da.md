@@ -1,8 +1,5 @@
 # Hændelseskatalog { #event-catalogue }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 De hændelser, som Scurid Server, Edge Agents og Scurid App udveksler via MQTT.
 
 !!! warning "Intern grænseflade"

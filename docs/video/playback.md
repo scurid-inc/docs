@@ -31,9 +31,6 @@ Find a recording by time range and play it back from the App.
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 A recorded session is one continuous recording from a camera. A new session starts each time the agent connects to the camera.
 
 ## Before you begin

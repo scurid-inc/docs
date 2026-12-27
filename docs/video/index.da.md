@@ -1,8 +1,5 @@
 # Video { #video }
 
-!!! warning "Beta"
-    Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
-
 Optag video fra RTSP-kameraer gennem Edge Agent, bevis, at den ikke er blevet ændret, og afspil eller videresend den.
 
 <div class="grid cards" markdown>

@@ -31,9 +31,6 @@ Let a third-party player or recorder pull an agent's video over RTSPS.
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The other system connects to the Scurid Server, not to the camera or the device. Each agent has one live source with a stable address.
 
 ## Before you begin

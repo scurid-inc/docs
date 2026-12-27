@@ -1,8 +1,5 @@
 # Message format
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Each MQTT message carries one data record. A subscriber receives records as binary Protobuf or as JSON. The administrator chooses the format when the subscriber is created.
 
 ## Topic

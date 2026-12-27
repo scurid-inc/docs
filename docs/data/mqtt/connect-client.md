@@ -1,8 +1,5 @@
 # Connect an MQTT client
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Connect your system to the Scurid Server and receive device data.
 
 To set up everything from the agent to the first message, follow [Receive your first record](first-record.md).

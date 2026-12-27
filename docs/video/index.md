@@ -1,8 +1,5 @@
 # Video
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Capture video from RTSP cameras through the Edge Agent, prove it has not been altered, and play or forward it.
 
 <div class="grid cards" markdown>

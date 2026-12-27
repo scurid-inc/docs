@@ -35,7 +35,7 @@ Scurid App er der, hvor du træffer beslutninger om enheder. I appen kan du:
 - vælge, hvor hver agents data gemmes
 - åbne SSH-sessioner, overføre filer og læse logge
 
-Appen er forbundet til én server ad gangen. Se [Forbind appen til en server](../app/update_app_startup_config.md). Appen findes også til iPhone og iPad som beta. Se [Brug appen på iPhone og iPad](mobile-app.md).
+Appen er forbundet til én server ad gangen. Se [Forbind appen til en server](../app/update_app_startup_config.md). Appen findes også til iPhone og iPad. Se [Brug appen på iPhone og iPad](mobile-app.md).
 
 ## Sådan bliver en enhed betroet { #how-a-device-becomes-trusted }
 

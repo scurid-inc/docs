@@ -27,9 +27,6 @@ Watch an agent's camera live from the App.
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 The App plays the video that the Scurid Server has received from the agent and verified, not a direct connection to the camera. Expect a delay of a few seconds.
 
 ## Before you begin

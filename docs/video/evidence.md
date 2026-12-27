@@ -31,9 +31,6 @@ Find a batch, inspect a frame and its signed evidence, and read the Merkle proof
 ]}
 </script>
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
-
 Captured frames are signed on the device and committed in batches with a Merkle root, so you can prove a frame was recorded and has not been altered.
 
 ## Before you begin
