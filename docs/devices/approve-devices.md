@@ -1,6 +1,59 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Approve, revoke and re-verify devices
 
 Review pending agents and identities in the App and decide which devices are trusted.
+
+1. **Show pending agents.** Go to **Agents** and select **Pending**.
+2. **Open the agent.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> the agent to open it.
+3. **Review the agent.** **General info** shows its identity and version, and **Context** shows the hardware and network details the agent sent with its request.
+4. **Approve the agent.** <span class="sg-d">Click **Approve**.</span><span class="sg-p">Tap **Agent actions**, then **Approve**.</span>
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Revoked: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Approved"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · Approved"}]}]}},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Revoked: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "No organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Pending", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Pending", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Context"], "on": 1, "hl": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Agent Identity", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "Agent Version", "value": "v26.1.3.0"}]}],
+   "phone": {"body": [
+    {"t": "rows", "items": [{"label": "Agent actions"}]},
+    {"t": "rows", "items": [{"label": "Overview"}, {"label": "General info", "hl": true}, {"label": "Context"}]}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Pending", "body": [
+    {"t": "buttons", "items": [{"label": "Approve", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Context"], "on": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Agent Identity", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "Agent Version", "value": "v26.1.3.0"}]}],
+   "phone": {"crumb": "Agents   /   Line 01 Rover", "title": "Agent actions", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Approve", "hl": true}]}]}}
+]}
+</script>
 
 A device is trusted in two stages. You approve the Edge Agent first, then the identities that the agent registers. Agents are listed under **Agents** and identities under **Identities**.
 
@@ -26,10 +79,7 @@ For the full set of states an identity can be in, see [Identity lifecycle](ident
 
 ## Approve a pending agent
 
-1. Go to **Agents** and select **Pending**.
-2. Click the agent to open it.
-3. Review the agent. **General info** shows its identity and version, and **Context** shows the hardware and network details the agent sent with its request.
-4. Click **Approve**.
+The steps are in the guide at the top of this page.
 
 The agent moves to the **Approved** list. The device learns about the approval the next time the agent checks in.
 

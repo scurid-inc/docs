@@ -1,6 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Install the Scurid Edge Agent
 
-Install the Edge Agent on a device and point it at your Scurid Server. When you finish, the agent is running, has created its identity and is waiting for approval in the App.
+Install the Edge Agent on a device, point it at your Scurid Server and approve it in the App.
+
+1. **Find the agent.** After the agent has started on the device, go to **Agents** in the Scurid App and select **Pending**. The agent is listed under the name you passed in `-name`.
+2. **Open the agent.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> the agent to open it.
+3. **Approve the agent.** <span class="sg-d">Click **Approve**.</span><span class="sg-p">Tap **Agent actions**, then **Approve**.</span>
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 3"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Approved"},
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Approved"}]}]}},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "No organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 3"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "0xA93d52F0…6b0C8 · Pending", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "gateway01", "status": "Pending", "body": [
+    {"t": "buttons", "items": [{"label": "Approve", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overview", "General info", "Context"], "on": 0}],
+   "phone": {"crumb": "Agents   /   gateway01", "title": "Agent actions", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Approve", "hl": true}]}]}}
+]}
+</script>
+
+The guide above shows the last part, which you do in the App. Before that, install and start the agent on the device with the steps below.
 
 ## Before you begin
 
@@ -191,8 +235,7 @@ To reach the agent's local API from another container, also pass `-address 0.0.0
 
 1. Look at the agent's output or the files in its log directory. At startup the agent logs its build details and a line that starts with `Runtime flags:` listing the values it is running with.
 2. Check that the store directory now contains `config.yaml`. The agent writes its identity there on first start.
-3. In the Scurid App, go to **Agents** and select **Pending**. The agent is listed under the name you passed in `-name`.
-4. Open the agent and click **Approve**.
+3. Approve the agent in the Scurid App. The steps are in the guide at the top of this page.
 
 After approval the agent moves to the **Approved** list. See [Approve, revoke and re-verify devices](approve-devices.md).
 

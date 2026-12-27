@@ -1,9 +1,38 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Connect a camera
+
+Point an Edge Agent at an RTSP camera so it captures, signs and forwards video.
+
+1. **Open an agent.** In the App, open **Agents** and select the agent.
+2. **Open Camera.** <span class="sg-d">Open the **Camera** tab.</span><span class="sg-p">Tap **Camera**.</span>
+3. **Enable capture.** Turn on **Enable camera capture**.
+4. **Enter the camera.** Fill in [the camera address and credentials](#camera-address-and-credentials).
+5. **Forward the video.** To send video to the Scurid Server, turn on **Forward captured video** and set **Local storage capacity (MB)**.
+6. **Save the settings.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Save camera settings**. The App shows **Camera settings saved.**
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [{"t": "chips", "items": ["Approved   3", "Pending   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 0, "hl": 3}], "phone": {"body": [{"t": "rows", "items": [{"label": "Overview"}, {"label": "General info"}, {"label": "Context"}]}, {"t": "text", "text": "Data & capture", "muted": true}, {"t": "rows", "items": [{"label": "Camera", "hl": true}, {"label": "Video delivery"}]}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 3}, {"t": "text", "text": "Camera settings"}, {"t": "switch", "label": "Enable camera capture", "on": true, "hl": true}, {"t": "field", "label": "Camera address"}, {"t": "field", "label": "Camera port"}], "phone": {"crumb": "Line 01 Rover", "title": "Camera", "status": "", "body": [{"t": "text", "text": "Camera settings"}, {"t": "switch", "label": "Enable camera capture", "on": true, "hl": true}, {"t": "field", "label": "Camera address"}, {"t": "field", "label": "Camera port"}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 3}, {"t": "field", "label": "Camera address", "value": "192.0.2.10", "hl": true}, {"t": "field", "label": "Camera port", "value": "554"}, {"t": "field", "label": "Username", "value": "viewer"}], "phone": {"crumb": "Line 01 Rover", "title": "Camera", "status": "", "body": [{"t": "field", "label": "Camera address", "value": "192.0.2.10", "hl": true}, {"t": "field", "label": "Camera port", "value": "554"}, {"t": "field", "label": "Username", "value": "viewer"}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 3}, {"t": "field", "label": "Password", "value": "••••••••"}, {"t": "switch", "label": "Forward captured video", "on": true, "hl": true}, {"t": "field", "label": "Local storage capacity (MB)", "value": "2048"}], "phone": {"crumb": "Line 01 Rover", "title": "Camera", "status": "", "body": [{"t": "field", "label": "Password", "value": "••••••••"}, {"t": "switch", "label": "Forward captured video", "on": true, "hl": true}, {"t": "field", "label": "Local storage capacity (MB)", "value": "2048"}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 3}, {"t": "switch", "label": "Forward captured video", "on": true}, {"t": "field", "label": "Local storage capacity (MB)", "value": "2048"}, {"t": "buttons", "items": [{"label": "Save camera settings", "primary": true, "hl": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Camera", "status": "", "body": [{"t": "switch", "label": "Forward captured video", "on": true}, {"t": "field", "label": "Local storage capacity (MB)", "value": "2048"}, {"t": "buttons", "items": [{"label": "Save camera settings", "primary": true, "hl": true}]}]}}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Point an Edge Agent at an RTSP camera so it captures, signs and forwards video. When you finish, the agent pulls video from the camera, signs each picture with the device identity, and sends it to the Scurid Server.
+When you finish, the agent pulls video from the camera, signs each picture with the device identity, and sends it to the Scurid Server.
 
 ## Before you begin
 
@@ -14,14 +43,11 @@ Point an Edge Agent at an RTSP camera so it captures, signs and forwards video. 
 
 ## Enable camera capture
 
-1. In the App, open **Agents** and select the agent.
-2. Open the **Camera** tab.
-3. Turn on **Enable camera capture**.
-4. Fill in [the camera address and credentials](#camera-address-and-credentials).
-5. To send video to the Scurid Server, turn on **Forward captured video** and set **Local storage capacity (MB)**. See [Forward captured video](#forward-captured-video).
-6. Click **Save camera settings**.
+The steps are in the guide at the top of this page. For step 5, see [Forward captured video](#forward-captured-video).
 
-The App shows **Camera settings saved.** The agent applies the settings the next time it reads its configuration from the server.
+On iPhone and iPad, open the agent from the **Agents** tab and tap **Camera**.
+
+After you save, the App shows **Camera settings saved.** The agent applies the settings the next time it reads its configuration from the server.
 
 To stop capture, turn off **Enable camera capture** and save. The agent stops reading from the camera and removes the camera password stored on the device. Video already captured and waiting on the device is still sent to the server.
 

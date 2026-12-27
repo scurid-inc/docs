@@ -1,9 +1,42 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Receive your first record
+
+Follow one record from a device to an MQTT client, from start to finish. The guide covers the first three parts, which you do in the Scurid App.
+
+1. **Open the organization.** Open **Organizations** and select the organization.
+2. **Add the agent.** Click **Add Device**, select the agent and click **Add Selected**.
+3. **Start a data structure.** Open **Data > Storage Metadata** and click **New data structure**.
+4. **Define it.** In **Name**, enter `my_sensor`. In **Fields**, keep the four reserved fields and add `temperature` and `status`. Click **Create**.
+5. **Open Data Storage.** Open **Devices > Agents**, select the agent and open the **Data Storage** tab.
+6. **Choose MQTT.** Under **Data Destination**, choose **MQTT**.
+7. **Select the structure.** Under **Data Schema Template**, select `my_sensor` and its **Version**. Leave **Sign records** on.
+8. **Save.** Click **Update**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [{"t": "text", "text": "Manage your organizations.", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "AssemblyFloor", "value": "Agents 2/100 · Max/Agent 10", "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "AssemblyFloor", "body": [{"t": "tabs", "items": ["Devices", "Identities Overview", "Settings"], "on": 0}, {"t": "buttons", "items": [{"label": "Add Device", "primary": true}]}], "dialog": {"title": "Select Devices", "body": [{"t": "check", "label": "Line 01 Rover", "on": true}, {"t": "check", "label": "Inspection arm", "on": false}], "actions": [{"label": "Cancel"}, {"label": "Add Selected (1)", "primary": true, "hl": true}]}},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [{"t": "select", "label": "Data structure", "value": "line_status"}, {"t": "buttons", "items": [{"label": "New data structure", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "Storage Metadata", "body": [{"t": "text", "text": "New data structure"}, {"t": "field", "label": "Name", "value": "my_sensor"}, {"t": "text", "text": "Fields", "muted": true}, {"t": "text", "text": "{… \"temperature\": \"FLOAT\", \"status\": \"STRING\"}", "mono": true}, {"t": "buttons", "items": [{"label": "Cancel"}, {"label": "Create", "primary": true, "hl": true}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor", "hl": true}, {"t": "select", "label": "Version", "value": "v1 · latest"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor"}, {"t": "switch", "label": "Sign records", "on": true}, {"t": "buttons", "items": [{"label": "Update", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Follow one record from a device to an MQTT client, from start to finish. The steps use one agent, one subscriber named `my-system` and the JSON format.
+The steps use one agent, one subscriber named `my-system` and the JSON format.
 
 ## Before you begin
 
@@ -30,37 +63,28 @@ Follow one record from a device to an MQTT client, from start to finish. The ste
 
 A subscriber receives data from the agents of one organization, so do this first.
 
-1. Open **Organizations** and select the organization.
-2. Click **Add Device**, select the agent and click **Add Selected**.
+Steps 1 and 2 of the guide at the top of this page.
 
 You can skip this step. The agent is then listed under **No organisation**, and the organization segment of its topic is `_`.
 
 ## 2. Create a data structure
 
-1. Open **Data > Storage Metadata** and click **New data structure**.
-2. In **Name**, enter `my_sensor`.
-3. In **Fields**, keep the four reserved fields and add `temperature` and `status`:
+Steps 3 and 4 of the guide at the top of this page. With `temperature` and `status` added, **Fields** reads:
 
-    ```json
-    {
-      "agent_did": "STRING",
-      "agent_timestamp": "INT",
-      "agent_signature": "STRING",
-      "agent_raw_data": "STRING",
-      "temperature": "FLOAT",
-      "status": "STRING"
-    }
-    ```
-
-4. Click **Create**.
+```json
+{
+  "agent_did": "STRING",
+  "agent_timestamp": "INT",
+  "agent_signature": "STRING",
+  "agent_raw_data": "STRING",
+  "temperature": "FLOAT",
+  "status": "STRING"
+}
+```
 
 ## 3. Set the agent to MQTT
 
-1. Open **Devices > Agents** and select the agent.
-2. Open the **Data Storage** tab.
-3. Under **Data Destination**, choose **MQTT**.
-4. Under **Data Schema Template**, select `my_sensor` and its **Version**. Leave **Sign records** on.
-5. Click **Update**.
+Steps 5 to 8 of the guide at the top of this page.
 
 !!! warning
     You cannot change the destination type of an agent after you save it. Use an agent that does not have to store data in a database.
@@ -114,7 +138,7 @@ grpcurl -plaintext -d '{
 }' localhost:4040 edgeagentapis.v1.ScuridEdgeAgentAPI/SendDeviceDataWithCustomFields
 ```
 
-The call returns `"result": true`. If it returns an error right after step 3, wait until the agent has checked in with the server, 10 seconds by default, and try again.
+The call returns `"result": true`. If it returns an error right after you set the agent to MQTT, wait until the agent has checked in with the server, 10 seconds by default, and try again.
 
 ## 8. Check the result
 

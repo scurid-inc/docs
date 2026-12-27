@@ -1,4 +1,51 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Monitor devices with Autonomous Edge
+
+Turn on Autonomous Edge for an organization, so that its devices report anomalies to the Device Monitoring dashboard in the App.
+
+1. **Open the organization.** In the App, go to **Settings > Organizations** and open the organization.
+2. **Check the devices.** On the **Devices** tab, check that the devices you want to monitor are listed. To add one, click **Add Device**.
+3. **Open AutonomousEdge.** Open the **AutonomousEdge** tab.
+4. **Turn it on.** Turn on **Autonomous Edge Intelligence**.
+5. **Save.** Click **Save**.
+6. **Confirm.** In **Enable Autonomous Edge Intelligence**, click **Confirm**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
+    {"t": "rows", "items": [{"label": "Assembly floor", "hl": true}, {"label": "Test site"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 0},
+    {"t": "buttons", "items": [{"label": "Add Device"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover", "hl": true}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 0, "hl": 3},
+    {"t": "buttons", "items": [{"label": "Add Device"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover"}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true, "hl": true},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true, "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organizations", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Devices", "Identities Overview", "Settings", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true}],
+   "dialog": {"title": "Enable Autonomous Edge Intelligence", "body": [
+     {"t": "text", "text": "Are you sure you want to enable Autonomous Edge Intelligence for Organization \"Assembly floor\"?"}],
+    "actions": [{"label": "Confirm", "primary": true, "hl": true}]}}
+]}
+</script>
 
 !!! warning "Experimental"
     This feature is experimental and can change without notice.
@@ -34,12 +81,7 @@ When it first starts, Autonomous Edge samples the device to learn a baseline, th
 
 ## Enable Autonomous Edge
 
-1. In the App, go to **Settings > Organizations** and open the organization.
-2. On the **Devices** tab, check that the devices you want to monitor are listed. To add one, click **Add Device**.
-3. Open the **AutonomousEdge** tab.
-4. Turn on **Autonomous Edge Intelligence**.
-5. Click **Save**.
-6. In **Enable Autonomous Edge Intelligence**, click **Confirm**.
+The steps are in the guide at the top of this page.
 
 Each agent in the organization picks up the setting the next time it synchronizes with the server and starts the `autonomous-edge` service on its device. The **AutonomousEdge** tab now lists the organization's devices with their **Retrain** and **Reset** controls.
 

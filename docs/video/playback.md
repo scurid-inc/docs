@@ -1,9 +1,40 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Play recorded sessions
+
+Find a recording by time range and play it back from the App.
+
+1. **Open Device Data.** In the App, open **Device Data**.
+2. **Choose the agent.** Under **Agent**, choose the agent that owns the camera.
+3. **Open Recorded sessions.** Open the **Recorded sessions** tab. The App lists all recorded sessions for the agent.
+4. **Set the range.** To narrow the list, enter a start in **From · UTC** and an end in **Until · UTC (exclusive)**. Leave a field empty for no bound on that side.
+5. **Apply the range.** Click **Apply range**. The list shows every session that overlaps the range.
+6. **Open a session.** Click **Open session** on the session row.
+7. **Play the session.** Click **Play session**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "field", "label": "From · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS", "hl": true}, {"t": "field", "label": "Until · UTC (exclusive)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Apply range", "primary": true}, {"label": "Clear range"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "field", "label": "From · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "field", "label": "Until · UTC (exclusive)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Apply range", "primary": true, "hl": true}, {"label": "Clear range"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "text", "text": "Applied range: 02 Mar 2026, 08:00:00 – 02 Mar 2026, 12:00:00 · UTC", "muted": true}, {"t": "text", "text": "2 matching sessions"}, {"t": "rows", "chevron": false, "items": [{"label": "Session cam-0412", "action": "Open session", "hl": true}, {"label": "Session cam-0413", "action": "Open session"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 1}, {"t": "text", "text": "Session cam-0412"}, {"t": "text", "text": "Recorded playback", "muted": true}, {"t": "buttons", "items": [{"label": "Play session", "primary": true, "hl": true}]}, {"t": "rows", "chevron": false, "items": [{"label": "Session state", "value": "Ended"}, {"label": "Continuity", "value": "No gaps reported"}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Find a recording by time range and play it back from the App. A recorded session is one continuous recording from a camera. A new session starts each time the agent connects to the camera.
+A recorded session is one continuous recording from a camera. A new session starts each time the agent connects to the camera.
 
 ## Before you begin
 
@@ -13,14 +44,9 @@ Find a recording by time range and play it back from the App. A recorded session
 
 ## Find a session
 
-1. In the App, open **Device Data**.
-2. Under **Agent**, choose the agent that owns the camera.
-3. Open the **Recorded sessions** tab.
+The steps are in the guide at the top of this page.
 
-    The App lists all recorded sessions for the agent.
-
-4. To narrow the list, enter a start in **From · UTC** and an end in **Until · UTC (exclusive)**. Use the format `YYYY-MM-DD HH:MM:SS`, or click the calendar icon to pick a date and time. Leave a field empty for no bound on that side.
-5. Click **Apply range**.
+Enter each time in the format `YYYY-MM-DD HH:MM:SS`, or click the calendar icon to pick a date and time.
 
 All times are UTC. The list shows every session that overlaps the range, and **Applied range** shows the range in use. Click **Clear range** to list all sessions again.
 
@@ -38,10 +64,7 @@ If a session started before **From** and has not reported an end time, the App c
 
 ## Play a session or a range
 
-To play one session:
-
-1. Click **Open session** on the session row.
-2. Click **Play session**.
+To play one session, follow steps 6 and 7 of the guide at the top of this page.
 
 To play everything in the applied range:
 

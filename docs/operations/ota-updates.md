@@ -1,9 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Update agents over the air
+
+Roll out a new Edge Agent release to devices from the App.
+
+1. **Open the update page.** Go to **Settings > Over the air update**.
+2. **Select the agents.** Select the checkbox of each agent to update. To select every agent in the list, click **Select all**.
+3. **Choose the release.** Optional: in **Target Version**, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent.
+4. **Apply.** Click **Apply**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Latest Agent Release: v26.1.3.0"},
+    {"t": "table", "mono": false, "head": ["Agent Name", "Version", "Target Version"], "rows": [
+      ["Line 01 Rover", "v26.1.2.0", "v26.1.3.0"],
+      ["Inspection arm", "v26.1.2.0", "v26.1.3.0"],
+      ["Ground station", "v26.1.3.0", "Up to date"]]}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "buttons", "items": [{"label": "Select all"}], "note": "2 agents selected"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "select", "label": "Target Version", "value": "v26.1.3.0", "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "select", "label": "Target Version", "value": "v26.1.3.0"}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Deployment Workflow"},
+    {"t": "text", "text": "Deployment: Immediate", "muted": true},
+    {"t": "buttons", "items": [{"label": "Schedule"}, {"label": "Apply", "primary": true, "hl": true}], "note": "2 agents selected"}]}
+]}
+</script>
 
 !!! warning "Experimental"
     This feature is experimental and can change without notice.
 
-Roll out a new Edge Agent release to devices from the App. You choose the agents and the target release, and each agent downloads the release, replaces its own binary and restarts.
+You choose the agents and the target release, and each agent downloads the release, replaces its own binary and restarts.
 
 ## Before you begin
 
@@ -67,10 +108,9 @@ If the App cannot tell which operating system and architecture an agent runs, it
 
 ## Deploy a release
 
-1. Go to **Settings > Over the air update**.
-2. Select the checkbox of each agent to update. To select every agent in the list, click **Select all**.
-3. Optional: in **Target Version**, choose the release for an agent. If you do not choose, the App uses the latest release that matches the agent. For an agent whose operating system and architecture the App cannot tell, you must choose the release.
-4. Click **Apply**.
+The steps are in the guide at the top of this page.
+
+For an agent whose operating system and architecture the App cannot tell, you must choose the release in **Target Version**.
 
 The App confirms with **OTA configuration applied to N agent(s).** and then reports progress as the agents start, finish or fail.
 

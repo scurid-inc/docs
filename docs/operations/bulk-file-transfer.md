@@ -1,6 +1,69 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Send files to many agents
 
-Transfer a local folder to several agents in one step. Each selected agent downloads the same files to the same path on its device.
+Transfer a local folder to several agents in one step.
+
+1. **Open File Transfer.** In the App, go to **Data > File Transfer**.
+2. **Choose the folder.** Next to **File location**, click **Browse** and choose the folder to send. You can also type the path.
+3. **Enter the download path.** In **Download path on agent**, enter the path on the device where the agent saves the files.
+4. **Set the switches.** Set **Automatic path creation** and **File persistence**. Both are off by default.
+5. **Select the agents.** Under **Select Agents for Bulk Transfer:**, select the checkbox of each agent that receives the files.
+6. **Start the transfer.** Click **Start Bulk File Transfer**. An **Upload queued** card appears with a 3 second countdown, then the App uploads the folder.
+7. **Read the result.** When the transfer ends, a dialog shows **Transfer Complete** or **Transfer Finished with Errors**. Click **Ok**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "field", "placeholder": "Download path on agent"},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "buttons", "items": [{"label": "Browse", "hl": true}]},
+    {"t": "field", "placeholder": "Download path on agent"}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages"},
+    {"t": "switch", "label": "Automatic path creation", "on": true, "hl": true},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "field", "placeholder": "Search for agent via DID or name"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "Start Bulk File Transfer", "primary": true, "hl": true}]}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}],
+   "dialog": {"title": "Transfer Complete", "body": [
+     {"t": "text", "text": "Successfully uploaded files to 2 agent(s)."}],
+    "actions": [{"label": "Ok", "hl": true}]}}
+]}
+</script>
+
+Each selected agent downloads the same files to the same path on its device.
 
 To send files to one agent, or to learn how file synchronization works, see [File management](../app/file_management.md).
 
@@ -16,9 +79,7 @@ To send files to one agent, or to learn how file synchronization works, see [Fil
 
 ## Choose the folder and download path
 
-1. In the App, go to **Data > File Transfer**.
-2. Next to **File location**, click **Browse** and choose the folder to send. You can also type the path.
-3. In **Download path on agent**, enter the path on the device where the agent saves the files.
+The steps are in the guide at the top of this page.
 
 Both fields are required.
 
@@ -35,18 +96,19 @@ For devices on unreliable networks, turn on **File persistence**.
 
 ## Select agents
 
-1. Under **Select Agents for Bulk Transfer:**, find the agents. To narrow the list, type a name or DID in **Search for agent via DID or name**.
-2. Select the checkbox of each agent that receives the files.
+The steps are in the guide at the top of this page.
+
+To narrow the list under **Select Agents for Bulk Transfer:**, type a name or DID in **Search for agent via DID or name**.
 
 Each row shows the agent name, its DID, when it was approved and its **Current download path on agent**. The most recently approved agents are listed first.
 
 ## Follow the transfer
 
-1. Click **Start Bulk File Transfer**.
+The steps are in the guide at the top of this page.
 
-    An **Upload queued** card appears with a 3 second countdown. It shows the number of devices and the **Per-device payload**, which is the total size of the folder.
+After you click **Start Bulk File Transfer**, an **Upload queued** card appears with a 3 second countdown. It shows the number of devices and the **Per-device payload**, which is the total size of the folder.
 
-2. To stop before anything is sent, click **Cancel** on the card.
+To stop before anything is sent, click **Cancel** on the card.
 
 After the countdown, the App uploads the folder for one agent after the other. The form is locked until the last upload ends.
 

@@ -4,91 +4,39 @@ hide:
   - toc
 ---
 
-<div class="sg" data-step="1" data-platform="desktop" markdown>
-<div class="sg__text" markdown>
+<div class="sg" markdown>
 
 # View runtime flags
 
 Check how an approved Edge Agent started without signing in to the device.
 
-<ol class="sg__steps">
-<li class="is-on"><button type="button" class="sg__step" aria-current="step"><span class="sg__num">01</span><span class="sg__name">Open an agent</span><span class="sg__how">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</span></button></li>
-<li><button type="button" class="sg__step"><span class="sg__num">02</span><span class="sg__name">Find Flags</span><span class="sg__how"><span class="sg-d">Click</span><span class="sg-p">Tap</span> <strong>Flags</strong> below the agent’s name to see its last reported settings.</span></button></li>
-<li><button type="button" class="sg__step"><span class="sg__num">03</span><span class="sg__name">Check the interval</span><span class="sg__how">Read <strong>syncrate</strong>. In this example, the agent checks in every 10 seconds.</span></button></li>
-</ol>
-<p class="sg__now" aria-live="polite">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</p>
-<div class="sg__nav"><button type="button" class="sg__back" disabled>Back</button><button type="button" class="sg__next" data-restart="Start again">Next step   →</button></div>
+1. **Open an agent.** In **Agents**, select Line 01 Rover from the approved list.
+2. **Find Flags.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Flags** below the agent’s name to see its last reported settings.
+3. **Check the interval.** Read **syncrate**. In this example, the agent checks in every 10 seconds.
 
 </div>
-<div class="sg__panel">
-<div class="sg__in">
-<div class="sg__bar">
-<div class="sg__plat" role="group" aria-label="Preview"><button type="button" data-platform="desktop" aria-pressed="true">Desktop</button><button type="button" data-platform="phone" aria-pressed="false">iPhone</button></div>
-<span class="sg__sample">Sample data</span>
-</div>
-<div class="sg__stage" aria-hidden="true">
-<div class="sg-app sg-app--desktop is-on" data-app="desktop">
-<div class="sg-win__bar"><i></i><i></i><i></i><span>Scurid</span></div>
-<div class="sg-win__body">
-<div class="sg-side"><div class="sg-side__logo"></div><em>Devices</em><span class="is-on">Agents</span><span>Identities</span><em>Data</em><span>Device Data</span><span>File Transfer</span></div>
-<div class="sg-screens">
-<div class="sg-screen is-on" data-screen="1">
-<div class="sg-title">Agents</div>
-<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
-<div class="sg-agents">
-<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
-<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
-<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
-</div>
-</div>
-<div class="sg-screen" data-screen="2">
-<div class="sg-loc">Agents</div>
-<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
-<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
-<div class="sg-list"><div>Overview</div><div>General info</div><div>Context</div></div>
-</div>
-<div class="sg-screen" data-screen="3">
-<div class="sg-loc">Agents   /   Line 01 Rover</div>
-<div class="sg-title">Runtime flags</div>
-<div class="sg-table"><div><span>FLAG</span><span>VALUE</span></div><div><span>address</span><span>localhost</span></div><div><span>name</span><span>line01-rover</span></div><div><span>port</span><span>:4040</span></div><div class="sg-hl"><span>syncrate</span><span>10s</span></div></div>
-<div class="sg-stamp">Last reported   09:40 UTC</div>
-</div>
-</div>
-</div>
-</div>
-<div class="sg-app sg-app--phone" data-app="phone">
-<div class="sg-phone__display">
-<div class="sg-phone__status"><span>9:41</span><i></i><b></b></div>
-<div class="sg-screens">
-<div class="sg-screen is-on" data-screen="1">
-<div class="sg-title">Agents</div>
-<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
-<div class="sg-agents">
-<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
-<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
-<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
-</div>
-</div>
-<div class="sg-screen" data-screen="2">
-<div class="sg-loc">Agents</div>
-<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
-<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
-<div class="sg-list"><div>Overview</div><div>General info</div><div>Context</div></div>
-</div>
-<div class="sg-screen" data-screen="3">
-<div class="sg-loc">Agents   /   Line 01 Rover</div>
-<div class="sg-title">Runtime flags</div>
-<div class="sg-table"><div><span>FLAG</span><span>VALUE</span></div><div><span>address</span><span>localhost</span></div><div><span>name</span><span>line01-rover</span></div><div><span>port</span><span>:4040</span></div><div class="sg-hl"><span>syncrate</span><span>10s</span></div></div>
-<div class="sg-stamp">Last reported   09:40 UTC</div>
-</div>
-</div>
-<div class="sg-phone__tabs"><div><span class="is-on">Agents</span><span>Identities</span><span>Manage</span><span>Settings</span></div></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 0", "Approved 3"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]}},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "buttons", "items": [{"label": "Flags", "icon": "flag", "hl": true}], "note": "Scurid Edge Agent"},
+    {"t": "rows", "items": [{"label": "Overview", "bold": true}, {"label": "General info"}, {"label": "Context"}]}]},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Runtime flags", "body": [
+    {"t": "table", "head": ["FLAG", "VALUE"], "rows": [["address", "localhost"], ["name", "line01-rover"], ["port", ":4040"], ["syncrate", "10s"]], "hl": 3}],
+   "stamp": "Last reported   09:40 UTC"}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.

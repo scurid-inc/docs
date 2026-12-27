@@ -1,9 +1,40 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Verify video evidence
+
+Find a batch, inspect a frame and its signed evidence, and read the Merkle proof that ties the frame to the batch root.
+
+1. **Open Device Data.** In the App, open **Device Data**.
+2. **Choose the agent.** Under **Agent**, choose the agent that owns the camera.
+3. **Open a batch.** Stay on the **Video batches** tab and click the row of the batch.
+4. **View the frames.** Click **View frames**.
+5. **Open a frame.** In the frame list, find the frame and open it.
+6. **Inspect the proof.** Click **Inspect Merkle proof**.
+7. **Read the path.** The **Inclusion path** shows the path from the frame's leaf to the batch root. Select a node to see its details.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}, {"t": "table", "mono": false, "head": ["Batch ID", "Leaves", "Root hash"], "hl": 0, "rows": [["batch-0412", "1024", "9f2c41a07b…5d3e1a"], ["batch-0413", "1024", "c07d19e2a4…81b0f6"], ["batch-0414", "311", "4e8a35f1d0…a92c7d"]]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}, {"t": "text", "text": "Batch batch-0412"}, {"t": "text", "text": "Stored commitment", "muted": true}, {"t": "text", "text": "9f2c41a07b6e58d3c1a94f0e27b8d6a5134c7e90ab2f6d18e4c35b7a905d3e1a", "mono": true}, {"t": "buttons", "items": [{"label": "Copy root hash"}, {"label": "View frames", "primary": true, "hl": true}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}, {"t": "text", "text": "Frames · batch-0412"}, {"t": "table", "mono": false, "head": ["Frame", "Leaf", "Captured (UTC)"], "hl": 0, "rows": [["Frame 1", "0", "02 Mar 2026, 08:00:00.000"], ["Frame 2", "1", "02 Mar 2026, 08:00:00.040"], ["Frame 3", "2", "02 Mar 2026, 08:00:00.080"]]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}, {"t": "text", "text": "Frame 1"}, {"t": "rows", "chevron": false, "items": [{"label": "Captured at (UTC)", "value": "02 Mar 2026, 08:00:00.000"}, {"label": "Leaf index · zero-based", "value": "0"}]}, {"t": "buttons", "items": [{"label": "Inspect Merkle proof", "primary": true, "hl": true}]}, {"t": "text", "text": "Leaf 0 of 1,024 · Batch batch-0412", "muted": true}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}, {"t": "text", "text": "Merkle proof"}, {"t": "text", "text": "Inclusion path", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "Stored root · 1,024 leaves"}, {"label": "Sibling 1"}, {"label": "Leaf 0", "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Captured frames are signed on the device and committed in batches with a Merkle root, so you can prove a frame was recorded and has not been altered. This page shows you how to find a batch, inspect a frame and its signed evidence, and read the Merkle proof that ties the frame to the batch root.
+Captured frames are signed on the device and committed in batches with a Merkle root, so you can prove a frame was recorded and has not been altered.
 
 ## Before you begin
 
@@ -36,9 +67,7 @@ What the evidence proves, and what it does not:
 
 ## Video batches
 
-1. In the App, open **Device Data**.
-2. Under **Agent**, choose the agent that owns the camera.
-3. Stay on the **Video batches** tab.
+The steps are in the guide at the top of this page. Steps 1 to 3 open a batch.
 
 The list shows the committed batches for the agent, ordered by batch ID.
 
@@ -60,9 +89,9 @@ Only committed batches appear. Video that the server has received but not yet co
 
 ## Inspect a frame
 
-1. Open a batch and click **View frames**.
-2. In the frame list, find the frame. The list is ordered by leaf index and shows **Frame**, **Leaf**, **Captured (UTC)**, **Size** and **Encoding**.
-3. Open the frame.
+The steps are in the guide at the top of this page. Steps 4 and 5 open a frame.
+
+The frame list is ordered by leaf index and shows **Frame**, **Leaf**, **Captured (UTC)**, **Size** and **Encoding**.
 
 The frame page has two parts.
 
@@ -97,8 +126,7 @@ The **Frame preview** is for display only. It is not part of the evidence. The s
 
 ## View a Merkle proof
 
-1. Open a frame.
-2. Click **Inspect Merkle proof**.
+The steps are in the guide at the top of this page. Steps 6 and 7 open the proof of a frame.
 
 The **Inclusion path** shows the path from the frame's leaf to the batch root. Select a node to see its details.
 

@@ -1,3 +1,53 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# File management
+
+Send a folder of files from your computer to one or more agents.
+
+1. **Open File Transfer.** Open **File Transfer** under **Data** in the menu on the left.
+2. **Choose the folder.** Click **Browse** to set the **File location**.
+3. **Set the download path.** Enter the **Download path on agent**, and set **Automatic path creation** and **File persistence** as needed.
+4. **Select the agents.** Under **Select Agents for Bulk Transfer:**, select the agents.
+5. **Start the transfer.** Click **Start Bulk File Transfer**. An **Upload queued** card counts down 3 seconds, then the upload begins.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "field", "placeholder": "Download path on agent"},
+    {"t": "switch", "label": "Automatic path creation", "on": false},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "placeholder": "File location"},
+    {"t": "buttons", "items": [{"label": "Browse", "hl": true}]},
+    {"t": "field", "placeholder": "Download path on agent"}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "field", "label": "File location", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Download path on agent", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "Automatic path creation", "on": true},
+    {"t": "switch", "label": "File persistence", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "field", "placeholder": "Search for agent via DID or name"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "File Transfer", "body": [
+    {"t": "text", "text": "Select Agents for Bulk Transfer:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "Start Bulk File Transfer", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 Scurid allows you to manage files on the device, including downloading, uploading, and deleting files. The file management APIs are designed to be simple and efficient, allowing you to interact with files on the device seamlessly.
 Scurid Edge Agent will automatically download files from the server to the device, managed through a synchronization rate.
 
@@ -15,10 +65,15 @@ Following options allow you to manage the configuration for the file management:
 
 
 ## Uploading Files
-1. Open **File Transfer** under **Data** in the menu on the left ![Logs](../img/v26-1-3/file-transfer-dark.png#only-dark) ![Logs](../img/v26-1-3/file-transfer-light.png#only-light)
-2. Click **Browse** to set the **File location**, enter the **Download path on agent**, and set **Automatic path creation** and **File persistence** as needed.
-3. Under **Select Agents for Bulk Transfer:**, select the agents and click **Start Bulk File Transfer**.
-4. As the upload begins, the progress can be tracked both in the logs and also visually in the UI ![Logs](../img/v25-1-2-x/page3.png)
+The steps are in the guide at the top of this page.
+
+![Logs](../img/v26-1-3/file-transfer-dark.png#only-dark) ![Logs](../img/v26-1-3/file-transfer-light.png#only-light)
+
+As the upload begins, the progress can be tracked both in the logs and also visually in the UI.
+
+![Logs](../img/v25-1-2-x/page3.png)
+
+For every option and message of the **File Transfer** page, see [Send files to many agents](../operations/bulk-file-transfer.md).
 
 ## How does the behaviour change with different configurations?
 

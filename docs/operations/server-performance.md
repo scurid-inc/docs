@@ -1,9 +1,57 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Monitor and limit server load
+
+See the server's machine, memory, connections and capacity health, and set limits on how much data agents can send at once.
+
+1. **Open Server settings.** In the App, go to **Settings > Server**.
+2. **Open Capacity.** Click **Capacity**.
+3. **Edit the limits.** Click **Edit limits**.
+4. **Enter the limits.** Enter the limits. Leave a field empty for no limit.
+5. **Save.** Click **Save**. The limits apply immediately.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Server", "title": "Server", "status": "Healthy", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "Connections", "value": "5"}]},
+    {"t": "text", "text": "Capacity · agents uploading device data"},
+    {"t": "buttons", "items": [{"label": "Capacity"}]}]},
+  {"nav": "Server", "title": "Server", "status": "Healthy", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "Connections", "value": "5"}]},
+    {"t": "text", "text": "Capacity · agents uploading device data"},
+    {"t": "buttons", "items": [{"label": "Capacity", "hl": true}]}]},
+  {"nav": "Server", "crumb": "Server", "title": "Capacity", "body": [
+    {"t": "text", "text": "Performance limits on this server"},
+    {"t": "buttons", "items": [{"label": "Edit limits", "hl": true}]},
+    {"t": "table", "mono": false, "head": ["Limit", "Set to", "Now"], "rows": [
+      ["Agents uploading at once", "No limit", "3"],
+      ["Agents draining at once", "16", ""],
+      ["Normal capacity", "Not set", ""]]}]},
+  {"nav": "Server", "crumb": "Capacity", "title": "Performance limits", "body": [
+    {"t": "field", "label": "Normal capacity", "value": "40", "hl": true},
+    {"t": "field", "label": "Agents uploading at once", "value": "50"},
+    {"t": "field", "label": "Records per second"},
+    {"t": "field", "label": "Share for draining backlogs"}]},
+  {"nav": "Server", "crumb": "Capacity", "title": "Performance limits", "body": [
+    {"t": "field", "label": "Share for draining backlogs"},
+    {"t": "field", "label": "Agents draining at once"},
+    {"t": "buttons", "items": [{"label": "Cancel"}, {"label": "Save", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
-
-See the server's machine, memory, connections and capacity health, and set limits on how much data agents can send at once.
 
 ## Before you begin
 
@@ -59,19 +107,15 @@ Performance limits protect the server. They are not related to your licence. The
 
 By default no limit is set, apart from the 16 agents that can send a backlog at the same time.
 
-1. Go to **Settings > Server** and click **Capacity**.
-2. Click **Edit limits**.
-3. Enter the limits. Leave a field empty for no limit.
+The steps are in the guide at the top of this page. Leave a field empty for no limit.
 
-    | Field | Meaning | When empty |
-    |---|---|---|
-    | **Normal capacity** | The number of agents shown as normal in the App. The server raises an alert when more agents upload. | Not set, no alert |
-    | **Agents uploading at once** | The most agents that upload device data at the same time. | No limit |
-    | **Records per second** | The most records the server stores per second, for all agents together. | No limit |
-    | **Share for draining backlogs** | The percentage of **Records per second** that agents sending a backlog can use together. | 50% |
-    | **Agents draining at once** | The most agents that send a backlog at the same time. At most 10000. | 16 |
-
-4. Click **Save**.
+| Field | Meaning | When empty |
+|---|---|---|
+| **Normal capacity** | The number of agents shown as normal in the App. The server raises an alert when more agents upload. | Not set, no alert |
+| **Agents uploading at once** | The most agents that upload device data at the same time. | No limit |
+| **Records per second** | The most records the server stores per second, for all agents together. | No limit |
+| **Share for draining backlogs** | The percentage of **Records per second** that agents sending a backlog can use together. | 50% |
+| **Agents draining at once** | The most agents that send a backlog at the same time. At most 10000. | 16 |
 
 The limits apply immediately. The **Capacity** view shows who changed them last and when.
 

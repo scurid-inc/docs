@@ -1,4 +1,31 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Team members and device users
+
+Enroll a device user who signs in with a username and password.
+
+1. **Open Users.** <span class="sg-d">In the **Settings** menu, click **Users**.</span><span class="sg-p">On the **Manage** tab, tap **Users**.</span>
+2. **Add a user.** On **Device Users**, <span class="sg-d">click</span><span class="sg-p">tap</span> **Add user**.
+3. **Choose the method.** <span class="sg-d">Select **With Username and Password**.</span><span class="sg-p">Tap **Username & password**.</span>
+4. **Enter the details.** Fill in the user's email, first name, last name, username and password.
+5. **Enroll.** <span class="sg-d">Click **Enroll**.</span><span class="sg-p">Tap **Enroll user**.</span> A confirmation message appears and the user is enrolled.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "phone": {"title": "Manage", "body": [{"t": "text", "text": "People & permissions", "muted": true}, {"t": "rows", "items": [{"label": "Users", "hl": true}, {"label": "Roles"}]}, {"t": "text", "text": "Workspace", "muted": true}, {"t": "rows", "items": [{"label": "Organizations"}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "rows", "items": [{"label": "With Facial Biometric"}, {"label": "With Username and Password", "hl": true}]}]}, "phone": {"crumb": "Manage   /   Users", "title": "Add Device User", "dialog": null, "body": [{"t": "rows", "items": [{"label": "Facial biometric enrollment"}, {"label": "Username & password", "hl": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email", "hl": true}, {"t": "field", "placeholder": "First Name"}, {"t": "field", "placeholder": "Last Name"}, {"t": "field", "placeholder": "Username"}, {"t": "field", "placeholder": "Password"}], "actions": [{"label": "Cancel"}, {"label": "Enroll", "primary": true}]}, "phone": {"crumb": "Manage   /   Users", "title": "Enroll with credentials", "dialog": null, "body": [{"t": "field", "label": "Email", "value": "operator@example.com", "hl": true}, {"t": "field", "label": "First name", "value": "Test"}, {"t": "field", "label": "Last name", "value": "Operator"}, {"t": "field", "label": "Username", "value": "operator01"}, {"t": "field", "label": "Password", "value": "••••••••••••••"}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email"}, {"t": "field", "value": "Test", "placeholder": "First Name"}, {"t": "field", "value": "Operator", "placeholder": "Last Name"}, {"t": "field", "value": "operator01", "placeholder": "Username"}, {"t": "field", "value": "••••••••••••••", "placeholder": "Password"}], "actions": [{"label": "Cancel"}, {"label": "Enroll", "primary": true, "hl": true}]}, "phone": {"crumb": "Manage   /   Users", "title": "Enroll with credentials", "dialog": null, "body": [{"t": "field", "label": "Username", "value": "operator01"}, {"t": "field", "label": "Password", "value": "••••••••••••••"}, {"t": "buttons", "items": [{"label": "Enroll user", "primary": true, "hl": true}]}]}}
+]}
+</script>
 
 Using Scurid Server and App you can create and invite users in your organization to work with you.
 
@@ -22,13 +49,24 @@ Ensure that you have successfully installed and configured Scurid Server and App
 ## Add a Device User
 
 ### Add a Device User with Username and Password
-1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
-2. Click on `Users`. ![onboarding process](../img/v26-1-3/users-device-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-device-light.png#only-light)
-3. Click on `Add user` button, a pop up box will appear.
-4. Select `With Username and Password`. ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
-5. Fill up the user details and click on `Enroll` ![device user registration](../img/v26-1-3/user-add-credentials-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-credentials-light.png#only-light)
-6. A confirmation message will appear and the user is enrolled. ![device user registration](../img/v26-1-2/devuserfour.png)
-7. The newly added user can be seen in the list. ![device user registration](../img/v26-1-2/devuserfive.png)
+
+The steps are in the guide at the top of this page. Before you start, open Scurid App and login with your passphrase created during the onboarding process.
+
+![onboarding process](../img/v23-0-2/login.png)
+
+![onboarding process](../img/v26-1-3/users-device-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-device-light.png#only-light)
+
+![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
+
+![device user registration](../img/v26-1-3/user-add-credentials-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-credentials-light.png#only-light)
+
+A confirmation message appears and the user is enrolled.
+
+![device user registration](../img/v26-1-2/devuserfour.png)
+
+The newly added user can be seen in the list.
+
+![device user registration](../img/v26-1-2/devuserfive.png)
 
 ### Add a Device User with Biometrics
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user registration](../img/v23-0-2/login.png)
@@ -45,7 +83,7 @@ Ensure that you have successfully installed and configured Scurid Server and App
 12. The user shall now appear in the list of Device Users.
 
 ## Reset Password of a Device User
-# Reset Password of a Device User with Username and Password
+### Reset Password of a Device User with Username and Password
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user password reset](../img/v23-0-2/login.png)
 2. Click on `Users`. ![device user password reset](../img/v26-1-3/users-device-dark.png#only-dark) ![device user password reset](../img/v26-1-3/users-device-light.png#only-light)
 3. Select the user from the list of registered users.

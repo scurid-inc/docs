@@ -1,9 +1,38 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Publish video to another RTSP server
+
+Have the Scurid Server push an agent's video to an RTSP server you run, such as a video management system or a media server that accepts RTSP ingest.
+
+1. **Open an agent.** In the App, open **Agents** and select the agent.
+2. **Open Video delivery.** <span class="sg-d">Open the **Video delivery** tab.</span><span class="sg-p">Tap **Video delivery**.</span>
+3. **Open Publisher.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Publisher**.
+4. **Enter the destination.** In **Destination URL**, enter the address of your RTSP server.
+5. **Enable the publisher.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Enable publisher**. The App shows **Publisher settings saved.** and **Desired** changes to **Enabled**.
+6. **Check the status.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Refresh status** and read **Effective**. **Publishing** means the server is connected and sending video.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agents", "body": [{"t": "chips", "items": ["Approved   3", "Pending   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 0, "hl": 4}], "phone": {"body": [{"t": "rows", "items": [{"label": "Overview"}, {"label": "General info"}, {"label": "Context"}]}, {"t": "text", "text": "Data & capture", "muted": true}, {"t": "rows", "items": [{"label": "Camera"}, {"label": "Video delivery", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 4}, {"t": "tabs", "items": ["Source access", "Publisher"], "on": 0, "hl": 1}, {"t": "chips", "items": ["App: available", "Third-party: not serving"], "on": 0}], "phone": {"crumb": "Line 01 Rover", "title": "Video delivery", "status": "", "body": [{"t": "tabs", "items": ["Source access", "Publisher"], "on": 0, "hl": 1}, {"t": "chips", "items": ["App: available", "Third-party: not serving"], "on": 0}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 4}, {"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Disabled", "Effective: Disabled"], "on": -1}, {"t": "field", "label": "Destination URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "Enable publisher", "primary": true}, {"label": "Refresh status"}]}], "phone": {"crumb": "Line 01 Rover", "title": "Video delivery", "status": "", "body": [{"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Disabled", "Effective: Disabled"], "on": -1}, {"t": "field", "label": "Destination URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "Enable publisher", "primary": true}, {"label": "Refresh status"}]}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 4}, {"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Disabled", "Effective: Disabled"], "on": -1}, {"t": "field", "label": "Destination URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "Enable publisher", "primary": true, "hl": true}, {"label": "Refresh status"}]}], "phone": {"crumb": "Line 01 Rover", "title": "Video delivery", "status": "", "body": [{"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Disabled", "Effective: Disabled"], "on": -1}, {"t": "field", "label": "Destination URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "Enable publisher", "primary": true, "hl": true}, {"label": "Refresh status"}]}]}},
+  {"nav": "Agents", "crumb": "Agents   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Organization", "Camera", "Video delivery"], "on": 4}, {"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Enabled", "Effective: Publishing"], "on": -1}, {"t": "buttons", "items": [{"label": "Save destination", "primary": true}, {"label": "Disable publisher"}, {"label": "Refresh status", "hl": true}]}, {"t": "text", "text": "Publisher settings saved.", "muted": true}], "phone": {"crumb": "Line 01 Rover", "title": "Video delivery", "status": "", "body": [{"t": "tabs", "items": ["Source access", "Publisher"], "on": 1}, {"t": "chips", "items": ["Desired: Enabled", "Effective: Publishing"], "on": -1}, {"t": "buttons", "items": [{"label": "Save destination", "primary": true}, {"label": "Disable publisher"}, {"label": "Refresh status", "hl": true}]}, {"t": "text", "text": "Publisher settings saved.", "muted": true}]}}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Have the Scurid Server push an agent's video to an RTSP server you run, such as a video management system or a media server that accepts RTSP ingest. The Scurid Server opens the connection. The agent does not upload the video a second time, and the server does not store another copy.
+The Scurid Server opens the connection. The agent does not upload the video a second time, and the server does not store another copy.
 
 Each agent can have one destination.
 
@@ -16,10 +45,9 @@ Each agent can have one destination.
 
 ## Set the destination
 
-1. In the App, open **Agents** and select the agent.
-2. Open the **Video delivery** tab.
-3. Click **Publisher**.
-4. In **Destination URL**, enter the address of your RTSP server.
+The steps are in the guide at the top of this page. Steps 1 to 4 set the destination.
+
+On iPhone and iPad, open the agent from the **Agents** tab and tap **Video delivery**.
 
 You can open the same settings from the **Live view** tab in **Device Data** by clicking **Publisher status**.
 
@@ -41,10 +69,7 @@ The video sent to the destination is not encrypted and the destination is not au
 
 ## Enable and disable publishing
 
-To start publishing:
-
-1. Enter the **Destination URL**.
-2. Click **Enable publisher**.
+To start publishing, follow steps 4 and 5 of the guide at the top of this page.
 
 The App shows **Publisher settings saved.** and **Desired** changes to **Enabled**. The server starts connecting. Saving the settings does not prove that the connection works. Check the [publisher status](#publisher-status).
 

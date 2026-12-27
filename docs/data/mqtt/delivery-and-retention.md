@@ -1,9 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Delivery and retention
+
+How the Scurid Server delivers records to a subscriber, and how to set how long records wait for a subscriber that is not connected.
+
+1. **Open General settings.** Open **Settings > General**.
+2. **Enter the days.** In **Data retention**, enter the number of days, from 1 to 90.
+3. **Save.** Click **Save**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Subscribers", "action": "Manage"}]},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true}]}]},
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "30", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Subscribers", "action": "Manage"}]},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true}]}]},
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "30"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Subscribers", "action": "Manage"}]},
+    {"t": "buttons", "items": [{"label": "Save", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-How the Scurid Server delivers records to a subscriber, and how long records wait for a subscriber that is not connected.
+The steps above set the retention period. See [Retention](#retention) for what it does.
 
 ## Delivery guarantees
 
@@ -29,9 +70,9 @@ A gap in `seq` means a record expired before it was delivered, or was refused by
 
 You need to be an administrator.
 
-1. Open **Settings > General**.
-2. In **Data retention**, enter the number of days, from 1 to 90. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
-3. Click **Save**.
+The steps are in the guide at the top of this page.
+
+![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
 
 The new period applies to records stored from then on. Records already on the server keep the period they were stored with.
 

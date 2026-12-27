@@ -1,9 +1,46 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Monitor data flow
+
+See whether each agent's data is reaching the server and its subscribers, and where it is held up when it is not.
+
+1. **Open Device Data.** Open **Data > Device Data**.
+2. **Open Data flow.** Select the **Data flow** tab.
+3. **Filter by agent.** To show one agent only, choose it under **Agent**. The default is **All agents**.
+4. **Open a stream.** Click a stream to follow its records from the agent to each subscriber.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 0, "hl": 3}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 3},
+    {"t": "select", "label": "Agent", "value": "All agents", "hl": true},
+    {"t": "text", "text": "Streams", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "Flowing"},
+      {"label": "Inspection arm · my_sensor v1", "value": "Idle"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [
+    {"t": "tabs", "items": ["Video batches", "Database entries", "MQTT delivery", "Data flow"], "on": 3},
+    {"t": "select", "label": "Agent", "value": "All agents"},
+    {"t": "text", "text": "Streams", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "Flowing", "hl": true},
+      {"label": "Inspection arm · my_sensor v1", "value": "Idle"}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
-
-See whether each agent's data is reaching the server and its subscribers, and where it is held up when it is not.
 
 Data flow covers agents whose destination is MQTT. A **stream** is one agent's records for one version of a data structure. For agents that store data in a database, see [View stored device data](view-device-data.md).
 
@@ -11,9 +48,7 @@ Data flow covers agents whose destination is MQTT. A **stream** is one agent's r
 
 You need to be an administrator.
 
-1. Open **Data > Device Data**.
-2. Select the **Data flow** tab.
-3. To show one agent only, choose it under **Agent**. The default is **All agents**.
+The steps are in the guide at the top of this page.
 
 The view refreshes while it is open. The tiles at the top summarize the streams shown:
 

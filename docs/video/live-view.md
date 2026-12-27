@@ -1,9 +1,36 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Watch live video
+
+Watch an agent's camera live from the App.
+
+1. **Open Device Data.** In the App, open **Device Data**.
+2. **Choose the agent.** Under **Agent**, choose the agent that owns the camera.
+3. **Open Live view.** Open the **Live view** tab.
+4. **Check availability.** Check that **App playback** shows **Available**.
+5. **Play live.** Click **Play live**. The player shows **Connecting securely…**, then **Secure playback** with the live video.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 0, "hl": 2}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "App playback", "value": "Available", "hl": true}, {"label": "Third-party access", "value": "Not serving"}]}, {"t": "text", "text": "Ready to view live video", "muted": true}, {"t": "buttons", "items": [{"label": "Play live", "primary": true}, {"label": "Source settings"}, {"label": "Publisher status"}]}]},
+  {"nav": "Device Data", "title": "Device Data", "body": [{"t": "tabs", "items": ["Video batches", "Recorded sessions", "Live view", "Database entries"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "App playback", "value": "Available"}, {"label": "Third-party access", "value": "Not serving"}]}, {"t": "text", "text": "Ready to view live video", "muted": true}, {"t": "buttons", "items": [{"label": "Play live", "primary": true, "hl": true}, {"label": "Source settings"}, {"label": "Publisher status"}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Watch an agent's camera live from the App. The App plays the video that the Scurid Server has received from the agent and verified, not a direct connection to the camera. Expect a delay of a few seconds.
+The App plays the video that the Scurid Server has received from the agent and verified, not a direct connection to the camera. Expect a delay of a few seconds.
 
 ## Before you begin
 
@@ -13,13 +40,9 @@ Watch an agent's camera live from the App. The App plays the video that the Scur
 
 ## Start live view
 
-1. In the App, open **Device Data**.
-2. Under **Agent**, choose the agent that owns the camera.
-3. Open the **Live view** tab.
-4. Check that **App playback** shows **Available**.
-5. Click **Play live**.
+The steps are in the guide at the top of this page.
 
-The player shows **Connecting securely…**, then **Secure playback** with the live video. Click **Stop** to end playback.
+Click **Stop** to end playback.
 
 The server closes a playback connection after five hours. Click **Reconnect** to continue.
 

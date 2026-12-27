@@ -1,9 +1,67 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Add a subscriber
+
+Create a subscriber for each system that should receive device data, and issue it a client certificate.
+
+1. **Open General settings.** Open **Settings > General**.
+2. **Manage subscribers.** In the **Subscribers** row, click **Manage**.
+3. **Add a subscriber.** Click **Add subscriber**.
+4. **Name it.** Enter a **Name** of up to 100 characters, for example the name of the receiving system.
+5. **Choose the organization.** Choose the **Organisation**. Choose **No organisation** for agents that belong to none.
+6. **Select the agents.** Under **Agents**, select every agent whose data the subscriber receives.
+7. **Choose the format.** Choose the **Message format**.
+8. **Continue.** Click **Continue**. The App creates the subscriber and opens the **Client certificate** step.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Subscribers", "action": "Manage"}]}]},
+  {"nav": "General", "title": "General", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Customer data address", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Data retention", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Subscribers", "action": "Manage", "hl": true}]}]},
+  {"nav": "General", "crumb": "General", "title": "Subscribers", "body": [
+    {"t": "buttons", "items": [{"label": "Add subscriber", "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Plant historian", "value": "Assembly floor · 2 agents"}]}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system", "hl": true},
+    {"t": "select", "label": "Organisation", "placeholder": "Select"},
+    {"t": "select", "label": "Message format", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor", "hl": true},
+    {"t": "select", "label": "Message format", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "text", "text": "Agents", "muted": true},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "field", "label": "Name", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Message format", "value": "Protobuf", "hl": true}]},
+  {"nav": "General", "crumb": "General   /   Subscribers", "title": "Add subscriber", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Message format", "value": "Protobuf"},
+    {"t": "buttons", "items": [{"label": "Continue", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-Create a subscriber for each system that should receive device data, and issue it a client certificate. At the end you have the files and settings that system needs to connect.
+At the end you have the files and settings that system needs to connect.
 
 ## Before you begin
 
@@ -16,14 +74,13 @@ A subscriber receives data from agents of one organization. To deliver agents of
 
 ## Create the subscriber
 
-1. Open **Settings > General**.
-2. In the **Subscribers** row, click **Manage**. ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
-3. Click **Add subscriber**. ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
-4. Enter a **Name** of up to 100 characters, for example the name of the receiving system. The App names the certificate files after it: `my-system` gives `my-system.crt`.
-5. Choose the **Organisation**. The list holds the organizations that have MQTT agents. Choose **No organisation** for agents that belong to none.
-6. Under **Agents**, select every agent whose data the subscriber receives.
-7. Choose the **Message format**.
-8. Click **Continue**.
+The steps are in the guide at the top of this page. In the App, the **Subscribers** row and the subscribers list look like this:
+
+![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
+
+![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
+
+The App names the certificate files after the subscriber's name: `my-system` gives `my-system.crt`. The **Organisation** list holds the organizations that have MQTT agents.
 
 If an agent is missing from the list, check that its data destination is **MQTT** and that it is in the organization you chose. Then open **Devices > Agents** so that the App loads all agents, and add the subscriber again.
 

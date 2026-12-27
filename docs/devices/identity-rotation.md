@@ -1,9 +1,64 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Rotate device identities
+
+Set a rotation policy so an agent gives its identity a new key on a schedule, and follow the identity's keys from the first one to the one in use.
+
+1. **Open the agent.** Go to **Agents** and open the agent.
+2. **Find the rotation settings.** Select the **General info** tab and scroll to **IDENTITY ROTATION**.
+3. **Set the schedule.** Enter the number of days for **Rotate every**, **Start rotation before** and **Force rotation after overdue**.
+4. **Keep the algorithm.** Leave **Algorithm** set to **ECDSA**.
+5. **Set the acceptance period.** Enter the number of days for **Accept replaced identity for**.
+6. **Save the policy.** Click the save icon next to the **IDENTITY ROTATION** heading. The App shows "Identity rotation saved".
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Context"], "on": 1, "hl": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Agent Identity", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "Agent Version", "value": "v26.1.3.0"}]},
+    {"t": "text", "text": "IDENTITY ROTATION", "muted": true},
+    {"t": "rows", "chevron": false, "items": [{"label": "Next rotation", "value": "Not set"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "text", "text": "IDENTITY ROTATION", "muted": true},
+    {"t": "field", "label": "Rotate every", "value": "90", "hl": true},
+    {"t": "field", "label": "Start rotation before", "value": "7"},
+    {"t": "field", "label": "Force rotation after overdue", "value": "3"}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "field", "label": "Force rotation after overdue", "value": "3"},
+    {"t": "text", "text": "Algorithm"},
+    {"t": "chips", "items": ["ECDSA", "Post Quantum - Coming soon"], "on": 0, "hl": 0},
+    {"t": "field", "label": "Accept replaced identity for", "placeholder": "0"}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "text", "text": "Algorithm"},
+    {"t": "chips", "items": ["ECDSA", "Post Quantum - Coming soon"], "on": 0},
+    {"t": "field", "label": "Accept replaced identity for", "value": "30", "hl": true},
+    {"t": "rows", "chevron": false, "items": [{"label": "Next rotation", "value": "Not set"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "text", "text": "IDENTITY ROTATION", "muted": true, "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Rotate every", "value": "90 days"},
+      {"label": "Start rotation before", "value": "7 days"},
+      {"label": "Force rotation after overdue", "value": "3 days"}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
-
-Set a rotation policy so an agent gives its identity a new key on a schedule, and follow the identity's keys from the first one to the one in use.
 
 ## How rotation works
 
@@ -41,11 +96,7 @@ For example, with **Rotate every** set to 90 days, **Start rotation before** set
 
 ## Set a rotation policy
 
-1. Go to **Agents** and open the agent.
-2. Select the **General info** tab and scroll to **IDENTITY ROTATION**.
-3. Enter the number of days for **Rotate every**, **Start rotation before**, **Force rotation after overdue** and **Accept replaced identity for**.
-4. Leave **Algorithm** set to **ECDSA**.
-5. Click the save icon next to the **IDENTITY ROTATION** heading.
+The steps are in the guide at the top of this page.
 
 The App shows "Identity rotation saved". **Next rotation** shows the three dates, for example `Starts 25/03/2027 · Due 01/04/2027 · Forced 04/04/2027`, and the **Identity lineage** panel appears below the fields.
 

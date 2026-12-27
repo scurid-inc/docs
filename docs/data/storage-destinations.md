@@ -1,6 +1,33 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Choose where device data goes
 
-Each agent sends its data to one destination: a SQL database, a NoSQL database, or MQTT subscribers. You set the destination per agent in the Scurid App.
+Set where an agent sends its data: a SQL database, a NoSQL database, or MQTT subscribers.
+
+1. **Open an agent.** Open **Devices > Agents** and select the agent.
+2. **Open Data Storage.** Open the **Data Storage** tab.
+3. **Choose the destination.** Under **Data Destination**, choose **SQL**, **NoSQL** or **MQTT**.
+4. **Fill in the fields.** Fill in the fields for your choice. For **MQTT**, select the **Data Schema Template** and its **Version**.
+5. **Save.** Click **Update**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [{"t": "chips", "items": ["Approved   3", "Pending   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "tabs", "items": ["Overview", "General info", "Logs", "Files", "Context", "Data Storage"], "on": 5}, {"t": "text", "text": "Data Destination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor", "hl": true}, {"t": "select", "label": "Version", "value": "v1 · latest"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Data Schema Template", "value": "my_sensor"}, {"t": "switch", "label": "Sign records", "on": true}, {"t": "buttons", "items": [{"label": "Update", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+You set the destination per agent in the Scurid App.
 
 ## Destinations at a glance
 
@@ -76,20 +103,18 @@ Click **Add configuration**.
 
 ## Set the destination for an agent
 
-1. [Define a data structure](schemas.md) for the agent's data. InfluxDB does not use one.
-2. Open **Devices > Agents** and select the agent.
-3. Open the **Data Storage** tab.
-4. Under **Data Destination**, choose **SQL**, **NoSQL** or **MQTT**.
-5. Fill in the fields for your choice:
+The steps are in the guide at the top of this page.
 
-    | Destination | Fields |
-    |---|---|
-    | **SQL** | **Database Name**: CockroachDB. **Hosted Location**: **Cloud** or **On Premise**. **Data Schema Template**: one structure. **Data Storage Name**: the table name. |
-    | **NoSQL**, MongoDB | **Database Name**: MongoDB. **Data Schema Template**: one or more structures. **Data Storage Name**: one or more names, separated by commas. |
-    | **NoSQL**, InfluxDB | **Database Name**: InfluxDB. **Configuration Name**: the InfluxDB configuration to write to. |
-    | **MQTT** | **Data Schema Template**: one structure and its **Version**. **Sign records**: on by default. |
+Before you set the destination, [define a data structure](schemas.md) for the agent's data. InfluxDB does not use one.
 
-6. Click **Update**.
+The fields depend on the destination you choose:
+
+| Destination | Fields |
+|---|---|
+| **SQL** | **Database Name**: CockroachDB. **Hosted Location**: **Cloud** or **On Premise**. **Data Schema Template**: one structure. **Data Storage Name**: the table name. |
+| **NoSQL**, MongoDB | **Database Name**: MongoDB. **Data Schema Template**: one or more structures. **Data Storage Name**: one or more names, separated by commas. |
+| **NoSQL**, InfluxDB | **Database Name**: InfluxDB. **Configuration Name**: the InfluxDB configuration to write to. |
+| **MQTT** | **Data Schema Template**: one structure and its **Version**. **Sign records**: on by default. |
 
 A **Data Storage Name** can contain letters, digits and `_`.
 

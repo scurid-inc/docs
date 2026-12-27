@@ -1,4 +1,65 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Notifications
+
+Read the App's live notifications in the notification center and go to the agent or identity they are about.
+
+1. **Open the notification center.** Click the bell icon. The number on the bell is the count of unread notifications.
+2. **Show unread only.** Click **Unread** to see only unread notifications. To see all of them again, click **All**.
+3. **Read a notification.** Click a notification. The detail shows the full message and when it happened.
+4. **Go to the agent.** In the detail, click **Open agent →** or **Open identity →**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "buttons", "items": [{"label": "Notifications", "hl": true}]},
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}]},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifications", "body": [
+     {"t": "tabs", "items": ["All", "Unread"], "on": 0, "hl": 1},
+     {"t": "text", "text": "TODAY", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "Agent review pending", "value": "Just now"},
+       {"label": "Agent approved", "value": "12 min ago"}]}],
+    "actions": [{"label": "Mark all read"}, {"label": "Pause banners"}]}},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifications", "body": [
+     {"t": "tabs", "items": ["All", "Unread"], "on": 1},
+     {"t": "text", "text": "TODAY", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "Agent review pending", "value": "Just now", "hl": true},
+       {"label": "Agent approved", "value": "12 min ago"}]}],
+    "actions": [{"label": "Mark all read"}, {"label": "Pause banners"}]}},
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 1", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifications", "body": [
+     {"t": "text", "text": "Agent review pending"},
+     {"t": "text", "text": "Just now", "muted": true},
+     {"t": "text", "text": "Read status does not change the event or task.", "muted": true}],
+    "actions": [{"label": "Back to notifications"}, {"label": "Open agent →", "hl": true}]}}
+]}
+</script>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
@@ -12,9 +73,9 @@ The App shows live notifications for devices waiting for review, for remote-acce
 
 ## Notification center
 
-1. Click the bell icon. The number on the bell is the count of unread notifications.
+The steps are in the guide at the top of this page.
 
-The **Notifications** panel opens with the newest notification first, grouped under **TODAY** and **EARLIER**. It keeps the 50 most recent notifications.
+When you click the bell icon, the **Notifications** panel opens with the newest notification first, grouped under **TODAY** and **EARLIER**. It keeps the 50 most recent notifications.
 
 | To | Do this |
 |---|---|

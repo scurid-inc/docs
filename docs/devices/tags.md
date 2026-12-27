@@ -1,16 +1,56 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Organize identities with tags
 
 Create tags and assign them to identities so you can find and group devices.
+
+1. **Open an identity.** Go to **Identities** and open any identity.
+2. **Open the tag menu.** Click the tag icon. Its tooltip is **Add tag**. Then select **Create Tag**.
+3. **Name the tag.** In the **Create New Tag** dialog, type the tag name. To create several tags at once, separate them with commas, for example `warehouse,line3`.
+4. **Create the tag.** Click **Create tag**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Identities", "title": "Identities", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Rejected: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4", "hl": true},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"},
+      {"name": "arm-gripper", "sub": "did:scurid:0xB05e7f33…e64A1"}]}]},
+  {"nav": "Identities", "crumb": "Identities", "title": "rover-camera", "status": "Approved", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Create Tag", "hl": true}, {"label": "Assign Tags"}]},
+    {"t": "tabs", "items": ["General info", "Context", "Additional info"], "on": 0}]},
+  {"nav": "Identities", "crumb": "Identities", "title": "rover-camera", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["General info", "Context", "Additional info"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Device Identity", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "Tags", "value": "0 Tags found"}]}],
+   "dialog": {"title": "Create New Tag", "body": [
+      {"t": "field", "placeholder": "Tags are separated by ','", "value": "warehouse,line3", "hl": true}],
+    "actions": [{"label": "Cancel"}, {"label": "Create tag", "primary": true}]}},
+  {"nav": "Identities", "crumb": "Identities", "title": "rover-camera", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["General info", "Context", "Additional info"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Device Identity", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "Tags", "value": "0 Tags found"}]}],
+   "dialog": {"title": "Create New Tag", "body": [
+      {"t": "field", "placeholder": "Tags are separated by ','", "value": "warehouse,line3"}],
+    "actions": [{"label": "Cancel"}, {"label": "Create tag", "primary": true, "hl": true}]}}
+]}
+</script>
 
 A tag is a short label such as `warehouse` or `line3`. Tags are shared across the server: once a tag exists, you can assign it to any identity. An identity can have several tags.
 
 ## Create a tag
 
-1. Go to **Identities** and open any identity.
-2. Click the tag icon. Its tooltip is **Add tag**.
-3. Select **Create Tag**.
-4. In the **Create New Tag** dialog, type the tag name. To create several tags at once, separate them with commas, for example `warehouse,line3`.
-5. Click **Create tag**.
+The steps are in the guide at the top of this page.
 
 Use letters and digits only, with no spaces inside a name. If a name contains any other character, the dialog shows "Only alphanumeric characters and comma are allowed".
 

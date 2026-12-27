@@ -1,6 +1,39 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Collect logs from an agent
 
-Have an agent upload its log files to the server, then search and read them in the App. You can also request the most recent lines from a running agent without waiting for the next upload.
+Have an agent upload its log files to the server, then search and read them in the App.
+
+1. **Open the agent.** In the App, go to **Agents** and open the agent.
+2. **Open the Logs tab.** Open the **Logs** tab.
+3. **Enable log upload.** Turn on **Enable log uploads**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agents", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Revoked: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 0, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agents", "title": "Line 01 Rover", "status": "Approved", "body": [
+    {"t": "tabs", "items": ["Overview", "General info", "Logs", "Files"], "on": 2},
+    {"t": "switch", "label": "Enable log uploads", "on": true, "hl": true},
+    {"t": "switch", "label": "Delete logs after upload", "on": false},
+    {"t": "field", "label": "Log count", "value": "50"}]}
+]}
+</script>
+
+You can also request the most recent lines from a running agent without waiting for the next upload.
 
 ## Before you begin
 
@@ -9,9 +42,7 @@ Have an agent upload its log files to the server, then search and read them in t
 
 ## Enable log upload
 
-1. In the App, go to **Agents** and open the agent.
-2. Open the **Logs** tab.
-3. Turn on **Enable log uploads**.
+The steps are in the guide at the top of this page.
 
 The agent applies the setting the next time it synchronizes with the server, and then starts an upload.
 
