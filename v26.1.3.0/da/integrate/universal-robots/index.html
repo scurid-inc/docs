@@ -3305,6 +3305,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#run-a-fleet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run a fleet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Run a fleet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#try-a-fleet-with-ursim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try a fleet with URSim
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#things-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4882,6 +4910,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#run-a-fleet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run a fleet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Run a fleet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#try-a-fleet-with-ursim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try a fleet with URSim
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#things-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5161,6 +5217,79 @@ details = "data does not fit the data structure "&lt;name&gt;": row 0: field "ro
 <span class="w">  </span><span class="nt">"actual_execution_time"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.220608</span>
 <span class="p">}</span>
 </code></pre></div>
+<h2 id="run-a-fleet">Run a fleet</h2>
+<p>Each robot gets its own Edge Agent, and so its own identity. Run one copy of the utility for each robot.</p>
+<table>
+<thead>
+<tr>
+<th>For each robot</th>
+<th>What to set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edge Agent</td>
+<td>Install and approve one agent for the robot. Each agent has its own DID.</td>
+</tr>
+<tr>
+<td>Data structure</td>
+<td>Assign the same structure, for example <code>ur_robot</code>, to every agent.</td>
+</tr>
+<tr>
+<td>Destination</td>
+<td>Give every agent the same storage name to keep the fleet in one table, or a different name to give each robot its own table.</td>
+</tr>
+<tr>
+<td>Utility</td>
+<td>Start one copy with that robot's <code>--agentdid</code> and <code>--addr</code>.</td>
+</tr>
+<tr>
+<td>Controller address</td>
+<td>Each copy connects to RTDE at <code>localhost:30004</code>. Run it where that address reaches its own controller, or keep one copy of the script for each robot with the controller's IP address set, as in <a href="#step-3-start-the-robot-or-the-simulator">Step 3</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>For example, for three robots:</p>
+<table>
+<thead>
+<tr>
+<th>Robot</th>
+<th><code>--agentdid</code></th>
+<th><code>--addr</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robot 1</td>
+<td>DID of agent 1</td>
+<td>Local API of agent 1</td>
+</tr>
+<tr>
+<td>Robot 2</td>
+<td>DID of agent 2</td>
+<td>Local API of agent 2</td>
+</tr>
+<tr>
+<td>Robot 3</td>
+<td>DID of agent 3</td>
+<td>Local API of agent 3</td>
+</tr>
+</tbody>
+</table>
+<p>When the fleet shares one table, every row carries the <code>agent_did</code> of the robot that signed it. Use it to tell the robots apart in <strong>Data &gt; Device Data</strong> and in your own queries.</p>
+<h3 id="try-a-fleet-with-ursim">Try a fleet with URSim</h3>
+<p>You can run several simulators on one machine. Put them on a Docker network without forwarding their ports, so that they do not compete for port 30004:</p>
+<div class="highlight"><pre><span></span><code>docker<span class="w"> </span>network<span class="w"> </span>create<span class="w"> </span>ur-fleet
+docker<span class="w"> </span>run<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span>ursim-01<span class="w"> </span>--network<span class="w"> </span>ur-fleet<span class="w"> </span>--platform<span class="w"> </span>linux/amd64<span class="w"> </span>universalrobots/ursim_e-series
+docker<span class="w"> </span>run<span class="w"> </span>-d<span class="w"> </span>--name<span class="w"> </span>ursim-02<span class="w"> </span>--network<span class="w"> </span>ur-fleet<span class="w"> </span>--platform<span class="w"> </span>linux/amd64<span class="w"> </span>universalrobots/ursim_e-series
+</code></pre></div>
+<p>Then start one copy of the utility for each simulator, from the repository root. <code>--network container:ursim-01</code> lets the utility reach that simulator at <code>localhost:30004</code>:</p>
+<div class="highlight"><pre><span></span><code>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>--network<span class="w"> </span>container:ursim-01<span class="w"> </span>-v<span class="w"> </span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">"</span>:/ur:ro<span class="w"> </span>-w<span class="w"> </span>/ur<span class="w"> </span>python:3.12-slim<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>sh<span class="w"> </span>-c<span class="w"> </span><span class="s2">"pip3 install -q -r requirements.txt &amp;&amp; python3 rtde/ScuridURinterface.py \</span>
+<span class="s2">    --samples 10 --addr agent-01:4040 \</span>
+<span class="s2">    --agentdid did:scurid:0x0000000000000000000000000000000000000000"</span>
+</code></pre></div>
+<p>Replace <code>agent-01:4040</code> with the address of the Edge Agent for that simulator, and the DID with that agent's DID. The agent must be reachable from the <code>ur-fleet</code> network. Repeat the command for <code>ursim-02</code> with the second agent's address and DID.</p>
 <h2 id="things-to-know">Things to know</h2>
 <ul>
 <li>The utility talks to the Edge Agent without TLS, so run it on the same machine as the agent, or on a network you trust.</li>
