@@ -316,6 +316,9 @@ plugins:
   - search
 extra_css:
   - stylesheets/scurid.css
+  - stylesheets/guide.css
+extra_javascript:
+  - javascripts/guide.js
 markdown_extensions:
   # enables the tabs options on the pag
   - admonition

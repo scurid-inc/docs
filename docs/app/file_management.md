@@ -15,9 +15,10 @@ Following options allow you to manage the configuration for the file management:
 
 
 ## Uploading Files
-1. Navigate to the agent ![Logs](../img/v25-1-2-x/page1.png)
-2. Select the appropriate path needed for the upload ![Logs](../img/v25-1-2-x/page2.png)
-3. As the upload begins, the progress can be tracked both in the logs and also visually in the UI ![Logs](../img/v25-1-2-x/page3.png)
+1. Open **File Transfer** under **Data** in the menu on the left ![Logs](../img/v26-1-3/file-transfer-dark.png#only-dark) ![Logs](../img/v26-1-3/file-transfer-light.png#only-light)
+2. Click **Browse** to set the **File location**, enter the **Download path on agent**, and set **Automatic path creation** and **File persistence** as needed.
+3. Under **Select Agents for Bulk Transfer:**, select the agents and click **Start Bulk File Transfer**.
+4. As the upload begins, the progress can be tracked both in the logs and also visually in the UI ![Logs](../img/v25-1-2-x/page3.png)
 
 ## How does the behaviour change with different configurations?
 

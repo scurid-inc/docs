@@ -15,9 +15,10 @@ Scurid Edge Agent は、同期レートに従って、サーバーからデバ�
 
 
 ## ファイルのアップロード { #uploading-files }
-1. エージェントに移動します ![ログ](../img/v25-1-2-x/page1.png)
-2. アップロードに必要な適切なパスを選択します ![ログ](../img/v25-1-2-x/page2.png)
-3. アップロードが始まると、進行状況をログと UI の両方で確認できます ![ログ](../img/v25-1-2-x/page3.png)
+1. 左側のメニューの **Data** にある **File Transfer** を開きます ![ログ](../img/v26-1-3/file-transfer-dark.png#only-dark) ![ログ](../img/v26-1-3/file-transfer-light.png#only-light)
+2. **Browse** をクリックして **File location** を指定し、**Download path on agent** を入力して、必要に応じて **Automatic path creation** と **File persistence** を設定します。
+3. **Select Agents for Bulk Transfer:** でエージェントを選択し、**Start Bulk File Transfer** をクリックします。
+4. アップロードが始まると、進行状況をログと UI の両方で確認できます ![ログ](../img/v25-1-2-x/page3.png)
 
 ## 設定によって動作はどう変わりますか? { #how-does-the-behaviour-change-with-different-configurations }
 

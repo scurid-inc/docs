@@ -5,7 +5,7 @@ Scurid プラットフォームでは、特定のアイデンティティコン�
 2. パッケージのダウンロード対象となるアイデンティティが、すでに承認済みであること。  
 
 ## ステップ 1 :  Scurid App でファイルをステージングする { #step-1-stage-the-files-via-scurid-app }
-1. App にログインし、対象の承認済みアイデンティティに移動します ![承認済みアイデンティティ](img/approvedIdentityForUpload.png){ width=800 }
+1. App にログインし、対象の承認済みアイデンティティに移動します ![承認済みアイデンティティ](img/v26-1-3/identity-general-dark.png#only-dark){ width=800 } ![承認済みアイデンティティ](img/v26-1-3/identity-general-light.png#only-light){ width=800 }
 2. コンテキストメニューをクリックしてパスを追加します ![コンテキストメニュー - パスの追加](img/contextMenuAddPath.png){ width=800 }
 追加したパスはアイデンティティカードに表示されます  ![コンテキストメニュー - パスの追加](img/approvedIdentityWithPath.png){ width=800 }
 3. もう一度コンテキストメニューをクリックし、Upload Package オプションをクリックしてファイルをアップロードしステージングします ![コンテキストメニュー - パスの追加](img/uploadPackage.png){ width=800 }

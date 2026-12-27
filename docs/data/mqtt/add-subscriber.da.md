@@ -16,8 +16,8 @@ En abonnent modtager data fra agenter i én organisation. Hvis agenter fra flere
 ## Opret abonnenten { #create-the-subscriber }
 
 1. Åbn **Settings > General**.
-2. Klik på **Manage** i rækken **Subscribers**.
-3. Klik på **Add subscriber**.
+2. Klik på **Manage** i rækken **Subscribers**. ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
+3. Klik på **Add subscriber**. ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
 4. Indtast et **Name** på op til 100 tegn, for eksempel navnet på det modtagende system.
 5. Vælg **Organisation**. Listen indeholder de organisationer, der har MQTT-agenter. Vælg **No organisation** for agenter, der ikke tilhører nogen.
 6. Vælg under **Agents** alle de agenter, hvis data abonnenten skal modtage.

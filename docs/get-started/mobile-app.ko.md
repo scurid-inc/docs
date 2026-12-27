@@ -47,6 +47,11 @@
 | **Manage** | **Users**, **Roles** 및 **Organizations**. |
 | **Settings** | **Server connection**(SSH 포트 및 연결 QR 코드), **Identity approval**(**Auto Approve** 설정), **Server**(부하 및 용량, 관리자용) 및 **Log out**. |
 
+![Agents](../img/v26-1-3/ios-agents-dark.png#only-dark){ width=150 }![Agents](../img/v26-1-3/ios-agents-light.png#only-light){ width=150 }
+![Identities](../img/v26-1-3/ios-identities-dark.png#only-dark){ width=150 }![Identities](../img/v26-1-3/ios-identities-light.png#only-light){ width=150 }
+![Manage](../img/v26-1-3/ios-manage-dark.png#only-dark){ width=150 }![Manage](../img/v26-1-3/ios-manage-light.png#only-light){ width=150 }
+![Settings](../img/v26-1-3/ios-settings-dark.png#only-dark){ width=150 }![Settings](../img/v26-1-3/ios-settings-light.png#only-light){ width=150 }
+
 모바일 App은 서버에서 보낸 알림도 표시합니다.
 
 **Settings > Server connection**에서 서버 URL, 포트 및 토큰 만료는 읽기 전용입니다. 다른 서버에 연결하려면 로그아웃한 다음 로그인 화면에서 **Change server information**을 탭합니다.

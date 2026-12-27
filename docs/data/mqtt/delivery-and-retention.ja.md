@@ -30,7 +30,7 @@ QoS 0 でサブスクライブした場合、配信は最大 1 回になりま�
 管理者である必要があります。
 
 1. **Settings > General** を開きます。
-2. **Data retention** に、1 ～ 90 の日数を入力します。
+2. **Data retention** に、1 ～ 90 の日数を入力します。 ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
 3. **Save** をクリックします。
 
 新しい期間は、それ以降に保存されるレコードに適用されます。すでにサーバーにあるレコードには、保存時の期間がそのまま適用されます。

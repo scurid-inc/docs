@@ -21,6 +21,9 @@ Edge Agent が現在どのフラグで実行されているかを、エージェ
 
 iPhone と iPad では、**Agents** タブからエージェントを開き、**Flags** をタップします。
 
+![Agent details](../img/v26-1-3/ios-agent-detail-dark.png#only-dark){ width=260 }![Agent details](../img/v26-1-3/ios-agent-detail-light.png#only-light){ width=260 }
+![Runtime flags](../img/v26-1-3/ios-agent-flags-dark.png#only-dark){ width=260 }![Runtime flags](../img/v26-1-3/ios-agent-flags-light.png#only-light){ width=260 }
+
 ## 報告される内容 { #what-is-reported }
 
 エージェントは、受け付けるすべてのコマンドラインフラグを、有効になっている値とともに報告します。設定しなかったフラグは、デフォルト値で表示されます。空の値は `""` と表示されます。

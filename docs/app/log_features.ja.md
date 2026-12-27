@@ -10,13 +10,13 @@
 
 ## App ログにアクセスする { #access-app-logs }
 
-1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/v25-1-1-0/log_home.png)
-2. **App** をクリックします ![App ログ](../img/v25-1-1-0/app_log.png)
-3. App ログは、次のログレベルに分類されます ![ログレベル](../img/v25-1-1-0/log_level.png)
-4. ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます ![ウィジェット](../img/v25-1-1-0/log_daterange_filter.png)
-5. フリーテキストの検索バーで検索します ![検索](../img/v25-1-1-0/log_search.png)
+1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/v26-1-3/logs-menu-dark.png#only-dark) ![ログ](../img/v26-1-3/logs-menu-light.png#only-light)
+2. **App** をクリックします ![App ログ](../img/v26-1-3/app-log-dark.png#only-dark) ![App ログ](../img/v26-1-3/app-log-light.png#only-light)
+3. App ログは、次のログレベルに分類されます ![ログレベル](../img/v26-1-3/app-log-levels-dark.png#only-dark) ![ログレベル](../img/v26-1-3/app-log-levels-light.png#only-light)
+4. ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます ![ウィジェット](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![ウィジェット](../img/v26-1-3/log-edit-time-light.png#only-light)
+5. フリーテキストの検索バーで検索します ![検索](../img/v26-1-3/log-search-dark.png#only-dark) ![検索](../img/v26-1-3/log-search-light.png#only-light)
 
 ## アイデンティティログにアクセスする { #access-identity-logs }
-1. Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます ![アイデンティティログ](../img/v25-1-1-0/identity_log.png)
-2. アイデンティティログには、アイデンティティに対して実行されたすべてのアイデンティティワークフローアクションが含まれます。各アクションは、Platform アイデンティティを使って署名されます。これは、各お客様の Scurid バックエンドのデプロイに紐づく一意のアイデンティティです。ログは次の検索ボックスで検索します ![検索ボックス](../img/v25-1-1-0/search_in_id_log.png)
-3. より大きいページサイズを選ばない限り、各ページには 100 件が表示されます。続きを見るには、次のページに移動します ![ページ](../img/v25-1-1-0/log_pagination.png) 
+1. Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます ![アイデンティティログ](../img/v26-1-3/identity-log-dark.png#only-dark) ![アイデンティティログ](../img/v26-1-3/identity-log-light.png#only-light)
+2. アイデンティティログには、アイデンティティに対して実行されたすべてのアイデンティティワークフローアクションが含まれます。各アクションは、Platform アイデンティティを使って署名されます。これは、各お客様の Scurid バックエンドのデプロイに紐づく一意のアイデンティティです。ログは次の検索ボックスで検索します ![検索ボックス](../img/v26-1-3/identity-log-search-dark.png#only-dark) ![検索ボックス](../img/v26-1-3/identity-log-search-light.png#only-light)
+3. より大きいページサイズを選ばない限り、各ページには 100 件が表示されます。続きを見るには、次のページに移動します ![ページ](../img/v26-1-3/log-pagination-dark.png#only-dark) ![ページ](../img/v26-1-3/log-pagination-light.png#only-light) 

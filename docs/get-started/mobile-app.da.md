@@ -47,6 +47,11 @@ Mobilappen har fire faner.
 | **Manage** | **Users**, **Roles** og **Organizations**. |
 | **Settings** | **Server connection** (SSH-porten og QR-koden til forbindelsen), **Identity approval** (indstillingen **Auto Approve**), **Server** (belastning og kapacitet, for administratorer) og **Log out**. |
 
+![Agents](../img/v26-1-3/ios-agents-dark.png#only-dark){ width=150 }![Agents](../img/v26-1-3/ios-agents-light.png#only-light){ width=150 }
+![Identities](../img/v26-1-3/ios-identities-dark.png#only-dark){ width=150 }![Identities](../img/v26-1-3/ios-identities-light.png#only-light){ width=150 }
+![Manage](../img/v26-1-3/ios-manage-dark.png#only-dark){ width=150 }![Manage](../img/v26-1-3/ios-manage-light.png#only-light){ width=150 }
+![Settings](../img/v26-1-3/ios-settings-dark.png#only-dark){ width=150 }![Settings](../img/v26-1-3/ios-settings-light.png#only-light){ width=150 }
+
 Mobilappen viser også notifikationer fra serveren.
 
 Under **Settings > Server connection** er serverens URL, port og tokenudløb skrivebeskyttede. Hvis du vil forbinde til en anden server, skal du logge ud og derefter trykke på **Change server information** på loginskærmen.

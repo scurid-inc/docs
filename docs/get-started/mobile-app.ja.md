@@ -47,6 +47,11 @@
 | **Manage** | **Users**、**Roles**、**Organizations**。 |
 | **Settings** | **Server connection** (SSH ポートと接続用 QR コード)、**Identity approval** (**Auto Approve** 設定)、**Server** (負荷とキャパシティ。管理者向け)、**Log out**。 |
 
+![Agents](../img/v26-1-3/ios-agents-dark.png#only-dark){ width=150 }![Agents](../img/v26-1-3/ios-agents-light.png#only-light){ width=150 }
+![Identities](../img/v26-1-3/ios-identities-dark.png#only-dark){ width=150 }![Identities](../img/v26-1-3/ios-identities-light.png#only-light){ width=150 }
+![Manage](../img/v26-1-3/ios-manage-dark.png#only-dark){ width=150 }![Manage](../img/v26-1-3/ios-manage-light.png#only-light){ width=150 }
+![Settings](../img/v26-1-3/ios-settings-dark.png#only-dark){ width=150 }![Settings](../img/v26-1-3/ios-settings-light.png#only-light){ width=150 }
+
 モバイル App には、サーバーからの通知も表示されます。
 
 **Settings > Server connection** では、サーバーの URL、ポート、トークンの有効期限は読み取り専用です。別のサーバーに接続するには、ログアウトしてから、サインイン画面で **Change server information** をタップします。

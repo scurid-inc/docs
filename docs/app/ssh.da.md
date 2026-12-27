@@ -25,9 +25,9 @@ Selvom brugerne starter SSH-anmodninger fra agenten, er det agenten, der oprette
 
 ## Sådan starter du en SSH-tunnel { #how-to-start-an-ssh-tunnel }
 1. Start Scurid App.
-2. Gå til agentkortet ![page4](../img/v25-1-2-x/img4.png)
+2. Gå til agentkortet ![page4](../img/v26-1-3/agents-card-dark.png#only-dark) ![page4](../img/v26-1-3/agents-card-light.png#only-light)
 3. Sørg for, at agenten er online og forbundet til Scurid Server. Det kan du se på agentkortet, som viser den seneste forbindelsestilstand.
-4. Klik på SSH-ikonet øverst; en dialogboks åbnes og viser den aktuelle tilstand. Klik på **Connect**. ![page5](../img/v25-1-2-x/img5.png)
+4. Klik på SSH-ikonet øverst. App'en starter SSH-forbindelsen og åbner en dialogboks, der viser den aktuelle tilstand. ![page5](../img/v25-1-2-x/img5.png)
 5. Når SSH-tunnelen er klar, får du vist en CLI. ![page6](../img/v25-1-2-x/img6.png)
 6. Du kan lukke og genåbne agentkortet uden at lukke SSH-forbindelsen.
 7. Klik på **Disconnect** for at lukke SSH-forbindelsen korrekt.![page7](../img/v25-1-2-x/img7.png)

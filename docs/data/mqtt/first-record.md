@@ -102,7 +102,10 @@ The command prints nothing until a record arrives. Leave it running.
 
 ## 7. Send a record
 
-On the device, run this command with the DID of your agent. The App shows it on the agent's **General info** tab.
+On the device, run this command with the DID of your agent. The App shows it as **Agent Identity** on the agent's **General info** tab.
+
+![Agent General info tab](../../img/v26-1-3/agent-general-info-dark.png#only-dark)
+![Agent General info tab](../../img/v26-1-3/agent-general-info-light.png#only-light)
 
 ```shell
 grpcurl -plaintext -d '{

@@ -18,9 +18,9 @@
 에이전트가 IoT 하드웨어에 설치되어 성공적으로 실행되면 온보딩 요청을 보내며, 이 요청은 `Scurid App` 또는 `Scurid Backend's APIs`를 통해 검토할 수 있습니다.  
 
 ### Scurid App { #scurid-app }
-1. App을 실행하여 대기 중인 에이전트를 검토합니다 ![대기 중인 에이전트](../img/pendingagents.png){ width=800 }
+1. App을 실행하여 대기 중인 에이전트를 검토합니다 ![대기 중인 에이전트](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
 2. 검토하고 승인할 에이전트를 선택합니다. 에이전트는 ID와 함께 관련 하드웨어 세부 정보도 전송합니다 ![대기 중인 에이전트](../img/pendingAgentDetails.png){ width=800 } 
-3. 승인된 에이전트는 승인 목록에서 사용할 수 있습니다 ![대기 중인 에이전트](../img/approvedagent.png){ width=800 }
+3. 승인된 에이전트는 승인 목록에서 사용할 수 있습니다 ![대기 중인 에이전트](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
 
 
 ### Scurid 백엔드 API { #scurid-backends-apis }
@@ -43,8 +43,8 @@
 
 ID 자동 승인을 활성화하려면 ID 서브시스템에서 필요한 구성을 활성화합니다. 다음 방법으로 접근할 수 있습니다. 
 #### 옵션 1: App UI에서 활성화 { #option-1-enable-via-apps-ui }
-1. `Settings` 페이지로 이동합니다 ![일반 설정](../img/generalsettings.png){ width=800 }
-2. Identity로 전환하고 `Auto Approve` 설정을 활성화합니다 ![ID 설정](../img/identitiesAutoApproveOn.png){ width=800 } 
+1. `Settings` 페이지로 이동합니다 ![일반 설정](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![일반 설정](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
+2. Identity로 전환하고 `Auto Approve` 설정을 활성화합니다 ![ID 설정](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![ID 설정](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
 
 #### 옵션 2: 백엔드 API로 활성화 { #option-2-enable-via-backend-apis }
 1. `Subsystems`라는 API 엔드포인트 그룹에 두 개의 API가 있습니다.

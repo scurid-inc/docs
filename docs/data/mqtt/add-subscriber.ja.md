@@ -16,8 +16,8 @@
 ## サブスクライバーを作成する { #create-the-subscriber }
 
 1. **Settings > General** を開きます。
-2. **Subscribers** の行で **Manage** をクリックします。
-3. **Add subscriber** をクリックします。
+2. **Subscribers** の行で **Manage** をクリックします。 ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
+3. **Add subscriber** をクリックします。 ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
 4. **Name** を 100 文字以内で入力します。たとえば、受信側システムの名前を入力します。
 5. **Organisation** を選択します。リストには、MQTT エージェントを持つ組織が表示されます。どの組織にも属さないエージェントの場合は、**No organisation** を選択します。
 6. **Agents** で、サブスクライバーがデータを受信するエージェントをすべて選択します。

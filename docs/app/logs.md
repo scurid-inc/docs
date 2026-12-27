@@ -10,14 +10,14 @@ Logs are divided into two major categories :
 
 ## Access App Logs
 
-1. Launch the app, and access the Logs menu from the left ![Logs](../img/logs_menu.png)
-2. Click on **App** ![AppLogs](../img/app_log.png)
-3. App Logs are categorized under following log levels ![LogLevels](../img/app_log_options.png)
-4. Log are automatically filtered with moving 7 day window which can be adjusted from the datetime widget ![widget](../img/logdatetime_widget.png)
+1. Launch the app, and access the Logs menu from the left ![Logs](../img/v26-1-3/logs-menu-dark.png#only-dark) ![Logs](../img/v26-1-3/logs-menu-light.png#only-light)
+2. Click on **App** ![AppLogs](../img/v26-1-3/app-log-dark.png#only-dark) ![AppLogs](../img/v26-1-3/app-log-light.png#only-light)
+3. App Logs are categorized under following log levels ![LogLevels](../img/v26-1-3/app-log-levels-dark.png#only-dark) ![LogLevels](../img/v26-1-3/app-log-levels-light.png#only-light)
+4. Log are automatically filtered with moving 7 day window which can be adjusted from the datetime widget ![widget](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![widget](../img/v26-1-3/log-edit-time-light.png#only-light)
 
 ## Access Identity Logs
-1. Launch the app, and access the Logs menu from the left ![Logs](../img/logs_menu.png)
-2. Click on the Identity option under Logs menu to list identity logs from the last 14 days ![IdentityLog](../img/identity_log.png)
-3. Using the date time widget, log range can be adjusted ![widget](../img/logdatetime_widget.png)
+1. Launch the app, and access the Logs menu from the left ![Logs](../img/v26-1-3/logs-menu-dark.png#only-dark) ![Logs](../img/v26-1-3/logs-menu-light.png#only-light)
+2. Click on the Identity option under Logs menu to list identity logs from the last 14 days ![IdentityLog](../img/v26-1-3/identity-log-dark.png#only-dark) ![IdentityLog](../img/v26-1-3/identity-log-light.png#only-light)
+3. Using the date time widget, log range can be adjusted ![widget](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![widget](../img/v26-1-3/log-edit-time-light.png#only-light)
 4. Identity log contains all the identity workflow action performed on the identity. Each of these actions are signed using the Platform identity, which is the unique identity bound to each customer's deployment of Scurid backend.
 5. This also means, this makes identity logs tamper evident out of the box, without any special configuration! 

@@ -16,8 +16,8 @@
 ## 구독자 생성 { #create-the-subscriber }
 
 1. **Settings > General**을 엽니다.
-2. **Subscribers** 행에서 **Manage**를 클릭합니다.
-3. **Add subscriber**를 클릭합니다.
+2. **Subscribers** 행에서 **Manage**를 클릭합니다. ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
+3. **Add subscriber**를 클릭합니다. ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
 4. 최대 100자의 **Name**을 입력합니다. 예를 들어 수신 시스템의 이름을 사용합니다.
 5. **Organisation**을 선택합니다. 목록에는 MQTT 에이전트가 있는 조직이 표시됩니다. 어느 조직에도 속하지 않는 에이전트의 경우 **No organisation**을 선택합니다.
 6. **Agents**에서 구독자가 데이터를 수신할 모든 에이전트를 선택합니다.

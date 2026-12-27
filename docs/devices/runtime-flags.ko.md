@@ -21,6 +21,9 @@ Edge Agent가 현재 어떤 플래그로 실행 중인지 에이전트가 직접
 
 iPhone 및 iPad에서는 **Agents** 탭에서 에이전트를 열고 **Flags**를 탭합니다.
 
+![Agent details](../img/v26-1-3/ios-agent-detail-dark.png#only-dark){ width=260 }![Agent details](../img/v26-1-3/ios-agent-detail-light.png#only-light){ width=260 }
+![Runtime flags](../img/v26-1-3/ios-agent-flags-dark.png#only-dark){ width=260 }![Runtime flags](../img/v26-1-3/ios-agent-flags-light.png#only-light){ width=260 }
+
 ## 보고되는 내용 { #what-is-reported }
 
 에이전트는 자신이 허용하는 모든 명령줄 플래그를 현재 적용 중인 값과 함께 보고합니다. 설정하지 않은 플래그는 기본값으로 나열됩니다. 빈 값은 `""`로 표시됩니다.

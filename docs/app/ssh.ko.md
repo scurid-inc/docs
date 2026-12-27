@@ -25,9 +25,9 @@ SSH 요청은 사용자가 Agent에서 시작하지만, 서버와 리버스 SSH 
 
 ## SSH 터널을 시작하는 방법 { #how-to-start-an-ssh-tunnel }
 1. Scurid App을 시작합니다.
-2. Agent 카드로 이동합니다 ![page4](../img/v25-1-2-x/img4.png)
+2. Agent 카드로 이동합니다 ![page4](../img/v26-1-3/agents-card-dark.png#only-dark) ![page4](../img/v26-1-3/agents-card-light.png#only-light)
 3. Agent가 온라인 상태이고 Scurid Server에 연결되어 있는지 확인합니다. 마지막 연결 상태를 보여 주는 Agent 카드에서 확인할 수 있습니다.
-4. 상단의 SSH 아이콘을 클릭하면 현재 상태를 보여 주는 대화 상자가 열립니다. **Connect**를 클릭합니다. ![page5](../img/v25-1-2-x/img5.png)
+4. 상단의 SSH 아이콘을 클릭합니다. App이 SSH 연결을 시작하고 현재 상태를 보여 주는 대화 상자가 열립니다. ![page5](../img/v25-1-2-x/img5.png)
 5. SSH 터널이 준비되면 CLI가 표시됩니다. ![page6](../img/v25-1-2-x/img6.png)
 6. SSH 연결을 닫지 않고도 에이전트 카드를 닫았다가 다시 열 수 있습니다.
 7. SSH 연결을 올바르게 닫으려면 **Disconnect**을 클릭합니다.![page7](../img/v25-1-2-x/img7.png)

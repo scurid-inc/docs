@@ -125,9 +125,9 @@ ID를 생성하면 `did:scurid:0xe8051e21cBaD5E4BdcaA86D20d06DF2667E098b0`와 �
 ## 3단계. 대기 중인 ID 검토 { #step-3-review-pending-identity }
 
 1. Scurid App의 `Identities` > `Pending` 목록으로 이동하여 대기 중인 ID를 검토합니다. 
-2. 승인할 대기 중인 ID를 선택합니다 ![대기 중인 ID](img/pendingId_UI.png){ width=800 }
+2. 승인할 대기 중인 ID를 선택합니다 ![대기 중인 ID](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![대기 중인 ID](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
 3. ID에 첨부된 디바이스 컨텍스트를 검토할 수 있습니다. **Approve**를 클릭합니다.
-4. 승인된 ID는 승인 목록에서 확인할 수 있습니다 ![승인된 ID](img/approvedID.png){ width=800 }
-5. ID와 함께 기록된 디바이스 컨텍스트는 해시되어 각 ID에 바인딩되며, ID의 제네시스 정보 역할을 합니다. ![승인된 ID의 디바이스 컨텍스트](img/approvedid-devicectx.png){ width=800 }
+4. 승인된 ID는 승인 목록에서 확인할 수 있습니다 ![승인된 ID](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![승인된 ID](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
+5. ID와 함께 기록된 디바이스 컨텍스트는 해시되어 각 ID에 바인딩되며, ID의 제네시스 정보 역할을 합니다. ![승인된 ID의 디바이스 컨텍스트](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![승인된 ID의 디바이스 컨텍스트](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
 
 승인되면 ID의 워크플로가 완료되며, IoT 플랫폼이나 분석 플랫폼 등 다양한 플랫폼에서 사용할 수 있습니다.

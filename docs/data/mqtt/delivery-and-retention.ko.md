@@ -30,7 +30,7 @@ QoS 0으로 구독하면 최대 한 번 전달됩니다. 즉, 레코드는 전�
 관리자 권한이 필요합니다.
 
 1. **Settings > General**을 엽니다.
-2. **Data retention**에 1에서 90 사이의 일수를 입력합니다.
+2. **Data retention**에 1에서 90 사이의 일수를 입력합니다. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
 3. **Save**를 클릭합니다.
 
 새 기간은 그 이후에 저장되는 레코드에 적용됩니다. 이미 서버에 있는 레코드는 저장될 때의 기간을 유지합니다.

@@ -15,9 +15,10 @@ Scurid Edge Agent는 동기화 주기에 따라 서버에서 디바이스로 파
 
 
 ## 파일 업로드 { #uploading-files }
-1. 에이전트로 이동합니다 ![로그](../img/v25-1-2-x/page1.png)
-2. 업로드에 필요한 경로를 선택합니다 ![로그](../img/v25-1-2-x/page2.png)
-3. 업로드가 시작되면 로그와 UI 모두에서 진행 상황을 추적할 수 있습니다 ![로그](../img/v25-1-2-x/page3.png)
+1. 왼쪽 메뉴의 **Data** 아래에서 **File Transfer**를 엽니다 ![로그](../img/v26-1-3/file-transfer-dark.png#only-dark) ![로그](../img/v26-1-3/file-transfer-light.png#only-light)
+2. **Browse**를 클릭하여 **File location**을 지정하고 **Download path on agent**를 입력한 다음 필요에 따라 **Automatic path creation**과 **File persistence**를 설정합니다.
+3. **Select Agents for Bulk Transfer:**에서 에이전트를 선택하고 **Start Bulk File Transfer**를 클릭합니다.
+4. 업로드가 시작되면 로그와 UI 모두에서 진행 상황을 추적할 수 있습니다 ![로그](../img/v25-1-2-x/page3.png)
 
 ## 구성에 따라 동작이 어떻게 달라지나요? { #how-does-the-behaviour-change-with-different-configurations }
 

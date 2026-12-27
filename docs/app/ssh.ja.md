@@ -25,9 +25,9 @@ SSH リクエストはユーザーがエージェントから開始しますが�
 
 ## SSH トンネルを開始する方法 { #how-to-start-an-ssh-tunnel }
 1. Scurid App を起動します。
-2. エージェントカードに移動します ![page4](../img/v25-1-2-x/img4.png)
+2. エージェントカードに移動します ![page4](../img/v26-1-3/agents-card-dark.png#only-dark) ![page4](../img/v26-1-3/agents-card-light.png#only-light)
 3. エージェントがオンラインで、Scurid Server に接続されていることを確認します。これは、最後の接続状態を表示するエージェントカードで確認できます。
-4. 上部の SSH アイコンをクリックします。ダイアログが開き、現在の状態が表示されます。**Connect** をクリックします。 ![page5](../img/v25-1-2-x/img5.png)
+4. 上部の SSH アイコンをクリックします。App が SSH 接続を開始し、現在の状態を示すダイアログが開きます。 ![page5](../img/v25-1-2-x/img5.png)
 5. SSH トンネルの準備ができると、CLI が表示されます。 ![page6](../img/v25-1-2-x/img6.png)
 6. SSH 接続を閉じずに、エージェントカードを閉じたり開き直したりできます。
 7. SSH 接続を正しく閉じるには、**Disconnect** をクリックします。![page7](../img/v25-1-2-x/img7.png)

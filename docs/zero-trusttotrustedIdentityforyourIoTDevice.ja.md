@@ -125,9 +125,9 @@ Scurid バックエンドのデプロイ先に応じて、アドレスを渡す�
 ## ステップ 3. 保留中のアイデンティティを確認する { #step-3-review-pending-identity }
 
 1. Scurid App の `Identities` > `Pending` リストに移動し、保留中のアイデンティティを確認します 
-2. 承認する保留中のアイデンティティを選択します ![保留中のアイデンティティ](img/pendingId_UI.png){ width=800 }
+2. 承認する保留中のアイデンティティを選択します ![保留中のアイデンティティ](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![保留中のアイデンティティ](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
 3. アイデンティティに添付されたデバイスコンテキストを確認できます。**Approve** をクリックします
-4. 承認されたアイデンティティは、承認済みリストで確認できます ![承認済みアイデンティティ](img/approvedID.png){ width=800 }
-5. アイデンティティとともに記録されたデバイスコンテキストはハッシュ化され、各アイデンティティに紐づけられて、アイデンティティの起源情報となります。 ![承認済み ID のデバイスコンテキスト](img/approvedid-devicectx.png){ width=800 }
+4. 承認されたアイデンティティは、承認済みリストで確認できます ![承認済みアイデンティティ](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![承認済みアイデンティティ](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
+5. アイデンティティとともに記録されたデバイスコンテキストはハッシュ化され、各アイデンティティに紐づけられて、アイデンティティの起源情報となります。 ![承認済み ID のデバイスコンテキスト](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![承認済み ID のデバイスコンテキスト](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
 
 承認されるとアイデンティティのワークフローは完了し、IoT プラットフォームや分析プラットフォームなど、さまざまなプラットフォームで利用できるようになります。

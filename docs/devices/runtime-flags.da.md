@@ -21,6 +21,9 @@ Klik på **Flags** igen eller på lukkeknappen for at lukke panelet.
 
 På iPhone og iPad skal du åbne agenten fra fanen **Agents** og trykke på **Flags**.
 
+![Agent details](../img/v26-1-3/ios-agent-detail-dark.png#only-dark){ width=260 }![Agent details](../img/v26-1-3/ios-agent-detail-light.png#only-light){ width=260 }
+![Runtime flags](../img/v26-1-3/ios-agent-flags-dark.png#only-dark){ width=260 }![Runtime flags](../img/v26-1-3/ios-agent-flags-light.png#only-light){ width=260 }
+
 ## Hvad der rapporteres { #what-is-reported }
 
 Agenten rapporterer alle de kommandolinjeflag, den accepterer, med den gældende værdi. Flag, du ikke har sat, vises med deres standardværdi. En tom værdi vises som `""`.

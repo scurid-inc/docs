@@ -18,9 +18,9 @@ Agent-frameworket gør det som en del af kernefunktionaliteten muligt for dine e
 Når agenten er installeret og kører korrekt på IoT-hardware, sender den en onboarding-anmodning, som kan gennemgås enten via `Scurid App` eller `Scurid Backend's APIs`  
 
 ### Scurid App { #scurid-app }
-1. Start appen for at gennemgå de afventende agenter ![afventende agenter](../img/pendingagents.png){ width=800 }
+1. Start appen for at gennemgå de afventende agenter ![afventende agenter](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
 2. Vælg den agent, der skal gennemgås og godkendes. Bemærk, at agenten sammen med sin identitet også sender de tilhørende hardwareoplysninger ![afventende agenter](../img/pendingAgentDetails.png){ width=800 } 
-3. Når agenten er godkendt, er den klar til brug på listen over godkendte agenter ![afventende agenter](../img/approvedagent.png){ width=800 }
+3. Når agenten er godkendt, er den klar til brug på listen over godkendte agenter ![afventende agenter](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
 
 
 ### Scurid-backendens API'er { #scurid-backends-apis }
@@ -43,8 +43,8 @@ Som standard er dette slået fra, så identiteterne skal godkendes manuelt.
 
 For at slå automatisk godkendelse af identiteter til skal du aktivere den nødvendige konfiguration i ID-subsystemet, som kan tilgås via 
 #### Mulighed 1 : Aktivér via appens brugerflade { #option-1-enable-via-apps-ui }
-1. Gå til siden `Settings` ![generelle indstillinger](../img/generalsettings.png){ width=800 }
-2. Skift til Identity, og slå indstillingen `Auto Approve` til ![id-indstillinger](../img/identitiesAutoApproveOn.png){ width=800 } 
+1. Gå til siden `Settings` ![generelle indstillinger](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![generelle indstillinger](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
+2. Skift til Identity, og slå indstillingen `Auto Approve` til ![id-indstillinger](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![id-indstillinger](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
 
 #### Mulighed 2 : Aktivér via backendens API'er { #option-2-enable-via-backend-apis }
 1. API-endpointgruppen `Subsystems`, som indeholder to API'er

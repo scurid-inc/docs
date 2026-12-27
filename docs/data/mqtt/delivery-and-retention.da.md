@@ -30,7 +30,7 @@ Et hul i `seq` betyder, at en post udløb, før den blev leveret, eller blev afv
 Du skal være administrator.
 
 1. Åbn **Settings > General**.
-2. Indtast antallet af dage, fra 1 til 90, i **Data retention**.
+2. Indtast antallet af dage, fra 1 til 90, i **Data retention**. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
 3. Klik på **Save**.
 
 Den nye periode gælder for poster, der gemmes fra da af. Poster, der allerede ligger på serveren, beholder den periode, de blev gemt med.

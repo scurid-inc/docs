@@ -17,8 +17,8 @@ A subscriber receives data from agents of one organization. To deliver agents of
 ## Create the subscriber
 
 1. Open **Settings > General**.
-2. In the **Subscribers** row, click **Manage**.
-3. Click **Add subscriber**.
+2. In the **Subscribers** row, click **Manage**. ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
+3. Click **Add subscriber**. ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
 4. Enter a **Name** of up to 100 characters, for example the name of the receiving system. The App names the certificate files after it: `my-system` gives `my-system.crt`.
 5. Choose the **Organisation**. The list holds the organizations that have MQTT agents. Choose **No organisation** for agents that belong to none.
 6. Under **Agents**, select every agent whose data the subscriber receives.

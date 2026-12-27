@@ -10,14 +10,14 @@
 
 ## App ログにアクセスする { #access-app-logs }
 
-1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/logs_menu.png)
-2. **App** をクリックします ![App ログ](../img/app_log.png)
-3. App ログは、次のログレベルに分類されます ![ログレベル](../img/app_log_options.png)
-4. ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます ![ウィジェット](../img/logdatetime_widget.png)
+1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/v26-1-3/logs-menu-dark.png#only-dark) ![ログ](../img/v26-1-3/logs-menu-light.png#only-light)
+2. **App** をクリックします ![App ログ](../img/v26-1-3/app-log-dark.png#only-dark) ![App ログ](../img/v26-1-3/app-log-light.png#only-light)
+3. App ログは、次のログレベルに分類されます ![ログレベル](../img/v26-1-3/app-log-levels-dark.png#only-dark) ![ログレベル](../img/v26-1-3/app-log-levels-light.png#only-light)
+4. ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます ![ウィジェット](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![ウィジェット](../img/v26-1-3/log-edit-time-light.png#only-light)
 
 ## アイデンティティログにアクセスする { #access-identity-logs }
-1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/logs_menu.png)
-2. Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます ![アイデンティティログ](../img/identity_log.png)
-3. 日時ウィジェットを使って、ログの範囲を調整できます ![ウィジェット](../img/logdatetime_widget.png)
+1. App を起動し、左側から Logs メニューにアクセスします ![ログ](../img/v26-1-3/logs-menu-dark.png#only-dark) ![ログ](../img/v26-1-3/logs-menu-light.png#only-light)
+2. Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます ![アイデンティティログ](../img/v26-1-3/identity-log-dark.png#only-dark) ![アイデンティティログ](../img/v26-1-3/identity-log-light.png#only-light)
+3. 日時ウィジェットを使って、ログの範囲を調整できます ![ウィジェット](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![ウィジェット](../img/v26-1-3/log-edit-time-light.png#only-light)
 4. アイデンティティログには、アイデンティティに対して実行されたすべてのアイデンティティワークフローアクションが含まれます。各アクションは、Platform アイデンティティを使って署名されます。これは、各お客様の Scurid バックエンドのデプロイに紐づく一意のアイデンティティです。
 5. つまり、アイデンティティログは、特別な設定をしなくても最初から改ざんを検知できます。 

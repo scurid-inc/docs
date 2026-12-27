@@ -25,9 +25,9 @@ While users initiate SSH requests from the Agent, it is the Agent that establish
 
 ## How to Start an SSH Tunnel
 1. Start the Scurid app.
-2. Navigate to the Agent card ![page4](../img/v25-1-2-x/img4.png)
+2. Navigate to the Agent card ![page4](../img/v26-1-3/agents-card-dark.png#only-dark) ![page4](../img/v26-1-3/agents-card-light.png#only-light)
 3. Ensure that the Agent is online and connected to the Scurid Server. This can be checked on the Agent card which shows the last connection state.
-4. Click on the SSH icon at the top; a dialog opens showing the current state. Click **Connect**. ![page5](../img/v25-1-2-x/img5.png)
+4. Click on the SSH icon at the top. The App starts the SSH connection and opens a dialog showing the current state. ![page5](../img/v25-1-2-x/img5.png)
 5. Once the SSH tunnel is ready, a CLI will be presented to you. ![page6](../img/v25-1-2-x/img6.png)
 6. You can close and reopen the agent card without closing the SSH connection.
 7. To properly close the SSH connection, click on **Disconnect**.![page7](../img/v25-1-2-x/img7.png)

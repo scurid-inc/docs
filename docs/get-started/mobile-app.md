@@ -47,6 +47,11 @@ The mobile App has four tabs.
 | **Manage** | **Users**, **Roles** and **Organizations**. |
 | **Settings** | **Server connection** (the SSH port and the connection QR code), **Identity approval** (the **Auto Approve** setting), **Server** (load and capacity, for administrators) and **Log out**. |
 
+![Agents](../img/v26-1-3/ios-agents-dark.png#only-dark){ width=150 }![Agents](../img/v26-1-3/ios-agents-light.png#only-light){ width=150 }
+![Identities](../img/v26-1-3/ios-identities-dark.png#only-dark){ width=150 }![Identities](../img/v26-1-3/ios-identities-light.png#only-light){ width=150 }
+![Manage](../img/v26-1-3/ios-manage-dark.png#only-dark){ width=150 }![Manage](../img/v26-1-3/ios-manage-light.png#only-light){ width=150 }
+![Settings](../img/v26-1-3/ios-settings-dark.png#only-dark){ width=150 }![Settings](../img/v26-1-3/ios-settings-light.png#only-light){ width=150 }
+
 The mobile App also shows notifications from the server.
 
 In **Settings > Server connection**, the server URL, port and token expiry are read-only. To connect to a different server, log out, then tap **Change server information** on the sign-in screen.

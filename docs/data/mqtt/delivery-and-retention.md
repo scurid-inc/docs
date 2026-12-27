@@ -30,7 +30,7 @@ A gap in `seq` means a record expired before it was delivered, or was refused by
 You need to be an administrator.
 
 1. Open **Settings > General**.
-2. In **Data retention**, enter the number of days, from 1 to 90.
+2. In **Data retention**, enter the number of days, from 1 to 90. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
 3. Click **Save**.
 
 The new period applies to records stored from then on. Records already on the server keep the period they were stored with.

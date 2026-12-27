@@ -10,14 +10,14 @@ Logge er opdelt i to hovedkategorier :
 
 ## Få adgang til App-logge { #access-app-logs }
 
-1. Start appen, og åbn menuen Logs i venstre side ![Logge](../img/logs_menu.png)
-2. Klik på **App** ![AppLogge](../img/app_log.png)
-3. App-logge er kategoriseret under følgende logniveauer ![Logniveauer](../img/app_log_options.png)
-4. Logge filtreres automatisk med et glidende vindue på 7 dage, som kan justeres i dato- og tidswidgetten ![widget](../img/logdatetime_widget.png)
+1. Start appen, og åbn menuen Logs i venstre side ![Logge](../img/v26-1-3/logs-menu-dark.png#only-dark) ![Logge](../img/v26-1-3/logs-menu-light.png#only-light)
+2. Klik på **App** ![AppLogge](../img/v26-1-3/app-log-dark.png#only-dark) ![AppLogge](../img/v26-1-3/app-log-light.png#only-light)
+3. App-logge er kategoriseret under følgende logniveauer ![Logniveauer](../img/v26-1-3/app-log-levels-dark.png#only-dark) ![Logniveauer](../img/v26-1-3/app-log-levels-light.png#only-light)
+4. Logge filtreres automatisk med et glidende vindue på 7 dage, som kan justeres i dato- og tidswidgetten ![widget](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![widget](../img/v26-1-3/log-edit-time-light.png#only-light)
 
 ## Få adgang til identitetslogge { #access-identity-logs }
-1. Start appen, og åbn menuen Logs i venstre side ![Logge](../img/logs_menu.png)
-2. Klik på Identity under menuen Logs for at få vist identitetslogge fra de seneste 14 dage ![Identitetslog](../img/identity_log.png)
-3. Logintervallet kan justeres med dato- og tidswidgetten ![widget](../img/logdatetime_widget.png)
+1. Start appen, og åbn menuen Logs i venstre side ![Logge](../img/v26-1-3/logs-menu-dark.png#only-dark) ![Logge](../img/v26-1-3/logs-menu-light.png#only-light)
+2. Klik på Identity under menuen Logs for at få vist identitetslogge fra de seneste 14 dage ![Identitetslog](../img/v26-1-3/identity-log-dark.png#only-dark) ![Identitetslog](../img/v26-1-3/identity-log-light.png#only-light)
+3. Logintervallet kan justeres med dato- og tidswidgetten ![widget](../img/v26-1-3/log-edit-time-dark.png#only-dark) ![widget](../img/v26-1-3/log-edit-time-light.png#only-light)
 4. Identitetsloggen indeholder alle de workflowhandlinger, der er udført på identiteten. Hver af disse handlinger er signeret med platformsidentiteten, som er den unikke identitet, der er bundet til hver kundes installation af Scurid-backenden.
 5. Det betyder også, at identitetslogge er manipulationssikrede fra start, uden nogen særlig konfiguration! 

@@ -125,9 +125,9 @@ Med API'et `RegisterDeviceIdentity` kan IoT-softwaren på din enhed sende den ny
 ## Trin 3. Gennemgå den afventende identitet { #step-3-review-pending-identity }
 
 1. Gå til listen `Identities` > `Pending` i Scurid App for at gennemgå de afventende identiteter 
-2. Vælg den afventende identitet, der skal godkendes ![afventende identitet](img/pendingId_UI.png){ width=800 }
+2. Vælg den afventende identitet, der skal godkendes ![afventende identitet](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![afventende identitet](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
 3. Bemærk, at du kan gennemgå den enhedskontekst, der er knyttet til identiteten. Klik på **Approve**
-4. Når identiteten er godkendt, kan den ses på listen over godkendte identiteter ![godkendt identitet](img/approvedID.png){ width=800 }
-5. Enhedskonteksten, der registreres sammen med identiteten, hashes og bindes til hver identitet og fungerer som identitetens genesis-information. ![Enhedskontekst for godkendt ID](img/approvedid-devicectx.png){ width=800 }
+4. Når identiteten er godkendt, kan den ses på listen over godkendte identiteter ![godkendt identitet](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![godkendt identitet](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
+5. Enhedskonteksten, der registreres sammen med identiteten, hashes og bindes til hver identitet og fungerer som identitetens genesis-information. ![Enhedskontekst for godkendt ID](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![Enhedskontekst for godkendt ID](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
 
 Når identiteten er godkendt, er dens workflow afsluttet, og den er klar til brug med en række forskellige platforme som f.eks. IoT- eller analyseplatforme.

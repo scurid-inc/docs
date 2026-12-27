@@ -18,9 +18,9 @@
 エージェントが IoT ハードウェアにインストールされ、正常に実行されると、オンボーディングリクエストが送信されます。このリクエストは `Scurid App` または `Scurid Backend's APIs` のいずれかで確認できます  
 
 ### Scurid App { #scurid-app }
-1. App を起動し、保留中のエージェントを確認します ![保留中のエージェント](../img/pendingagents.png){ width=800 }
+1. App を起動し、保留中のエージェントを確認します ![保留中のエージェント](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
 2. 確認して承認するエージェントを選択します。エージェントアイデンティティとともに、関連するハードウェアの詳細も送信されていることに注目してください ![保留中のエージェント](../img/pendingAgentDetails.png){ width=800 } 
-3. 承認されたエージェントは、承認済みリストから利用できるようになります ![保留中のエージェント](../img/approvedagent.png){ width=800 }
+3. 承認されたエージェントは、承認済みリストから利用できるようになります ![保留中のエージェント](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
 
 
 ### Scurid バックエンドの API { #scurid-backends-apis }
@@ -43,8 +43,8 @@
 
 アイデンティティの自動承認を有効にするには、ID サブシステムで必要な設定を有効にします。この設定には次の方法でアクセスできます 
 #### オプション 1 : App の UI で有効にする { #option-1-enable-via-apps-ui }
-1. `Settings` ページに移動します ![一般設定](../img/generalsettings.png){ width=800 }
-2. Identity に切り替え、`Auto Approve` 設定を有効にします ![ID 設定](../img/identitiesAutoApproveOn.png){ width=800 } 
+1. `Settings` ページに移動します ![一般設定](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![一般設定](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
+2. Identity に切り替え、`Auto Approve` 設定を有効にします ![ID 設定](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![ID 設定](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
 
 #### オプション 2 : バックエンド API で有効にする { #option-2-enable-via-backend-apis }
 1. `Subsystems` という名前の API エンドポイントグループに、2 つの API が含まれています

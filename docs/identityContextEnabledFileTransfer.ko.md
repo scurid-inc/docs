@@ -5,7 +5,7 @@ Scurid 플랫폼을 사용하면 특정 ID 컨텍스트를 지정하여 IoT 엣�
 2. 패키지를 다운로드할 ID가 이미 승인되어 있어야 합니다.  
 
 ## 1단계: Scurid App에서 파일 스테이징 { #step-1-stage-the-files-via-scurid-app }
-1. App에 로그인하고 원하는 승인된 ID로 이동합니다 ![승인된 ID](img/approvedIdentityForUpload.png){ width=800 }
+1. App에 로그인하고 원하는 승인된 ID로 이동합니다 ![승인된 ID](img/v26-1-3/identity-general-dark.png#only-dark){ width=800 } ![승인된 ID](img/v26-1-3/identity-general-light.png#only-light){ width=800 }
 2. 컨텍스트 메뉴를 클릭하여 경로를 추가합니다 ![컨텍스트 메뉴 - 경로 추가](img/contextMenuAddPath.png){ width=800 }
 추가된 경로는 ID 카드에 표시됩니다  ![컨텍스트 메뉴 - 경로 추가](img/approvedIdentityWithPath.png){ width=800 }
 3. 컨텍스트 메뉴를 다시 클릭하고 Upload Package 옵션을 클릭하여 파일을 업로드하고 스테이징합니다 ![컨텍스트 메뉴 - 경로 추가](img/uploadPackage.png){ width=800 }

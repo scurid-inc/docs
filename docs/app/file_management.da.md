@@ -15,9 +15,10 @@ Med følgende indstillinger kan du styre konfigurationen af filhåndteringen:
 
 
 ## Upload af filer { #uploading-files }
-1. Gå til agenten ![Logge](../img/v25-1-2-x/page1.png)
-2. Vælg den sti, der skal bruges til uploaden ![Logge](../img/v25-1-2-x/page2.png)
-3. Når uploaden går i gang, kan forløbet følges både i loggene og visuelt i brugerfladen ![Logge](../img/v25-1-2-x/page3.png)
+1. Åbn **File Transfer** under **Data** i menuen til venstre ![Logge](../img/v26-1-3/file-transfer-dark.png#only-dark) ![Logge](../img/v26-1-3/file-transfer-light.png#only-light)
+2. Klik på **Browse** for at angive **File location**, indtast **Download path on agent**, og indstil **Automatic path creation** og **File persistence** efter behov.
+3. Vælg agenterne under **Select Agents for Bulk Transfer:**, og klik på **Start Bulk File Transfer**.
+4. Når uploaden går i gang, kan forløbet følges både i loggene og visuelt i brugerfladen ![Logge](../img/v25-1-2-x/page3.png)
 
 ## Hvordan ændrer adfærden sig med forskellige konfigurationer? { #how-does-the-behaviour-change-with-different-configurations }
 

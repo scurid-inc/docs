@@ -5,7 +5,7 @@ Scurid-platformen gør det muligt at levere filer til dine IoT edge-enheder med 
 2. Den identitet, som pakkerne hentes til, skal allerede være godkendt.  
 
 ## Trin 1 :  Klargør filerne via Scurid App { #step-1-stage-the-files-via-scurid-app }
-1. Log ind i appen, og gå til den ønskede godkendte identitet ![godkendt identitet](img/approvedIdentityForUpload.png){ width=800 }
+1. Log ind i appen, og gå til den ønskede godkendte identitet ![godkendt identitet](img/v26-1-3/identity-general-dark.png#only-dark){ width=800 } ![godkendt identitet](img/v26-1-3/identity-general-light.png#only-light){ width=800 }
 2. Klik på kontekstmenuen for at tilføje stien ![kontekstmenu – tilføj sti](img/contextMenuAddPath.png){ width=800 }
 Når stien er tilføjet, vises den på identitetskortet  ![kontekstmenu – tilføj sti](img/approvedIdentityWithPath.png){ width=800 }
 3. Klik på kontekstmenuen igen, og vælg Upload Package for at uploade og klargøre filerne ![kontekstmenu – tilføj sti](img/uploadPackage.png){ width=800 }

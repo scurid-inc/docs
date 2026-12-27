@@ -1,9 +1,99 @@
-# View an agent's runtime flags
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" data-step="1" data-platform="desktop" markdown>
+<div class="sg__text" markdown>
+
+# View runtime flags
+
+Check how an approved Edge Agent started without signing in to the device.
+
+<ol class="sg__steps">
+<li class="is-on"><button type="button" class="sg__step" aria-current="step"><span class="sg__num">01</span><span class="sg__name">Open an agent</span><span class="sg__how">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</span></button></li>
+<li><button type="button" class="sg__step"><span class="sg__num">02</span><span class="sg__name">Find Flags</span><span class="sg__how"><span class="sg-d">Click</span><span class="sg-p">Tap</span> <strong>Flags</strong> below the agent’s name to see its last reported settings.</span></button></li>
+<li><button type="button" class="sg__step"><span class="sg__num">03</span><span class="sg__name">Check the interval</span><span class="sg__how">Read <strong>syncrate</strong>. In this example, the agent checks in every 10 seconds.</span></button></li>
+</ol>
+<p class="sg__now" aria-live="polite">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</p>
+<div class="sg__nav"><button type="button" class="sg__back" disabled>Back</button><button type="button" class="sg__next" data-restart="Start again">Next step   →</button></div>
+
+</div>
+<div class="sg__panel">
+<div class="sg__in">
+<div class="sg__bar">
+<div class="sg__plat" role="group" aria-label="Preview"><button type="button" data-platform="desktop" aria-pressed="true">Desktop</button><button type="button" data-platform="phone" aria-pressed="false">iPhone</button></div>
+<span class="sg__sample">Sample data</span>
+</div>
+<div class="sg__stage" aria-hidden="true">
+<div class="sg-app sg-app--desktop is-on" data-app="desktop">
+<div class="sg-win__bar"><i></i><i></i><i></i><span>Scurid</span></div>
+<div class="sg-win__body">
+<div class="sg-side"><div class="sg-side__logo"></div><em>Devices</em><span class="is-on">Agents</span><span>Identities</span><em>Data</em><span>Device Data</span><span>File Transfer</span></div>
+<div class="sg-screens">
+<div class="sg-screen is-on" data-screen="1">
+<div class="sg-title">Agents</div>
+<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
+<div class="sg-agents">
+<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
+</div>
+</div>
+<div class="sg-screen" data-screen="2">
+<div class="sg-loc">Agents</div>
+<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
+<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
+<div class="sg-list"><div>Overview</div><div>General info</div><div>Context</div></div>
+</div>
+<div class="sg-screen" data-screen="3">
+<div class="sg-loc">Agents   /   Line 01 Rover</div>
+<div class="sg-title">Runtime flags</div>
+<div class="sg-table"><div><span>FLAG</span><span>VALUE</span></div><div><span>address</span><span>localhost</span></div><div><span>name</span><span>line01-rover</span></div><div><span>port</span><span>:4040</span></div><div class="sg-hl"><span>syncrate</span><span>10s</span></div></div>
+<div class="sg-stamp">Last reported   09:40 UTC</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sg-app sg-app--phone" data-app="phone">
+<div class="sg-phone__display">
+<div class="sg-phone__status"><span>9:41</span><i></i><b></b></div>
+<div class="sg-screens">
+<div class="sg-screen is-on" data-screen="1">
+<div class="sg-title">Agents</div>
+<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
+<div class="sg-agents">
+<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
+</div>
+</div>
+<div class="sg-screen" data-screen="2">
+<div class="sg-loc">Agents</div>
+<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
+<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
+<div class="sg-list"><div>Overview</div><div>General info</div><div>Context</div></div>
+</div>
+<div class="sg-screen" data-screen="3">
+<div class="sg-loc">Agents   /   Line 01 Rover</div>
+<div class="sg-title">Runtime flags</div>
+<div class="sg-table"><div><span>FLAG</span><span>VALUE</span></div><div><span>address</span><span>localhost</span></div><div><span>name</span><span>line01-rover</span></div><div><span>port</span><span>:4040</span></div><div class="sg-hl"><span>syncrate</span><span>10s</span></div></div>
+<div class="sg-stamp">Last reported   09:40 UTC</div>
+</div>
+</div>
+<div class="sg-phone__tabs"><div><span class="is-on">Agents</span><span>Identities</span><span>Manage</span><span>Settings</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 
 !!! warning "Beta"
     Available in v26.1.3 beta builds. Details can change before general availability.
 
-See the flags an Edge Agent is currently running with, as reported by the agent itself. Use this to confirm how a device was started without logging in to it.
+The flags are reported by the agent itself, so you see how the device was started.
 
 ## Before you begin
 
@@ -20,6 +110,9 @@ A **Runtime flags** panel opens with a table of **FLAG** and **VALUE**, sorted b
 Click **Flags** again or the close button to close the panel.
 
 On iPhone and iPad, open the agent from the **Agents** tab and tap **Flags**.
+
+![Agent details](../img/v26-1-3/ios-agent-detail-dark.png#only-dark){ width=260 }![Agent details](../img/v26-1-3/ios-agent-detail-light.png#only-light){ width=260 }
+![Runtime flags](../img/v26-1-3/ios-agent-flags-dark.png#only-dark){ width=260 }![Runtime flags](../img/v26-1-3/ios-agent-flags-light.png#only-light){ width=260 }
 
 ## What is reported
 

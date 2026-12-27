@@ -125,9 +125,9 @@ Identity generation produces following public key e.g. `did:scurid:0xe8051e21cBa
 ## Step 3. Review pending identity
 
 1. Navigate to the Scurid App's `Identities` > `Pending` list to review the pending identities 
-2. Select the pending identity for the approval ![pending identity](img/pendingId_UI.png){ width=800 }
+2. Select the pending identity for the approval ![pending identity](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![pending identity](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
 3. Notice you can review the device context attached to the identity, click **Approve**
-4. Once approved this identity can be viewed in the approved list ![approved identity](img/approvedID.png){ width=800 }
-5. Device context, recorded together with the identity, is hashed and bound with each identity serving as identity's genesis information. ![Device context for approved ID](img/approvedid-devicectx.png){ width=800 }
+4. Once approved this identity can be viewed in the approved list ![approved identity](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![approved identity](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
+5. Device context, recorded together with the identity, is hashed and bound with each identity serving as identity's genesis information. ![Device context for approved ID](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![Device context for approved ID](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
 
 Once approved, an identity's workflow is completed, and it is ready for use with variety of different platforms like IoT or Analytics platforms etc.

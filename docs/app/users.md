@@ -7,8 +7,8 @@ Ensure that you have successfully installed and configured Scurid Server and App
 
 ## Creating and inviting a user
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
-2. Click on `Settings` then `Users` and click on **Add team member**. ![onboarding process](../img/v23-0-2/invite-user.png)
-3. Fill in the required details and click on `Invite`. ![onboarding process](../img/v23-0-2/invite-form.png)
+2. Click on `Settings` then `Users`, open the **Team Members** tab and click on **Add team member**. ![onboarding process](../img/v26-1-3/users-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-team-light.png#only-light)
+3. Fill in the required details and click on `Invite`. ![onboarding process](../img/v26-1-3/user-invite-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/user-invite-team-light.png#only-light)
 4. The user will receive an email with an invite code valid for 24hrs. If the user fails to complete the invitation process within 24hrs, you can resend the invite code by filling up the invite form.
 
 ## Accepting an invite
@@ -23,19 +23,19 @@ Ensure that you have successfully installed and configured Scurid Server and App
 
 ### Add a Device User with Username and Password
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
-2. Click on `Users`. ![onboarding process](../img/v26-1-2/devusertwo.png)
+2. Click on `Users`. ![onboarding process](../img/v26-1-3/users-device-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-device-light.png#only-light)
 3. Click on `Add user` button, a pop up box will appear.
-4. Select `With Username and Password`. ![device user registration](../img/v26-1-2/devuserone.png)
-5. Fill up the user details and click on `Enroll` ![device user registration](../img/v26-1-2/devuserthree.png)
+4. Select `With Username and Password`. ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
+5. Fill up the user details and click on `Enroll` ![device user registration](../img/v26-1-3/user-add-credentials-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-credentials-light.png#only-light)
 6. A confirmation message will appear and the user is enrolled. ![device user registration](../img/v26-1-2/devuserfour.png)
 7. The newly added user can be seen in the list. ![device user registration](../img/v26-1-2/devuserfive.png)
 
 ### Add a Device User with Biometrics
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user registration](../img/v23-0-2/login.png)
-2. Click on `Users`. ![device user registration](../img/v26-1-2/devusertwo.png)
+2. Click on `Users`. ![device user registration](../img/v26-1-3/users-device-dark.png#only-dark) ![device user registration](../img/v26-1-3/users-device-light.png#only-light)
 3. Click on `Add user` button, a pop up box will appear.
-4. Select `With Facial Biometric`. ![device user registration](../img/v26-1-2/devuserone.png)
-5. Fill up the form with details of the user and click `Enroll` . ![device user registration](../img/v26-1-2/devuserthirteen.png)
+4. Select `With Facial Biometric`. ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
+5. Fill up the form with details of the user and click `Enroll` . ![device user registration](../img/v26-1-3/user-add-biometric-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-biometric-light.png#only-light)
 6. An invite will be delivered on the provided email. ![device user registration](../img/v26-1-2/devuserfifteen.png).
 7. Go to the link provided in the email and click on `Continue` . ![device user registration](../img/v26-1-2/devusersixteen.png).
 8. Accept the terms and conditions by clicking on `Accept`. ![device user registration](../img/v26-1-2/devuserseventeen.png).
@@ -47,7 +47,7 @@ Ensure that you have successfully installed and configured Scurid Server and App
 ## Reset Password of a Device User
 # Reset Password of a Device User with Username and Password
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user password reset](../img/v23-0-2/login.png)
-2. Click on `Users`. ![device user password reset](../img/v26-1-2/devusertwo.png)
+2. Click on `Users`. ![device user password reset](../img/v26-1-3/users-device-dark.png#only-dark) ![device user password reset](../img/v26-1-3/users-device-light.png#only-light)
 3. Select the user from the list of registered users.
 4. Click on Reset password. ![device user password reset](../img/v26-1-2/devusersix.png)
 5. Click on Send code. ![device user password reset](../img/v26-1-2/devuserseven.png)
@@ -57,7 +57,7 @@ Ensure that you have successfully installed and configured Scurid Server and App
 
 ## Delete a Device User
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user deletion](../img/v23-0-2/login.png)
-2. Click on `Users`. ![device user deletion](../img/v26-1-2/devusertwo.png)
+2. Click on `Users`. ![device user deletion](../img/v26-1-3/users-device-dark.png#only-dark) ![device user deletion](../img/v26-1-3/users-device-light.png#only-light)
 3. Select the user from the list of registered users.
 4. Click on delete icon on the top right hand side. ![device user deletion](../img/v26-1-2/devuserten.png)
 5. Click on `Confirm` button. ![device user deletion](../img/v26-1-2/devusereleven.png)
@@ -65,8 +65,8 @@ Ensure that you have successfully installed and configured Scurid Server and App
 
 ## Assign User to a Device
 1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user assignment](../img/v23-0-2/login.png)
-2. Click on `Agents` and select an agent to which the user has to be added. To select the agent, click on the agent modal. ![device user assignment](../img/v26-1-2/devusertwentytwo.png).
-3. Click on the `User Access` tab. ![device user assignment](../img/v26-1-2/devusertwentythree.png).
+2. Click on `Agents` and select an agent to which the user has to be added. To select the agent, click on the agent modal. ![device user assignment](../img/v26-1-3/agents-card-dark.png#only-dark) ![device user assignment](../img/v26-1-3/agents-card-light.png#only-light).
+3. Click on the `User Access` tab. ![device user assignment](../img/v26-1-3/agent-user-access-dark.png#only-dark) ![device user assignment](../img/v26-1-3/agent-user-access-light.png#only-light).
 4. A list of available users will be shown under `User Access` section.
 5. Click on the addition icon available at the extreme right of the candidate user. ![device user assignment](../img/v26-1-2/devusertwentyfour.png).
 6. The user is now added to the device. ![device user assignment](../img/v26-1-2/devusertwentyfive.png).
