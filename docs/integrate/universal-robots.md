@@ -68,8 +68,24 @@ The utility sends each sample as one field, `robot_data`, that holds the sample 
     }
     ```
 
+
+    The saved structure lists the four reserved fields and `robot_data`:
+
+    ![The ur_robot data structure in Storage Metadata](../img/v26-1-3/ur-data-structure-dark.png#only-dark) ![The ur_robot data structure in Storage Metadata](../img/v26-1-3/ur-data-structure-light.png#only-light)
+
 3. [Assign the structure to the agent](../data/schemas.md#assign-a-structure-to-an-agent).
 4. [Set the agent's destination](../data/storage-destinations.md#set-the-destination-for-an-agent): a database or MQTT.
+
+    For a database, the agent's **Data Storage** tab then shows the destination, the structure under **Data Schema Template** and the table under **Data Storage Name**:
+
+    ![Data Storage tab of a robot agent that stores data in CockroachDB](../img/v26-1-3/ur-agent-data-storage-dark.png#only-dark) ![Data Storage tab of a robot agent that stores data in CockroachDB](../img/v26-1-3/ur-agent-data-storage-light.png#only-light)
+
+    For MQTT, the tab shows **MQTT**, the structure and its **Version**, and the **Sign records** switch:
+
+    ![Data Storage tab of a robot agent that delivers data over MQTT](../img/v26-1-3/ur-agent-data-storage-mqtt-dark.png#only-dark) ![Data Storage tab of a robot agent that delivers data over MQTT](../img/v26-1-3/ur-agent-data-storage-mqtt-light.png#only-light)
+
+!!! warning
+    Choose the destination before you save. After you save, the agent's **Data Storage** tab shows *Once registered, this information cannot be updated!* and an agent that stores data in a database cannot be switched to MQTT.
 
 ## Step 2: Get the utility
 
@@ -178,8 +194,24 @@ Assign a structure that has the field, as in [Step 1](#step-1-create-the-data-st
 
 ## Step 6: See the data
 
-- **Database destination.** Open **Data > Device Data** in the Scurid App. See [View stored data](../data/view-device-data.md). Each row holds the reserved fields, including the agent's DID and signature, and `robot_data`.
+- **Database destination.** Open **Devices > Agents** in the Scurid App, select the agent and open the **Overview** tab. It shows how many records the agent sent, how many the Scurid Server found valid, and how many are stored in the database, for the last **24 h**, **7 d** or **30 d**. Each row in the database table holds the reserved fields, including the agent's DID and signature, and `robot_data`. See also [View stored data](../data/view-device-data.md).
+
+    ![Overview tab of a robot agent with 66 records stored in CockroachDB](../img/v26-1-3/ur-agent-overview-dark.png#only-dark) ![Overview tab of a robot agent with 66 records stored in CockroachDB](../img/v26-1-3/ur-agent-overview-light.png#only-light)
+
+    The screenshot shows a simulated robot after several runs of the utility. The agent sent 66 records. The Scurid Server checked each one, found all 66 valid, and stored them in CockroachDB under the storage name `ur_robot_data`.
+
 - **MQTT destination.** Your subscriber receives one record for each sample. See [Receive data over MQTT](../data/mqtt/index.md) and [Verify signatures](../data/mqtt/verify-signatures.md).
+
+    To see the records in the Scurid App, open **Data > Device Data**, select the **MQTT delivery** tab and choose the subscriber. **Recent data** lists each record with its time, agent, data structure and `robot_data`. **Verified** means the record's signature verifies. **Waiting** means the subscriber has not acknowledged the record yet. Click a record to see the full payload and its topic.
+
+    ![MQTT delivery tab with records from two robot agents waiting for a subscriber](../img/v26-1-3/ur-mqtt-delivery-dark.png#only-dark) ![MQTT delivery tab with records from two robot agents waiting for a subscriber](../img/v26-1-3/ur-mqtt-delivery-light.png#only-light)
+
+    The screenshot shows a subscriber that has not connected yet. The Scurid Server holds 10 records for it, 5 from each of two simulated robots.
+
+    The agent's **Overview** tab shows the same records on their way from the agent through the Scurid Server to the subscriber:
+
+    ![Overview tab of a robot agent that delivers data over MQTT](../img/v26-1-3/ur-agent-overview-mqtt-dark.png#only-dark) ![Overview tab of a robot agent that delivers data over MQTT](../img/v26-1-3/ur-agent-overview-mqtt-light.png#only-light)
+
 
 `robot_data` is JSON text. Parse it to get the sample:
 
@@ -216,6 +248,35 @@ For example, for three robots:
 | Robot 3 | DID of agent 3 | Local API of agent 3 |
 
 When the fleet shares one table, every row carries the `agent_did` of the robot that signed it. Use it to tell the robots apart in **Data > Device Data** and in your own queries.
+
+### Example: two robots to a database, two over MQTT
+
+This example was run with four URSim simulators and four Edge Agents. All four agents use the same data structure, `ur_robot`.
+
+| Agent | **Data Destination** | Where the data goes |
+|---|---|---|
+| `ur-robot-01` | **SQL**, CockroachDB | The table `ur_robot_data` |
+| `ur-robot-02` | **SQL**, CockroachDB | The table `ur_robot_data` |
+| `ur-robot-06` | **MQTT** | The subscriber `docstest` |
+| `ur-robot-07` | **MQTT** | The subscriber `docstest` |
+
+The subscriber `docstest` was [added](../data/mqtt/add-subscriber.md) with **No organisation**, the agents `ur-robot-06` and `ur-robot-07`, and the **JSON** message format.
+
+One copy of the utility ran for each simulator with `--samples 5`, each with its own agent's `--agentdid` and `--addr`.
+
+**The two database robots.** Both agents write to the same table, and each agent's **Overview** tab counts only the records of that robot. After the runs, the tab of `ur-robot-01` shows 66 records stored, as in [Step 6](#step-6-see-the-data), and the tab of `ur-robot-02` shows 57. The counts include earlier runs.
+
+![Overview tab of the second robot agent with 57 records stored in CockroachDB](../img/v26-1-3/ur-agent-overview-second-dark.png#only-dark) ![Overview tab of the second robot agent with 57 records stored in CockroachDB](../img/v26-1-3/ur-agent-overview-second-light.png#only-light)
+
+**The two MQTT robots.** No client was connected as `docstest`, so the Scurid Server kept the records for it. The **Overview** tab of `ur-robot-06` shows 5 records stored on the server and 5 waiting for `docstest`. The **MQTT delivery** tab shows all 10 records of the two robots for `docstest`, each with its `robot_data` and marked **Verified** and **Waiting**. Both screens are shown in [Step 6](#step-6-see-the-data).
+
+The App shows the topic of each record. For the records of `ur-robot-07` it is:
+
+```text
+scurid/v1/data/_/did:scurid:0x84C26d7691E604eF197DD23364E95F0a324e787a/ur_robot/1
+```
+
+The `_` stands for an agent without an organization. It is followed by the agent's DID, the data structure and its version.
 
 ### Try a fleet with URSim
 
