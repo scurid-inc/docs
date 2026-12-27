@@ -81,6 +81,12 @@ Enroll a device user with facial biometrics. The user completes the enrollment w
 
 The steps in the App are in the guide above. Before you start, open Scurid App and login with your passphrase created during the onboarding process.
 
+Video: a full demo of biometric authentication with the Scurid Appliance.
+
+<div class="scurid-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/CWp6hvJYSiU" title="End to end demo of Biometrics Authentication with Scurid Appliance" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ![device user registration](../img/v23-0-2/login.png)
 
 ![device user registration](../img/v26-1-3/users-device-dark.png#only-dark) ![device user registration](../img/v26-1-3/users-device-light.png#only-light)

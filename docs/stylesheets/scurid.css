@@ -237,6 +237,14 @@
 .md-typeset .scurid-links ul li { margin: 0 0 0.35rem; font-size: 0.8rem; line-height: 1.5; }
 .md-typeset .scurid-links ul a { color: var(--md-typeset-color); text-decoration: none; }
 .md-typeset .scurid-links a:hover { color: var(--scurid-heading); text-decoration: underline; }
+/* Videos: players side by side, each with its title */
+.scurid-videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.9rem 2.35rem; margin: 1.5rem 0 0; }
+.scurid-video__frame, .scurid-embed { aspect-ratio: 16 / 9; border: 1px solid var(--scurid-border); border-radius: 4px; overflow: hidden; background: #000; }
+.scurid-video__frame iframe, .scurid-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
+.scurid-embed { max-width: 36rem; margin: 1em 0 1.5em; }
+.md-typeset .scurid-videos h3 { font-family: var(--scurid-serif); font-weight: 400; font-size: 1.35rem; line-height: 1.15; letter-spacing: -0.011em; margin: 1rem 0 0; color: var(--scurid-heading); }
+.md-typeset .scurid-videos p { margin: 0.6rem 0 0; }
+.md-typeset .scurid-home > p:has(.scurid-videos__more) { margin: 1.6rem 0 0; }
 .md-typeset .scurid-home > h2 + p { margin: 1rem 0 2rem; }
 .md-typeset .scurid-home > h2 + p .md-button { font-size: 0.8rem; }
 
@@ -252,6 +260,7 @@
   .scurid-pano { order: 2; margin-inline: calc(50% - 50vw); }
   .scurid-hero__card { order: 3; padding: 0.95rem 0.85rem 0.4rem; }
   .md-typeset .scurid-home > h2 { font-size: 1.6rem; margin-top: 2.2rem; }
+  .scurid-videos { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; margin-top: 1.1rem; }
   .scurid-links { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1.1rem; }
 }
 

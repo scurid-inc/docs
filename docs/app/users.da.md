@@ -81,6 +81,12 @@ Tilmeld en enhedsbruger med ansigtsbiometri. Brugeren gennemfører tilmeldingen 
 
 Trinnene i appen står i guiden ovenfor. Før du går i gang, skal du åbne Scurid App og logge ind med den passphrase, du oprettede under onboardingen.
 
+Video: en komplet demo af biometrisk autentificering med Scurid Appliance.
+
+<div class="scurid-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/CWp6hvJYSiU" title="End to end demo of Biometrics Authentication with Scurid Appliance" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ![registrering af enhedsbruger](../img/v23-0-2/login.png)
 
 ![registrering af enhedsbruger](../img/v26-1-3/da/users-device-dark.png#only-dark) ![registrering af enhedsbruger](../img/v26-1-3/da/users-device-light.png#only-light)

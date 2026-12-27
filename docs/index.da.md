@@ -118,6 +118,33 @@ Giv hver enhed en identitet, du kan verificere, og brug den til at sikre enheden
 </div>
 </div>
 
+## Videoer { #videos }
+
+<div class="scurid-videos" markdown>
+<div markdown>
+<div class="scurid-video__frame">
+<iframe src="https://www.youtube-nocookie.com/embed/Nmn7pPxF_-w" title="How Scurid protects and makes your robot data verifiable" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+### How Scurid protects and makes your robot data verifiable
+
+[Se på YouTube](https://www.youtube.com/watch?v=Nmn7pPxF_-w){ .scurid-hero__more }
+
+</div>
+<div markdown>
+<div class="scurid-video__frame">
+<iframe src="https://www.youtube-nocookie.com/embed/CWp6hvJYSiU" title="End to end demo of Biometrics Authentication with Scurid Appliance" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+### End to end demo of Biometrics Authentication with Scurid Appliance
+
+[Se på YouTube](https://www.youtube.com/watch?v=CWp6hvJYSiU){ .scurid-hero__more }
+
+</div>
+</div>
+
+[Flere videoer](https://www.youtube.com/@scuridinc){ .scurid-hero__more .scurid-videos__more }
+
 ## Brug for hjælp? { #need-help }
 
 [Kontakt support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }

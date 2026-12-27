@@ -81,6 +81,12 @@ Scurid Server と App のインストールと設定が正常に完了してい�
 
 App での手順は、上のガイドにあります。 開始する前に、Scurid App を開き、オンボーディング時に作成したパスフレーズでログインします。
 
+動画: Scurid Appliance を使った生体認証の一連のデモ。
+
+<div class="scurid-embed">
+<iframe src="https://www.youtube-nocookie.com/embed/CWp6hvJYSiU" title="End to end demo of Biometrics Authentication with Scurid Appliance" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 ![デバイスユーザーの登録](../img/v23-0-2/login.png)
 
 ![デバイスユーザーの登録](../img/v26-1-3/ja/users-device-dark.png#only-dark) ![デバイスユーザーの登録](../img/v26-1-3/ja/users-device-light.png#only-light)

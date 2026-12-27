@@ -118,6 +118,33 @@ hide:
 </div>
 </div>
 
+## 動画 { #videos }
+
+<div class="scurid-videos" markdown>
+<div markdown>
+<div class="scurid-video__frame">
+<iframe src="https://www.youtube-nocookie.com/embed/Nmn7pPxF_-w" title="How Scurid protects and makes your robot data verifiable" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+### How Scurid protects and makes your robot data verifiable
+
+[YouTube で見る](https://www.youtube.com/watch?v=Nmn7pPxF_-w){ .scurid-hero__more }
+
+</div>
+<div markdown>
+<div class="scurid-video__frame">
+<iframe src="https://www.youtube-nocookie.com/embed/CWp6hvJYSiU" title="End to end demo of Biometrics Authentication with Scurid Appliance" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+### End to end demo of Biometrics Authentication with Scurid Appliance
+
+[YouTube で見る](https://www.youtube.com/watch?v=CWp6hvJYSiU){ .scurid-hero__more }
+
+</div>
+</div>
+
+[その他の動画](https://www.youtube.com/@scuridinc){ .scurid-hero__more .scurid-videos__more }
+
 ## お困りですか? { #need-help }
 
 [サポートに問い合わせる](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
