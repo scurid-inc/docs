@@ -1,6 +1,6 @@
 # Universal Robots
 
-<p class="scurid-lead" markdown>**Give a Universal Robots arm a verifiable identity, and every reading it reports is signed at the robot before it leaves the cell.**</p>
+Give a Universal Robots arm its own identity. Every reading it reports is signed with that identity before it is sent to your Scurid Server.
 
 The `ur-util` utility reads live signals from a UR controller and hands them to the Scurid Edge Agent. The agent signs each sample with the robot's identity and sends it to your Scurid Server, which stores it in your database or delivers it to your systems over MQTT.
 

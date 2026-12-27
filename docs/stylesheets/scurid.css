@@ -110,6 +110,11 @@
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--scurid-heading); box-shadow: none; }
 .md-typeset .grid.cards > ul > li > p:first-child strong { font-family: var(--scurid-serif); font-weight: 400; font-size: 1.1rem; }
 .md-typeset .grid.cards > ul > li > hr { border-color: var(--scurid-border); }
+/* The whole card is the link: its one link is stretched over the card */
+.md-typeset .grid.cards > ul > li:has(a) { position: relative; cursor: pointer; }
+.md-typeset .grid.cards > ul > li a::after { content: ""; position: absolute; inset: 0; border-radius: 4px; }
+.md-typeset .grid.cards > ul > li a:focus-visible { outline: none; }
+.md-typeset .grid.cards > ul > li a:focus-visible::after { outline: 2px solid var(--scurid-heading); outline-offset: 2px; }
 
 /* Buttons */
 .md-typeset .md-button {
@@ -273,5 +278,5 @@
 .md-content:not(:has(.scurid-home)) .md-typeset .md-button:hover { text-decoration-color: currentColor; }
 
 /* A page's opening statement, set large in the heading face */
-.md-typeset .scurid-lead { font-family: var(--scurid-serif); font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.01em; color: var(--scurid-heading); margin: 0.4em 0 1em; max-width: 26em; }
+.md-typeset .scurid-lead { font-family: var(--scurid-serif); font-size: 1.1rem; line-height: 1.4; color: var(--scurid-heading); margin: 0.2em 0 1.1em; max-width: 34em; }
 .md-typeset .scurid-lead strong { font-weight: 400; }
