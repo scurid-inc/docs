@@ -1,7 +1,9 @@
 # Brug Scurid App på iPhone og iPad { #use-the-scurid-app-on-iphone-and-ipad }
 
-!!! warning "Beta"
-    Tilgængelig i v26.1.3 beta-builds. Detaljer kan ændre sig inden den generelle udgivelse.
+!!! note "Tilgængelighed"
+    Scurid-appen til iPhone er generelt tilgængelig fra v26.1.3.0 i Danmark, Tyskland, Japan og Korea.
+
+    Hent den i App Store: [Scurid i App Store](https://apps.apple.com/dk/app/scurid/id6826872327). Den kræver iOS 17.0 eller nyere.
 
 Forbind mobilappen til din server ved at scanne en QR-kode, der genereres i desktop-appen, og log derefter ind med din eksisterende konto.
 
@@ -10,9 +12,6 @@ Forbind mobilappen til din server ved at scanne en QR-kode, der genereres i desk
 - Du skal bruge Scurid App til desktop, forbundet til den server, du vil bruge på mobilen.
 - Du skal have en brugerkonto på den server. QR-koden indeholder kun serverens adresse og port. Den logger dig ikke ind.
 - Din iPhone eller iPad skal kunne nå den serveradresse og port, der vises i desktop-appen.
-
-!!! note "Kladde"
-    Vejledningen til, hvordan du får beta-buildet af mobilappen, er under udarbejdelse.
 
 ## Generér QR-koden til forbindelsen { #generate-the-connection-qr-code }
 

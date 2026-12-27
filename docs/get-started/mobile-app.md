@@ -1,7 +1,9 @@
 # Use the Scurid App on iPhone and iPad
 
-!!! warning "Beta"
-    Available in v26.1.3 beta builds. Details can change before general availability.
+!!! note "Availability"
+    The Scurid App for iPhone is generally available from v26.1.3.0 in Denmark, Germany, Japan and Korea.
+
+    Get it from the App Store in [Denmark](https://apps.apple.com/dk/app/scurid/id6826872327), [Germany](https://apps.apple.com/de/app/scurid/id6826872327), [Japan](https://apps.apple.com/jp/app/scurid/id6826872327) or [Korea](https://apps.apple.com/kr/app/scurid/id6826872327). It needs iOS 17.0 or later.
 
 Connect the mobile App to your server by scanning a QR code generated in the desktop App, then sign in with your existing account.
 
@@ -10,9 +12,6 @@ Connect the mobile App to your server by scanning a QR code generated in the des
 - You need the desktop Scurid App, connected to the server you want to use on mobile.
 - You need a user account on that server. The QR code carries the server address and port only. It does not sign you in.
 - Your iPhone or iPad must be able to reach the server address and port shown in the desktop App.
-
-!!! note "Draft"
-    How to get the beta build of the mobile App is being written.
 
 ## Generate the connection QR code
 

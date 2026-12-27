@@ -13,7 +13,7 @@
 
 ### Scurid App
 * Choose the App language: English (UK), Japanese, Korean or Danish. See [Change the App language](../get-started/app-language.md).
-* Use the App on iPhone and iPad. See [Use the App on iPhone and iPad](../get-started/mobile-app.md).
+* The App for iPhone is generally available in Denmark, Germany, Japan and Korea. See [Use the App on iPhone and iPad](../get-started/mobile-app.md).
 * Follow data from each agent to each subscriber, with alerts when delivery falls behind. See [Monitor data flow](../data/monitor-data-flow.md).
 * The agent **Overview** shows whether the agent is online, when it was last seen, and records that will not be delivered.
 * Manage MQTT subscribers and data retention. See [Add a subscriber](../data/mqtt/add-subscriber.md).

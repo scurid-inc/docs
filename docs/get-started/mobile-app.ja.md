@@ -1,7 +1,9 @@
 # iPhone と iPad で Scurid App を使う { #use-the-scurid-app-on-iphone-and-ipad }
 
-!!! warning "ベータ"
-    v26.1.3 ベータビルドで利用できます。一般提供までに詳細が変更される場合があります。
+!!! note "提供状況"
+    iPhone 用 Scurid App は、v26.1.3.0 からデンマーク、ドイツ、日本、韓国で一般提供されています。
+
+    App Store から入手できます: [App Store の Scurid](https://apps.apple.com/jp/app/scurid/id6826872327)。iOS 17.0 以降が必要です。
 
 デスクトップ App で生成した QR コードをスキャンしてモバイル App をサーバーに接続し、既存のアカウントでサインインします。
 
@@ -10,9 +12,6 @@
 - モバイルで使いたいサーバーに接続済みの、デスクトップ版 Scurid App が必要です。
 - そのサーバーのユーザーアカウントが必要です。QR コードに含まれるのはサーバーのアドレスとポートだけで、サインインは行われません。
 - iPhone または iPad から、デスクトップ App に表示されているサーバーのアドレスとポートに到達できる必要があります。
-
-!!! note "ドラフト"
-    モバイル App のベータビルドの入手方法は現在執筆中です。
 
 ## 接続用 QR コードを生成する { #generate-the-connection-qr-code }
 

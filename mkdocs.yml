@@ -320,6 +320,7 @@ extra_css:
   - stylesheets/guide.css
 extra_javascript:
   - javascripts/guide.js
+  - javascripts/lang.js
 markdown_extensions:
   # enables the tabs options on the pag
   - admonition
