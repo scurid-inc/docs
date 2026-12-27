@@ -20,7 +20,7 @@ hide:
 </div>
 <script type="application/json" class="sg-data">
 {"screens": [
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "エージェント 2/100 · 最大/エージェント 10"}]}],
@@ -29,7 +29,7 @@ hide:
     {"t": "rows", "items": [{"label": "ユーザー"}, {"label": "ロール"}]},
     {"t": "text", "text": "ワークスペース", "muted": true},
     {"t": "rows", "items": [{"label": "組織", "hl": true}]}]}},
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true, "hl": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "エージェント 2/100 · 最大/エージェント 10"}]}],
@@ -37,7 +37,7 @@ hide:
     {"t": "field", "placeholder": "組織を検索"},
     {"t": "rows", "items": [{"label": "TestSite"}]},
     {"t": "buttons", "items": [{"label": "新しい組織", "primary": true, "hl": true}]}]}},
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
    "dialog": {"title": "新しい組織を作成", "body": [
@@ -50,7 +50,7 @@ hide:
     {"t": "field", "label": "エージェントあたりの最大アイデンティティ数"},
     {"t": "field", "label": "アイデンティティの最大数"},
     {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
    "dialog": {"title": "新しい組織を作成", "body": [
@@ -63,7 +63,7 @@ hide:
     {"t": "field", "label": "エージェントあたりの最大アイデンティティ数", "value": "10", "hl": true},
     {"t": "field", "label": "アイデンティティの最大数"},
     {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
    "dialog": {"title": "新しい組織を作成", "body": [
@@ -76,7 +76,7 @@ hide:
     {"t": "field", "label": "エージェントあたりの最大アイデンティティ数", "value": "10"},
     {"t": "field", "label": "アイデンティティの最大数", "value": "100", "hl": true},
     {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+  {"nav": "Organizations", "title": "組織", "body": [
     {"t": "text", "text": "組織を管理します。", "muted": true},
     {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
    "dialog": {"title": "新しい組織を作成", "body": [

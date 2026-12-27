@@ -20,7 +20,7 @@ hide:
 </div>
 <script type="application/json" class="sg-data">
 {"screens": [
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "에이전트 2/100 · 최대/에이전트 10"}]}],
@@ -29,7 +29,7 @@ hide:
     {"t": "rows", "items": [{"label": "사용자"}, {"label": "역할"}]},
     {"t": "text", "text": "워크스페이스", "muted": true},
     {"t": "rows", "items": [{"label": "조직", "hl": true}]}]}},
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true, "hl": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "에이전트 2/100 · 최대/에이전트 10"}]}],
@@ -37,7 +37,7 @@ hide:
     {"t": "field", "placeholder": "조직 검색"},
     {"t": "rows", "items": [{"label": "TestSite"}]},
     {"t": "buttons", "items": [{"label": "새 조직", "primary": true, "hl": true}]}]}},
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true}]}],
    "dialog": {"title": "새 조직 만들기", "body": [
@@ -50,7 +50,7 @@ hide:
     {"t": "field", "label": "에이전트당 최대 아이덴티티 수"},
     {"t": "field", "label": "최대 아이덴티티 수"},
     {"t": "buttons", "items": [{"label": "조직 생성", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true}]}],
    "dialog": {"title": "새 조직 만들기", "body": [
@@ -63,7 +63,7 @@ hide:
     {"t": "field", "label": "에이전트당 최대 아이덴티티 수", "value": "10", "hl": true},
     {"t": "field", "label": "최대 아이덴티티 수"},
     {"t": "buttons", "items": [{"label": "조직 생성", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true}]}],
    "dialog": {"title": "새 조직 만들기", "body": [
@@ -76,7 +76,7 @@ hide:
     {"t": "field", "label": "에이전트당 최대 아이덴티티 수", "value": "10"},
     {"t": "field", "label": "최대 아이덴티티 수", "value": "100", "hl": true},
     {"t": "buttons", "items": [{"label": "조직 생성", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "조직", "status": "베타", "body": [
+  {"nav": "Organizations", "title": "조직", "body": [
     {"t": "text", "text": "조직을 관리합니다.", "muted": true},
     {"t": "buttons", "items": [{"label": "조직 추가", "primary": true}]}],
    "dialog": {"title": "새 조직 만들기", "body": [

@@ -20,7 +20,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
 </div>
 <script type="application/json" class="sg-data">
 {"screens": [
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agenter 2/100 · Maks./agent 10"}]}],
@@ -29,7 +29,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
     {"t": "rows", "items": [{"label": "Brugere"}, {"label": "Roller"}]},
     {"t": "text", "text": "Arbejdsområde", "muted": true},
     {"t": "rows", "items": [{"label": "Organisationer", "hl": true}]}]}},
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true, "hl": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agenter 2/100 · Maks./agent 10"}]}],
@@ -37,7 +37,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
     {"t": "field", "placeholder": "Søg i organisationer"},
     {"t": "rows", "items": [{"label": "TestSite"}]},
     {"t": "buttons", "items": [{"label": "Ny organisation", "primary": true, "hl": true}]}]}},
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
    "dialog": {"title": "Opret en ny organisation", "body": [
@@ -50,7 +50,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
     {"t": "field", "label": "Maks. identiteter pr. agent"},
     {"t": "field", "label": "Maks. antal identiteter"},
     {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
    "dialog": {"title": "Opret en ny organisation", "body": [
@@ -63,7 +63,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
     {"t": "field", "label": "Maks. identiteter pr. agent", "value": "10", "hl": true},
     {"t": "field", "label": "Maks. antal identiteter"},
     {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
    "dialog": {"title": "Opret en ny organisation", "body": [
@@ -76,7 +76,7 @@ Opret en organisation for at gruppere enheder og begrænse, hvor mange identitet
     {"t": "field", "label": "Maks. identiteter pr. agent", "value": "10"},
     {"t": "field", "label": "Maks. antal identiteter", "value": "100", "hl": true},
     {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
     {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
     {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
    "dialog": {"title": "Opret en ny organisation", "body": [

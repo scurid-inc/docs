@@ -20,7 +20,7 @@ Create an organization to group devices and limit the identities each agent can 
 </div>
 <script type="application/json" class="sg-data">
 {"screens": [
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agents 2/100 · Max/Agent 10"}]}],
@@ -29,7 +29,7 @@ Create an organization to group devices and limit the identities each agent can 
     {"t": "rows", "items": [{"label": "Users"}, {"label": "Roles"}]},
     {"t": "text", "text": "Workspace", "muted": true},
     {"t": "rows", "items": [{"label": "Organizations", "hl": true}]}]}},
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true, "hl": true}]},
     {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agents 2/100 · Max/Agent 10"}]}],
@@ -37,7 +37,7 @@ Create an organization to group devices and limit the identities each agent can 
     {"t": "field", "placeholder": "Search organizations"},
     {"t": "rows", "items": [{"label": "TestSite"}]},
     {"t": "buttons", "items": [{"label": "New organization", "primary": true, "hl": true}]}]}},
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
    "dialog": {"title": "Create a new organization", "body": [
@@ -50,7 +50,7 @@ Create an organization to group devices and limit the identities each agent can 
     {"t": "field", "label": "Max identities per Agent"},
     {"t": "field", "label": "Max number of identities"},
     {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
    "dialog": {"title": "Create a new organization", "body": [
@@ -63,7 +63,7 @@ Create an organization to group devices and limit the identities each agent can 
     {"t": "field", "label": "Max identities per Agent", "value": "10", "hl": true},
     {"t": "field", "label": "Max number of identities"},
     {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
    "dialog": {"title": "Create a new organization", "body": [
@@ -76,7 +76,7 @@ Create an organization to group devices and limit the identities each agent can 
     {"t": "field", "label": "Max identities per Agent", "value": "10"},
     {"t": "field", "label": "Max number of identities", "value": "100", "hl": true},
     {"t": "buttons", "items": [{"label": "Create organization", "primary": true}]}]}},
-  {"nav": "Organizations", "title": "Organizations", "status": "BETA", "body": [
+  {"nav": "Organizations", "title": "Organizations", "body": [
     {"t": "text", "text": "Manage your organizations.", "muted": true},
     {"t": "buttons", "items": [{"label": "Add Organization", "primary": true}]}],
    "dialog": {"title": "Create a new organization", "body": [
