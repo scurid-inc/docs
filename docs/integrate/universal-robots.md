@@ -195,6 +195,49 @@ Assign a structure that has the field, as in [Step 1](#step-1-create-the-data-st
 }
 ```
 
+## Run a fleet
+
+Each robot gets its own Edge Agent, and so its own identity. Run one copy of the utility for each robot.
+
+| For each robot | What to set |
+|---|---|
+| Edge Agent | Install and approve one agent for the robot. Each agent has its own DID. |
+| Data structure | Assign the same structure, for example `ur_robot`, to every agent. |
+| Destination | Give every agent the same storage name to keep the fleet in one table, or a different name to give each robot its own table. |
+| Utility | Start one copy with that robot's `--agentdid` and `--addr`. |
+| Controller address | Each copy connects to RTDE at `localhost:30004`. Run it where that address reaches its own controller, or keep one copy of the script for each robot with the controller's IP address set, as in [Step 3](#step-3-start-the-robot-or-the-simulator). |
+
+For example, for three robots:
+
+| Robot | `--agentdid` | `--addr` |
+|---|---|---|
+| Robot 1 | DID of agent 1 | Local API of agent 1 |
+| Robot 2 | DID of agent 2 | Local API of agent 2 |
+| Robot 3 | DID of agent 3 | Local API of agent 3 |
+
+When the fleet shares one table, every row carries the `agent_did` of the robot that signed it. Use it to tell the robots apart in **Data > Device Data** and in your own queries.
+
+### Try a fleet with URSim
+
+You can run several simulators on one machine. Put them on a Docker network without forwarding their ports, so that they do not compete for port 30004:
+
+```shell
+docker network create ur-fleet
+docker run -d --name ursim-01 --network ur-fleet --platform linux/amd64 universalrobots/ursim_e-series
+docker run -d --name ursim-02 --network ur-fleet --platform linux/amd64 universalrobots/ursim_e-series
+```
+
+Then start one copy of the utility for each simulator, from the repository root. `--network container:ursim-01` lets the utility reach that simulator at `localhost:30004`:
+
+```shell
+docker run --rm --network container:ursim-01 -v "$PWD":/ur:ro -w /ur python:3.12-slim \
+  sh -c "pip3 install -q -r requirements.txt && python3 rtde/ScuridURinterface.py \
+    --samples 10 --addr agent-01:4040 \
+    --agentdid did:scurid:0x0000000000000000000000000000000000000000"
+```
+
+Replace `agent-01:4040` with the address of the Edge Agent for that simulator, and the DID with that agent's DID. The agent must be reachable from the `ur-fleet` network. Repeat the command for `ursim-02` with the second agent's address and DID.
+
 ## Things to know
 
 - The utility talks to the Edge Agent without TLS, so run it on the same machine as the agent, or on a network you trust.
