@@ -3319,6 +3319,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#example-two-robots-to-a-database-two-over-mqtt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example: two robots to a database, two over MQTT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#try-a-fleet-with-ursim" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4924,6 +4935,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#example-two-robots-to-a-database-two-over-mqtt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example: two robots to a database, two over MQTT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#try-a-fleet-with-ursim" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5065,12 +5087,24 @@
 <span class="w">  </span><span class="nt">"robot_data"</span><span class="p">:</span><span class="w"> </span><span class="s2">"STRING"</span>
 <span class="p">}</span>
 </code></pre></div>
+<p>The saved structure lists the four reserved fields and <code>robot_data</code>:</p>
+<p><img alt="The ur_robot data structure in Storage Metadata" src="../../img/v26-1-3/ur-data-structure-dark.png#only-dark" /> <img alt="The ur_robot data structure in Storage Metadata" src="../../img/v26-1-3/ur-data-structure-light.png#only-light" /></p>
 </li>
 <li>
 <p><a href="../../data/schemas/#assign-a-structure-to-an-agent">Assign the structure to the agent</a>.</p>
 </li>
-<li><a href="../../data/storage-destinations/#set-the-destination-for-an-agent">Set the agent's destination</a>: a database or MQTT.</li>
+<li>
+<p><a href="../../data/storage-destinations/#set-the-destination-for-an-agent">Set the agent's destination</a>: a database or MQTT.</p>
+<p>For a database, the agent's <strong>Data Storage</strong> tab then shows the destination, the structure under <strong>Data Schema Template</strong> and the table under <strong>Data Storage Name</strong>:</p>
+<p><img alt="Data Storage tab of a robot agent that stores data in CockroachDB" src="../../img/v26-1-3/ur-agent-data-storage-dark.png#only-dark" /> <img alt="Data Storage tab of a robot agent that stores data in CockroachDB" src="../../img/v26-1-3/ur-agent-data-storage-light.png#only-light" /></p>
+<p>For MQTT, the tab shows <strong>MQTT</strong>, the structure and its <strong>Version</strong>, and the <strong>Sign records</strong> switch:</p>
+<p><img alt="Data Storage tab of a robot agent that delivers data over MQTT" src="../../img/v26-1-3/ur-agent-data-storage-mqtt-dark.png#only-dark" /> <img alt="Data Storage tab of a robot agent that delivers data over MQTT" src="../../img/v26-1-3/ur-agent-data-storage-mqtt-light.png#only-light" /></p>
+</li>
 </ol>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Choose the destination before you save. After you save, the agent's <strong>Data Storage</strong> tab shows <em>Once registered, this information cannot be updated!</em> and an agent that stores data in a database cannot be switched to MQTT.</p>
+</div>
 <h2 id="step-2-get-the-utility">Step 2: Get the utility</h2>
 <p>On the machine that runs the utility:</p>
 <div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/scurid-inc/ur-util.git
@@ -5205,8 +5239,19 @@ details = "data does not fit the data structure "&lt;name&gt;": row 0: field "ro
 <p>Assign a structure that has the field, as in <a href="#step-1-create-the-data-structure">Step 1</a>.</p>
 <h2 id="step-6-see-the-data">Step 6: See the data</h2>
 <ul>
-<li><strong>Database destination.</strong> Open <strong>Data &gt; Device Data</strong> in the Scurid App. See <a href="../../data/view-device-data/">View stored data</a>. Each row holds the reserved fields, including the agent's DID and signature, and <code>robot_data</code>.</li>
-<li><strong>MQTT destination.</strong> Your subscriber receives one record for each sample. See <a href="../../data/mqtt/">Receive data over MQTT</a> and <a href="../../data/mqtt/verify-signatures/">Verify signatures</a>.</li>
+<li>
+<p><strong>Database destination.</strong> Open <strong>Devices &gt; Agents</strong> in the Scurid App, select the agent and open the <strong>Overview</strong> tab. It shows how many records the agent sent, how many the Scurid Server found valid, and how many are stored in the database, for the last <strong>24 h</strong>, <strong>7 d</strong> or <strong>30 d</strong>. Each row in the database table holds the reserved fields, including the agent's DID and signature, and <code>robot_data</code>. See also <a href="../../data/view-device-data/">View stored data</a>.</p>
+<p><img alt="Overview tab of a robot agent with 66 records stored in CockroachDB" src="../../img/v26-1-3/ur-agent-overview-dark.png#only-dark" /> <img alt="Overview tab of a robot agent with 66 records stored in CockroachDB" src="../../img/v26-1-3/ur-agent-overview-light.png#only-light" /></p>
+<p>The screenshot shows a simulated robot after several runs of the utility. The agent sent 66 records. The Scurid Server checked each one, found all 66 valid, and stored them in CockroachDB under the storage name <code>ur_robot_data</code>.</p>
+</li>
+<li>
+<p><strong>MQTT destination.</strong> Your subscriber receives one record for each sample. See <a href="../../data/mqtt/">Receive data over MQTT</a> and <a href="../../data/mqtt/verify-signatures/">Verify signatures</a>.</p>
+<p>To see the records in the Scurid App, open <strong>Data &gt; Device Data</strong>, select the <strong>MQTT delivery</strong> tab and choose the subscriber. <strong>Recent data</strong> lists each record with its time, agent, data structure and <code>robot_data</code>. <strong>Verified</strong> means the record's signature verifies. <strong>Waiting</strong> means the subscriber has not acknowledged the record yet. Click a record to see the full payload and its topic.</p>
+<p><img alt="MQTT delivery tab with records from two robot agents waiting for a subscriber" src="../../img/v26-1-3/ur-mqtt-delivery-dark.png#only-dark" /> <img alt="MQTT delivery tab with records from two robot agents waiting for a subscriber" src="../../img/v26-1-3/ur-mqtt-delivery-light.png#only-light" /></p>
+<p>The screenshot shows a subscriber that has not connected yet. The Scurid Server holds 10 records for it, 5 from each of two simulated robots.</p>
+<p>The agent's <strong>Overview</strong> tab shows the same records on their way from the agent through the Scurid Server to the subscriber:</p>
+<p><img alt="Overview tab of a robot agent that delivers data over MQTT" src="../../img/v26-1-3/ur-agent-overview-mqtt-dark.png#only-dark" /> <img alt="Overview tab of a robot agent that delivers data over MQTT" src="../../img/v26-1-3/ur-agent-overview-mqtt-light.png#only-light" /></p>
+</li>
 </ul>
 <p><code>robot_data</code> is JSON text. Parse it to get the sample:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -5279,6 +5324,48 @@ details = "data does not fit the data structure "&lt;name&gt;": row 0: field "ro
 </tbody>
 </table>
 <p>When the fleet shares one table, every row carries the <code>agent_did</code> of the robot that signed it. Use it to tell the robots apart in <strong>Data &gt; Device Data</strong> and in your own queries.</p>
+<h3 id="example-two-robots-to-a-database-two-over-mqtt">Example: two robots to a database, two over MQTT</h3>
+<p>This example was run with four URSim simulators and four Edge Agents. All four agents use the same data structure, <code>ur_robot</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Agent</th>
+<th><strong>Data Destination</strong></th>
+<th>Where the data goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ur-robot-01</code></td>
+<td><strong>SQL</strong>, CockroachDB</td>
+<td>The table <code>ur_robot_data</code></td>
+</tr>
+<tr>
+<td><code>ur-robot-02</code></td>
+<td><strong>SQL</strong>, CockroachDB</td>
+<td>The table <code>ur_robot_data</code></td>
+</tr>
+<tr>
+<td><code>ur-robot-06</code></td>
+<td><strong>MQTT</strong></td>
+<td>The subscriber <code>docstest</code></td>
+</tr>
+<tr>
+<td><code>ur-robot-07</code></td>
+<td><strong>MQTT</strong></td>
+<td>The subscriber <code>docstest</code></td>
+</tr>
+</tbody>
+</table>
+<p>The subscriber <code>docstest</code> was <a href="../../data/mqtt/add-subscriber/">added</a> with <strong>No organisation</strong>, the agents <code>ur-robot-06</code> and <code>ur-robot-07</code>, and the <strong>JSON</strong> message format.</p>
+<p>One copy of the utility ran for each simulator with <code>--samples 5</code>, each with its own agent's <code>--agentdid</code> and <code>--addr</code>.</p>
+<p><strong>The two database robots.</strong> Both agents write to the same table, and each agent's <strong>Overview</strong> tab counts only the records of that robot. After the runs, the tab of <code>ur-robot-01</code> shows 66 records stored, as in <a href="#step-6-see-the-data">Step 6</a>, and the tab of <code>ur-robot-02</code> shows 57. The counts include earlier runs.</p>
+<p><img alt="Overview tab of the second robot agent with 57 records stored in CockroachDB" src="../../img/v26-1-3/ur-agent-overview-second-dark.png#only-dark" /> <img alt="Overview tab of the second robot agent with 57 records stored in CockroachDB" src="../../img/v26-1-3/ur-agent-overview-second-light.png#only-light" /></p>
+<p><strong>The two MQTT robots.</strong> No client was connected as <code>docstest</code>, so the Scurid Server kept the records for it. The <strong>Overview</strong> tab of <code>ur-robot-06</code> shows 5 records stored on the server and 5 waiting for <code>docstest</code>. The <strong>MQTT delivery</strong> tab shows all 10 records of the two robots for <code>docstest</code>, each with its <code>robot_data</code> and marked <strong>Verified</strong> and <strong>Waiting</strong>. Both screens are shown in <a href="#step-6-see-the-data">Step 6</a>.</p>
+<p>The App shows the topic of each record. For the records of <code>ur-robot-07</code> it is:</p>
+<div class="highlight"><pre><span></span><code>scurid/v1/data/_/did:scurid:0x84C26d7691E604eF197DD23364E95F0a324e787a/ur_robot/1
+</code></pre></div>
+<p>The <code>_</code> stands for an agent without an organization. It is followed by the agent's DID, the data structure and its version.</p>
 <h3 id="try-a-fleet-with-ursim">Try a fleet with URSim</h3>
 <p>You can run several simulators on one machine. Put them on a Docker network without forwarding their ports, so that they do not compete for port 30004:</p>
 <div class="highlight"><pre><span></span><code>docker<span class="w"> </span>network<span class="w"> </span>create<span class="w"> </span>ur-fleet
