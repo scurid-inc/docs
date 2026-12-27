@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=https://squidfunk.github.io/mkdocs-material/schema.json
 site_name: Scurid
+site_url: https://docs.scurid.com/
 theme:
   logo: img/scurid/logo/scurid-logo-white.svg
   favicon: img/scurid/logo/favicon.png
