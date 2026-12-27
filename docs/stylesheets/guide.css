@@ -37,6 +37,8 @@ script.sg-data { display: none !important; }
 
 /* Left: title, steps, navigation */
 .md-typeset .sg h1 { font-size: 2.3rem; line-height: 1.13; letter-spacing: -0.018em; margin: 0; }
+.md-typeset .sg h2 { font-size: 1.85rem; line-height: 1.16; letter-spacing: -0.015em; margin: 0; }
+.md-typeset .sg:not(:first-child) { margin-top: 2.5rem; }
 .md-typeset .sg__text > p { font-size: 1rem; line-height: 1.5; color: var(--sg-muted); margin: 0.6rem 0 0; max-width: 22rem; }
 .md-typeset .sg__steps { list-style: none; margin: 1.9rem 0 0 !important; padding: 0; border-bottom: 1px solid var(--sg-rule); }
 .md-typeset .sg__steps > li { margin: 0 !important; border-top: 1px solid var(--sg-rule); }
@@ -254,3 +256,4 @@ li.is-on .sg__how { display: block; }
   .sg-app--desktop { width: calc(420 * var(--u)); --a-pad-x: calc(20 * var(--u)); }
   .sg-side { display: none; }
 }
+.sg__plat button { white-space: nowrap; }

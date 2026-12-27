@@ -8,22 +8,22 @@ hide:
 
 # Team members and device users
 
-Enroll a device user who signs in with a username and password.
+Invite a team member to work with you in the Scurid App.
 
 1. **Open Users.** <span class="sg-d">In the **Settings** menu, click **Users**.</span><span class="sg-p">On the **Manage** tab, tap **Users**.</span>
-2. **Add a user.** On **Device Users**, <span class="sg-d">click</span><span class="sg-p">tap</span> **Add user**.
-3. **Choose the method.** <span class="sg-d">Select **With Username and Password**.</span><span class="sg-p">Tap **Username & password**.</span>
-4. **Enter the details.** Fill in the user's email, first name, last name, username and password.
-5. **Enroll.** <span class="sg-d">Click **Enroll**.</span><span class="sg-p">Tap **Enroll user**.</span> A confirmation message appears and the user is enrolled.
+2. **Open Team Members.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> the **Team Members** tab.
+3. **Add a team member.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Add team member**.
+4. **Enter the details.** Choose the **Role** and enter the user's email and name.
+5. **Send the invite.** <span class="sg-d">Click **Invite**.</span><span class="sg-p">Tap **Send invitation**.</span> The user receives an email with an invite code that is valid for 24 hours.
 
 </div>
 <script type="application/json" class="sg-data">
 {"screens": [
   {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "phone": {"title": "Manage", "body": [{"t": "text", "text": "People & permissions", "muted": true}, {"t": "rows", "items": [{"label": "Users", "hl": true}, {"label": "Roles"}]}, {"t": "text", "text": "Workspace", "muted": true}, {"t": "rows", "items": [{"label": "Organizations"}]}]}},
-  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}]}},
-  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "rows", "items": [{"label": "With Facial Biometric"}, {"label": "With Username and Password", "hl": true}]}]}, "phone": {"crumb": "Manage   /   Users", "title": "Add Device User", "dialog": null, "body": [{"t": "rows", "items": [{"label": "Facial biometric enrollment"}, {"label": "Username & password", "hl": true}]}]}},
-  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email", "hl": true}, {"t": "field", "placeholder": "First Name"}, {"t": "field", "placeholder": "Last Name"}, {"t": "field", "placeholder": "Username"}, {"t": "field", "placeholder": "Password"}], "actions": [{"label": "Cancel"}, {"label": "Enroll", "primary": true}]}, "phone": {"crumb": "Manage   /   Users", "title": "Enroll with credentials", "dialog": null, "body": [{"t": "field", "label": "Email", "value": "operator@example.com", "hl": true}, {"t": "field", "label": "First name", "value": "Test"}, {"t": "field", "label": "Last name", "value": "Operator"}, {"t": "field", "label": "Username", "value": "operator01"}, {"t": "field", "label": "Password", "value": "••••••••••••••"}]}},
-  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email"}, {"t": "field", "value": "Test", "placeholder": "First Name"}, {"t": "field", "value": "Operator", "placeholder": "Last Name"}, {"t": "field", "value": "operator01", "placeholder": "Username"}, {"t": "field", "value": "••••••••••••••", "placeholder": "Password"}], "actions": [{"label": "Cancel"}, {"label": "Enroll", "primary": true, "hl": true}]}, "phone": {"crumb": "Manage   /   Users", "title": "Enroll with credentials", "dialog": null, "body": [{"t": "field", "label": "Username", "value": "operator01"}, {"t": "field", "label": "Password", "value": "••••••••••••••"}, {"t": "buttons", "items": [{"label": "Enroll user", "primary": true, "hl": true}]}]}}
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0, "hl": 1}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0, "hl": 1}, {"t": "field", "placeholder": "Search name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 1}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add team member", "primary": true, "hl": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 1}, {"t": "field", "placeholder": "Search name or email"}, {"t": "buttons", "items": [{"label": "Add team member", "primary": true, "hl": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 1}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add team member", "primary": true}]}], "dialog": {"title": "Invite a team member", "body": [{"t": "select", "label": "Role", "value": "GUEST"}, {"t": "field", "placeholder": "Email", "value": "colleague@example.com", "hl": true}, {"t": "field", "placeholder": "First name"}, {"t": "field", "placeholder": "Last name"}], "actions": [{"label": "Cancel"}, {"label": "Invite", "primary": true}]}, "phone": {"crumb": "Users", "title": "Invite team member", "dialog": null, "body": [{"t": "field", "placeholder": "Email", "value": "colleague@example.com", "hl": true}, {"t": "field", "placeholder": "First name"}, {"t": "field", "placeholder": "Last name"}, {"t": "rows", "items": [{"label": "Role", "value": "GUEST"}]}, {"t": "buttons", "items": [{"label": "Send invitation", "primary": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 1}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add team member", "primary": true}]}], "dialog": {"title": "Invite a team member", "body": [{"t": "select", "label": "Role", "value": "GUEST"}, {"t": "field", "placeholder": "Email", "value": "colleague@example.com"}, {"t": "field", "placeholder": "First name"}, {"t": "field", "placeholder": "Last name"}], "actions": [{"label": "Cancel"}, {"label": "Invite", "primary": true, "hl": true}]}, "phone": {"crumb": "Users", "title": "Invite team member", "dialog": null, "body": [{"t": "field", "placeholder": "Email", "value": "colleague@example.com"}, {"t": "field", "placeholder": "First name"}, {"t": "field", "placeholder": "Last name"}, {"t": "rows", "items": [{"label": "Role", "value": "GUEST"}]}, {"t": "buttons", "items": [{"label": "Send invitation", "primary": true, "hl": true}]}]}}
 ]}
 </script>
 
@@ -33,10 +33,16 @@ Using Scurid Server and App you can create and invite users in your organization
 Ensure that you have successfully installed and configured Scurid Server and App.
 
 ## Creating and inviting a user
-1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
-2. Click on `Settings` then `Users`, open the **Team Members** tab and click on **Add team member**. ![onboarding process](../img/v26-1-3/users-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-team-light.png#only-light)
-3. Fill in the required details and click on `Invite`. ![onboarding process](../img/v26-1-3/user-invite-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/user-invite-team-light.png#only-light)
-4. The user will receive an email with an invite code valid for 24hrs. If the user fails to complete the invitation process within 24hrs, you can resend the invite code by filling up the invite form.
+
+The steps are in the guide at the top of this page. Before you start, open Scurid App and login with your passphrase created during the onboarding process.
+
+![onboarding process](../img/v23-0-2/login.png)
+
+![onboarding process](../img/v26-1-3/users-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-team-light.png#only-light)
+
+![onboarding process](../img/v26-1-3/user-invite-team-dark.png#only-dark) ![onboarding process](../img/v26-1-3/user-invite-team-light.png#only-light)
+
+If the user does not complete the invitation within 24 hours, send the invite again by filling in the invite form.
 
 ## Accepting an invite
 1. Download the app from [Downloads](https://scurid.com/downloads)
@@ -46,41 +52,61 @@ Ensure that you have successfully installed and configured Scurid Server and App
 5. Complete the form, including the invite code you received in your email and click on `Next`. ![Accept your invitation](../img/v23-0-2/accept-user-invite-form.png)
 6. Once done, app will reload to show the login page. Click on `Sign in` and login with your email and password you just created. ![Accept your invitation](../img/v23-0-2/invited-user-login.png)
 
+<div class="sg" markdown>
+
 ## Add a Device User
 
-### Add a Device User with Username and Password
+Enroll a device user with facial biometrics. The user completes the enrollment with Trust Stamp, which sets up how the user is authenticated.
 
-The steps are in the guide at the top of this page. Before you start, open Scurid App and login with your passphrase created during the onboarding process.
+1. **Open Device Users.** <span class="sg-d">In the **Settings** menu, click **Users** and stay on the **Device Users** tab.</span><span class="sg-p">On the **Manage** tab, tap **Users**.</span>
+2. **Add a user.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> **Add user**.
+3. **Choose facial biometric.** <span class="sg-d">Select **With Facial Biometric**.</span><span class="sg-p">Tap **Facial biometric enrollment**.</span>
+4. **Enter the details.** Fill in the user's email, first name, last name and organization name. <span class="sg-d">Click **Enroll**.</span><span class="sg-p">Tap **Send enrollment link**.</span>
+5. **Invite is sent.** The App confirms that the invite was sent. The user receives an email with a link that is valid for 24 hours.
+6. **Trust Stamp enrollment.** The user opens the link and completes the Trust Stamp enrollment in a browser. The user then appears in the list of Device Users.
 
-![onboarding process](../img/v23-0-2/login.png)
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "phone": {"title": "Manage", "body": [{"t": "text", "text": "People & permissions", "muted": true}, {"t": "rows", "items": [{"label": "Users", "hl": true}, {"label": "Roles"}]}, {"t": "text", "text": "Workspace", "muted": true}, {"t": "rows", "items": [{"label": "Organizations"}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true, "hl": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Add a new Device User", "body": [{"t": "rows", "items": [{"label": "With Facial Biometric", "hl": true}, {"label": "With Username and Password"}]}]}, "phone": {"crumb": "Manage", "dialog": null, "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "rows", "items": [{"label": "Facial biometric enrollment", "hl": true}, {"label": "Username & password"}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Invite a new Device User", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email"}, {"t": "field", "value": "Sam", "placeholder": "First name"}, {"t": "field", "value": "Lee", "placeholder": "Last name"}, {"t": "field", "value": "Assembly floor", "placeholder": "Organization Name"}], "actions": [{"label": "Cancel"}, {"label": "Enroll", "primary": true, "hl": true}]}, "phone": {"crumb": "Users", "title": "Facial biometric enrollment", "dialog": null, "body": [{"t": "field", "value": "operator@example.com", "placeholder": "Email"}, {"t": "field", "value": "Sam", "placeholder": "First name"}, {"t": "field", "value": "Lee", "placeholder": "Last name"}, {"t": "field", "value": "Assembly floor", "placeholder": "Organization name"}, {"t": "buttons", "items": [{"label": "Send enrollment link", "primary": true, "hl": true}]}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "text", "text": "Manage your users.", "muted": true}, {"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "field", "placeholder": "Search by name or email"}, {"t": "buttons", "items": [{"label": "Add user", "primary": true}]}], "dialog": {"title": "Invite Sent!", "body": [{"t": "text", "text": "operator@example.com has been invited successfully, and an email notification will be sent.", "hl": true}]}, "phone": {"crumb": "Users", "title": "Facial biometric enrollment", "dialog": null, "body": [{"t": "text", "text": "Enrollment link sent", "hl": true}]}},
+  {"nav": "Users", "title": "Users", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "text", "text": "Active 1", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "Sam Lee", "value": "operator@example.com", "hl": true}]}], "phone": {"crumb": "Manage", "body": [{"t": "tabs", "items": ["Device Users", "Team Members"], "on": 0}, {"t": "rows", "items": [{"label": "Sam Lee", "value": "operator@example.com", "hl": true}]}]}}
+]}
+</script>
 
-![onboarding process](../img/v26-1-3/users-device-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-device-light.png#only-light)
+### Add a Device User with Biometrics
+
+The steps in the App are in the guide above. Before you start, open Scurid App and login with your passphrase created during the onboarding process.
+
+![device user registration](../img/v23-0-2/login.png)
+
+![device user registration](../img/v26-1-3/users-device-dark.png#only-dark) ![device user registration](../img/v26-1-3/users-device-light.png#only-light)
 
 ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
 
-![device user registration](../img/v26-1-3/user-add-credentials-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-credentials-light.png#only-light)
+![device user registration](../img/v26-1-3/user-add-biometric-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-biometric-light.png#only-light)
 
-A confirmation message appears and the user is enrolled.
+The user then completes the Trust Stamp enrollment:
 
-![device user registration](../img/v26-1-2/devuserfour.png)
+1. An invite will be delivered on the provided email. ![device user registration](../img/v26-1-2/devuserfifteen.png).
+2. Go to the link provided in the email and click on `Continue` . ![device user registration](../img/v26-1-2/devusersixteen.png).
+3. Accept the terms and conditions by clicking on `Accept`. ![device user registration](../img/v26-1-2/devuserseventeen.png).
+4. Grant web camera access. ![device user registration](../img/v26-1-2/devusereighteen.png).
+5. Allow the portal to capture the user's facial biometrics. ![device user registration](../img/v26-1-2/devusertwenty.png).
+6. A confirmation message will be provided. ![device user registration](../img/v26-1-2/devusertwentyone.png).
+7. The user shall now appear in the list of Device Users.
 
-The newly added user can be seen in the list.
-
-![device user registration](../img/v26-1-2/devuserfive.png)
-
-### Add a Device User with Biometrics
-1. Open Scurid App and login with your passphrase created during the onboarding process. ![device user registration](../img/v23-0-2/login.png)
-2. Click on `Users`. ![device user registration](../img/v26-1-3/users-device-dark.png#only-dark) ![device user registration](../img/v26-1-3/users-device-light.png#only-light)
+### Add a Device User with Username and Password
+1. Open Scurid App and login with your passphrase created during the onboarding process. ![onboarding process](../img/v23-0-2/login.png)
+2. Click on `Settings` then `Users` and stay on the **Device Users** tab. ![onboarding process](../img/v26-1-3/users-device-dark.png#only-dark) ![onboarding process](../img/v26-1-3/users-device-light.png#only-light)
 3. Click on `Add user` button, a pop up box will appear.
-4. Select `With Facial Biometric`. ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
-5. Fill up the form with details of the user and click `Enroll` . ![device user registration](../img/v26-1-3/user-add-biometric-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-biometric-light.png#only-light)
-6. An invite will be delivered on the provided email. ![device user registration](../img/v26-1-2/devuserfifteen.png).
-7. Go to the link provided in the email and click on `Continue` . ![device user registration](../img/v26-1-2/devusersixteen.png).
-8. Accept the terms and conditions by clicking on `Accept`. ![device user registration](../img/v26-1-2/devuserseventeen.png).
-9. Grant web camera access. ![device user registration](../img/v26-1-2/devusereighteen.png).
-10. Allow the portal to capture the user's facial biometrics. ![device user registration](../img/v26-1-2/devusertwenty.png).
-11. A confirmation message will be provided. ![device user registration](../img/v26-1-2/devusertwentyone.png).
-12. The user shall now appear in the list of Device Users.
+4. Select `With Username and Password`. ![device user registration](../img/v26-1-3/user-add-options-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-options-light.png#only-light)
+5. Fill in the user's email, first name, last name, username and password and click on `Enroll` ![device user registration](../img/v26-1-3/user-add-credentials-dark.png#only-dark) ![device user registration](../img/v26-1-3/user-add-credentials-light.png#only-light)
+6. A confirmation message will appear and the user is enrolled. ![device user registration](../img/v26-1-2/devuserfour.png)
+7. The newly added user can be seen in the list. ![device user registration](../img/v26-1-2/devuserfive.png)
 
 ## Reset Password of a Device User
 ### Reset Password of a Device User with Username and Password

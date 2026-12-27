@@ -160,7 +160,8 @@
   // ---- one guide ----------------------------------------------------------
   function build(g) {
     var dataEl = g.querySelector("script.sg-data") || (g.nextElementSibling && g.nextElementSibling.matches("script.sg-data") ? g.nextElementSibling : null);
-    var h1 = g.querySelector("h1"), list = g.querySelector("ol");
+    // a second guide further down a page is titled with an h2
+    var h1 = g.querySelector("h1, h2"), list = g.querySelector("ol");
     if (!dataEl || !h1 || !list) return;
     var data;
     try { data = JSON.parse(dataEl.textContent); } catch (e) { if (window.console) console.error("guide data is not valid JSON", e); return; }
