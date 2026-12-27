@@ -550,6 +550,15 @@
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/hawkbit/"/>
     </url>
     <url>
+        <loc>Noneintegrate/universal-robots/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/universal-robots/"/>
+    </url>
+    <url>
         <loc>Noneintegration/integration-thingworx/</loc>
         <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
@@ -1358,6 +1367,15 @@
         <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/hawkbit/"/>
+    </url>
+    <url>
+        <loc>Noneja/integrate/universal-robots/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/universal-robots/"/>
     </url>
     <url>
         <loc>Noneja/integration/integration-thingworx/</loc>
@@ -2170,6 +2188,15 @@
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/hawkbit/"/>
     </url>
     <url>
+        <loc>Noneko/integrate/universal-robots/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/universal-robots/"/>
+    </url>
+    <url>
         <loc>Noneko/integration/integration-thingworx/</loc>
         <lastmod>2026-12-27</lastmod>
         <changefreq>daily</changefreq>
@@ -2978,6 +3005,15 @@
         <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/hawkbit/"/>
+    </url>
+    <url>
+        <loc>Noneda/integrate/universal-robots/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="da" href="Noneda/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneintegrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ja" href="Noneja/integrate/universal-robots/"/>
+        <xhtml:link rel="alternate" hreflang="ko" href="Noneko/integrate/universal-robots/"/>
     </url>
     <url>
         <loc>Noneda/integration/integration-thingworx/</loc>
