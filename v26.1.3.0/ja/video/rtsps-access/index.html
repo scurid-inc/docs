@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4756,7 +4758,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4882,29 +4886,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="give-another-system-access-to-video">別のシステムにアクセスを許可する</h1>
+<p>サードパーティのプレーヤーやレコーダーが、エージェントのビデオを RTSPS で取得できるようにします。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> App で <strong>エージェント</strong> を開き、エージェントを選択します。</li>
+<li><strong>映像配信を開く.</strong> <span class="sg-d"><strong>映像配信</strong> タブを開きます。</span><span class="sg-p"><strong>映像配信</strong> をタップします。</span></li>
+<li><strong>アドレスを確認.</strong> <strong>ソースアクセス</strong> のままにします。<strong>アプリ RTSPS URL</strong> は、ライブソースの RTSPS アドレスです。</li>
+<li><strong>モードを選ぶ.</strong> <strong>サードパーティアクセス</strong> で <strong>専用の認証情報</strong> を選択します。</li>
+<li><strong>アクセスを有効化.</strong> <strong>専用アクセスを有効にする</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>します。</li>
+<li><strong>認証情報を保存.</strong> <strong>この認証情報を保存してください</strong> ダイアログで、<strong>ユーザー名をコピー</strong> と <strong>パスワードをコピー</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>し、両方の値を安全な場所に保管します。</li>
+<li><strong>ダイアログを閉じる.</strong> <strong>保存しました</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>します。パスワードは一度だけ表示されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [{"t": "chips", "items": ["承認済み   3", "保留中   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 0, "hl": 4}], "phone": {"body": [{"t": "rows", "items": [{"label": "概要"}, {"label": "一般情報"}, {"label": "コンテキスト"}]}, {"t": "text", "text": "データとキャプチャ", "muted": true}, {"t": "rows", "items": [{"label": "カメラ"}, {"label": "映像配信", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0, "hl": 0}, {"t": "chips", "items": ["アプリ: 利用可能", "サードパーティ: 配信停止中"], "on": 0}, {"t": "text", "text": "アプリ RTSPS URL", "muted": true}, {"t": "text", "text": "rtsps://scurid.example.com:8322/agents/<stream-id>/live", "mono": true}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0, "hl": 0}, {"t": "chips", "items": ["アプリ: 利用可能", "サードパーティ: 配信停止中"], "on": 0}, {"t": "text", "text": "アプリ RTSPS URL", "muted": true}, {"t": "text", "text": "rtsps://scurid.example.com:8322/agents/<stream-id>/live", "mono": true}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ", "primary": true}, {"label": "専用の認証情報", "hl": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "ソース設定を保存", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ", "primary": true}, {"label": "専用の認証情報", "hl": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "ソース設定を保存", "primary": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true, "hl": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true, "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true}]}]}, "dialog": {"title": "この認証情報を保存してください", "body": [{"t": "rows", "chevron": false, "items": [{"label": "ユーザー名", "value": "viewer-4f2a9c"}, {"label": "パスワード", "value": "sample-password"}]}, {"t": "buttons", "items": [{"label": "ユーザー名をコピー", "hl": true}, {"label": "パスワードをコピー"}]}], "actions": [{"label": "保存しました", "primary": true}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0}, {"t": "text", "text": "サードパーティアクセス"}, {"t": "buttons", "items": [{"label": "オフ"}, {"label": "専用の認証情報", "primary": true}, {"label": "プライベート / VPN"}, {"label": "制限なし"}]}, {"t": "buttons", "items": [{"label": "専用アクセスを有効にする", "primary": true}]}]}, "dialog": {"title": "この認証情報を保存してください", "body": [{"t": "rows", "chevron": false, "items": [{"label": "ユーザー名", "value": "viewer-4f2a9c"}, {"label": "パスワード", "value": "sample-password"}]}, {"t": "buttons", "items": [{"label": "ユーザー名をコピー"}, {"label": "パスワードをコピー"}]}], "actions": [{"label": "保存しました", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>サードパーティのプレーヤーやレコーダーが、エージェントのビデオを RTSPS で取得できるようにします。相手のシステムは、カメラやデバイスではなく、Scurid Server に接続します。各エージェントには、固定のアドレスを持つライブソースが 1 つあります。</p>
+<p>相手のシステムは、カメラやデバイスではなく、Scurid Server に接続します。各エージェントには、固定のアドレスを持つライブソースが 1 つあります。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>カメラが接続され、<strong>Enable camera capture</strong> と <strong>Forward captured video</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
+<li>カメラが接続され、<strong>カメラキャプチャを有効にする</strong> と <strong>キャプチャした映像を転送する</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
 <li>Scurid Server が、必要なリスナーを有効にして実行されていること。<a href="#server-flags">サーバーフラグ</a>を参照してください。</li>
 <li>相手のシステムが、サーバーのアドバタイズされたアドレスとポートに到達でき、RTSP over TCP に対応していること。</li>
 <li>カメラが H.264、H.265、または MJPEG を使用していること。</li>
 </ul>
 <h2 id="the-rtsps-address">RTSPS アドレス</h2>
-<ol>
-<li>App で <strong>Agents</strong> を開き、エージェントを選択します。</li>
-<li><strong>Video delivery</strong> タブを開きます。</li>
-<li><strong>Source access</strong> のままにします。</li>
-</ol>
-<p>同じ設定は、<strong>Device Data</strong> の <strong>Live view</strong> タブで <strong>Source settings</strong> をクリックして開くこともできます。</p>
+<p>手順は、このページ上部のガイドにあります。 手順 1 ～ 3 で <strong>ソースアクセス</strong> を開きます。</p>
+<p>iPhone と iPad では、<strong>エージェント</strong> タブからエージェントを開き、<strong>映像配信</strong> をタップします。</p>
+<p>同じ設定は、<strong>デバイスデータ</strong> の <strong>ライブビュー</strong> タブで <strong>ソース設定</strong> をクリックして開くこともできます。</p>
 <p>ページには、次の項目が表示されます。</p>
 <table>
 <thead>
@@ -4915,19 +4942,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>App: available</strong> / <strong>App: not serving</strong></td>
+<td><strong>アプリ: 利用可能</strong> / <strong>アプリ: 配信停止中</strong></td>
 <td>サーバーが、RTSPS リスナーでこのエージェントのライブビデオを提供しているかどうか。</td>
 </tr>
 <tr>
-<td><strong>Third-party: serving</strong> / <strong>Third-party: not serving</strong></td>
+<td><strong>サードパーティ: 配信中</strong> / <strong>サードパーティ: 配信停止中</strong></td>
 <td>サードパーティアクセスモードがオンで、ライブビデオが利用可能かどうか。</td>
 </tr>
 <tr>
-<td><strong>App RTSPS URL</strong></td>
-<td>ライブソースの RTSPS アドレス。<strong>Not available</strong> は、RTSPS リスナーが有効になっていないことを意味します。</td>
+<td><strong>アプリ RTSPS URL</strong></td>
+<td>ライブソースの RTSPS アドレス。<strong>利用不可</strong> は、RTSPS リスナーが有効になっていないことを意味します。</td>
 </tr>
 <tr>
-<td><strong>Third-party URL</strong></td>
+<td><strong>サードパーティURL</strong></td>
 <td>相手のシステムに伝えるアドレス。サードパーティアクセスモードをオンにすると表示されます。</td>
 </tr>
 </tbody>
@@ -4936,7 +4963,7 @@
 <div class="highlight"><pre><span></span><code>rtsps://scurid.example.com:8322/agents/&lt;stream-id&gt;/live
 </code></pre></div>
 <p>ストリーム ID は、サーバーがエージェントに対して生成するランダムな識別子です。カメラの再接続や認証情報のローテーションが行われても変わりません。URL にユーザー名やパスワードが含まれることはありません。</p>
-<p><strong>Third-party access</strong> で、モードを 1 つ選択します。</p>
+<p><strong>サードパーティアクセス</strong> で、モードを 1 つ選択します。</p>
 <table>
 <thead>
 <tr>
@@ -4947,22 +4974,22 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Off</strong></td>
+<td><strong>オフ</strong></td>
 <td>サードパーティアクセスなし。</td>
 <td>なし</td>
 </tr>
 <tr>
-<td><strong>Dedicated credentials</strong></td>
+<td><strong>専用の認証情報</strong></td>
 <td>生成されたユーザー名とパスワードを提示するクライアント。</td>
 <td><code>rtsps://</code></td>
 </tr>
 <tr>
-<td><strong>Private / VPN</strong></td>
+<td><strong>プライベート / VPN</strong></td>
 <td>IP アドレスが、指定した範囲に含まれるクライアント。パスワードなし。</td>
 <td><code>rtsp://</code></td>
 </tr>
 <tr>
-<td><strong>Unrestricted</strong></td>
+<td><strong>制限なし</strong></td>
 <td>RTSP ポートに到達できるすべてのクライアント。パスワードなし。</td>
 <td><code>rtsp://</code></td>
 </tr>
@@ -4970,14 +4997,9 @@
 </table>
 <h2 id="access-with-dedicated-credentials">専用の認証情報でアクセスする</h2>
 <p>相手のシステムが、自社で管理していないネットワーク経由で接続する場合に、このモードを使用します。RTSPS リスナーが必要です。</p>
-<ol>
-<li><strong>Third-party access</strong> で <strong>Dedicated credentials</strong> を選択します。</li>
-<li><strong>Enable dedicated access</strong> をクリックします。</li>
-<li><strong>Save these credentials</strong> ダイアログで、<strong>Copy username</strong> と <strong>Copy password</strong> をクリックし、両方の値を安全な場所に保管します。</li>
-<li><strong>I have saved them</strong> をクリックします。</li>
-</ol>
+<p>このページ上部のガイドの手順 4 ～ 7 で、このモードを有効にします。</p>
 <p>パスワードが表示されるのは 1 回だけです。後から取得することはできません。紛失した場合は、<a href="#rotate-credentials">認証情報をローテーション</a>してください。</p>
-<p>相手のシステムには、<strong>Third-party URL</strong>、ユーザー名、パスワードの 3 つの値を伝えます。ユーザー名とパスワードは、システムの認証情報フィールドに入力します。URL には含めないでください。サーバーは、URL に認証情報が含まれるリクエストを拒否します。</p>
+<p>相手のシステムには、<strong>サードパーティURL</strong>、ユーザー名、パスワードの 3 つの値を伝えます。ユーザー名とパスワードは、システムの認証情報フィールドに入力します。URL には含めないでください。サーバーは、URL に認証情報が含まれるリクエストを拒否します。</p>
 <p>サーバーは、これらの認証情報を RTSPS でのみ受け付け、RTSP の Basic 認証を使用します。誤ったユーザー名やパスワードを送信した接続は拒否されます。この認証情報は、App のサインインとは別のものです。</p>
 <p>FFmpeg がインストールされたコンピューターからアドレスをテストするには、次のコマンドを実行します。</p>
 <div class="highlight"><pre><span></span><code>ffplay<span class="w"> </span>-rtsp_transport<span class="w"> </span>tcp<span class="w"> </span><span class="s2">"rtsps://scurid.example.com:8322/agents/&lt;stream-id&gt;/live"</span>
@@ -4986,11 +5008,11 @@
 <h2 id="restrict-by-ip-range">IP 範囲で制限する</h2>
 <p>相手のシステムが自社のプライベートネットワークまたは VPN 上にあり、認証情報を送信できない場合に、このモードを使用します。平文の RTSP リスナーが必要です。</p>
 <ol>
-<li><strong>Third-party access</strong> で <strong>Private / VPN</strong> を選択します。</li>
-<li><strong>Allowed client networks · CIDRs</strong> に、クライアントの範囲をカンマ区切りで入力します。例: <code>10.20.0.0/16, 192.168.5.14/32</code>。</li>
-<li><strong>Save allowed networks</strong> をクリックします。</li>
+<li><strong>サードパーティアクセス</strong> で <strong>プライベート / VPN</strong> を選択します。</li>
+<li><strong>許可するクライアントネットワーク · CIDR</strong> に、クライアントの範囲をカンマ区切りで入力します。例: <code>10.20.0.0/16, 192.168.5.14/32</code>。</li>
+<li><strong>許可するネットワークを保存</strong> をクリックします。</li>
 </ol>
-<p>App に <strong>Source settings saved.</strong> と表示され、<strong>Third-party URL</strong> が <code>rtsp://</code> アドレスに変わります。</p>
+<p>App に <strong>ソース設定を保存しました。</strong> と表示され、<strong>サードパーティURL</strong> が <code>rtsp://</code> アドレスに変わります。</p>
 <p>範囲のルール:</p>
 <ul>
 <li>1 ～ 64 個の範囲を入力します。</li>
@@ -4998,27 +5020,27 @@
 <li>各範囲は、ネットワークアドレスの形式で記述します。たとえば、<code>10.20.3.1/16</code> ではなく <code>10.20.0.0/16</code> を使用します。</li>
 <li>各範囲は、プライベートまたは VPN のアドレスブロック (<code>10.0.0.0/8</code>、<code>172.16.0.0/12</code>、<code>192.168.0.0/16</code>、<code>100.64.0.0/10</code>、<code>fc00::/7</code>) に含まれている必要があります。</li>
 </ul>
-<p>エントリがルールに違反している場合、App に <strong>The server rejected these settings. Check the values and try again.</strong> と表示されます。</p>
+<p>エントリがルールに違反している場合、App に <strong>サーバーがこの設定を拒否しました。値を確認して、もう一度お試しください。</strong> と表示されます。</p>
 <p>範囲内のクライアントはパスワードなしで接続し、ビデオは暗号化されません。範囲外のクライアントは拒否されます。サーバーは、接続がサーバーに到着した時点の送信元アドレスをチェックするため、NAT やプロキシの背後にあるクライアントは、変換後のアドレスで照合されます。</p>
 <h3 id="unrestricted-access">無制限のアクセス</h3>
-<p><strong>Unrestricted</strong> では、RTSP ポートに到達できる誰もが、パスワードもネットワーク制限もなしにストリームを視聴できます。隔離されたネットワークでのみ使用してください。平文の RTSP リスナーが必要です。</p>
+<p><strong>制限なし</strong> では、RTSP ポートに到達できる誰もが、パスワードもネットワーク制限もなしにストリームを視聴できます。隔離されたネットワークでのみ使用してください。平文の RTSP リスナーが必要です。</p>
 <ol>
-<li><strong>Unrestricted</strong> を選択します。</li>
-<li><strong>Review unrestricted access</strong> をクリックします。</li>
-<li>警告を読み、<strong>I understand · Enable unrestricted access</strong> をクリックします。</li>
+<li><strong>制限なし</strong> を選択します。</li>
+<li><strong>制限なしアクセスを確認</strong> をクリックします。</li>
+<li>警告を読み、<strong>理解しました · 制限なしアクセスを有効にする</strong> をクリックします。</li>
 </ol>
 <h3 id="turn-third-party-access-off">サードパーティアクセスをオフにする</h3>
 <ol>
-<li><strong>Off</strong> を選択します。</li>
-<li><strong>Save source settings</strong> をクリックします。</li>
+<li><strong>オフ</strong> を選択します。</li>
+<li><strong>ソース設定を保存</strong> をクリックします。</li>
 </ol>
-<p>App での再生は引き続き機能します。専用の認証情報は削除されます。後で <strong>Dedicated credentials</strong> を再び有効にすると、サーバーは新しいユーザー名とパスワードを生成します。</p>
+<p>App での再生は引き続き機能します。専用の認証情報は削除されます。後で <strong>専用の認証情報</strong> を再び有効にすると、サーバーは新しいユーザー名とパスワードを生成します。</p>
 <h2 id="rotate-credentials">認証情報をローテーションする</h2>
 <p>パスワードが漏えいした可能性がある場合や、紛失した場合は、認証情報をローテーションします。</p>
 <ol>
-<li><strong>Source access</strong> で <strong>Rotate credentials</strong> をクリックします。このボタンは、保存されているモードが <strong>Dedicated credentials</strong> の場合にのみ表示されます。</li>
-<li>確認ダイアログで <strong>Rotate credentials</strong> をクリックします。</li>
-<li><strong>Save these credentials</strong> ダイアログの新しいユーザー名とパスワードを保管し、<strong>I have saved them</strong> をクリックします。</li>
+<li><strong>ソースアクセス</strong> で <strong>認証情報をローテーション</strong> をクリックします。このボタンは、保存されているモードが <strong>専用の認証情報</strong> の場合にのみ表示されます。</li>
+<li>確認ダイアログで <strong>認証情報をローテーション</strong> をクリックします。</li>
+<li><strong>この認証情報を保存してください</strong> ダイアログの新しいユーザー名とパスワードを保管し、<strong>保存しました</strong> をクリックします。</li>
 <li>相手のシステムを新しい値で更新します。</li>
 </ol>
 <p>以前のパスワードは、ただちに使用できなくなります。ストリームの URL は変わりません。</p>
@@ -5036,7 +5058,7 @@
 <tr>
 <td><code>-video-rtsps-listen</code></td>
 <td><code>:8322</code></td>
-<td>RTSPS リスナーがバインドするアドレス。App のライブビュー、録画の再生、<strong>Dedicated credentials</strong> に必要です。</td>
+<td>RTSPS リスナーがバインドするアドレス。App のライブビュー、録画の再生、<strong>専用の認証情報</strong> に必要です。</td>
 </tr>
 <tr>
 <td><code>-video-rtsps-advertise</code></td>
@@ -5046,7 +5068,7 @@
 <tr>
 <td><code>-video-rtsp-listen</code></td>
 <td><code>:8554</code></td>
-<td>平文の RTSP リスナーがバインドするアドレス。<strong>Private / VPN</strong> と <strong>Unrestricted</strong> に必要です。</td>
+<td>平文の RTSP リスナーがバインドするアドレス。<strong>プライベート / VPN</strong> と <strong>制限なし</strong> に必要です。</td>
 </tr>
 <tr>
 <td><code>-video-rtsp-advertise</code></td>
@@ -5069,9 +5091,7 @@
 <li>RTSPS リスナーは、サーバーの既存の TLS 証明書を使用します。アドバタイズされたホスト名は、クライアントから名前解決でき、証明書と一致している必要があります。</li>
 <li>サーバーは、5 時間後に各再生接続を閉じます。クライアントは再接続する必要があります。</li>
 </ul>
-<p>あるモードのリスナーが有効になっていない場合、そのモードの保存は失敗し、App に <strong>The server prerequisites are not met. Refresh the agent and delivery settings.</strong> と表示されます。</p>
-
-
+<p>あるモードのリスナーが有効になっていない場合、そのモードの保存は失敗し、App に <strong>サーバーの前提条件が満たされていません。エージェントと配信設定を更新してください。</strong> と表示されます。</p>
 
 
 
@@ -5080,7 +5100,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -5105,6 +5132,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

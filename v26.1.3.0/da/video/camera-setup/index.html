@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4739,7 +4741,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4848,15 +4852,39 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="connect-a-camera">Tilslut et kamera</h1>
+<p>Peg en Edge Agent mod et RTSP-kamera, så den optager, signerer og videresender video.</p>
+<ol>
+<li><strong>Åbn en agent.</strong> Åbn <strong>Agenter</strong> i appen, og vælg agenten.</li>
+<li><strong>Åbn Kamera.</strong> <span class="sg-d">Åbn fanen <strong>Kamera</strong>.</span><span class="sg-p">Tryk på <strong>Kamera</strong>.</span></li>
+<li><strong>Aktivér optagelse.</strong> Slå <strong>Aktivér kameraoptagelse</strong> til.</li>
+<li><strong>Angiv kameraet.</strong> Udfyld <a href="#camera-address-and-credentials">kameraets adresse og loginoplysninger</a>.</li>
+<li><strong>Videresend videoen.</strong> Hvis video skal sendes til Scurid Server, skal du slå <strong>Videresend optaget video</strong> til og angive <strong>Lokal lagerkapacitet (MB)</strong>.</li>
+<li><strong>Gem indstillingerne.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Gem kameraindstillinger</strong>. Appen viser <strong>Kameraindstillingerne er gemt.</strong></li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [{"t": "chips", "items": ["Godkendt   3", "Afventer   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 0, "hl": 3}], "phone": {"body": [{"t": "rows", "items": [{"label": "Overblik"}, {"label": "Generelle oplysninger"}, {"label": "Kontekst"}]}, {"t": "text", "text": "Data og optagelse", "muted": true}, {"t": "rows", "items": [{"label": "Kamera", "hl": true}, {"label": "Videolevering"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 3}, {"t": "text", "text": "Kameraindstillinger"}, {"t": "switch", "label": "Aktivér kameraoptagelse", "on": true, "hl": true}, {"t": "field", "label": "Kameraadresse"}, {"t": "field", "label": "Kameraport"}], "phone": {"crumb": "Line 01 Rover", "title": "Kamera", "status": "", "body": [{"t": "text", "text": "Kameraindstillinger"}, {"t": "switch", "label": "Aktivér kameraoptagelse", "on": true, "hl": true}, {"t": "field", "label": "Kameraadresse"}, {"t": "field", "label": "Kameraport"}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 3}, {"t": "field", "label": "Kameraadresse", "value": "192.0.2.10", "hl": true}, {"t": "field", "label": "Kameraport", "value": "554"}, {"t": "field", "label": "Brugernavn", "value": "viewer"}], "phone": {"crumb": "Line 01 Rover", "title": "Kamera", "status": "", "body": [{"t": "field", "label": "Kameraadresse", "value": "192.0.2.10", "hl": true}, {"t": "field", "label": "Kameraport", "value": "554"}, {"t": "field", "label": "Brugernavn", "value": "viewer"}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 3}, {"t": "field", "label": "Adgangskode", "value": "••••••••"}, {"t": "switch", "label": "Videresend optaget video", "on": true, "hl": true}, {"t": "field", "label": "Lokal lagerkapacitet (MB)", "value": "2048"}], "phone": {"crumb": "Line 01 Rover", "title": "Kamera", "status": "", "body": [{"t": "field", "label": "Adgangskode", "value": "••••••••"}, {"t": "switch", "label": "Videresend optaget video", "on": true, "hl": true}, {"t": "field", "label": "Lokal lagerkapacitet (MB)", "value": "2048"}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 3}, {"t": "switch", "label": "Videresend optaget video", "on": true}, {"t": "field", "label": "Lokal lagerkapacitet (MB)", "value": "2048"}, {"t": "buttons", "items": [{"label": "Gem kameraindstillinger", "primary": true, "hl": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Kamera", "status": "", "body": [{"t": "switch", "label": "Videresend optaget video", "on": true}, {"t": "field", "label": "Lokal lagerkapacitet (MB)", "value": "2048"}, {"t": "buttons", "items": [{"label": "Gem kameraindstillinger", "primary": true, "hl": true}]}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Peg en Edge Agent mod et RTSP-kamera, så den optager, signerer og videresender video. Når du er færdig, henter agenten video fra kameraet, signerer hvert billede med enhedens identitet og sender det til Scurid Server.</p>
+<p>Når du er færdig, henter agenten video fra kameraet, signerer hvert billede med enhedens identitet og sender det til Scurid Server.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Agenten er godkendt og forbundet til Scurid Server.</li>
@@ -4865,16 +4893,10 @@
 <li>For at videresende video skal agenten have en pakkemappe til den video, der endnu ikke er nået frem til serveren. Agenten bruger den mappe, der er angivet med flaget <code>-pkg</code>. Se <a href="../../agent/flags/">Agentflag</a>.</li>
 </ul>
 <h2 id="enable-camera-capture">Aktivér kameraoptagelse</h2>
-<ol>
-<li>Åbn <strong>Agents</strong> i appen, og vælg agenten.</li>
-<li>Åbn fanen <strong>Camera</strong>.</li>
-<li>Slå <strong>Enable camera capture</strong> til.</li>
-<li>Udfyld <a href="#camera-address-and-credentials">kameraets adresse og loginoplysninger</a>.</li>
-<li>Hvis video skal sendes til Scurid Server, skal du slå <strong>Forward captured video</strong> til og angive <strong>Local storage capacity (MB)</strong>. Se <a href="#forward-captured-video">Videresend optaget video</a>.</li>
-<li>Klik på <strong>Save camera settings</strong>.</li>
-</ol>
-<p>Appen viser <strong>Camera settings saved.</strong> Agenten anvender indstillingerne, næste gang den læser sin konfiguration fra serveren.</p>
-<p>Hvis du vil stoppe optagelsen, skal du slå <strong>Enable camera capture</strong> fra og gemme. Agenten holder op med at læse fra kameraet og fjerner den kameraadgangskode, der er gemt på enheden. Video, der allerede er optaget og venter på enheden, sendes stadig til serveren.</p>
+<p>Trinnene står i guiden øverst på denne side. Se <a href="#forward-captured-video">Videresend optaget video</a> for trin 5.</p>
+<p>På iPhone og iPad skal du åbne agenten fra fanen <strong>Agenter</strong> og trykke på <strong>Kamera</strong>.</p>
+<p>Når du har gemt, viser appen <strong>Kameraindstillingerne er gemt.</strong> Agenten anvender indstillingerne, næste gang den læser sin konfiguration fra serveren.</p>
+<p>Hvis du vil stoppe optagelsen, skal du slå <strong>Aktivér kameraoptagelse</strong> fra og gemme. Agenten holder op med at læse fra kameraet og fjerner den kameraadgangskode, der er gemt på enheden. Video, der allerede er optaget og venter på enheden, sendes stadig til serveren.</p>
 <h2 id="camera-address-and-credentials">Kameraadresse og loginoplysninger</h2>
 <table>
 <thead>
@@ -4885,36 +4907,36 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Camera address</strong></td>
+<td><strong>Kameraadresse</strong></td>
 <td>Kameraets IP-adresse eller værtsnavn, for eksempel <code>192.0.2.10</code>. Du kan også indtaste en fuld URL, der begynder med <code>rtsp://</code> eller <code>rtsps://</code> og indeholder stream-stien, for eksempel <code>rtsp://192.0.2.10/stream1</code>. En adresse uden skema behandles som <code>rtsp://</code>.</td>
 </tr>
 <tr>
-<td><strong>Camera port</strong></td>
-<td>Kameraets RTSP-port, fra 1 til 65535. Lad feltet stå tomt, hvis porten allerede er en del af <strong>Camera address</strong>. Angiv ikke porten i begge felter.</td>
+<td><strong>Kameraport</strong></td>
+<td>Kameraets RTSP-port, fra 1 til 65535. Lad feltet stå tomt, hvis porten allerede er en del af <strong>Kameraadresse</strong>. Angiv ikke porten i begge felter.</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>Brugernavn</strong></td>
 <td>Brugernavnet til kameraets stream. Lad feltet stå tomt, hvis kameraet ikke kræver login.</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>Adgangskode</strong></td>
 <td>Adgangskoden til kameraets stream.</td>
 </tr>
 </tbody>
 </table>
-<p>Skriv ikke brugernavnet eller adgangskoden ind i <strong>Camera address</strong>. Agenten afviser en adresse, der indeholder loginoplysninger.</p>
+<p>Skriv ikke brugernavnet eller adgangskoden ind i <strong>Kameraadresse</strong>. Agenten afviser en adresse, der indeholder loginoplysninger.</p>
 <p>Adgangskoden sendes til agenten sammen med resten af kameraindstillingerne. Agenten gemmer den på enheden i sin egen fil. På Linux og andre Unix-systemer kan kun agentens brugerkonto læse filen. Filen er ikke krypteret.</p>
-<p>Når du har gemt en adgangskode, viser feltet <strong>Password</strong> teksten <strong>Saved password (tap the eye to view)</strong>. Hvis du vil slette den, skal du vælge <strong>Remove saved password</strong> og klikke på <strong>Save camera settings</strong>.</p>
+<p>Når du har gemt en adgangskode, viser feltet <strong>Adgangskode</strong> teksten <strong>Gemt adgangskode (tryk på øjet for at se den)</strong>. Hvis du vil slette den, skal du vælge <strong>Fjern gemt adgangskode</strong> og klikke på <strong>Gem kameraindstillinger</strong>.</p>
 <h2 id="local-storage-capacity">Lokal lagerkapacitet</h2>
-<p><strong>Local storage capacity (MB)</strong> er den maksimale lagerplads på enheden, der reserveres til kameradata. Agenten beholder optaget video på enheden, indtil serveren bekræfter, at den har gemt den, så optagelsen fortsætter, mens enheden er uden forbindelse.</p>
+<p><strong>Lokal lagerkapacitet (MB)</strong> er den maksimale lagerplads på enheden, der reserveres til kameradata. Agenten beholder optaget video på enheden, indtil serveren bekræfter, at den har gemt den, så optagelsen fortsætter, mens enheden er uden forbindelse.</p>
 <ul>
-<li>Værdien er påkrævet, når <strong>Forward captured video</strong> er slået til. Den skal være større end nul.</li>
+<li>Værdien er påkrævet, når <strong>Videresend optaget video</strong> er slået til. Den skal være større end nul.</li>
 <li>Når den gemte video når denne grænse, holder agenten op med at optage. Den bliver ved med at sende den gemte video og genoptager optagelsen, når serveren har bekræftet nok af den til at frigøre plads.</li>
 <li>Video, som kameraet producerer, mens optagelsen er stoppet, bliver ikke optaget.</li>
 </ul>
 <p>Vælg en værdi, der dækker det længste forbindelsesudfald, du forventer, ved kameraets bitrate.</p>
 <h2 id="forward-captured-video">Videresend optaget video</h2>
-<p><strong>Forward captured video</strong> sender den optagede video til Scurid Server, når der er forbindelse. Videresendelse er en forudsætning for alt, hvad du gør med video på serveren:</p>
+<p><strong>Videresend optaget video</strong> sender den optagede video til Scurid Server, når der er forbindelse. Videresendelse er en forudsætning for alt, hvad du gør med video på serveren:</p>
 <ul>
 <li><a href="../evidence/">Videobatches, frames og Merkle-beviser</a></li>
 <li><a href="../playback/">Optagede sessioner</a></li>
@@ -4923,7 +4945,7 @@
 <li><a href="../publish/">Publicering til en anden RTSP-server</a></li>
 </ul>
 <p>Agenten uploader hver video én gang. Den beholder ubekræftet video på enheden og sender den igen efter en mistet forbindelse.</p>
-<p>Hvis videresendelse er slået til, men <strong>Local storage capacity (MB)</strong> er tom eller nul, eller agenten ikke har nogen pakkemappe, starter agenten ikke optagelsen og rapporterer en fejl i sine logge.</p>
+<p>Hvis videresendelse er slået til, men <strong>Lokal lagerkapacitet (MB)</strong> er tom eller nul, eller agenten ikke har nogen pakkemappe, starter agenten ikke optagelsen og rapporterer en fejl i sine logge.</p>
 <h2 id="supported-codecs">Understøttede codecs</h2>
 <p>Agenten modtager kun video. Lyd optages ikke.</p>
 <table>
@@ -4975,10 +4997,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5003,6 +5030,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

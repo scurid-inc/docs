@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4714,7 +4716,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,45 +4794,79 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="organize-identities-with-tags">Organisér identiteter med tags</h1>
 <p>Opret tags, og tildel dem til identiteter, så du kan finde og gruppere enheder.</p>
+<ol>
+<li><strong>Åbn en identitet.</strong> Gå til <strong>Identiteter</strong>, og åbn en vilkårlig identitet.</li>
+<li><strong>Åbn tag-menuen.</strong> Klik på tag-ikonet. Dets tooltip er <strong>Tilføj tag</strong>. Vælg derefter <strong>Opret tag</strong>.</li>
+<li><strong>Navngiv tagget.</strong> Skriv tagnavnet i dialogboksen <strong>Opret nyt tag</strong>. Hvis du vil oprette flere tags på én gang, skal du adskille dem med kommaer, for eksempel <code>warehouse,line3</code>.</li>
+<li><strong>Opret tagget.</strong> Klik på <strong>Opret tag</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Identities", "title": "Identiteter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Afvist: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4", "hl": true},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"},
+      {"name": "arm-gripper", "sub": "did:scurid:0xB05e7f33…e64A1"}]}]},
+  {"nav": "Identities", "crumb": "Identiteter", "title": "rover-camera", "status": "Godkendt", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Opret tag", "hl": true}, {"label": "Tildel tags"}]},
+    {"t": "tabs", "items": ["Generelle oplysninger", "Kontekst", "Yderligere oplysninger"], "on": 0}]},
+  {"nav": "Identities", "crumb": "Identiteter", "title": "rover-camera", "status": "Godkendt", "body": [
+    {"t": "tabs", "items": ["Generelle oplysninger", "Kontekst", "Yderligere oplysninger"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Enhedsidentitet", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "Tags", "value": "0 tags fundet"}]}],
+   "dialog": {"title": "Opret nyt tag", "body": [
+      {"t": "field", "placeholder": "Tags adskilles med ','", "value": "warehouse,line3", "hl": true}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret tag", "primary": true}]}},
+  {"nav": "Identities", "crumb": "Identiteter", "title": "rover-camera", "status": "Godkendt", "body": [
+    {"t": "tabs", "items": ["Generelle oplysninger", "Kontekst", "Yderligere oplysninger"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Enhedsidentitet", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "Tags", "value": "0 tags fundet"}]}],
+   "dialog": {"title": "Opret nyt tag", "body": [
+      {"t": "field", "placeholder": "Tags adskilles med ','", "value": "warehouse,line3"}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret tag", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <p>Et tag er en kort etiket som <code>warehouse</code> eller <code>line3</code>. Tags deles på tværs af serveren: Når et tag findes, kan du tildele det til enhver identitet. En identitet kan have flere tags.</p>
 <h2 id="create-a-tag">Opret et tag</h2>
-<ol>
-<li>Gå til <strong>Identities</strong>, og åbn en vilkårlig identitet.</li>
-<li>Klik på tag-ikonet. Dets tooltip er <strong>Add tag</strong>.</li>
-<li>Vælg <strong>Create Tag</strong>.</li>
-<li>Skriv tagnavnet i dialogboksen <strong>Create New Tag</strong>. Hvis du vil oprette flere tags på én gang, skal du adskille dem med kommaer, for eksempel <code>warehouse,line3</code>.</li>
-<li>Klik på <strong>Create tag</strong>.</li>
-</ol>
-<p>Brug kun bogstaver og cifre, og ingen mellemrum i et navn. Hvis et navn indeholder andre tegn, viser dialogboksen "Only alphanumeric characters and comma are allowed".</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Brug kun bogstaver og cifre, og ingen mellemrum i et navn. Hvis et navn indeholder andre tegn, viser dialogboksen "Kun bogstaver, tal og komma er tilladt".</p>
 <p>Når du opretter et tag, bliver det ikke tildelt. Tagget kan nu tildeles denne eller enhver anden identitet.</p>
 <h2 id="assign-a-tag-to-an-identity">Tildel et tag til en identitet</h2>
 <ol>
-<li>Gå til <strong>Identities</strong>, og åbn identiteten.</li>
-<li>Klik på tag-ikonet, og vælg derefter <strong>Assign Tags</strong>.</li>
-<li>Vælg et eller flere tags på listen i dialogboksen <strong>Assign Tags</strong>. Tags, som identiteten allerede har, er valgt på forhånd.</li>
-<li>Klik på <strong>Assign tags</strong>.</li>
+<li>Gå til <strong>Identiteter</strong>, og åbn identiteten.</li>
+<li>Klik på tag-ikonet, og vælg derefter <strong>Tildel tags</strong>.</li>
+<li>Vælg et eller flere tags på listen i dialogboksen <strong>Tildel tags</strong>. Tags, som identiteten allerede har, er valgt på forhånd.</li>
+<li>Klik på <strong>Tildel tags</strong>.</li>
 </ol>
-<p>De tildelte tags vises i rækken <strong>Tags</strong> på identitetens fane <strong>General info</strong>. En identitet uden tags viser "0 Tags found".</p>
+<p>De tildelte tags vises i rækken <strong>Tags</strong> på identitetens fane <strong>Generelle oplysninger</strong>. En identitet uden tags viser "0 tags fundet".</p>
 <h2 id="find-identities-by-tag">Find identiteter efter tag</h2>
 <ol>
-<li>Gå til <strong>Identities</strong>.</li>
-<li>Vælg den status, du vil søge i: <strong>Approved</strong>, <strong>Pending</strong> eller <strong>Rejected</strong>.</li>
-<li>Skriv tagnavnet i søgefeltet med teksten <strong>Search identities by name or tag</strong>.</li>
+<li>Gå til <strong>Identiteter</strong>.</li>
+<li>Vælg den status, du vil søge i: <strong>Godkendt</strong>, <strong>Afventer</strong> eller <strong>Afvist</strong>.</li>
+<li>Skriv tagnavnet i søgefeltet med teksten <strong>Søg efter identiteter på navn eller tag</strong>.</li>
 </ol>
 <p>Listen viser de identiteter, der har det pågældende tag, sammen med identiteter, hvis navn indeholder den tekst, du har skrevet. Skriv hele tagnavnet. En del af et tagnavn giver ikke noget match.</p>
 <h2 id="delete-a-tag">Slet et tag</h2>
 <p>Sådan fjerner du et tag fra en identitet:</p>
 <ol>
-<li>Gå til <strong>Identities</strong>, og åbn identiteten.</li>
-<li>Find tagget i rækken <strong>Tags</strong> på fanen <strong>General info</strong>.</li>
-<li>Klik på slet-ikonet på tagget. Dets tooltip er <strong>Delete</strong>.</li>
+<li>Gå til <strong>Identiteter</strong>, og åbn identiteten.</li>
+<li>Find tagget i rækken <strong>Tags</strong> på fanen <strong>Generelle oplysninger</strong>.</li>
+<li>Klik på slet-ikonet på tagget. Dets tooltip er <strong>Slet</strong>.</li>
 </ol>
-<p>Tagget fjernes kun fra denne identitet. Andre identiteter beholder det, og det er fortsat tilgængeligt i dialogboksen <strong>Assign Tags</strong>.</p>
+<p>Tagget fjernes kun fra denne identitet. Andre identiteter beholder det, og det er fortsat tilgængeligt i dialogboksen <strong>Tildel tags</strong>.</p>
 <p>Appen sletter ikke et tag fra serveren.</p>
 
 
@@ -4837,10 +4875,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4865,6 +4908,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

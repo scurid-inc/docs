@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4753,7 +4755,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4873,11 +4877,33 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="choose-where-device-data-goes">디바이스 데이터 대상 선택</h1>
-<p>각 에이전트는 SQL 데이터베이스, NoSQL 데이터베이스 또는 MQTT 구독자 중 하나의 대상으로 데이터를 전송합니다. 대상은 Scurid App에서 에이전트별로 설정합니다.</p>
+<p>에이전트가 데이터를 전송할 대상을 SQL 데이터베이스, NoSQL 데이터베이스 또는 MQTT 구독자 중에서 설정합니다.</p>
+<ol>
+<li><strong>에이전트 열기.</strong> <strong>디바이스 &gt; 에이전트</strong>를 열고 에이전트를 선택합니다.</li>
+<li><strong>데이터 스토리지 열기.</strong> <strong>데이터 스토리지</strong> 탭을 엽니다.</li>
+<li><strong>대상 선택.</strong> <strong>데이터 대상</strong>에서 <strong>SQL</strong>, <strong>NoSQL</strong> 또는 <strong>MQTT</strong>를 선택합니다.</li>
+<li><strong>필드 입력.</strong> 선택한 항목에 맞는 필드를 입력합니다. <strong>MQTT</strong>의 경우 <strong>데이터 스키마 템플릿</strong>과 해당 <strong>버전</strong>을 선택합니다.</li>
+<li><strong>저장.</strong> <strong>업데이트</strong>를 클릭합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [{"t": "chips", "items": ["승인됨   3", "대기 중   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 5}, {"t": "text", "text": "데이터 대상"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 5}, {"t": "text", "text": "데이터 대상"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "데이터 스키마 템플릿", "value": "my_sensor", "hl": true}, {"t": "select", "label": "버전", "value": "v1 · 최신"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "데이터 스키마 템플릿", "value": "my_sensor"}, {"t": "switch", "label": "레코드 서명", "on": true}, {"t": "buttons", "items": [{"label": "업데이트", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>대상은 Scurid App에서 에이전트별로 설정합니다.</p>
 <h2 id="destinations-at-a-glance">대상 한눈에 보기</h2>
 <table>
 <thead>
@@ -4919,12 +4945,12 @@
 <h2 id="configure-storage-on-the-server">서버에서 스토리지 구성</h2>
 <p>데이터베이스 대상을 사용하려면 먼저 해당 데이터베이스에 대한 연결이 필요합니다. MQTT에는 스토리지 구성이 필요하지 않습니다.</p>
 <ol>
-<li><strong>Settings &gt; Storage</strong>를 엽니다.</li>
-<li>사용할 데이터베이스의 카드에서 <strong>Self-hosted</strong> 또는 <strong>Cloud-hosted</strong>를 클릭합니다.</li>
+<li><strong>설정 &gt; 스토리지</strong>를 엽니다.</li>
+<li>사용할 데이터베이스의 카드에서 <strong>자체 호스팅</strong> 또는 <strong>클라우드 호스팅</strong>을 클릭합니다.</li>
 <li>아래 설명에 따라 연결 정보를 입력합니다.</li>
 </ol>
 <h2 id="cockroachdb">CockroachDB</h2>
-<p><strong>CockroachDB</strong> 카드에서 <strong>Self-hosted</strong>를 클릭하고 다음을 입력합니다.</p>
+<p><strong>CockroachDB</strong> 카드에서 <strong>자체 호스팅</strong>을 클릭하고 다음을 입력합니다.</p>
 <table>
 <thead>
 <tr>
@@ -4934,30 +4960,30 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>데이터베이스 이름</strong></td>
 <td>디바이스 데이터를 저장할 데이터베이스.</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>데이터베이스 URL</strong></td>
 <td>데이터베이스의 주소.</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>사용자 이름</strong></td>
 <td>데이터베이스 사용자.</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>비밀번호</strong></td>
 <td>해당 사용자의 비밀번호.</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>별칭/이름</strong></td>
 <td>App에서 이 연결에 사용할 이름.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Save</strong>를 클릭합니다.</p>
+<p><strong>저장</strong>을 클릭합니다.</p>
 <h2 id="mongodb">MongoDB</h2>
-<p><strong>MongoDB</strong> 카드에서 <strong>Self-hosted</strong>를 클릭하고 다음을 입력합니다.</p>
+<p><strong>MongoDB</strong> 카드에서 <strong>자체 호스팅</strong>을 클릭하고 다음을 입력합니다.</p>
 <table>
 <thead>
 <tr>
@@ -4967,43 +4993,43 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>데이터베이스 이름</strong></td>
 <td>디바이스 데이터를 저장할 데이터베이스.</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>데이터베이스 URL</strong></td>
 <td>데이터베이스의 주소.</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>사용자 이름</strong></td>
 <td>데이터베이스 사용자.</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>비밀번호</strong></td>
 <td>해당 사용자의 비밀번호.</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>별칭/이름</strong></td>
 <td>App에서 이 연결에 사용할 이름.</td>
 </tr>
 <tr>
-<td><strong>Max Pool Size</strong></td>
+<td><strong>최대 풀 크기</strong></td>
 <td>서버가 여는 최대 연결 수.</td>
 </tr>
 <tr>
-<td><strong>ConnectTimeout (ms)</strong></td>
+<td><strong>연결 시간 제한(ms)</strong></td>
 <td>서버가 연결을 기다리는 시간(밀리초).</td>
 </tr>
 <tr>
-<td><strong>Auth Source</strong></td>
+<td><strong>인증 소스</strong></td>
 <td>사용자가 들어 있는 데이터베이스. 예: <code>admin</code>.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Save</strong>를 클릭합니다.</p>
+<p><strong>저장</strong>을 클릭합니다.</p>
 <h2 id="influxdb">InfluxDB</h2>
 <p>InfluxDB 연결은 이름이 지정된 구성입니다. 에이전트에는 하나의 구성이 할당됩니다.</p>
-<p><strong>InfluxDB</strong> 카드에서 <strong>Self-hosted</strong>를 클릭하고 <strong>Create new configuration</strong>을 선택한 후 다음을 입력합니다.</p>
+<p><strong>InfluxDB</strong> 카드에서 <strong>자체 호스팅</strong>을 클릭하고 <strong>새 구성 만들기</strong>를 선택한 후 다음을 입력합니다.</p>
 <table>
 <thead>
 <tr>
@@ -5013,45 +5039,41 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database URL</strong></td>
+<td><strong>데이터베이스 URL</strong></td>
 <td>InfluxDB 서버의 주소.</td>
 </tr>
 <tr>
-<td><strong>Server Token</strong></td>
+<td><strong>서버 토큰</strong></td>
 <td>InfluxDB API 토큰.</td>
 </tr>
 <tr>
-<td><strong>Config Name</strong></td>
+<td><strong>구성 이름</strong></td>
 <td>이 구성의 이름. 이름은 고유해야 합니다.</td>
 </tr>
 <tr>
-<td><strong>Bucket Name</strong></td>
+<td><strong>버킷 이름</strong></td>
 <td>기록할 버킷.</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>조직</strong></td>
 <td>InfluxDB 조직.</td>
 </tr>
 <tr>
-<td><strong>Retention Period Hours</strong></td>
+<td><strong>보존 기간(시간)</strong></td>
 <td>InfluxDB가 데이터를 보관하는 기간(시간).</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Add configuration</strong>을 클릭합니다.</p>
+<p><strong>구성 추가</strong>를 클릭합니다.</p>
 <h2 id="cloud-hosted-databases">클라우드 호스팅 데이터베이스</h2>
 <div class="admonition note">
 <p class="admonition-title">초안</p>
 <p>이 섹션은 작성 중입니다.</p>
 </div>
 <h2 id="set-the-destination-for-an-agent">에이전트의 대상 설정</h2>
-<ol>
-<li>에이전트의 데이터에 대한 <a href="../schemas/">데이터 구조를 정의</a>합니다. InfluxDB는 데이터 구조를 사용하지 않습니다.</li>
-<li><strong>Devices &gt; Agents</strong>를 열고 에이전트를 선택합니다.</li>
-<li><strong>Data Storage</strong> 탭을 엽니다.</li>
-<li><strong>Data Destination</strong>에서 <strong>SQL</strong>, <strong>NoSQL</strong> 또는 <strong>MQTT</strong>를 선택합니다.</li>
-<li>
-<p>선택한 항목에 맞는 필드를 입력합니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p>대상을 설정하기 전에 에이전트의 데이터에 대한 <a href="../schemas/">데이터 구조를 정의</a>합니다. InfluxDB는 데이터 구조를 사용하지 않습니다.</p>
+<p>필드는 선택한 대상에 따라 다릅니다:</p>
 <table>
 <thead>
 <tr>
@@ -5062,32 +5084,27 @@
 <tbody>
 <tr>
 <td><strong>SQL</strong></td>
-<td><strong>Database Name</strong>: CockroachDB. <strong>Hosted Location</strong>: <strong>Cloud</strong> 또는 <strong>On Premise</strong>. <strong>Data Schema Template</strong>: 구조 하나. <strong>Data Storage Name</strong>: 테이블 이름.</td>
+<td><strong>데이터베이스 이름</strong>: CockroachDB. <strong>호스팅 위치</strong>: <strong>클라우드</strong> 또는 <strong>온프레미스</strong>. <strong>데이터 스키마 템플릿</strong>: 구조 하나. <strong>데이터 스토리지 이름</strong>: 테이블 이름.</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>, MongoDB</td>
-<td><strong>Database Name</strong>: MongoDB. <strong>Data Schema Template</strong>: 하나 이상의 구조. <strong>Data Storage Name</strong>: 쉼표로 구분된 하나 이상의 이름.</td>
+<td><strong>데이터베이스 이름</strong>: MongoDB. <strong>데이터 스키마 템플릿</strong>: 하나 이상의 구조. <strong>데이터 스토리지 이름</strong>: 쉼표로 구분된 하나 이상의 이름.</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>, InfluxDB</td>
-<td><strong>Database Name</strong>: InfluxDB. <strong>Configuration Name</strong>: 기록할 InfluxDB 구성.</td>
+<td><strong>데이터베이스 이름</strong>: InfluxDB. <strong>구성 이름</strong>: 기록할 InfluxDB 구성.</td>
 </tr>
 <tr>
 <td><strong>MQTT</strong></td>
-<td><strong>Data Schema Template</strong>: 구조 하나와 해당 <strong>Version</strong>. <strong>Sign records</strong>: 기본적으로 켜져 있습니다.</td>
+<td><strong>데이터 스키마 템플릿</strong>: 구조 하나와 해당 <strong>버전</strong>. <strong>레코드 서명</strong>: 기본적으로 켜져 있습니다.</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p><strong>Update</strong>를 클릭합니다.</p>
-</li>
-</ol>
-<p><strong>Data Storage Name</strong>에는 문자, 숫자, <code>_</code>를 사용할 수 있습니다.</p>
-<p>데이터베이스 대상의 경우 <strong>Update</strong>를 클릭한 후에는 설정을 변경할 수 없습니다. MQTT의 경우 나중에 다른 구조나 버전을 선택하고 <strong>Sign records</strong>를 켜거나 끌 수 있습니다. 에이전트는 재시작 없이 변경 사항을 적용합니다.</p>
+<p><strong>데이터 스토리지 이름</strong>에는 문자, 숫자, <code>_</code>를 사용할 수 있습니다.</p>
+<p>데이터베이스 대상의 경우 <strong>업데이트</strong>를 클릭한 후에는 설정을 변경할 수 없습니다. MQTT의 경우 나중에 다른 구조나 버전을 선택하고 <strong>레코드 서명</strong>을 켜거나 끌 수 있습니다. 에이전트는 재시작 없이 변경 사항을 적용합니다.</p>
 <p>에이전트를 MQTT로 설정한 후에는 데이터를 수신할 <a href="../mqtt/add-subscriber/">구독자를 추가</a>합니다.</p>
 <h2 id="signed-and-unsigned-records">서명된 레코드와 서명되지 않은 레코드</h2>
-<p><strong>MQTT.</strong> <strong>Sign records</strong>가 켜져 있으면 에이전트는 모든 레코드를 자신의 DID 키로 서명하며, 구독자는 <a href="../mqtt/verify-signatures/">서명을 검증</a>할 수 있습니다. 서버는 해당 에이전트의 서명되지 않은 레코드를 거부합니다. 서명 없이 레코드를 전달하려면 스위치를 끕니다. 이 경우에도 레코드에는 페이로드의 다이제스트, 시퀀스 번호, 캡처 시간이 담기지만, 어느 디바이스가 보냈는지는 증명하지 못합니다.</p>
+<p><strong>MQTT.</strong> <strong>레코드 서명</strong>이 켜져 있으면 에이전트는 모든 레코드를 자신의 DID 키로 서명하며, 구독자는 <a href="../mqtt/verify-signatures/">서명을 검증</a>할 수 있습니다. 서버는 해당 에이전트의 서명되지 않은 레코드를 거부합니다. 서명 없이 레코드를 전달하려면 스위치를 끕니다. 이 경우에도 레코드에는 페이로드의 다이제스트, 시퀀스 번호, 캡처 시간이 담기지만, 어느 디바이스가 보냈는지는 증명하지 못합니다.</p>
 <p><strong>데이터베이스.</strong> 에이전트는 모든 행에 서명합니다. 서버는 행을 저장할 때 서명을 검사합니다. 단, InfluxDB에 저장하는 행은 검사하지 않습니다. 서명이 검증되지 않는 행은 저장되고, 잘못된 항목으로 집계되며, 앱 로그에 보고됩니다(에이전트당 하루 최대 한 번). <a href="../view-device-data/">저장된 디바이스 데이터 보기</a>를 참조하세요. 이러한 행을 거부하려면 서버를 <code>-data-reject-invalid-signatures</code>로 시작하세요. <a href="../../server/flags/">서버 플래그</a>를 참조하세요.</p>
 
 
@@ -5096,10 +5113,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5124,6 +5146,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

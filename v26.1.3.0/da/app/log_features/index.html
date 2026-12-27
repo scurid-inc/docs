@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#access-app-logs" class="md-skip">
+        <a href="#search-and-filter-logs" class="md-skip">
           Gå til indholdet
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2817,6 +2819,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2858,6 +2862,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Indholdsfortegnelse">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4697,7 +4703,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4705,6 +4713,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Indholdsfortegnelse">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4749,10 +4759,29 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>Søg og filtrér i logge</h1>
+
+<div class="sg">
+<h1 id="search-and-filter-logs">Søg og filtrér i logge</h1>
+<p>Filtrér App-loggen efter niveau og tidsinterval, og søg i den.</p>
+<ol>
+<li><strong>Åbn App-loggen.</strong> Start appen, og klik på <strong>App</strong> i menuen <strong>Logge</strong> i venstre side.</li>
+<li><strong>Vælg et logniveau.</strong> Vælg et logniveau i <strong>Sortér efter Type</strong>: <strong>All</strong>, <strong>Info</strong>, <strong>Warn</strong>, <strong>Debug</strong>, <strong>Trace</strong> eller <strong>Error</strong>.</li>
+<li><strong>Justér tidsintervallet.</strong> Loggen filtreres med et glidende vindue på 7 dage. Klik på <strong>Rediger tid</strong> for at justere det.</li>
+<li><strong>Søg i loggen.</strong> Skriv i <strong>Søg efter logmeddelelse</strong> for at søge med fritekst.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Rediger tid  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "Sortér efter Type", "value": "All"}, {"t": "table", "mono": false, "head": ["Type", "Dato", "Meddelelse"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Rediger tid  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "Sortér efter Type", "value": "Error", "hl": true}, {"t": "table", "mono": false, "head": ["Type", "Dato", "Meddelelse"], "rows": [["Error", "2026-12-26 09:38:02 UTC", "Connection lost"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Rediger tid  2026-12-19 - 2026-12-26  (UTC)", "hl": true}]}, {"t": "select", "label": "Sortér efter Type", "value": "All"}, {"t": "table", "mono": false, "head": ["Type", "Dato", "Meddelelse"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]},
+  {"nav": "App", "title": "App", "body": [{"t": "buttons", "items": [{"label": "Rediger tid  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "field", "value": "connection", "hl": true}, {"t": "table", "mono": false, "head": ["Type", "Dato", "Meddelelse"], "rows": [["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"], ["Error", "2026-12-26 09:38:02 UTC", "Connection lost"]]}]}
+]}
+</script>
 
 <p>Som i enhver anden applikation er logning en væsentlig del af Scurid. Der lægges desuden særlig vægt på at logge kritiske handlinger på identiteten, f.eks. godkendelse, afvisning osv. af en identitet  </p>
 <p>Logge vises direkte i appen og gemmes i Scurid Backend. Ud over at kritiske handlinger logges, bliver loggene også signeret og kan verificeres efter behov for at forhindre enhver form for manipulation.</p>
@@ -4762,21 +4791,23 @@
 <li>Identitetslog, som registreres specifikt, når en bruger eller backenden behandler identitetsworkflowet</li>
 </ul>
 <h2 id="access-app-logs">Få adgang til App-logge</h2>
-<ol>
-<li>Start appen, og åbn menuen Logs i venstre side <img alt="Logge" src="../../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="Logge" src="../../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
-<li>Klik på <strong>App</strong> <img alt="AppLogge" src="../../../img/v26-1-3/app-log-dark.png#only-dark" /> <img alt="AppLogge" src="../../../img/v26-1-3/app-log-light.png#only-light" /></li>
-<li>App-logge er kategoriseret under følgende logniveauer <img alt="Logniveauer" src="../../../img/v26-1-3/app-log-levels-dark.png#only-dark" /> <img alt="Logniveauer" src="../../../img/v26-1-3/app-log-levels-light.png#only-light" /></li>
-<li>Logge filtreres automatisk med et glidende vindue på 7 dage, som kan justeres i dato- og tidswidgetten <img alt="widget" src="../../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="widget" src="../../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
-<li>Søg med fritekstsøgefeltet <img alt="søgning" src="../../../img/v26-1-3/log-search-dark.png#only-dark" /> <img alt="søgning" src="../../../img/v26-1-3/log-search-light.png#only-light" /></li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Menuen Logge i venstre side:</p>
+<p><img alt="Logge" src="../../../img/v26-1-3/da/logs-menu-dark.png#only-dark" /> <img alt="Logge" src="../../../img/v26-1-3/da/logs-menu-light.png#only-light" /></p>
+<p>Loggen <strong>App</strong>:</p>
+<p><img alt="AppLogge" src="../../../img/v26-1-3/da/app-log-dark.png#only-dark" /> <img alt="AppLogge" src="../../../img/v26-1-3/da/app-log-light.png#only-light" /></p>
+<p>App-logge er kategoriseret under følgende logniveauer:</p>
+<p><img alt="Logniveauer" src="../../../img/v26-1-3/da/app-log-levels-dark.png#only-dark" /> <img alt="Logniveauer" src="../../../img/v26-1-3/da/app-log-levels-light.png#only-light" /></p>
+<p>Logge filtreres automatisk med et glidende vindue på 7 dage, som kan justeres i dato- og tidswidgetten:</p>
+<p><img alt="widget" src="../../../img/v26-1-3/da/log-edit-time-dark.png#only-dark" /> <img alt="widget" src="../../../img/v26-1-3/da/log-edit-time-light.png#only-light" /></p>
+<p>Søg med fritekstsøgefeltet:</p>
+<p><img alt="søgning" src="../../../img/v26-1-3/da/log-search-dark.png#only-dark" /> <img alt="søgning" src="../../../img/v26-1-3/da/log-search-light.png#only-light" /></p>
 <h2 id="access-identity-logs">Få adgang til identitetslogge</h2>
 <ol>
-<li>Klik på Identity under menuen Logs for at få vist identitetslogge fra de seneste 14 dage <img alt="Identitetslog" src="../../../img/v26-1-3/identity-log-dark.png#only-dark" /> <img alt="Identitetslog" src="../../../img/v26-1-3/identity-log-light.png#only-light" /></li>
-<li>Identitetsloggen indeholder alle de workflowhandlinger, der er udført på identiteten. Hver af disse handlinger er signeret med platformsidentiteten, som er den unikke identitet, der er bundet til hver kundes installation af Scurid-backenden. Søg i loggen med <img alt="Søgefelt" src="../../../img/v26-1-3/identity-log-search-dark.png#only-dark" /> <img alt="Søgefelt" src="../../../img/v26-1-3/identity-log-search-light.png#only-light" /></li>
-<li>Hver side viser 100 poster, medmindre du vælger en større sidestørrelse. Se flere ved at gå til den næste <img alt="side" src="../../../img/v26-1-3/log-pagination-dark.png#only-dark" /> <img alt="side" src="../../../img/v26-1-3/log-pagination-light.png#only-light" /> </li>
+<li>Klik på Identitet under menuen Logge for at få vist identitetslogge fra de seneste 14 dage <img alt="Identitetslog" src="../../../img/v26-1-3/da/identity-log-dark.png#only-dark" /> <img alt="Identitetslog" src="../../../img/v26-1-3/da/identity-log-light.png#only-light" /></li>
+<li>Identitetsloggen indeholder alle de workflowhandlinger, der er udført på identiteten. Hver af disse handlinger er signeret med platformsidentiteten, som er den unikke identitet, der er bundet til hver kundes installation af Scurid-backenden. Søg i loggen med <img alt="Søgefelt" src="../../../img/v26-1-3/da/identity-log-search-dark.png#only-dark" /> <img alt="Søgefelt" src="../../../img/v26-1-3/da/identity-log-search-light.png#only-light" /></li>
+<li>Hver side viser 100 poster, medmindre du vælger en større sidestørrelse. Se flere ved at gå til den næste <img alt="side" src="../../../img/v26-1-3/da/log-pagination-dark.png#only-dark" /> <img alt="side" src="../../../img/v26-1-3/da/log-pagination-light.png#only-light" /> </li>
 </ol>
-
-
 
 
 
@@ -4785,7 +4816,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -4810,6 +4848,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

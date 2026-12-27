@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,7 +4792,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4933,22 +4937,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-and-limit-server-load">サーバー負荷を監視して制限する</h1>
+<p>サーバーのマシン、メモリ、接続、キャパシティの健全性を確認し、エージェントが一度に送信できるデータ量に制限を設定します。</p>
+<ol>
+<li><strong>サーバー設定を開く.</strong> App で <strong>設定 &gt; サーバー</strong> に移動します。</li>
+<li><strong>容量を開く.</strong> <strong>容量</strong> をクリックします。</li>
+<li><strong>制限を編集.</strong> <strong>制限を編集</strong> をクリックします。</li>
+<li><strong>制限を入力.</strong> 制限を入力します。制限なしにするには、フィールドを空のままにします。</li>
+<li><strong>保存する.</strong> <strong>保存</strong> をクリックします。制限はただちに適用されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Server", "title": "サーバー", "status": "正常", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "接続", "value": "5"}]},
+    {"t": "text", "text": "容量 · デバイスデータをアップロード中のエージェント"},
+    {"t": "buttons", "items": [{"label": "容量"}]}]},
+  {"nav": "Server", "title": "サーバー", "status": "正常", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "接続", "value": "5"}]},
+    {"t": "text", "text": "容量 · デバイスデータをアップロード中のエージェント"},
+    {"t": "buttons", "items": [{"label": "容量", "hl": true}]}]},
+  {"nav": "Server", "crumb": "サーバー", "title": "容量", "body": [
+    {"t": "text", "text": "このサーバーのパフォーマンス制限"},
+    {"t": "buttons", "items": [{"label": "制限を編集", "hl": true}]},
+    {"t": "table", "mono": false, "head": ["制限", "設定値", "現在"], "rows": [
+      ["同時にアップロードするエージェント数", "制限なし", "3"],
+      ["同時にバックログを処理するエージェント数", "16", ""],
+      ["通常容量", "未設定", ""]]}]},
+  {"nav": "Server", "crumb": "容量", "title": "パフォーマンス制限", "body": [
+    {"t": "field", "label": "通常容量", "value": "40", "hl": true},
+    {"t": "field", "label": "同時にアップロードするエージェント数", "value": "50"},
+    {"t": "field", "label": "1 秒あたりのレコード数"},
+    {"t": "field", "label": "バックログ処理に割り当てる割合"}]},
+  {"nav": "Server", "crumb": "容量", "title": "パフォーマンス制限", "body": [
+    {"t": "field", "label": "バックログ処理に割り当てる割合"},
+    {"t": "field", "label": "同時にバックログを処理するエージェント数"},
+    {"t": "buttons", "items": [{"label": "キャンセル"}, {"label": "保存", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 のベータビルドで利用できます。一般提供までに詳細が変更される場合があります。</p>
 </div>
-<p>サーバーのマシン、メモリ、接続、キャパシティの健全性を確認し、エージェントが一度に送信できるデータ量に制限を設定します。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>管理者として App にサインインしていること。ほかのユーザーには、このページの代わりに <strong>For administrators</strong> と表示されます。</li>
+<li>管理者として App にサインインしていること。ほかのユーザーには、このページの代わりに <strong>管理者向け</strong> と表示されます。</li>
 </ul>
 <h2 id="open-server-settings">Server 設定を開く</h2>
 <ol>
-<li>App で <strong>Settings &gt; Server</strong> に移動します。</li>
+<li>App で <strong>設定 &gt; サーバー</strong> に移動します。</li>
 </ol>
 <p>ページは概要の表示で開きます。ヘッダーには、サーバーのホスト名、CPU、メモリ、ディスク、オペレーティングシステム、Scurid Server のバージョン、稼働時間、健全性ステータスが表示されます。</p>
 <table>
@@ -4960,15 +5008,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Healthy</strong></td>
+<td><strong>正常</strong></td>
 <td>CPU、メモリ、ディスクのすべてがアラートのしきい値を下回っています。</td>
 </tr>
 <tr>
-<td><strong>Needs attention</strong></td>
+<td><strong>要注意</strong></td>
 <td>CPU が 70% を超えている、メモリが 90% を超えている、またはディスクの使用率が 85% を超えています。</td>
 </tr>
 <tr>
-<td><strong>No data yet</strong></td>
+<td><strong>データはまだありません</strong></td>
 <td>App がサーバーからサンプルをまだ受信していません。</td>
 </tr>
 </tbody>
@@ -4987,15 +5035,15 @@
 <td>CPU 使用率、CPU の数、ロードアベレージ。</td>
 </tr>
 <tr>
-<td><strong>Memory</strong></td>
+<td><strong>メモリ</strong></td>
 <td>使用中のメモリ、合計メモリ、Scurid Server プロセスが使用しているメモリ。</td>
 </tr>
 <tr>
-<td><strong>Disk</strong></td>
+<td><strong>ディスク</strong></td>
 <td>使用中のディスク容量、合計サイズ、使用率、現在の書き込みレート。</td>
 </tr>
 <tr>
-<td><strong>Connections</strong></td>
+<td><strong>接続</strong></td>
 <td>接続中のエージェント、サブスクライバー、App。</td>
 </tr>
 </tbody>
@@ -5003,12 +5051,12 @@
 <h3 id="read-the-history">履歴を読む</h3>
 <p>概要の下部にあるグラフは、1 つの測定値の時間による推移を示します。</p>
 <ol>
-<li>測定値を <strong>CPU</strong>、<strong>Memory</strong>、<strong>Disk</strong>、<strong>Records/s</strong> から選びます。</li>
-<li>期間を <strong>1 hour</strong>、<strong>24 hours</strong>、<strong>30 days</strong> から選びます。</li>
+<li>測定値を <strong>CPU</strong>、<strong>メモリ</strong>、<strong>ディスク</strong>、<strong>レコード/秒</strong> から選びます。</li>
+<li>期間を <strong>1 時間</strong>、<strong>24 時間</strong>、<strong>30 日</strong> から選びます。</li>
 </ol>
 <p>グラフの下に、その期間のピークと平均が表示されます。</p>
 <h2 id="capacity-health">キャパシティの健全性</h2>
-<p><strong>Capacity · agents uploading device data</strong> カードは、現在デバイスデータをアップロードしているエージェントの数を、サーバーが処理できるように設定された数と比較します。</p>
+<p><strong>容量 · デバイスデータをアップロード中のエージェント</strong> カードは、現在デバイスデータをアップロードしているエージェントの数を、サーバーが処理できるように設定された数と比較します。</p>
 <table>
 <thead>
 <tr>
@@ -5018,29 +5066,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Deployed</strong></td>
+<td><strong>デプロイ済み</strong></td>
 <td>現在デバイスデータをアップロードしているエージェントの数と、1 秒あたりに保存されているレコード数。</td>
 </tr>
 <tr>
-<td><strong>Normal capacity</strong></td>
-<td>サーバーが余裕を持って処理できるエージェントの数と、あと何台追加できるか。入力するまでは <strong>Not set</strong> と表示されます。</td>
+<td><strong>通常容量</strong></td>
+<td>サーバーが余裕を持って処理できるエージェントの数と、あと何台追加できるか。入力するまでは <strong>未設定</strong> と表示されます。</td>
 </tr>
 <tr>
-<td><strong>Maximum</strong></td>
-<td>同時にアップロードできるエージェント数の上限と、あと何台追加できるか。設定するまでは <strong>No limit</strong> と表示されます。</td>
+<td><strong>最大</strong></td>
+<td>同時にアップロードできるエージェント数の上限と、あと何台追加できるか。設定するまでは <strong>制限なし</strong> と表示されます。</td>
 </tr>
 </tbody>
 </table>
-<p>詳細を表示するには、<strong>Capacity</strong> をクリックします。<strong>Capacity</strong> ビューには、エージェント数の余裕と、<strong>Performance limits on this server</strong> という表が表示されます。この表には、各制限、その設定値、現在の値が示されます。</p>
-<p><strong>Normal capacity</strong> は自分で入力する数値であり、サーバーが算出するものではありません。サーバーが CPU を 70% 未満に保ち、レコードの 99% を 2 秒以内に保存できるエージェント数を設定してください。</p>
+<p>詳細を表示するには、<strong>容量</strong> をクリックします。<strong>容量</strong> ビューには、エージェント数の余裕と、<strong>このサーバーのパフォーマンス制限</strong> という表が表示されます。この表には、各制限、その設定値、現在の値が示されます。</p>
+<p><strong>通常容量</strong> は自分で入力する数値であり、サーバーが算出するものではありません。サーバーが CPU を 70% 未満に保ち、レコードの 99% を 2 秒以内に保存できるエージェント数を設定してください。</p>
 <h2 id="performance-limits">パフォーマンス制限</h2>
 <p>パフォーマンス制限はサーバーを保護するためのものです。ライセンスとは関係ありません。制限はサーバーに保存され、すべてのエージェントに適用されます。</p>
 <p>デフォルトでは、バックログを同時に送信できるエージェントが 16 台であることを除き、制限は設定されていません。</p>
-<ol>
-<li><strong>Settings &gt; Server</strong> に移動し、<strong>Capacity</strong> をクリックします。</li>
-<li><strong>Edit limits</strong> をクリックします。</li>
-<li>
-<p>制限を入力します。制限なしにするには、フィールドを空のままにします。</p>
+<p>手順は、このページ上部のガイドにあります。 制限なしにするには、フィールドを空のままにします。</p>
 <table>
 <thead>
 <tr>
@@ -5051,42 +5095,37 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Normal capacity</strong></td>
+<td><strong>通常容量</strong></td>
 <td>App で通常として表示されるエージェント数。これを超える数のエージェントがアップロードすると、サーバーはアラートを発します。</td>
 <td>未設定、アラートなし</td>
 </tr>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>同時にアップロードするエージェント数</strong></td>
 <td>デバイスデータを同時にアップロードできるエージェントの最大数。</td>
 <td>制限なし</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>1 秒あたりのレコード数</strong></td>
 <td>サーバーが 1 秒あたりに保存するレコードの最大数 (全エージェントの合計)。</td>
 <td>制限なし</td>
 </tr>
 <tr>
-<td><strong>Share for draining backlogs</strong></td>
-<td>バックログを送信しているエージェントが合計で使用できる、<strong>Records per second</strong> に対する割合。</td>
+<td><strong>バックログ処理に割り当てる割合</strong></td>
+<td>バックログを送信しているエージェントが合計で使用できる、<strong>1 秒あたりのレコード数</strong> に対する割合。</td>
 <td>50%</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>同時にバックログを処理するエージェント数</strong></td>
 <td>バックログを同時に送信できるエージェントの最大数。上限は 10000 です。</td>
 <td>16</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p><strong>Save</strong> をクリックします。</p>
-</li>
-</ol>
-<p>制限は即座に適用されます。<strong>Capacity</strong> ビューには、最後に変更したユーザーと日時が表示されます。</p>
-<p><strong>Agents uploading at once</strong> が設定されている場合、<strong>Normal capacity</strong> をそれより大きくすることはできません。</p>
+<p>制限は即座に適用されます。<strong>容量</strong> ビューには、最後に変更したユーザーと日時が表示されます。</p>
+<p><strong>同時にアップロードするエージェント数</strong> が設定されている場合、<strong>通常容量</strong> をそれより大きくすることはできません。</p>
 <h3 id="backlogs">バックログ</h3>
 <p>切断されていたエージェントは、レコードを保持しておき、再接続したときに送信します。サーバーは、バッチ内の最も古いレコードが 1 分以上前に取得されたものである場合に、そのバッチをバックログとして扱います。</p>
-<p><strong>Share for draining backlogs</strong> と <strong>Agents draining at once</strong> は、これらのエージェントがレコードレートをすべて使い切らないようにし、障害のあとでも現在のデータを送信しているエージェントが滞らないようにします。<strong>Share for draining backlogs</strong> は、<strong>Records per second</strong> が設定されている場合にのみ有効です。<strong>Agents draining at once</strong> は常に適用されます。</p>
+<p><strong>バックログ処理に割り当てる割合</strong> と <strong>同時にバックログを処理するエージェント数</strong> は、これらのエージェントがレコードレートをすべて使い切らないようにし、障害のあとでも現在のデータを送信しているエージェントが滞らないようにします。<strong>バックログ処理に割り当てる割合</strong> は、<strong>1 秒あたりのレコード数</strong> が設定されている場合にのみ有効です。<strong>同時にバックログを処理するエージェント数</strong> は常に適用されます。</p>
 <h2 id="what-agents-do-when-a-limit-is-reached">制限に達したときのエージェントの動作</h2>
 <p>サーバーが制限を理由にデータを破棄することはありません。</p>
 <table>
@@ -5098,15 +5137,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>同時にアップロードするエージェント数</strong></td>
 <td>サーバーは、それ以上のエージェントからのアップロードを拒否します。エージェントはレコードを保持し、あとで再試行します。</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>1 秒あたりのレコード数</strong></td>
 <td>サーバーはバッチの確認を遅らせます。エージェントは、サーバーが確認するまでレコードを保持します。</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>同時にバックログを処理するエージェント数</strong></td>
 <td>バックログを持つそれ以上のエージェントは、順番を待ちます。</td>
 </tr>
 </tbody>
@@ -5136,7 +5175,7 @@
 </tr>
 <tr>
 <td>キャパシティ</td>
-<td><strong>Normal capacity</strong> を超える数のエージェントがデバイスデータをアップロードしている。<strong>Normal capacity</strong> が設定されている場合にのみ発生します。</td>
+<td><strong>通常容量</strong> を超える数のエージェントがデバイスデータをアップロードしている。<strong>通常容量</strong> が設定されている場合にのみ発生します。</td>
 </tr>
 </tbody>
 </table>
@@ -5152,10 +5191,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5180,6 +5224,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

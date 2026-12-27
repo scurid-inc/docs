@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#access-app-logs" class="md-skip">
+        <a href="#app-and-identity-logs" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2789,6 +2791,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2830,6 +2834,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="目次">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4697,7 +4703,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4705,6 +4713,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="目次">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4749,10 +4759,27 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>App ログとアイデンティティログ</h1>
+
+<div class="sg">
+<h1 id="app-and-identity-logs">App ログとアイデンティティログ</h1>
+<p>Scurid App で App ログとアイデンティティログを確認します。</p>
+<ol>
+<li><strong>アプリログを開く.</strong> App を起動し、左側の <strong>ログ</strong> メニューで <strong>アプリ</strong> をクリックします。</li>
+<li><strong>ログレベルを選ぶ.</strong> <strong>種類で並べ替え</strong> でログレベルを選択します: <strong>All</strong>、<strong>Info</strong>、<strong>Warn</strong>、<strong>Debug</strong>、<strong>Trace</strong>、<strong>Error</strong>。</li>
+<li><strong>期間を調整.</strong> ログは直近 7 日間の移動ウィンドウで絞り込まれます。<strong>時間を編集</strong> をクリックして調整します。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "App", "title": "アプリ", "body": [{"t": "buttons", "items": [{"label": "時間を編集  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "種類で並べ替え", "value": "All"}, {"t": "table", "mono": false, "head": ["種類", "日付", "メッセージ"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]},
+  {"nav": "App", "title": "アプリ", "body": [{"t": "buttons", "items": [{"label": "時間を編集  2026-12-19 - 2026-12-26  (UTC)"}]}, {"t": "select", "label": "種類で並べ替え", "value": "Error", "hl": true}, {"t": "table", "mono": false, "head": ["種類", "日付", "メッセージ"], "rows": [["Error", "2026-12-26 09:38:02 UTC", "Connection lost"]]}]},
+  {"nav": "App", "title": "アプリ", "body": [{"t": "buttons", "items": [{"label": "時間を編集  2026-12-19 - 2026-12-26  (UTC)", "hl": true}]}, {"t": "select", "label": "種類で並べ替え", "value": "All"}, {"t": "table", "mono": false, "head": ["種類", "日付", "メッセージ"], "rows": [["Info", "2026-12-26 09:40:12 UTC", "Agent connected"], ["Warn", "2026-12-26 09:38:51 UTC", "Connection restored"]]}]}
+]}
+</script>
 
 <p>他のアプリケーションと同様に、ログ記録は Scurid に欠かせない要素です。アイデンティティの承認や拒否など、アイデンティティに対する重要な操作のログ記録には、特に注意が払われています  </p>
 <p>ログは App 内で直接確認でき、Scurid Backend に保存されます。重要な操作を記録するだけでなく、ログには署名も付与され、必要に応じて検証することで、あらゆる改ざんを防ぎます。</p>
@@ -4762,17 +4789,20 @@
 <li>アイデンティティログ。ユーザーまたはバックエンドがアイデンティティワークフローを処理する際に記録されます</li>
 </ul>
 <h2 id="access-app-logs">App ログにアクセスする</h2>
-<ol>
-<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
-<li><strong>App</strong> をクリックします <img alt="App ログ" src="../../../img/v26-1-3/app-log-dark.png#only-dark" /> <img alt="App ログ" src="../../../img/v26-1-3/app-log-light.png#only-light" /></li>
-<li>App ログは、次のログレベルに分類されます <img alt="ログレベル" src="../../../img/v26-1-3/app-log-levels-dark.png#only-dark" /> <img alt="ログレベル" src="../../../img/v26-1-3/app-log-levels-light.png#only-light" /></li>
-<li>ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>左側の <strong>ログ</strong> メニュー:</p>
+<p><img alt="ログ" src="../../../img/v26-1-3/ja/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/ja/logs-menu-light.png#only-light" /></p>
+<p><strong>アプリ</strong> ログ:</p>
+<p><img alt="App ログ" src="../../../img/v26-1-3/ja/app-log-dark.png#only-dark" /> <img alt="App ログ" src="../../../img/v26-1-3/ja/app-log-light.png#only-light" /></p>
+<p>App ログは、次のログレベルに分類されます:</p>
+<p><img alt="ログレベル" src="../../../img/v26-1-3/ja/app-log-levels-dark.png#only-dark" /> <img alt="ログレベル" src="../../../img/v26-1-3/ja/app-log-levels-light.png#only-light" /></p>
+<p>ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます:</p>
+<p><img alt="ウィジェット" src="../../../img/v26-1-3/ja/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/ja/log-edit-time-light.png#only-light" /></p>
 <h2 id="access-identity-logs">アイデンティティログにアクセスする</h2>
 <ol>
-<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
-<li>Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます <img alt="アイデンティティログ" src="../../../img/v26-1-3/identity-log-dark.png#only-dark" /> <img alt="アイデンティティログ" src="../../../img/v26-1-3/identity-log-light.png#only-light" /></li>
-<li>日時ウィジェットを使って、ログの範囲を調整できます <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
+<li>App を起動し、左側から <strong>ログ</strong> メニューにアクセスします <img alt="ログ" src="../../../img/v26-1-3/ja/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/ja/logs-menu-light.png#only-light" /></li>
+<li><strong>ログ</strong> メニューの <strong>アイデンティティ</strong> オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます <img alt="アイデンティティログ" src="../../../img/v26-1-3/ja/identity-log-dark.png#only-dark" /> <img alt="アイデンティティログ" src="../../../img/v26-1-3/ja/identity-log-light.png#only-light" /></li>
+<li>日時ウィジェットを使って、ログの範囲を調整できます <img alt="ウィジェット" src="../../../img/v26-1-3/ja/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/ja/log-edit-time-light.png#only-light" /></li>
 <li>アイデンティティログには、アイデンティティに対して実行されたすべてのアイデンティティワークフローアクションが含まれます。各アクションは、Platform アイデンティティを使って署名されます。これは、各お客様の Scurid バックエンドのデプロイに紐づく一意のアイデンティティです。</li>
 <li>つまり、アイデンティティログは、特別な設定をしなくても最初から改ざんを検知できます。 </li>
 </ol>
@@ -4783,10 +4813,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4811,6 +4846,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4717,7 +4719,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4804,31 +4808,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="publish-video-to-another-rtsp-server">Publicér video til en anden RTSP-server</h1>
+<p>Lad Scurid Server sende en agents video til en RTSP-server, du selv driver, for eksempel et videostyringssystem eller en medieserver, der accepterer RTSP-ingest.</p>
+<ol>
+<li><strong>Åbn en agent.</strong> Åbn <strong>Agenter</strong> i appen, og vælg agenten.</li>
+<li><strong>Åbn Videolevering.</strong> <span class="sg-d">Åbn fanen <strong>Videolevering</strong>.</span><span class="sg-p">Tryk på <strong>Videolevering</strong>.</span></li>
+<li><strong>Åbn Publisher.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Publisher</strong>.</li>
+<li><strong>Angiv destinationen.</strong> Indtast adressen på din RTSP-server i <strong>Destinations-URL</strong>.</li>
+<li><strong>Aktivér publisheren.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Aktivér publisher</strong>. Appen viser <strong>Publisherindstillingerne er gemt.</strong>, og <strong>Ønsket</strong> skifter til <strong>Aktiveret</strong>.</li>
+<li><strong>Tjek status.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Opdater status</strong>, og aflæs <strong>Faktisk</strong>. <strong>Publicerer</strong> betyder, at serveren er forbundet og sender video.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [{"t": "chips", "items": ["Godkendt   3", "Afventer   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 0, "hl": 4}], "phone": {"body": [{"t": "rows", "items": [{"label": "Overblik"}, {"label": "Generelle oplysninger"}, {"label": "Kontekst"}]}, {"t": "text", "text": "Data og optagelse", "muted": true}, {"t": "rows", "items": [{"label": "Kamera"}, {"label": "Videolevering", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0, "hl": 1}, {"t": "chips", "items": ["App: tilgængelig", "Tredjepart: leverer ikke"], "on": 0}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0, "hl": 1}, {"t": "chips", "items": ["App: tilgængelig", "Tredjepart: leverer ikke"], "on": 0}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Deaktiveret", "Faktisk: Deaktiveret"], "on": -1}, {"t": "field", "label": "Destinations-URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "Aktivér publisher", "primary": true}, {"label": "Opdater status"}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Deaktiveret", "Faktisk: Deaktiveret"], "on": -1}, {"t": "field", "label": "Destinations-URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "Aktivér publisher", "primary": true}, {"label": "Opdater status"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Deaktiveret", "Faktisk: Deaktiveret"], "on": -1}, {"t": "field", "label": "Destinations-URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "Aktivér publisher", "primary": true, "hl": true}, {"label": "Opdater status"}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Deaktiveret", "Faktisk: Deaktiveret"], "on": -1}, {"t": "field", "label": "Destinations-URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "Aktivér publisher", "primary": true, "hl": true}, {"label": "Opdater status"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Aktiveret", "Faktisk: Publicerer"], "on": -1}, {"t": "buttons", "items": [{"label": "Gem destination", "primary": true}, {"label": "Deaktivér publisher"}, {"label": "Opdater status", "hl": true}]}, {"t": "text", "text": "Publisherindstillingerne er gemt.", "muted": true}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 1}, {"t": "chips", "items": ["Ønsket: Aktiveret", "Faktisk: Publicerer"], "on": -1}, {"t": "buttons", "items": [{"label": "Gem destination", "primary": true}, {"label": "Deaktivér publisher"}, {"label": "Opdater status", "hl": true}]}, {"t": "text", "text": "Publisherindstillingerne er gemt.", "muted": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Lad Scurid Server sende en agents video til en RTSP-server, du selv driver, for eksempel et videostyringssystem eller en medieserver, der accepterer RTSP-ingest. Det er Scurid Server, der åbner forbindelsen. Agenten uploader ikke videoen en gang til, og serveren gemmer ikke endnu en kopi.</p>
+<p>Det er Scurid Server, der åbner forbindelsen. Agenten uploader ikke videoen en gang til, og serveren gemmer ikke endnu en kopi.</p>
 <p>Hver agent kan have én destination.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
-<li>Et kamera er tilsluttet, og både <strong>Enable camera capture</strong> og <strong>Forward captured video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>. Appen lader dig ikke aktivere publisheren, før begge er slået til.</li>
+<li>Et kamera er tilsluttet, og både <strong>Aktivér kameraoptagelse</strong> og <strong>Videresend optaget video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>. Appen lader dig ikke aktivere publisheren, før begge er slået til.</li>
 <li>Scurid Server er startet med <code>-video-rtsp-publish-cidrs</code>, og destinationens IP-adresse ligger inden for et af de angivne intervaller. Se <a href="#allowed-destinations">Tilladte destinationer</a>.</li>
 <li>Destinationen accepterer RTSP-publicering (ANNOUNCE og RECORD) uden brugernavn eller adgangskode.</li>
 <li>Kameraet bruger H.264, H.265 eller MJPEG.</li>
 </ul>
 <h2 id="set-the-destination">Angiv destinationen</h2>
-<ol>
-<li>Åbn <strong>Agents</strong> i appen, og vælg agenten.</li>
-<li>Åbn fanen <strong>Video delivery</strong>.</li>
-<li>Klik på <strong>Publisher</strong>.</li>
-<li>Indtast adressen på din RTSP-server i <strong>Destination URL</strong>.</li>
-</ol>
-<p>Du kan åbne de samme indstillinger fra fanen <strong>Live view</strong> i <strong>Device Data</strong> ved at klikke på <strong>Publisher status</strong>.</p>
+<p>Trinnene står i guiden øverst på denne side. Trin 1 til 4 angiver destinationen.</p>
+<p>På iPhone og iPad skal du åbne agenten fra fanen <strong>Agenter</strong> og trykke på <strong>Videolevering</strong>.</p>
+<p>Du kan åbne de samme indstillinger fra fanen <strong>Livevisning</strong> i <strong>Enhedsdata</strong> ved at klikke på <strong>Udgiverstatus</strong>.</p>
 <p>Destinationen skal have denne form:</p>
 <div class="highlight"><pre><span></span><code>rtsp://203.0.113.20:8554/cameras/dock-1
 </code></pre></div>
@@ -4864,21 +4888,17 @@
 </table>
 <p>Den video, der sendes til destinationen, er ikke krypteret, og destinationen autentificeres ikke. Publicér kun over et netværk, du har tillid til.</p>
 <h2 id="enable-and-disable-publishing">Aktivér og deaktivér publicering</h2>
-<p>Sådan starter du publicering:</p>
-<ol>
-<li>Indtast <strong>Destination URL</strong>.</li>
-<li>Klik på <strong>Enable publisher</strong>.</li>
-</ol>
-<p>Appen viser <strong>Publisher settings saved.</strong>, og <strong>Desired</strong> skifter til <strong>Enabled</strong>. Serveren begynder at forbinde. At indstillingerne er gemt, beviser ikke, at forbindelsen virker. Tjek <a href="#publisher-status">publisher-status</a>.</p>
-<p>Hvis du vil ændre destinationen, skal du redigere <strong>Destination URL</strong> og klikke på <strong>Save destination</strong>. Serveren stopper den aktuelle forbindelse og forbinder til den nye adresse.</p>
-<p>Klik på <strong>Disable publisher</strong> for at stoppe publiceringen. Serveren lukker forbindelsen og rydder den gemte destination.</p>
+<p>Følg trin 4 og 5 i guiden øverst på denne side for at starte publicering.</p>
+<p>Appen viser <strong>Publisherindstillingerne er gemt.</strong>, og <strong>Ønsket</strong> skifter til <strong>Aktiveret</strong>. Serveren begynder at forbinde. At indstillingerne er gemt, beviser ikke, at forbindelsen virker. Tjek <a href="#publisher-status">publisher-status</a>.</p>
+<p>Hvis du vil ændre destinationen, skal du redigere <strong>Destinations-URL</strong> og klikke på <strong>Gem destination</strong>. Serveren stopper den aktuelle forbindelse og forbinder til den nye adresse.</p>
+<p>Klik på <strong>Deaktivér publisher</strong> for at stoppe publiceringen. Serveren lukker forbindelsen og rydder den gemte destination.</p>
 <p>Publisher-indstillingerne gemmes på serveren. Efter en genstart af serveren genoptager den publiceringen for alle agenter med en aktiveret publisher.</p>
 <p>Destinationen bruges ikke til afspilning i appen, og når du gemmer den, ændres hverken kameraindstillingerne eller <a href="../rtsps-access/">tredjepartsadgangstilstanden</a>.</p>
 <h2 id="publisher-status">Publisher-status</h2>
-<p>Fanen <strong>Publisher</strong> viser to værdier. Klik på <strong>Refresh status</strong> for at opdatere dem.</p>
+<p>Fanen <strong>Publisher</strong> viser to værdier. Klik på <strong>Opdater status</strong> for at opdatere dem.</p>
 <ul>
-<li><strong>Desired</strong> er det, du har konfigureret: <strong>Enabled</strong> eller <strong>Disabled</strong>.</li>
-<li><strong>Effective</strong> er det, serveren gør lige nu.</li>
+<li><strong>Ønsket</strong> er det, du har konfigureret: <strong>Aktiveret</strong> eller <strong>Deaktiveret</strong>.</li>
+<li><strong>Faktisk</strong> er det, serveren gør lige nu.</li>
 </ul>
 <table>
 <thead>
@@ -4889,41 +4909,41 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Disabled</strong></td>
+<td><strong>Deaktiveret</strong></td>
 <td>Publicering er slået fra.</td>
 </tr>
 <tr>
-<td><strong>Starting</strong></td>
+<td><strong>Starter</strong></td>
 <td>Serveren venter på live-video fra agenten eller er ved at forbinde til destinationen.</td>
 </tr>
 <tr>
-<td><strong>Publishing</strong></td>
+<td><strong>Publicerer</strong></td>
 <td>Serveren er forbundet og sender video.</td>
 </tr>
 <tr>
-<td><strong>Retrying</strong></td>
+<td><strong>Prøver igen</strong></td>
 <td>Forbindelsen mislykkedes eller blev afbrudt. Serveren prøver igen af sig selv og venter fra 1 sekund og op til 30 sekunder mellem forsøgene.</td>
 </tr>
 <tr>
-<td><strong>Error</strong></td>
-<td>Publicering er aktiveret, men kører ikke på serveren. Klik på <strong>Save destination</strong> for at starte den igen.</td>
+<td><strong>Fejl</strong></td>
+<td>Publicering er aktiveret, men kører ikke på serveren. Klik på <strong>Gem destination</strong> for at starte den igen.</td>
 </tr>
 </tbody>
 </table>
 <p>En meddelelse under knapperne giver flere detaljer, for eksempel <code>waiting for verified live video</code> eller <code>RTSP publisher interrupted; retrying</code>. Meddelelsen indeholder aldrig destinations-URL'en.</p>
-<p>Hvis status bliver stående på <strong>Starting</strong>, har serveren ingen live-video for agenten. Kontrollér, at agenten er online, og at optagelse og videresendelse er slået til. Hvis den bliver stående på <strong>Retrying</strong>, skal du kontrollere, at destinationen kører, kan nås fra Scurid Server og accepterer uautentificeret RTSP-publicering på den sti.</p>
+<p>Hvis status bliver stående på <strong>Starter</strong>, har serveren ingen live-video for agenten. Kontrollér, at agenten er online, og at optagelse og videresendelse er slået til. Hvis den bliver stående på <strong>Prøver igen</strong>, skal du kontrollere, at destinationen kører, kan nås fra Scurid Server og accepterer uautentificeret RTSP-publicering på den sti.</p>
 <h2 id="allowed-destinations">Tilladte destinationer</h2>
 <p>Serveren publicerer kun til IP-intervaller, som serverens operatør tillader. Angiv dem med flaget <code>-video-rtsp-publish-cidrs</code> som en kommasepareret liste af CIDR-intervaller:</p>
 <div class="highlight"><pre><span></span><code>-video-rtsp-publish-cidrs<span class="w"> </span><span class="m">203</span>.0.113.0/24,10.50.0.0/16
 </code></pre></div>
 <ul>
 <li>Hvis flaget ikke er sat, kan du ikke aktivere en publisher for nogen agent.</li>
-<li>Hvis du indtaster en destination uden for intervallerne, viser appen <strong>The server rejected these settings. Check the values and try again.</strong></li>
+<li>Hvis du indtaster en destination uden for intervallerne, viser appen <strong>Serveren afviste disse indstillinger. Kontrollér værdierne, og prøv igen.</strong></li>
 <li>Serveren starter ikke, hvis et interval på listen ikke er et gyldigt CIDR.</li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Deaktivér publishere, før du indsnævrer listen</p>
-<p>Ved opstart gendanner serveren alle aktiverede publishere. Hvis en aktiveret publishers destination ikke længere ligger inden for de tilladte intervaller, starter serveren ikke. Før du fjerner et interval eller flaget, skal du klikke på <strong>Disable publisher</strong> for hver agent, der publicerer til det interval.</p>
+<p>Ved opstart gendanner serveren alle aktiverede publishere. Hvis en aktiveret publishers destination ikke længere ligger inden for de tilladte intervaller, starter serveren ikke. Før du fjerner et interval eller flaget, skal du klikke på <strong>Deaktivér publisher</strong> for hver agent, der publicerer til det interval.</p>
 </div>
 <p>For de øvrige videoflag, se <a href="../rtsps-access/#server-flags">Serverflag</a>.</p>
 
@@ -4933,10 +4953,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4961,6 +4986,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

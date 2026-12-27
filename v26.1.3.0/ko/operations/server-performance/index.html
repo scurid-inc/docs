@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -3070,12 +3072,12 @@
   <a href="#open-server-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Server 설정 열기
+        서버 설정 열기
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Server 설정 열기">
+    <nav class="md-nav" aria-label="서버 설정 열기">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -4790,7 +4792,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4823,12 +4827,12 @@
   <a href="#open-server-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Server 설정 열기
+        서버 설정 열기
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Server 설정 열기">
+    <nav class="md-nav" aria-label="서버 설정 열기">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -4933,22 +4937,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-and-limit-server-load">서버 부하 모니터링 및 제한</h1>
+<p>서버의 머신, 메모리, 연결 및 용량 상태를 확인하고, 에이전트가 한 번에 보낼 수 있는 데이터의 양에 제한을 설정합니다.</p>
+<ol>
+<li><strong>서버 설정 열기.</strong> App에서 <strong>설정 &gt; 서버</strong>로 이동합니다.</li>
+<li><strong>용량 열기.</strong> <strong>용량</strong>을 클릭합니다.</li>
+<li><strong>제한 편집.</strong> <strong>제한 편집</strong>을 클릭합니다.</li>
+<li><strong>제한 입력.</strong> 제한을 입력합니다. 제한을 두지 않으려면 필드를 비워 둡니다.</li>
+<li><strong>저장.</strong> <strong>저장</strong>을 클릭합니다. 제한은 즉시 적용됩니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Server", "title": "서버", "status": "정상", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "연결", "value": "5"}]},
+    {"t": "text", "text": "용량 · 디바이스 데이터를 업로드하는 에이전트"},
+    {"t": "buttons", "items": [{"label": "용량"}]}]},
+  {"nav": "Server", "title": "서버", "status": "정상", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "연결", "value": "5"}]},
+    {"t": "text", "text": "용량 · 디바이스 데이터를 업로드하는 에이전트"},
+    {"t": "buttons", "items": [{"label": "용량", "hl": true}]}]},
+  {"nav": "Server", "crumb": "서버", "title": "용량", "body": [
+    {"t": "text", "text": "이 서버의 성능 제한"},
+    {"t": "buttons", "items": [{"label": "제한 편집", "hl": true}]},
+    {"t": "table", "mono": false, "head": ["제한", "설정값", "현재"], "rows": [
+      ["동시에 업로드하는 에이전트 수", "제한 없음", "3"],
+      ["동시에 백로그를 처리하는 에이전트 수", "16", ""],
+      ["정상 용량", "설정 안 됨", ""]]}]},
+  {"nav": "Server", "crumb": "용량", "title": "성능 제한", "body": [
+    {"t": "field", "label": "정상 용량", "value": "40", "hl": true},
+    {"t": "field", "label": "동시에 업로드하는 에이전트 수", "value": "50"},
+    {"t": "field", "label": "초당 레코드 수"},
+    {"t": "field", "label": "백로그 처리에 할당하는 비율"}]},
+  {"nav": "Server", "crumb": "용량", "title": "성능 제한", "body": [
+    {"t": "field", "label": "백로그 처리에 할당하는 비율"},
+    {"t": "field", "label": "동시에 백로그를 처리하는 에이전트 수"},
+    {"t": "buttons", "items": [{"label": "취소"}, {"label": "저장", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
 </div>
-<p>서버의 머신, 메모리, 연결 및 용량 상태를 확인하고, 에이전트가 한 번에 보낼 수 있는 데이터의 양에 제한을 설정합니다.</p>
 <h2 id="before-you-begin">시작하기 전에</h2>
 <ul>
-<li>관리자로 App에 로그인되어 있어야 합니다. 다른 사용자에게는 이 페이지 대신 <strong>For administrators</strong>가 표시됩니다.</li>
+<li>관리자로 App에 로그인되어 있어야 합니다. 다른 사용자에게는 이 페이지 대신 <strong>관리자용</strong>이 표시됩니다.</li>
 </ul>
-<h2 id="open-server-settings">Server 설정 열기</h2>
+<h2 id="open-server-settings">서버 설정 열기</h2>
 <ol>
-<li>App에서 <strong>Settings &gt; Server</strong>로 이동합니다.</li>
+<li>App에서 <strong>설정 &gt; 서버</strong>로 이동합니다.</li>
 </ol>
 <p>페이지는 개요 화면으로 열립니다. 헤더에는 서버의 호스트 이름, CPU, 메모리, 디스크, 운영 체제, Scurid Server 버전, 가동 시간 및 상태가 표시됩니다.</p>
 <table>
@@ -4960,15 +5008,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Healthy</strong></td>
+<td><strong>정상</strong></td>
 <td>CPU, 메모리 및 디스크가 모두 경고 임계값 미만입니다.</td>
 </tr>
 <tr>
-<td><strong>Needs attention</strong></td>
+<td><strong>주의 필요</strong></td>
 <td>CPU가 70%를 넘거나, 메모리가 90%를 넘거나, 디스크가 85% 넘게 찼습니다.</td>
 </tr>
 <tr>
-<td><strong>No data yet</strong></td>
+<td><strong>아직 데이터가 없습니다</strong></td>
 <td>App이 서버에서 샘플을 아직 받지 못했습니다.</td>
 </tr>
 </tbody>
@@ -4987,15 +5035,15 @@
 <td>CPU 사용률, CPU 수 및 부하 평균.</td>
 </tr>
 <tr>
-<td><strong>Memory</strong></td>
+<td><strong>메모리</strong></td>
 <td>사용 중인 메모리, 전체 메모리 및 Scurid Server 프로세스가 사용하는 메모리.</td>
 </tr>
 <tr>
-<td><strong>Disk</strong></td>
+<td><strong>디스크</strong></td>
 <td>사용 중인 디스크 공간, 전체 크기, 사용률 및 현재 쓰기 속도.</td>
 </tr>
 <tr>
-<td><strong>Connections</strong></td>
+<td><strong>연결</strong></td>
 <td>연결된 에이전트, 구독자 및 App.</td>
 </tr>
 </tbody>
@@ -5003,12 +5051,12 @@
 <h3 id="read-the-history">기록 읽기</h3>
 <p>개요 하단의 차트는 측정값 하나가 시간에 따라 어떻게 변했는지 보여 줍니다.</p>
 <ol>
-<li>측정값을 선택합니다: <strong>CPU</strong>, <strong>Memory</strong>, <strong>Disk</strong> 또는 <strong>Records/s</strong>.</li>
-<li>기간을 선택합니다: <strong>1 hour</strong>, <strong>24 hours</strong> 또는 <strong>30 days</strong>.</li>
+<li>측정값을 선택합니다: <strong>CPU</strong>, <strong>메모리</strong>, <strong>디스크</strong> 또는 <strong>레코드/초</strong>.</li>
+<li>기간을 선택합니다: <strong>1시간</strong>, <strong>24시간</strong> 또는 <strong>30일</strong>.</li>
 </ol>
 <p>차트 아래에 해당 기간의 최댓값과 평균이 표시됩니다.</p>
 <h2 id="capacity-health">용량 상태</h2>
-<p><strong>Capacity · agents uploading device data</strong> 카드는 현재 디바이스 데이터를 업로드하는 에이전트 수를 서버가 처리하도록 설정된 수준과 비교합니다.</p>
+<p><strong>용량 · 디바이스 데이터를 업로드하는 에이전트</strong> 카드는 현재 디바이스 데이터를 업로드하는 에이전트 수를 서버가 처리하도록 설정된 수준과 비교합니다.</p>
 <table>
 <thead>
 <tr>
@@ -5018,29 +5066,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Deployed</strong></td>
+<td><strong>배포됨</strong></td>
 <td>현재 디바이스 데이터를 업로드하는 에이전트 수와 초당 저장되는 레코드 수.</td>
 </tr>
 <tr>
-<td><strong>Normal capacity</strong></td>
-<td>서버가 무리 없이 처리하는 에이전트 수와 추가로 수용할 수 있는 수. 입력하기 전까지는 <strong>Not set</strong>입니다.</td>
+<td><strong>정상 용량</strong></td>
+<td>서버가 무리 없이 처리하는 에이전트 수와 추가로 수용할 수 있는 수. 입력하기 전까지는 <strong>설정 안 됨</strong>입니다.</td>
 </tr>
 <tr>
-<td><strong>Maximum</strong></td>
-<td>동시에 업로드하는 에이전트 수의 제한과 추가로 수용할 수 있는 수. 설정하기 전까지는 <strong>No limit</strong>입니다.</td>
+<td><strong>최대</strong></td>
+<td>동시에 업로드하는 에이전트 수의 제한과 추가로 수용할 수 있는 수. 설정하기 전까지는 <strong>제한 없음</strong>입니다.</td>
 </tr>
 </tbody>
 </table>
-<p>세부 정보를 보려면 <strong>Capacity</strong>를 클릭합니다. <strong>Capacity</strong> 보기에는 에이전트 수 기준의 여유 용량과 <strong>Performance limits on this server</strong> 표가 표시되며, 표에는 각 제한, 설정값 및 현재 값이 나옵니다.</p>
-<p><strong>Normal capacity</strong>는 서버가 계산하는 값이 아니라 사용자가 입력하는 값입니다. 서버가 CPU를 70% 미만으로 유지하고 레코드의 99%를 2초 이내에 저장하는 에이전트 수로 설정하세요.</p>
+<p>세부 정보를 보려면 <strong>용량</strong>을 클릭합니다. <strong>용량</strong> 보기에는 에이전트 수 기준의 여유 용량과 <strong>이 서버의 성능 제한</strong> 표가 표시되며, 표에는 각 제한, 설정값 및 현재 값이 나옵니다.</p>
+<p><strong>정상 용량</strong>은 서버가 계산하는 값이 아니라 사용자가 입력하는 값입니다. 서버가 CPU를 70% 미만으로 유지하고 레코드의 99%를 2초 이내에 저장하는 에이전트 수로 설정하세요.</p>
 <h2 id="performance-limits">성능 제한</h2>
 <p>성능 제한은 서버를 보호합니다. 라이선스와는 관련이 없습니다. 서버에 저장되며 모든 에이전트에 적용됩니다.</p>
 <p>기본적으로는 동시에 백로그를 보낼 수 있는 에이전트 16개 외에 아무 제한도 설정되어 있지 않습니다.</p>
-<ol>
-<li><strong>Settings &gt; Server</strong>로 이동하여 <strong>Capacity</strong>를 클릭합니다.</li>
-<li><strong>Edit limits</strong>를 클릭합니다.</li>
-<li>
-<p>제한을 입력합니다. 제한을 두지 않으려면 필드를 비워 둡니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다. 제한을 두지 않으려면 필드를 비워 둡니다.</p>
 <table>
 <thead>
 <tr>
@@ -5051,42 +5095,37 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Normal capacity</strong></td>
+<td><strong>정상 용량</strong></td>
 <td>App에서 정상으로 표시되는 에이전트 수. 이보다 많은 에이전트가 업로드하면 서버가 경고를 발생시킵니다.</td>
 <td>설정되지 않음, 경고 없음</td>
 </tr>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>동시에 업로드하는 에이전트 수</strong></td>
 <td>동시에 디바이스 데이터를 업로드하는 에이전트의 최대 수.</td>
 <td>제한 없음</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>초당 레코드 수</strong></td>
 <td>모든 에이전트를 합쳐 서버가 초당 저장하는 레코드의 최대 수.</td>
 <td>제한 없음</td>
 </tr>
 <tr>
-<td><strong>Share for draining backlogs</strong></td>
-<td>백로그를 보내는 에이전트들이 함께 사용할 수 있는 <strong>Records per second</strong>의 비율(%).</td>
+<td><strong>백로그 처리에 할당하는 비율</strong></td>
+<td>백로그를 보내는 에이전트들이 함께 사용할 수 있는 <strong>초당 레코드 수</strong>의 비율(%).</td>
 <td>50%</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>동시에 백로그를 처리하는 에이전트 수</strong></td>
 <td>동시에 백로그를 보내는 에이전트의 최대 수. 최대 10000.</td>
 <td>16</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p><strong>Save</strong>를 클릭합니다.</p>
-</li>
-</ol>
-<p>제한은 즉시 적용됩니다. <strong>Capacity</strong> 보기에는 마지막으로 변경한 사용자와 시각이 표시됩니다.</p>
-<p><strong>Agents uploading at once</strong>가 설정되어 있으면 <strong>Normal capacity</strong>는 그 값보다 클 수 없습니다.</p>
+<p>제한은 즉시 적용됩니다. <strong>용량</strong> 보기에는 마지막으로 변경한 사용자와 시각이 표시됩니다.</p>
+<p><strong>동시에 업로드하는 에이전트 수</strong>가 설정되어 있으면 <strong>정상 용량</strong>은 그 값보다 클 수 없습니다.</p>
 <h3 id="backlogs">백로그</h3>
 <p>연결이 끊겼던 에이전트는 레코드를 보관했다가 다시 연결되면 전송합니다. 서버는 배치에서 가장 오래된 레코드가 1분보다 더 전에 수집된 경우 해당 배치를 백로그로 취급합니다.</p>
-<p><strong>Share for draining backlogs</strong>와 <strong>Agents draining at once</strong>는 이러한 에이전트가 전체 레코드 처리 속도를 독점하지 못하게 하여, 장애 후에도 현재 데이터를 보내는 에이전트가 지연되지 않도록 합니다. <strong>Share for draining backlogs</strong>는 <strong>Records per second</strong>가 설정된 경우에만 적용됩니다. <strong>Agents draining at once</strong>는 항상 적용됩니다.</p>
+<p><strong>백로그 처리에 할당하는 비율</strong>과 <strong>동시에 백로그를 처리하는 에이전트 수</strong>는 이러한 에이전트가 전체 레코드 처리 속도를 독점하지 못하게 하여, 장애 후에도 현재 데이터를 보내는 에이전트가 지연되지 않도록 합니다. <strong>백로그 처리에 할당하는 비율</strong>은 <strong>초당 레코드 수</strong>가 설정된 경우에만 적용됩니다. <strong>동시에 백로그를 처리하는 에이전트 수</strong>는 항상 적용됩니다.</p>
 <h2 id="what-agents-do-when-a-limit-is-reached">제한에 도달했을 때 에이전트의 동작</h2>
 <p>서버는 제한 때문에 데이터를 버리는 일이 없습니다.</p>
 <table>
@@ -5098,15 +5137,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>동시에 업로드하는 에이전트 수</strong></td>
 <td>서버가 추가 에이전트의 업로드를 거부합니다. 에이전트는 레코드를 보관하고 나중에 다시 시도합니다.</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>초당 레코드 수</strong></td>
 <td>서버가 배치 확인을 지연합니다. 에이전트는 서버가 확인할 때까지 레코드를 보관합니다.</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>동시에 백로그를 처리하는 에이전트 수</strong></td>
 <td>백로그가 있는 추가 에이전트는 차례를 기다립니다.</td>
 </tr>
 </tbody>
@@ -5136,7 +5175,7 @@
 </tr>
 <tr>
 <td>용량</td>
-<td><strong>Normal capacity</strong>보다 많은 에이전트가 디바이스 데이터를 업로드합니다. <strong>Normal capacity</strong>가 설정된 경우에만 발생합니다.</td>
+<td><strong>정상 용량</strong>보다 많은 에이전트가 디바이스 데이터를 업로드합니다. <strong>정상 용량</strong>이 설정된 경우에만 발생합니다.</td>
 </tr>
 </tbody>
 </table>
@@ -5152,10 +5191,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5180,6 +5224,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

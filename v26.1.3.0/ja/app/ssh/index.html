@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2521,6 +2523,28 @@
     <span class="md-ellipsis">
       
         停止時
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        接続に失敗した場合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        接続する前
       
     </span>
   </a>
@@ -4790,7 +4814,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4836,6 +4862,28 @@
     <span class="md-ellipsis">
       
         停止時
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        接続に失敗した場合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        接続する前
       
     </span>
   </a>
@@ -4933,10 +4981,57 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="ssh-feature-in-scurid">Scurid の SSH 機能</h1>
+<p>Scurid App のエージェントページから、デバイスの SSH ターミナルを開きます。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> <strong>エージェント</strong> で承認済みのエージェントを開きます。オンラインであることを確認します。エージェントページには、最後に接続した日時が表示されます。</li>
+<li><strong>SSH を開始.</strong> エージェントのヘッダーにある SSH アイコンをクリックします。App が SSH 接続を開始し、現在の状態を示すダイアログが開きます。</li>
+<li><strong>ターミナルを使う.</strong> 状態が <strong>接続済み</strong> になると、ダイアログ内にターミナルが開きます。</li>
+<li><strong>ダイアログを隠す.</strong> <strong>非表示</strong> をクリックすると、SSH 接続を維持したままダイアログを閉じます。SSH アイコンをクリックすると、ターミナルが再び開きます。</li>
+<li><strong>切断する.</strong> SSH 接続を閉じるには、<strong>切断</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "未接続", "hl": true}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 0}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "接続済み"}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "SSHターミナル - Line 01 Rover   ·   フォントサイズ: 16", "muted": true},
+     {"t": "text", "text": "ターミナルを開いています...", "mono": true, "hl": true}],
+    "actions": [{"label": "非表示"}, {"label": "ステータスを確認"}, {"label": "切断"}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "接続済み"}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "ターミナルを開いています...", "mono": true},
+     {"t": "text", "text": "「非表示」では接続が維持されます。「切断」すると接続を閉じます。", "muted": true}],
+    "actions": [{"label": "非表示", "hl": true}, {"label": "ステータスを確認"}, {"label": "切断"}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "接続済み"}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "ターミナルを開いています...", "mono": true},
+     {"t": "text", "text": "「非表示」では接続が維持されます。「切断」すると接続を閉じます。", "muted": true}],
+    "actions": [{"label": "非表示"}, {"label": "ステータスを確認"}, {"label": "切断", "hl": true}]}}
+]}
+</script>
+
 <p>Scurid には、エージェントから直接開始できる SSH 機能が組み込まれています。この機能は Scurid ネイティブのもので、サードパーティとの連携に依存しないため、安全でスムーズに利用できます。</p>
 <div class="admonition info">
 <p class="admonition-title">接続と認証の詳細</p>
@@ -4947,30 +5042,72 @@
 </ul>
 </div>
 <h2 id="ssh-state-flow">SSH の状態遷移</h2>
-<p>SSH を要求または停止すると、次の状態を遷移します。</p>
+<p>SSH ダイアログと、SSH アイコンの横のラベルに、SSH 接続の状態が表示されます。</p>
 <h3 id="when-started">開始時</h3>
-<ul>
-<li><strong>Requested</strong>: エージェントが SSH 接続の開始リクエストを受け取ったことを示します。</li>
-<li><strong>Starting</strong>: Scurid Server とエージェントの間で、ポートの決定とリバース SSH のセットアップのためのネゴシエーションが始まります。</li>
-<li><strong>Tunnel ready</strong>: ネゴシエーションが完了し、SSH 接続が正常に確立されました。</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>状態</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ステータスを確認中</strong></td>
+<td>App は、接続する前に現在のトンネルを確認します。</td>
+</tr>
+<tr>
+<td><strong>SSHを要求中</strong></td>
+<td>App は、Scurid Server にトンネルをリクエストします。</td>
+</tr>
+<tr>
+<td><strong>エージェントを待機中</strong></td>
+<td>App は、エージェントがトンネルを開くのを待ちます。</td>
+</tr>
+<tr>
+<td><strong>接続中</strong></td>
+<td>App は、SSH ゲートウェイに接続します。</td>
+</tr>
+<tr>
+<td><strong>認証中</strong></td>
+<td>SSH 接続を認証しています。</td>
+</tr>
+<tr>
+<td><strong>ターミナルを開いています</strong></td>
+<td>ターミナルのシェルを開いています。</td>
+</tr>
+<tr>
+<td><strong>接続済み</strong></td>
+<td>ターミナルが開いています。</td>
+</tr>
+</tbody>
+</table>
+<p>App が接続している間、ダイアログには、状態と、その状態が続いている秒数が表示されます。</p>
 <h3 id="when-stopping">停止時</h3>
 <ul>
-<li><strong>Closing</strong>: ユーザーが SSH 接続の終了を要求すると、内部のワークフローと状態更新によって終了処理が開始されます。</li>
-<li><strong>Disconnected</strong>: SSH 接続が完全に閉じられました。</li>
+<li><strong>切断中</strong>: App は、Scurid Server が切断を確認するのを待ちます。</li>
+<li><strong>切断済み</strong>: SSH 接続が閉じられました。</li>
+</ul>
+<h3 id="when-the-connection-fails">接続に失敗した場合</h3>
+<p>状態は <strong>接続失敗</strong> または <strong>タイムアウト</strong> になります。<strong>ステータスを確認</strong>、<strong>再試行</strong> の順にクリックします。</p>
+<h3 id="before-you-connect">接続する前</h3>
+<p>この App から接続を開始する前は、Scurid Server がエージェントのトンネルについて報告する状態がラベルに表示されます: <strong>未接続</strong>、<strong>リクエスト済み</strong>、<strong>開始中</strong>、<strong>トンネル準備完了</strong>、<strong>終了中</strong>、<strong>切断済み</strong>、<strong>接続失敗</strong>。</p>
+<ul>
+<li><strong>リクエスト済み</strong>: エージェントが SSH 接続の開始リクエストを受け取ったことを示します。</li>
+<li><strong>開始中</strong>: Scurid Server とエージェントの間で、ポートの決定とリバース SSH のセットアップのためのネゴシエーションが始まります。</li>
+<li><strong>トンネル準備完了</strong>: サーバー上のトンネルの準備ができています。<strong>接続</strong> をクリックして、ターミナルを開きます。</li>
+<li><strong>終了中</strong>: ユーザーが SSH 接続の終了を要求すると、内部のワークフローと状態更新によって終了処理が開始されます。</li>
 </ul>
 <h2 id="security-and-control">セキュリティと制御</h2>
 <p>SSH リクエストはユーザーがエージェントから開始しますが、サーバーとのリバース SSH 接続を確立するのはエージェントです。この方式では、デバイスの IP がインターネット上に公開されることがないため、完全な制御とセキュリティが確保されます。</p>
 <h2 id="how-to-start-an-ssh-tunnel">SSH トンネルを開始する方法</h2>
-<ol>
-<li>Scurid App を起動します。</li>
-<li>エージェントカードに移動します <img alt="page4" src="../../../img/v26-1-3/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../../img/v26-1-3/agents-card-light.png#only-light" /></li>
-<li>エージェントがオンラインで、Scurid Server に接続されていることを確認します。これは、最後の接続状態を表示するエージェントカードで確認できます。</li>
-<li>上部の SSH アイコンをクリックします。App が SSH 接続を開始し、現在の状態を示すダイアログが開きます。 <img alt="page5" src="../../../img/v25-1-2-x/img5.png" /></li>
-<li>SSH トンネルの準備ができると、CLI が表示されます。 <img alt="page6" src="../../../img/v25-1-2-x/img6.png" /></li>
-<li>SSH 接続を閉じずに、エージェントカードを閉じたり開き直したりできます。</li>
-<li>SSH 接続を正しく閉じるには、<strong>Disconnect</strong> をクリックします。<img alt="page7" src="../../../img/v25-1-2-x/img7.png" /></li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p><img alt="page4" src="../../../img/v26-1-3/ja/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../../img/v26-1-3/ja/agents-card-light.png#only-light" /></p>
+<p><img alt="page5" src="../../../img/v25-1-2-x/img5.png" /></p>
+<p><img alt="page6" src="../../../img/v25-1-2-x/img6.png" /></p>
+<p><img alt="page7" src="../../../img/v25-1-2-x/img7.png" /></p>
+<p>SSH アイコンは、承認済みのエージェントにのみ表示されます。</p>
+<p>App が接続している間、またはターミナルが開いている間は、ダイアログに <strong>非表示</strong> ボタンがあります。<strong>非表示</strong> では接続が維持されるため、SSH 接続を閉じずに、エージェントカードを閉じたり開き直したりできます。<strong>切断</strong> をクリックすると、接続を閉じます。</p>
 <h2 id="additional-configuration-and-notifications">追加の設定と通知</h2>
 <h3 id="notification">通知</h3>
 <ul>
@@ -4984,7 +5121,7 @@
 <h2 id="troubleshooting-ssh-connections">SSH 接続のトラブルシューティング</h2>
 <ul>
 <li>SSH の確立に時間がかかる場合、エージェントが利用できない、エージェントがオフラインである、ネットワーク接続が不安定である、といった原因が考えられます。</li>
-<li><strong>Disconnect</strong> をクリックし、接続をやり直してください。</li>
+<li><strong>切断</strong> をクリックし、接続をやり直してください。</li>
 </ul>
 
 
@@ -4993,10 +5130,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5163,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

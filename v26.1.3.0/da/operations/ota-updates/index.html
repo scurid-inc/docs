@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4767,7 +4769,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4887,15 +4891,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="update-agents-over-the-air">Opdatér agenter over the air</h1>
+<p>Udrul en ny Edge Agent-udgivelse til enheder fra appen.</p>
+<ol>
+<li><strong>Åbn opdateringssiden.</strong> Gå til <strong>Indstillinger &gt; OTA-opdatering</strong>.</li>
+<li><strong>Vælg agenterne.</strong> Markér afkrydsningsfeltet for hver agent, der skal opdateres. Klik på <strong>Vælg alle</strong> for at vælge alle agenter på listen.</li>
+<li><strong>Vælg udgivelsen.</strong> Valgfrit: vælg udgivelsen til en agent i <strong>Målversion</strong>. Hvis du ikke vælger, bruger appen den nyeste udgivelse, der passer til agenten.</li>
+<li><strong>Anvend.</strong> Klik på <strong>Anvend</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Seneste agentudgivelse: v26.1.3.0"},
+    {"t": "table", "mono": false, "head": ["Agentnavn", "Version", "Målversion"], "rows": [
+      ["Line 01 Rover", "v26.1.2.0", "v26.1.3.0"],
+      ["Inspection arm", "v26.1.2.0", "v26.1.3.0"],
+      ["Ground station", "v26.1.3.0", "Opdateret"]]}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "buttons", "items": [{"label": "Vælg alle"}], "note": "2 agenter valgt"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "select", "label": "Målversion", "value": "v26.1.3.0", "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "select", "label": "Målversion", "value": "v26.1.3.0"}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "Udrulningsforløb"},
+    {"t": "text", "text": "Udrulning: Straks", "muted": true},
+    {"t": "buttons", "items": [{"label": "Planlæg"}, {"label": "Anvend", "primary": true, "hl": true}], "note": "2 agenter valgt"}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Eksperimentel</p>
 <p>Denne funktion er eksperimentel og kan ændre sig uden varsel.</p>
 </div>
-<p>Udrul en ny Edge Agent-udgivelse til enheder fra appen. Du vælger agenterne og måludgivelsen, og hver agent henter udgivelsen, erstatter sin egen binærfil og genstarter.</p>
+<p>Du vælger agenterne og måludgivelsen, og hver agent henter udgivelsen, erstatter sin egen binærfil og genstarter.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Agenterne kører i standardtilstanden, <code>-mode auto</code>. I denne tilstand starter agenten en upgrade manager ved siden af sig selv, som udfører opdateringen.</li>
@@ -4909,18 +4949,23 @@
 <li>Hvis du har planlagt udrulningen, venter agenten til det tidspunkt.</li>
 <li>Agenten henter udgivelsen gennem Scurid Server og klargør den under sin <code>-pkg</code>-sti.</li>
 <li>Agenten sikkerhedskopierer sit datalager, sine logge og sine opdateringsfiler til en <code>upgrade-backups</code>-mappe ved siden af <code>-store</code>-stien.</li>
-<li>Agenten stopper, arkiverer sin nuværende binærfil, lægger den nye binærfil på plads og starter igen.</li>
+<li>Agenten stopper, arkiverer den version, der kører, lægger den nye binærfil på plads og starter igen.</li>
 <li>Agenten rapporterer sin status til serveren, og appen viser den.</li>
 </ol>
-<p>Hvis opdateringen mislykkes, mens den bliver anvendt, forsøger agenten at gå tilbage til den binærfil, den arkiverede i trin 6.</p>
-<p>Hvis en opdatering ikke bliver gennemført, forsøger agenten igen, når den synkroniserer. Den venter mellem forsøgene: 1 minut efter det første forsøg, derefter 2, 5, 15 og 30 minutter. Herefter venter den 30 minutter mellem forsøgene.</p>
+<p>Hvis opdateringen mislykkes, mens den bliver anvendt, forsøger agenten at gå tilbage til den version, den arkiverede i trin 6.</p>
+<p>Hvis en opdatering ikke bliver gennemført, forsøger agenten igen, når den synkroniserer. Den venter længere efter hvert forsøg, op til 30 minutter mellem forsøgene.</p>
 <p>Efter den første opdatering kører agenten fra <code>&lt;pkg&gt;/managed/&lt;binary name&gt;</code>. Start agenten med <code>-managedbin</code> for at bruge en anden placering.</p>
-<p>Den fil, du installerede agenten med, bliver ikke erstattet. På alle operativsystemer undtagen Windows skifter agenten til den administrerede binærfil, når enheden starter den installerede fil igen, for eksempel efter en genstart, hvis en opdatering har lagt en nyere version dér.</p>
+<p>På alle operativsystemer undtagen Windows:</p>
+<ul>
+<li>Når enheden starter den fil, du installerede agenten med, for eksempel efter en genstart, skifter agenten til den administrerede binærfil, hvis en opdatering har lagt en nyere version dér.</li>
+<li>Når en opdatering er bekræftet, erstatter agenten også den fil, du installerede den med, hvis den fil indeholder en ældre version. Den beholder den gamle fil i <code>&lt;pkg&gt;/archive/launcher</code>.</li>
+</ul>
+<p>På Windows bliver den fil, du installerede agenten med, ikke erstattet.</p>
 <h2 id="check-agent-versions">Kontrollér agentversioner</h2>
 <ol>
 <li>
-<p>Gå til <strong>Settings &gt; Over the air update</strong> i appen.</p>
-<p><strong>Latest Agent Release</strong> øverst viser den nyeste udgivelse, serveren kender til. Klik på <strong>Refresh</strong> for at indlæse udgivelseslisten igen.</p>
+<p>Gå til <strong>Indstillinger &gt; OTA-opdatering</strong> i appen.</p>
+<p><strong>Seneste agentudgivelse</strong> øverst viser den nyeste udgivelse, serveren kender til. Klik på <strong>Opdater</strong> for at indlæse udgivelseslisten igen.</p>
 </li>
 <li>
 <p>Læs tabellen. Hver række er én agent.</p>
@@ -4933,11 +4978,11 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent Name</strong></td>
+<td><strong>Agentnavn</strong></td>
 <td>Agentens navn.</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>Organisation</strong></td>
 <td>Den organisation, agenten tilhører.</td>
 </tr>
 <tr>
@@ -4945,21 +4990,21 @@
 <td>Den version, agenten kører nu, og den version, den registrerede sig med.</td>
 </tr>
 <tr>
-<td><strong>Last Seen</strong></td>
+<td><strong>Sidst set</strong></td>
 <td>Hvornår agenten sidst var forbundet.</td>
 </tr>
 <tr>
-<td><strong>Target Version</strong></td>
+<td><strong>Målversion</strong></td>
 <td>De udgivelser, du kan udrulle til denne agent, eller dens opdateringsstatus.</td>
 </tr>
 </tbody>
 </table>
 </li>
 <li>
-<p>Brug <strong>Find and Scope</strong> for at indsnævre listen. Skriv i <strong>Search by agent, DID, organization or version</strong>, eller filtrér efter <strong>Organizations</strong>. Klik på <strong>Reset filters</strong> for at fjerne alle filtre.</p>
+<p>Brug <strong>Find og afgræns</strong> for at indsnævre listen. Skriv i <strong>Søg på agent, DID, organisation eller version</strong>, eller filtrér efter <strong>Organisationer</strong>. Klik på <strong>Nulstil filtre</strong> for at fjerne alle filtre.</p>
 </li>
 </ol>
-<p><strong>Target Version</strong> viser et af følgende:</p>
+<p><strong>Målversion</strong> viser et af følgende:</p>
 <table>
 <thead>
 <tr>
@@ -4969,7 +5014,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>Opdateret</strong></td>
 <td>Der findes ingen nyere udgivelse til denne agent.</td>
 </tr>
 <tr>
@@ -4977,46 +5022,42 @@
 <td>Nyere udgivelser, der passer til agentens operativsystem og arkitektur.</td>
 </tr>
 <tr>
-<td><strong>Configured</strong></td>
+<td><strong>Konfigureret</strong></td>
 <td>En opdatering er tildelt, og agenten har endnu ikke startet den.</td>
 </tr>
 <tr>
-<td><strong>OTA in progress</strong></td>
+<td><strong>OTA i gang</strong></td>
 <td>Agenten er ved at anvende en opdatering eller gå tilbage til den forrige version.</td>
 </tr>
 </tbody>
 </table>
-<p>Et statusmærke i rækken viser, hvad agenten senest har rapporteret: <strong>OTA configured</strong>, <strong>OTA applying</strong>, <strong>OTA applied</strong>, <strong>OTA rolling back</strong>, <strong>OTA rolled back</strong> eller <strong>OTA failed</strong>. Hold markøren over <strong>OTA failed</strong> for at læse fejlen.</p>
-<p>Hvis appen ikke kan afgøre, hvilket operativsystem og hvilken arkitektur en agent kører på, viser den alle nyere udgivelser og beder dig selv vælge den rigtige. <strong>Select all</strong> vælger ikke en sådan agent.</p>
+<p>Et statusmærke i rækken viser, hvad agenten senest har rapporteret: <strong>OTA konfigureret</strong>, <strong>OTA anvendes</strong>, <strong>OTA anvendt</strong>, <strong>OTA rulles tilbage</strong>, <strong>OTA rullet tilbage</strong> eller <strong>OTA mislykkedes</strong>. Hold markøren over <strong>OTA mislykkedes</strong> for at læse fejlen.</p>
+<p>Hvis appen ikke kan afgøre, hvilket operativsystem og hvilken arkitektur en agent kører på, viser den alle nyere udgivelser og beder dig selv vælge den rigtige. <strong>Vælg alle</strong> vælger ikke en sådan agent.</p>
 <h2 id="deploy-a-release">Udrul en udgivelse</h2>
-<ol>
-<li>Gå til <strong>Settings &gt; Over the air update</strong>.</li>
-<li>Markér afkrydsningsfeltet for hver agent, der skal opdateres. Klik på <strong>Select all</strong> for at vælge alle agenter på listen.</li>
-<li>Valgfrit: vælg udgivelsen til en agent i <strong>Target Version</strong>. Hvis du ikke vælger, bruger appen den nyeste udgivelse, der passer til agenten. For en agent, hvis operativsystem og arkitektur appen ikke kan afgøre, skal du selv vælge udgivelsen.</li>
-<li>Klik på <strong>Apply</strong>.</li>
-</ol>
-<p>Appen bekræfter med <strong>OTA configuration applied to N agent(s).</strong> og rapporterer derefter status, efterhånden som agenterne starter, bliver færdige eller fejler.</p>
-<p>Agenter, der allerede har fået tildelt en opdatering eller er midt i en, springes over. Agenter uden en passende udgivelse springes også over, og det samme gælder agenter, hvis operativsystem og arkitektur appen ikke kan afgøre, når du ikke har valgt en udgivelse til dem. Appen melder dem med <strong>Skipped N agent(s) due to binary mismatch.</strong></p>
-<p>Når en agent er færdig, viser dens række <strong>OTA applied</strong>, og <strong>Version</strong> viser den nye version.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>For en agent, hvis operativsystem og arkitektur appen ikke kan afgøre, skal du selv vælge udgivelsen i <strong>Målversion</strong>.</p>
+<p>Appen bekræfter med <strong>OTA-konfigurationen er anvendt på N agenter.</strong> og rapporterer derefter status, efterhånden som agenterne starter, bliver færdige eller fejler.</p>
+<p>Agenter, der allerede har fået tildelt en opdatering eller er midt i en, springes over. Agenter uden en passende udgivelse springes også over, og det samme gælder agenter, hvis operativsystem og arkitektur appen ikke kan afgøre, når du ikke har valgt en udgivelse til dem. Appen melder dem med <strong>N agenter blev sprunget over, fordi binærfilen ikke passer.</strong></p>
+<p>Når en agent er færdig, viser dens række <strong>OTA anvendt</strong>, og <strong>Version</strong> viser den nye version.</p>
 <h2 id="schedule-a-deployment">Planlæg en udrulning</h2>
-<p>Som standard viser <strong>Deployment Workflow</strong> <strong>Deployment: Immediate</strong>, og agenterne starter opdateringen, så snart de læser den.</p>
+<p>Som standard viser <strong>Udrulningsforløb</strong> <strong>Udrulning: Straks</strong>, og agenterne starter opdateringen, så snart de læser den.</p>
 <ol>
-<li>Klik på <strong>Schedule</strong> i <strong>Deployment Workflow</strong>.</li>
+<li>Klik på <strong>Planlæg</strong> i <strong>Udrulningsforløb</strong>.</li>
 <li>Vælg en dato og derefter et klokkeslæt.</li>
-<li>Vælg agenterne, og klik på <strong>Apply</strong>.</li>
+<li>Vælg agenterne, og klik på <strong>Anvend</strong>.</li>
 </ol>
 <p>Agenterne modtager opdateringskonfigurationen nu og starter opdateringen på det planlagte tidspunkt.</p>
-<p>Klik på <strong>Clear</strong> ved siden af <strong>Schedule</strong> for at gå tilbage til en øjeblikkelig udrulning, før du klikker på <strong>Apply</strong>.</p>
+<p>Klik på <strong>Ryd</strong> ved siden af <strong>Planlæg</strong> for at gå tilbage til en øjeblikkelig udrulning, før du klikker på <strong>Anvend</strong>.</p>
 <h2 id="clear-an-update-configuration">Ryd en opdateringskonfiguration</h2>
-<p>Du kan trække en opdatering tilbage, som en agent ikke har startet. Rækken viser <strong>Configured</strong>.</p>
+<p>Du kan trække en opdatering tilbage, som en agent ikke har startet. Rækken viser <strong>Konfigureret</strong>.</p>
 <ol>
-<li>Klik på rydningsikonet ved siden af <strong>Configured</strong> i agentens række.</li>
-<li>Klik på <strong>Clear</strong> i <strong>Clear OTA Configuration</strong>.</li>
+<li>Klik på rydningsikonet ved siden af <strong>Konfigureret</strong> i agentens række.</li>
+<li>Klik på <strong>Ryd</strong> i <strong>Ryd OTA-konfiguration</strong>.</li>
 </ol>
-<p>Agenten modtager ikke længere opdateringsinstruktionen. Du kan ikke rydde en opdatering, mens rækken viser <strong>OTA in progress</strong>.</p>
+<p>Agenten modtager ikke længere opdateringsinstruktionen. Du kan ikke rydde en opdatering, mens rækken viser <strong>OTA i gang</strong>.</p>
 <h2 id="rollback">Rollback</h2>
-<p><strong>Rollback to Previous Version</strong> vises i <strong>Deployment Workflow</strong>, men er midlertidigt utilgængelig. Du kan ikke starte et rollback fra appen.</p>
-<p>En agent går stadig tilbage af sig selv, når en opdatering mislykkes, mens den bliver anvendt. Rækken viser derefter <strong>OTA rolled back</strong> eller <strong>OTA failed</strong>.</p>
+<p><strong>Rul tilbage til forrige version</strong> vises i <strong>Udrulningsforløb</strong>, men er midlertidigt utilgængelig. Du kan ikke starte et rollback fra appen.</p>
+<p>En agent går stadig tilbage af sig selv, når en opdatering mislykkes, mens den bliver anvendt. Rækken viser derefter <strong>OTA rullet tilbage</strong> eller <strong>OTA mislykkedes</strong>.</p>
 <p>Hvis du selv vil flytte en agent til en ældre udgivelse, skal du installere den udgivelse på enheden. Se <a href="../../devices/install-edge-agent/">Installér Edge Agent</a>.</p>
 <h2 id="related">Relateret</h2>
 <ul>
@@ -5029,10 +5070,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5057,6 +5103,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

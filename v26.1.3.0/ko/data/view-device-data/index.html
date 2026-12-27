@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1785,7 +1787,7 @@
   <a href="#open-device-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device Data 열기
+        디바이스 데이터 열기
       
     </span>
   </a>
@@ -4709,7 +4711,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4731,7 +4735,7 @@
   <a href="#open-device-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Device Data 열기
+        디바이스 데이터 열기
       
     </span>
   </a>
@@ -4785,19 +4789,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="view-stored-device-data">저장된 디바이스 데이터 보기</h1>
 <p>에이전트에 대해 데이터베이스에 저장된 레코드 수와 서명 검증에 실패한 레코드를 확인합니다.</p>
-<p>이 페이지는 SQL 또는 NoSQL 데이터베이스에 데이터를 저장하는 에이전트를 다룹니다. MQTT로 전달하는 에이전트는 <a href="../monitor-data-flow/">데이터 흐름 모니터링</a>을 참조하세요.</p>
-<h2 id="open-device-data">Device Data 열기</h2>
 <ol>
-<li><strong>Data &gt; Device Data</strong>를 엽니다.</li>
-<li><strong>Database entries</strong> 탭을 선택합니다.</li>
-<li>오른쪽 목록에서 에이전트를 선택합니다.</li>
-<li>왼쪽의 날짜 범위 선택기로 기간을 선택합니다.</li>
+<li><strong>디바이스 데이터 열기.</strong> <strong>데이터 &gt; 디바이스 데이터</strong>를 엽니다.</li>
+<li><strong>데이터베이스 항목 열기.</strong> <strong>데이터베이스 항목</strong> 탭을 선택합니다.</li>
+<li><strong>에이전트 선택.</strong> 오른쪽 목록에서 에이전트를 선택합니다.</li>
+<li><strong>기간 선택.</strong> 왼쪽의 날짜 범위 선택기로 기간을 선택합니다.</li>
 </ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true}]},
+    {"t": "select", "value": "Line 01 Rover", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "전체 데이터베이스 항목:", "value": "1204"},
+      {"label": "유효한 항목:", "value": "1204"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true, "hl": true}]},
+    {"t": "select", "value": "Line 01 Rover"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "전체 데이터베이스 항목:", "value": "1204"},
+      {"label": "유효한 항목:", "value": "1204"}]}]}
+]}
+</script>
+
+<p>이 페이지는 SQL 또는 NoSQL 데이터베이스에 데이터를 저장하는 에이전트를 다룹니다. MQTT로 전달하는 에이전트는 <a href="../monitor-data-flow/">데이터 흐름 모니터링</a>을 참조하세요.</p>
+<h2 id="open-device-data">디바이스 데이터 열기</h2>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
 <p>새 항목을 불러오려면 에이전트 목록 옆의 새로 고침 버튼을 클릭합니다.</p>
 <h2 id="database-entries">데이터베이스 항목</h2>
 <p>카운터는 선택한 에이전트와 기간을 대상으로 합니다.</p>
@@ -4810,21 +4842,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Total Database Entries</strong></td>
+<td><strong>전체 데이터베이스 항목</strong></td>
 <td>에이전트에 대해 저장된 모든 행.</td>
 </tr>
 <tr>
-<td><strong>Valid Entries</strong></td>
+<td><strong>유효한 항목</strong></td>
 <td>서명이 에이전트의 ID로 검증되는 행.</td>
 </tr>
 <tr>
-<td><strong>Invalid Entries</strong></td>
+<td><strong>잘못된 항목</strong></td>
 <td>서명이 검증되지 않는 행.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="invalid-entries">잘못된 항목</h2>
-<p>잘못된 항목이 있으면 <strong>Invalid Entries</strong> 아래에 나열됩니다. 항목을 펼치면 세부 정보를 볼 수 있습니다.</p>
+<p>잘못된 항목이 있으면 <strong>잘못된 항목</strong> 아래에 나열됩니다. 항목을 펼치면 세부 정보를 볼 수 있습니다.</p>
 <table>
 <thead>
 <tr>
@@ -4834,23 +4866,23 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Row Number</strong></td>
+<td><strong>행 번호</strong></td>
 <td>데이터베이스에서의 행 번호.</td>
 </tr>
 <tr>
-<td><strong>Full Entry Data</strong></td>
+<td><strong>항목 전체 데이터</strong></td>
 <td>저장된 그대로의 데이터.</td>
 </tr>
 <tr>
-<td><strong>Signature</strong></td>
+<td><strong>서명</strong></td>
 <td>행과 함께 전송된 서명.</td>
 </tr>
 <tr>
-<td><strong>Data Collection Timestamp</strong></td>
+<td><strong>데이터 수집 타임스탬프</strong></td>
 <td>에이전트가 데이터를 수집한 시점.</td>
 </tr>
 <tr>
-<td><strong>Time Updated on Server</strong></td>
+<td><strong>서버 업데이트 시간</strong></td>
 <td>서버가 행을 저장한 시점.</td>
 </tr>
 </tbody>
@@ -4868,10 +4900,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4896,6 +4933,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

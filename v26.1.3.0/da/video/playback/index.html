@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4734,7 +4736,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4838,60 +4842,72 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="play-recorded-sessions">Afspil optagede sessioner</h1>
+<p>Find en optagelse ud fra et tidsinterval, og afspil den fra appen.</p>
+<ol>
+<li><strong>Åbn Enhedsdata.</strong> Åbn <strong>Enhedsdata</strong> i appen.</li>
+<li><strong>Vælg agenten.</strong> Vælg den agent, der ejer kameraet, under <strong>Agent</strong>.</li>
+<li><strong>Åbn Optagede sessioner.</strong> Åbn fanen <strong>Optagede sessioner</strong>. Appen viser alle optagede sessioner for agenten.</li>
+<li><strong>Angiv intervallet.</strong> Hvis du vil indsnævre listen, skal du indtaste en start i <strong>Fra · UTC</strong> og en slutning i <strong>Til · UTC (eksklusiv)</strong>. Lad et felt stå tomt, hvis der ikke skal være nogen grænse i den side.</li>
+<li><strong>Anvend intervallet.</strong> Klik på <strong>Anvend tidsrum</strong>. Listen viser alle sessioner, der overlapper intervallet.</li>
+<li><strong>Åbn en session.</strong> Klik på <strong>Åbn session</strong> på sessionsrækken.</li>
+<li><strong>Afspil sessionen.</strong> Klik på <strong>Afspil session</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 1}, {"t": "field", "label": "Fra · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS", "hl": true}, {"t": "field", "label": "Til · UTC (eksklusiv)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Anvend tidsrum", "primary": true}, {"label": "Ryd tidsrum"}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 1}, {"t": "field", "label": "Fra · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "field", "label": "Til · UTC (eksklusiv)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "Anvend tidsrum", "primary": true, "hl": true}, {"label": "Ryd tidsrum"}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 1}, {"t": "text", "text": "Anvendt tidsrum: 02 Mar 2026, 08:00:00 – 02 Mar 2026, 12:00:00 · UTC", "muted": true}, {"t": "text", "text": "2 matchende sessioner"}, {"t": "rows", "chevron": false, "items": [{"label": "Session cam-0412", "action": "Åbn session", "hl": true}, {"label": "Session cam-0413", "action": "Åbn session"}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 1}, {"t": "text", "text": "Session cam-0412"}, {"t": "text", "text": "Afspilning af optagelse", "muted": true}, {"t": "buttons", "items": [{"label": "Afspil session", "primary": true, "hl": true}]}, {"t": "rows", "chevron": false, "items": [{"label": "Sessionstilstand", "value": "Afsluttet"}, {"label": "Kontinuitet", "value": "Ingen huller rapporteret"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Find en optagelse ud fra et tidsinterval, og afspil den fra appen. En optaget session er én sammenhængende optagelse fra et kamera. En ny session starter, hver gang agenten forbinder til kameraet.</p>
+<p>En optaget session er én sammenhængende optagelse fra et kamera. En ny session starter, hver gang agenten forbinder til kameraet.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
-<li>Et kamera er tilsluttet, og <strong>Forward captured video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
+<li>Et kamera er tilsluttet, og <strong>Videresend optaget video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
 <li>Scurid Server kører med sin RTSPS-listener aktiveret. Appen afspiller optagelser via den listener. Se <a href="../rtsps-access/#server-flags">Serverflag</a>.</li>
 <li>Kameraet bruger H.264, H.265 eller MJPEG. Optagelser i andre codecs vises på listen, men kan ikke afspilles.</li>
 </ul>
 <h2 id="find-a-session">Find en session</h2>
-<ol>
-<li>Åbn <strong>Device Data</strong> i appen.</li>
-<li>Vælg den agent, der ejer kameraet, under <strong>Agent</strong>.</li>
-<li>
-<p>Åbn fanen <strong>Recorded sessions</strong>.</p>
-<p>Appen viser alle optagede sessioner for agenten.</p>
-</li>
-<li>
-<p>Hvis du vil indsnævre listen, skal du indtaste en start i <strong>From · UTC</strong> og en slutning i <strong>Until · UTC (exclusive)</strong>. Brug formatet <code>YYYY-MM-DD HH:MM:SS</code>, eller klik på kalenderikonet for at vælge dato og klokkeslæt. Lad et felt stå tomt, hvis der ikke skal være nogen grænse i den side.</p>
-</li>
-<li>Klik på <strong>Apply range</strong>.</li>
-</ol>
-<p>Alle tidspunkter er i UTC. Listen viser alle sessioner, der overlapper intervallet, og <strong>Applied range</strong> viser det anvendte interval. Klik på <strong>Clear range</strong> for at vise alle sessioner igen.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Indtast hvert tidspunkt i formatet <code>YYYY-MM-DD HH:MM:SS</code>, eller klik på kalenderikonet for at vælge dato og klokkeslæt.</p>
+<p>Alle tidspunkter er i UTC. Listen viser alle sessioner, der overlapper intervallet, og <strong>Anvendt tidsrum</strong> viser det anvendte interval. Klik på <strong>Ryd tidsrum</strong> for at vise alle sessioner igen.</p>
 <p>Hver sessionsrække viser:</p>
 <ul>
-<li>sessions-id'et og dets start- og sluttidspunkt. <strong>Open</strong> betyder, at der endnu ikke er rapporteret noget sluttidspunkt.</li>
+<li>sessions-id'et og dets start- og sluttidspunkt. <strong>Åben</strong> betyder, at der endnu ikke er rapporteret noget sluttidspunkt.</li>
 <li>en <a href="#verification-status">verificeringsstatus</a>.</li>
 <li>codecs, sessionens tilstand og en opsummering af <a href="#gaps-and-continuity">huller</a>.</li>
 </ul>
 <p>Over listen viser en tidslinje sessionerne i intervallet. Blå er en afsluttet session, lilla er en session med huller, og ravgul er manglende medier.</p>
 <h3 id="older-sessions-with-no-known-end">Ældre sessioner uden kendt slutning</h3>
-<p>Hvis en session startede før <strong>From</strong> og ikke har rapporteret et sluttidspunkt, kan appen ikke bekræfte, at den optog inden for dit interval. Disse sessioner vises særskilt under <strong>Older sessions · end not known</strong>. De er udelukket fra intervalmatch og fra afspilning af intervallet. Du kan stadig åbne dem én ad gangen.</p>
+<p>Hvis en session startede før <strong>From</strong> og ikke har rapporteret et sluttidspunkt, kan appen ikke bekræfte, at den optog inden for dit interval. Disse sessioner vises særskilt under <strong>Ældre sessioner · sluttidspunkt ukendt</strong>. De er udelukket fra intervalmatch og fra afspilning af intervallet. Du kan stadig åbne dem én ad gangen.</p>
 <h2 id="play-a-session-or-a-range">Afspil en session eller et interval</h2>
-<p>Sådan afspiller du én session:</p>
-<ol>
-<li>Klik på <strong>Open session</strong> på sessionsrækken.</li>
-<li>Klik på <strong>Play session</strong>.</li>
-</ol>
+<p>Følg trin 6 og 7 i guiden øverst på denne side for at afspille én session.</p>
 <p>Sådan afspiller du alt i det anvendte interval:</p>
 <ol>
-<li>Vent, indtil listen viser <strong>All matching sessions received</strong>.</li>
+<li>Vent, indtil listen viser <strong>Alle matchende sessioner er modtaget</strong>.</li>
 <li>
-<p>Klik på <strong>Play selected range</strong>.</p>
-<p>Appen afspiller de matchende sessioner i tidsrækkefølge, begrænset til intervallet. Afspilleren viser, hvilken del der afspilles, for eksempel <strong>Selected range · part 2 of 5</strong>.</p>
+<p>Klik på <strong>Afspil valgt tidsrum</strong>.</p>
+<p>Appen afspiller de matchende sessioner i tidsrækkefølge, begrænset til intervallet. Afspilleren viser, hvilken del der afspilles, for eksempel <strong>Valgt tidsrum · del 2 af 5</strong>.</p>
 </li>
 </ol>
-<p>Klik på <strong>Stop</strong> for at afslutte afspilningen. Når afspilningen når til slutningen, viser afspilleren <strong>Playback finished.</strong></p>
-<p>Mens der forbindes, viser afspilleren <strong>Connecting securely…</strong> og derefter <strong>Secure playback</strong>. Hvis forbindelsen afbrydes, skal du klikke på <strong>Reconnect</strong>.</p>
+<p>Klik på <strong>Stop</strong> for at afslutte afspilningen. Når afspilningen når til slutningen, viser afspilleren <strong>Afspilningen er færdig.</strong></p>
+<p>Mens der forbindes, viser afspilleren <strong>Opretter sikker forbindelse…</strong> og derefter <strong>Sikker afspilning</strong>. Hvis forbindelsen afbrydes, skal du klikke på <strong>Opret forbindelse igen</strong>.</p>
 <h2 id="gaps-and-continuity">Huller og kontinuitet</h2>
 <p>Appen sætter aldrig video sammen hen over manglende medier. Afspilningen stopper ved hvert hul, så du ved, at der mangler optagelser.</p>
 <table>
@@ -4903,40 +4919,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>No gaps reported</strong></td>
+<td><strong>Ingen huller rapporteret</strong></td>
 <td>Der er ikke registreret manglende medier i sessionen.</td>
 </tr>
 <tr>
-<td><strong>N known gaps</strong></td>
-<td>Der mangler medier i de angivne intervaller. Sessionssiden viser hvert huls start og slutning under <strong>Continuity</strong>.</td>
+<td><strong>N kendte huller</strong></td>
+<td>Der mangler medier i de angivne intervaller. Sessionssiden viser hvert huls start og slutning under <strong>Kontinuitet</strong>.</td>
 </tr>
 <tr>
-<td><strong>Gaps reported · timing unavailable</strong></td>
+<td><strong>Huller rapporteret · tidspunkter ikke tilgængelige</strong></td>
 <td>Der mangler medier, men intervallet kendes ikke. Sessionen afspilles ikke.</td>
 </tr>
 <tr>
-<td><strong>Recovery not known</strong></td>
+<td><strong>Genoprettelse ukendt</strong></td>
 <td>Et hul har en start, men ingen kendt slutning.</td>
 </tr>
 <tr>
-<td><strong>Incomplete tail</strong></td>
+<td><strong>Ufuldstændig afslutning</strong></td>
 <td>Optagelsen sluttede midt i et billede. Afspilningen stopper efter det sidste komplette billede.</td>
 </tr>
 <tr>
-<td><strong>Incomplete</strong></td>
+<td><strong>Ufuldstændig</strong></td>
 <td>Sessionen mangler medier.</td>
 </tr>
 <tr>
-<td><strong>Estimated timing</strong></td>
+<td><strong>Anslåede tidspunkter</strong></td>
 <td>Kameraet rapporterede ikke et ur, så tidspunkterne er baseret på, hvornår agenten modtog videoen. Tidspunkter er markeret med <code>≈</code>.</td>
 </tr>
 </tbody>
 </table>
 <p>Under afspilning:</p>
 <ul>
-<li>Ved et hul inde i en session viser afspilleren <strong>Playback stopped at a gap</strong> med det manglende interval. Klik på <strong>Continue after gap</strong> for at afspille den næste tilgængelige del.</li>
-<li>Mellem to sessioner i et interval stopper afspilleren og melder, at der ikke blev returneret nogen session for intervallet. Klik på <strong>Continue after gap</strong>.</li>
-<li>Hvis en optagelse slutter før den valgte slutning, viser afspilleren <strong>Recording ended before the selected boundary. Remaining media may be missing.</strong> Klik på <strong>Continue to next part</strong>, hvis der følger flere dele.</li>
+<li>Ved et hul inde i en session viser afspilleren <strong>Afspilningen stoppede ved et hul</strong> med det manglende interval. Klik på <strong>Fortsæt efter hullet</strong> for at afspille den næste tilgængelige del.</li>
+<li>Mellem to sessioner i et interval stopper afspilleren og melder, at der ikke blev returneret nogen session for intervallet. Klik på <strong>Fortsæt efter hullet</strong>.</li>
+<li>Hvis en optagelse slutter før den valgte slutning, viser afspilleren <strong>Optagelsen sluttede før den valgte grænse. Resten af mediet mangler muligvis.</strong> Klik på <strong>Fortsæt til næste del</strong>, hvis der følger flere dele.</li>
 </ul>
 <p>Tiden mellem to sessioner er tid, hvor agenten ikke optog, for eksempel fordi kameraet ikke kunne nås, eller fordi den <a href="../camera-setup/#local-storage-capacity">lokale lagerkapacitet</a> var brugt op.</p>
 <h2 id="verification-status">Verificeringsstatus</h2>
@@ -4950,19 +4966,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Merkle committed</strong></td>
+<td><strong>Merkle-committet</strong></td>
 <td>Alle tilgængelige billeder er verificeret og indgår i committede batches.</td>
 </tr>
 <tr>
-<td><strong>Frames verified</strong></td>
+<td><strong>Frames verificeret</strong></td>
 <td>Alle tilgængelige billeder er verificeret. Nogle batches er endnu ikke committet.</td>
 </tr>
 <tr>
-<td><strong>Partially verified</strong></td>
+<td><strong>Delvist verificeret</strong></td>
 <td>Nogle billeder er endnu ikke verificeret enkeltvis. Kun verificerede billeder kan afspilles. Manglende medier vises som et hul.</td>
 </tr>
 <tr>
-<td><strong>Verification not reported</strong></td>
+<td><strong>Verificering ikke rapporteret</strong></td>
 <td>Serveren har ikke rapporteret en status.</td>
 </tr>
 </tbody>
@@ -4978,26 +4994,24 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Session state</strong></td>
-<td><strong>Ended</strong>, <strong>Open · end not known</strong> eller <strong>End not finalized</strong>.</td>
+<td><strong>Sessionstilstand</strong></td>
+<td><strong>Afsluttet</strong>, <strong>Åben · sluttidspunkt ukendt</strong> eller <strong>Afslutning ikke endelig</strong>.</td>
 </tr>
 <tr>
-<td><strong>Continuity</strong></td>
+<td><strong>Kontinuitet</strong></td>
 <td>Opsummeringen af huller og listen over kendte huller.</td>
 </tr>
 <tr>
-<td><strong>Video codecs</strong></td>
+<td><strong>Videocodecs</strong></td>
 <td>De codecs, der indgår i optagelsen.</td>
 </tr>
 <tr>
-<td><strong>Camera media ID</strong></td>
+<td><strong>Kameraets medie-ID</strong></td>
 <td>Identifikatoren for kamerastreamen på agenten.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Refresh session</strong> for at genindlæse status. Hvis sessionens huller ændrer sig, mens du afspiller den, stopper afspilningen og beder dig om at opdatere.</p>
-
-
+<p>Klik på <strong>Opdater session</strong> for at genindlæse status. Hvis sessionens huller ændrer sig, mens du afspiller den, stopper afspilningen og beder dig om at opdatere.</p>
 
 
 
@@ -5006,7 +5020,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -5031,6 +5052,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

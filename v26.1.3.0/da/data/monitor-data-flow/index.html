@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2071,7 +2073,7 @@
   <a href="#open-data-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Åbn Data flow
+        Åbn Dataflow
       
     </span>
   </a>
@@ -4742,7 +4744,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4764,7 +4768,7 @@
   <a href="#open-data-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Åbn Data flow
+        Åbn Dataflow
       
     </span>
   </a>
@@ -4851,23 +4855,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-data-flow">Overvåg dataflow</h1>
+<p>Se, om hver agents data når frem til serveren og dens abonnenter, og hvor de bliver holdt tilbage, når de ikke gør.</p>
+<ol>
+<li><strong>Åbn Enhedsdata.</strong> Åbn <strong>Data &gt; Enhedsdata</strong>.</li>
+<li><strong>Åbn Dataflow.</strong> Vælg fanen <strong>Dataflow</strong>.</li>
+<li><strong>Filtrér efter agent.</strong> Hvis du kun vil se én agent, skal du vælge den under <strong>Agent</strong>. Standarden er <strong>Alle agenter</strong>.</li>
+<li><strong>Åbn en strøm.</strong> Klik på en strøm for at følge dens poster fra agenten til hver abonnent.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 0, "hl": 3}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 3},
+    {"t": "select", "label": "Agent", "value": "Alle agenter", "hl": true},
+    {"t": "text", "text": "Streams", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "Flyder"},
+      {"label": "Inspection arm · my_sensor v1", "value": "Inaktiv"}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 3},
+    {"t": "select", "label": "Agent", "value": "Alle agenter"},
+    {"t": "text", "text": "Streams", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "Flyder", "hl": true},
+      {"label": "Inspection arm · my_sensor v1", "value": "Inaktiv"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Se, om hver agents data når frem til serveren og dens abonnenter, og hvor de bliver holdt tilbage, når de ikke gør.</p>
 <p>Dataflow dækker agenter, hvis destination er MQTT. En <strong>strøm</strong> er én agents poster for én version af en datastruktur. For agenter, der gemmer data i en database, se <a href="../view-device-data/">Se gemte enhedsdata</a>.</p>
-<h2 id="open-data-flow">Åbn Data flow</h2>
+<h2 id="open-data-flow">Åbn Dataflow</h2>
 <p>Du skal være administrator.</p>
-<ol>
-<li>Åbn <strong>Data &gt; Device Data</strong>.</li>
-<li>Vælg fanen <strong>Data flow</strong>.</li>
-<li>Hvis du kun vil se én agent, skal du vælge den under <strong>Agent</strong>. Standarden er <strong>All agents</strong>.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
 <p>Visningen opdateres, mens den er åben. Felterne øverst opsummerer de viste strømme:</p>
 <table>
 <thead>
@@ -4882,15 +4915,15 @@
 <td>Antallet af strømme, og hvor mange der flyder, bufferer eller er inaktive.</td>
 </tr>
 <tr>
-<td><strong>Need attention</strong></td>
+<td><strong>Kræver opmærksomhed</strong></td>
 <td>Strømme i en tilstand, der kræver handling: gået i stå, fuld udbakke, afviser, bagud, offline eller ved at udløbe.</td>
 </tr>
 <tr>
-<td><strong>Stored · 24 h</strong></td>
+<td><strong>Gemt · 24 t</strong></td>
 <td>Poster og payload-bytes, som serveren har gemt inden for de seneste 24 timer.</td>
 </tr>
 <tr>
-<td><strong>Waiting on agents</strong></td>
+<td><strong>Venter på agenter</strong></td>
 <td>Poster i agenternes udbakker, som serveren endnu ikke har bekræftet.</td>
 </tr>
 </tbody>
@@ -4907,47 +4940,47 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Outbox full</strong></td>
+<td><strong>Udbakke fuld</strong></td>
 <td>Agentens udbakke er mindst 95 % fuld. Agenten afviser nye data fra enheden.</td>
 <td>Genopret agentens forbindelse til serveren, så den kan uploade sit efterslæb.</td>
 </tr>
 <tr>
-<td><strong>Stalled at agent</strong></td>
+<td><strong>Gået i stå på agenten</strong></td>
 <td>Der venter poster på agenten, og serveren har ikke bekræftet nogen af dem i 5 minutter, eller agenten er holdt op med at rapportere, mens der venter poster.</td>
 <td>Kontrollér, at agenten kører og kan nå serveren.</td>
 </tr>
 <tr>
-<td><strong>Rejecting</strong></td>
+<td><strong>Afviser</strong></td>
 <td>Poster er blevet afvist inden for de seneste 5 minutter: af serveren (signatur, datastruktur eller usigneret, når signering er påkrævet) eller af agenten, fordi rækker ikke passede til datastrukturen.</td>
-<td>Sammenlign det, enheden sender, med agentens <a href="../schemas/">datastruktur</a> og dens indstilling <strong>Sign records</strong>.</td>
+<td>Sammenlign det, enheden sender, med agentens <a href="../schemas/">datastruktur</a> og dens indstilling <strong>Signér poster</strong>.</td>
 </tr>
 <tr>
-<td><strong>Retention at risk</strong></td>
+<td><strong>Opbevaring i fare</strong></td>
 <td>En abonnents ældste ventende post har brugt 80 % af opbevaringsperioden. Den udløber ulæst, medmindre abonnenten indhenter det forsømte.</td>
 <td>Få abonnenten online igen, eller <a href="../mqtt/delivery-and-retention/#set-the-retention-period">forlæng opbevaringsperioden</a> for nye poster.</td>
 </tr>
 <tr>
-<td><strong>Subscriber offline</strong></td>
+<td><strong>Abonnent offline</strong></td>
 <td>En abonnent er afbrudt, og der venter poster på den.</td>
 <td>Forbind abonnentens MQTT-klient igen.</td>
 </tr>
 <tr>
-<td><strong>Subscriber lagging</strong></td>
+<td><strong>Abonnent er bagud</strong></td>
 <td>En forbundet abonnent er mere end 5 minutter bagud.</td>
 <td>Kontrollér, at klienten kvitterer for meddelelser og kan følge med tempoet.</td>
 </tr>
 <tr>
-<td><strong>Buffering on agent</strong></td>
+<td><strong>Bufferlagres på agenten</strong></td>
 <td>Der venter poster i agentens udbakke, og uploads skrider frem.</td>
 <td>Ingenting. Det er normalt efter et udfald.</td>
 </tr>
 <tr>
-<td><strong>Flowing</strong></td>
+<td><strong>Flyder</strong></td>
 <td>Der er ankommet poster inden for de seneste 5 minutter, og intet af ovenstående gælder.</td>
 <td>Ingenting.</td>
 </tr>
 <tr>
-<td><strong>Idle</strong></td>
+<td><strong>Inaktiv</strong></td>
 <td>Intet venter, og intet er ankommet i 5 minutter.</td>
 <td>Ingenting, medmindre du forventer data.</td>
 </tr>
@@ -4966,23 +4999,23 @@
 <tbody>
 <tr>
 <td><strong>Agent</strong></td>
-<td>Poster, der venter i agentens udbakke, alderen på den ældste, og hvor fuld udbakken er. Viser <em>no report from this agent</em> for en agent, der ikke rapporterer sin udbakke.</td>
+<td>Poster, der venter i agentens udbakke, alderen på den ældste, og hvor fuld udbakken er. Viser <em>ingen rapport fra denne agent</em> for en agent, der ikke rapporterer sin udbakke.</td>
 </tr>
 <tr>
 <td><strong>Server</strong></td>
 <td>Poster gemt pr. sekund over de seneste 5 minutter, poster gemt inden for de seneste 24 timer og afviste poster.</td>
 </tr>
 <tr>
-<td><strong>Data log</strong></td>
+<td><strong>Datalog</strong></td>
 <td>Poster, som serveren i øjeblikket opbevarer til abonnenter, alderen på den ældste og opbevaringsperioden.</td>
 </tr>
 <tr>
-<td><strong>Subscribers</strong></td>
+<td><strong>Abonnenter</strong></td>
 <td>Antallet af abonnenter på denne agent, hvor mange der er ajour, og hvor mange der er offline.</td>
 </tr>
 </tbody>
 </table>
-<p>Kortet <strong>Subscribers</strong> viser hver abonnent på strømmen med et mærkat:</p>
+<p>Kortet <strong>Abonnenter</strong> viser hver abonnent på strømmen med et mærkat:</p>
 <table>
 <thead>
 <tr>
@@ -4992,11 +5025,11 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>Ajour</strong></td>
 <td>Forbundet, og den har kvitteret for alle gemte poster.</td>
 </tr>
 <tr>
-<td><strong>Behind</strong></td>
+<td><strong>Bagud</strong></td>
 <td>Forbundet, med poster, den endnu ikke har kvitteret for. Rækken viser hvor mange, og hvornår den ældste udløber.</td>
 </tr>
 <tr>
@@ -5006,13 +5039,13 @@
 </tbody>
 </table>
 <p>Hver række viser også det højeste <code>seq</code>, abonnenten har kvitteret for, dens leveringshastighed, og hvor mange poster der blev sendt igen, fordi der ikke blev kvitteret for dem.</p>
-<p>Diagrammet <strong>Records stored</strong> viser gemte poster over de seneste <strong>2 days</strong>, <strong>7 days</strong> eller <strong>30 days</strong>. Under det står totalerne for de seneste 24 timer: poster, der er gemt, afvist og sendt to gange. Poster sendt to gange er dubletter, som en agent har uploadet igen efter en genforbindelse. Serveren kasserer dem.</p>
+<p>Diagrammet <strong>Gemte poster</strong> viser gemte poster over de seneste <strong>2 days</strong>, <strong>7 days</strong> eller <strong>30 dage</strong>. Under det står totalerne for de seneste 24 timer: poster, der er gemt, afvist og sendt to gange. Poster sendt to gange er dubletter, som en agent har uploadet igen efter en genforbindelse. Serveren kasserer dem.</p>
 <h2 id="subscriber-delivery">Levering til abonnenter</h2>
-<p>Fanen <strong>MQTT delivery</strong> viser de samme data set fra en abonnents side.</p>
+<p>Fanen <strong>MQTT-levering</strong> viser de samme data set fra en abonnents side.</p>
 <ol>
-<li>Åbn <strong>Data &gt; Device Data</strong>.</li>
-<li>Vælg fanen <strong>MQTT delivery</strong>.</li>
-<li>Vælg abonnenten under <strong>Subscriber</strong>.</li>
+<li>Åbn <strong>Data &gt; Enhedsdata</strong>.</li>
+<li>Vælg fanen <strong>MQTT-levering</strong>.</li>
+<li>Vælg abonnenten under <strong>Abonnent</strong>.</li>
 </ol>
 <p>Overskriften viser, om abonnenten er forbundet, status for dens certifikat og, for en forbundet abonnent, dens adresse og MQTT-version.</p>
 <table>
@@ -5024,28 +5057,28 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Last delivered</strong></td>
+<td><strong>Senest leveret</strong></td>
 <td>Hvornår abonnenten senest kvitterede for en post.</td>
 </tr>
 <tr>
-<td><strong>Waiting</strong></td>
+<td><strong>Venter</strong></td>
 <td>Poster gemt til abonnenten, som den ikke har kvitteret for.</td>
 </tr>
 <tr>
-<td><strong>Today</strong></td>
+<td><strong>I dag</strong></td>
 <td>Poster og payload-bytes, der er kvitteret for siden midnat UTC.</td>
 </tr>
 <tr>
-<td><strong>Rate</strong></td>
+<td><strong>Hastighed</strong></td>
 <td>Poster pr. sekund over de seneste 5 minutter.</td>
 </tr>
 <tr>
-<td><strong>Skipped</strong></td>
+<td><strong>Sprunget over</strong></td>
 <td>Poster, som abonnenten ikke modtog, fordi de udløb først eller blev afvist ved upload, talt siden serveren startede.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Recent data</strong> viser de seneste poster fra abonnentens agenter med de nyeste først. Hver post viser sit registreringstidspunkt, agent, datastruktur, <code>seq</code> og payload samt to mærkater:</p>
+<p><strong>Seneste data</strong> viser de seneste poster fra abonnentens agenter med de nyeste først. Hver post viser sit registreringstidspunkt, agent, datastruktur, <code>seq</code> og payload samt to mærkater:</p>
 <table>
 <thead>
 <tr>
@@ -5055,21 +5088,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Verified</strong>, <strong>Unsigned</strong> eller <strong>Signature invalid</strong></td>
+<td><strong>Verificeret</strong>, <strong>Usigneret</strong> eller <strong>Ugyldig signatur</strong></td>
 <td>Resultatet af kontrollen af postens signatur.</td>
 </tr>
 <tr>
-<td><strong>Delivered</strong> eller <strong>Waiting</strong></td>
+<td><strong>Leveret</strong> eller <strong>Venter</strong></td>
 <td>Om abonnenten har kvitteret for posten.</td>
 </tr>
 </tbody>
 </table>
 <p>Klik på en post for at se dens fulde payload og topic.</p>
 <h2 id="one-agents-delivery">Én agents levering</h2>
-<p>For en agent, hvis datadestination er MQTT, følger agentens fane <strong>Overview</strong> dens poster fra enheden til hver abonnent. Fanen kalder abonnenter <strong>Customer systems</strong>.</p>
+<p>For en agent, hvis datadestination er MQTT, følger agentens fane <strong>Overblik</strong> dens poster fra enheden til hver abonnent. Fanen kalder abonnenter <strong>Kundesystemer</strong>.</p>
 <ol>
-<li>Åbn <strong>Devices &gt; Agents</strong>, og vælg agenten.</li>
-<li>Vælg fanen <strong>Overview</strong>.</li>
+<li>Åbn <strong>Enheder &gt; Agenter</strong>, og vælg agenten.</li>
+<li>Vælg fanen <strong>Overblik</strong>.</li>
 </ol>
 <p>Fanen opdateres hvert 10. sekund, mens den er åben. Den viser en af tre visninger:</p>
 <table>
@@ -5082,25 +5115,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Data is flowing.</strong> eller <strong>Online, no new data.</strong></td>
+<td><strong>Data flyder.</strong> eller <strong>Online, ingen nye data.</strong></td>
 <td>Agenten er online: serveren har gemt en post fra den inden for det seneste minut, eller agenten har rapporteret sin udbakke inden for de seneste 90 sekunder.</td>
-<td><strong>Now</strong>, antallet af poster gemt pr. sekund. <strong>Delivered today</strong>. <strong>Waiting</strong>, posterne på agenten og på serveren tilsammen. Nedenunder vises vejen fra agenten gennem serveren til hver abonnent, listen <strong>Streams</strong> og <strong>Stored · last 24 hours</strong>.</td>
+<td><strong>Nu</strong>, antallet af poster gemt pr. sekund. <strong>Leveret i dag</strong>. <strong>Venter</strong>, posterne på agenten og på serveren tilsammen. Nedenunder vises vejen fra agenten gennem serveren til hver abonnent, listen <strong>Streams</strong> og <strong>Gemt · seneste 24 timer</strong>.</td>
 </tr>
 <tr>
-<td><em>N</em> <strong>records not yet delivered.</strong></td>
+<td><em>N</em> <strong>poster er endnu ikke leveret.</strong></td>
 <td>Agenten er offline, og der venter poster på agenten eller på serveren.</td>
-<td><strong>On the device</strong> og <strong>On the server</strong>, de poster, der venter hvert sted. <strong>Expires</strong>, tiden indtil den første ventende post udløber. Nedenunder vises, hvor posterne venter, for agenten og for hver abonnent.</td>
+<td><strong>På enheden</strong> og <strong>På serveren</strong>, de poster, der venter hvert sted. <strong>Udløber</strong>, tiden indtil den første ventende post udløber. Nedenunder vises, hvor posterne venter, for agenten og for hver abonnent.</td>
 </tr>
 <tr>
-<td><strong>All caught up.</strong></td>
+<td><strong>Alt er leveret.</strong></td>
 <td>Agenten er offline, og ingen poster venter.</td>
-<td><strong>Stored · last 24 hours</strong>, <strong>Last record stored</strong>, <strong>Customer systems</strong> og <strong>Kept for customers</strong>, som er opbevaringsperioden.</td>
+<td><strong>Gemt · seneste 24 timer</strong>, <strong>Seneste post gemt</strong>, <strong>Kundesystemer</strong> og <strong>Opbevares for kunder</strong>, som er opbevaringsperioden.</td>
 </tr>
 </tbody>
 </table>
-<p>De to offline-visninger viser også antallet af poster, der er gået tabt (<strong>lost</strong>). En post er gået tabt, når agenten kasserede den, før serveren bekræftede den, når agenten afviste den, fordi dens udbakke var fuld, eller når en abonnent ikke længere kan modtage den, fordi den udløb først, eller serveren afviste den ved upload.</p>
+<p>De to offline-visninger viser også antallet af poster, der er gået tabt (<strong>mistet</strong>). En post er gået tabt, når agenten kasserede den, før serveren bekræftede den, når agenten afviste den, fordi dens udbakke var fuld, eller når en abonnent ikke længere kan modtage den, fordi den udløb først, eller serveren afviste den ved upload.</p>
 <h2 id="alerts">Alarmer</h2>
-<p>Serveren udløser en alarm, når en strøm kommer i en af disse tilstande, og fjerner den, når tilstanden ophører. Hver ændring vises én gang som en notifikation i Scurid App med <strong>Device Data</strong> som kilde.</p>
+<p>Serveren udløser en alarm, når en strøm kommer i en af disse tilstande, og fjerner den, når tilstanden ophører. Hver ændring vises én gang som en notifikation i Scurid App med <strong>Enhedsdata</strong> som kilde.</p>
 <table>
 <thead>
 <tr>
@@ -5111,33 +5144,33 @@
 </thead>
 <tbody>
 <tr>
-<td><em>Agent</em> stopped uploading</td>
+<td><em>Agent</em> er holdt op med at uploade</td>
 <td>Der venter poster på agenten, og ingen er blevet bekræftet i 5 minutter.</td>
-<td><em>Agent</em> is uploading again</td>
+<td><em>Agent</em> uploader igen</td>
 </tr>
 <tr>
-<td><em>Agent</em> data refused</td>
+<td>Data fra <em>agent</em> blev afvist</td>
 <td>Poster bliver afvist.</td>
-<td><em>Agent</em> data accepted again</td>
+<td>Data fra <em>agent</em> accepteres igen</td>
 </tr>
 <tr>
-<td><em>Agent</em> outbox nearly full</td>
+<td>Udbakken på <em>agent</em> er næsten fuld</td>
 <td>Agentens udbakke er mindst 80 % fuld.</td>
-<td><em>Agent</em> outbox has room again</td>
+<td>Udbakken på <em>agent</em> har plads igen</td>
 </tr>
 <tr>
-<td><em>Subscriber</em> is behind on <em>agent</em></td>
+<td><em>Abonnent</em> er bagud med <em>agent</em></td>
 <td>En forbundet abonnent er mere end 5 minutter bagud.</td>
-<td><em>Subscriber</em> caught up on <em>agent</em></td>
+<td><em>Abonnent</em> har indhentet <em>agent</em></td>
 </tr>
 <tr>
-<td><em>Agent</em> records expire unread</td>
+<td>Poster fra <em>agent</em> udløber ulæst</td>
 <td>En abonnents ældste ventende post har brugt 80 % af opbevaringsperioden.</td>
-<td><em>Agent</em> records no longer at risk</td>
+<td>Poster fra <em>agent</em> er ikke længere i fare</td>
 </tr>
 </tbody>
 </table>
-<p>En afbrudt abonnent vises som <strong>Subscriber offline</strong> i visningen, men udløser ingen selvstændig notifikation. Hvis den bliver væk, får du notifikationen <em>records expire unread</em>, inden dens data går tabt.</p>
+<p>En afbrudt abonnent vises som <strong>Abonnent offline</strong> i visningen, men udløser ingen selvstændig notifikation. Hvis den bliver væk, får du notifikationen <em>Poster fra … udløber ulæst</em>, inden dens data går tabt.</p>
 <p>Se <a href="../../operations/notifications/">Notifikationer</a>.</p>
 <h2 id="prometheus-metrics">Prometheus-metrikker</h2>
 <p>Serveren udstiller disse metrikker på sit <code>/metrics</code>-endpoint. Se <a href="../../monitoring/">Servermetrikker</a> for, hvordan du scraper det.</p>
@@ -5214,10 +5247,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5242,6 +5280,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

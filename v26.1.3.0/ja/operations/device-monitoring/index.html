@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4918,7 +4920,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -5189,10 +5193,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-devices-with-autonomous-edge">Autonomous Edge でデバイスを監視する</h1>
+<p>組織で Autonomous Edge をオンにすると、その組織のデバイスが App の Device Monitoring ダッシュボードに異常を報告するようになります。</p>
+<ol>
+<li><strong>組織を開く.</strong> App で <strong>設定 &gt; 組織</strong> に移動し、組織を開きます。</li>
+<li><strong>デバイスを確認.</strong> <strong>デバイス</strong> タブで、監視したいデバイスが一覧にあることを確認します。追加するには、<strong>デバイスを追加</strong> をクリックします。</li>
+<li><strong>AutonomousEdge を開く.</strong> <strong>AutonomousEdge</strong> タブを開きます。</li>
+<li><strong>オンにする.</strong> <strong>Autonomous Edge Intelligence</strong> をオンにします。</li>
+<li><strong>保存する.</strong> <strong>保存</strong> をクリックします。</li>
+<li><strong>確認する.</strong> <strong>Autonomous Edge Intelligence を有効にする</strong> で <strong>確認</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "組織", "body": [
+    {"t": "rows", "items": [{"label": "Assembly floor", "hl": true}, {"label": "Test site"}]}]},
+  {"nav": "Organizations", "crumb": "組織", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["デバイス", "アイデンティティの概要", "設定", "AutonomousEdge"], "on": 0},
+    {"t": "buttons", "items": [{"label": "デバイスを追加"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover", "hl": true}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "組織", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["デバイス", "アイデンティティの概要", "設定", "AutonomousEdge"], "on": 0, "hl": 3},
+    {"t": "buttons", "items": [{"label": "デバイスを追加"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover"}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "組織", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["デバイス", "アイデンティティの概要", "設定", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true, "hl": true},
+    {"t": "buttons", "items": [{"label": "保存", "primary": true}]}]},
+  {"nav": "Organizations", "crumb": "組織", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["デバイス", "アイデンティティの概要", "設定", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true},
+    {"t": "buttons", "items": [{"label": "保存", "primary": true, "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "組織", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["デバイス", "アイデンティティの概要", "設定", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true}],
+   "dialog": {"title": "Autonomous Edge Intelligence を有効にする", "body": [
+     {"t": "text", "text": "組織「Assembly floor」の Autonomous Edge Intelligence を有効にしてもよろしいですか？"}],
+    "actions": [{"label": "確認", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">実験的機能</p>
 <p>この機能は実験的なものであり、予告なく変更される場合があります。</p>
@@ -5204,7 +5250,7 @@
 <li>Scurid Edge Agent を実行している Linux デバイス。Autonomous Edge は、Linux 上で動作するエージェントでのみサポートされます。</li>
 <li>デバイスに <code>autonomous-edge</code> サービスとして Autonomous Edge がインストールされていること。このサービスの起動と停止はエージェントが行います。</li>
 <li>エージェントが組織に割り当てられていること。Autonomous Edge は、デバイス単位ではなく組織全体に対してオンにします。</li>
-<li>ダッシュボードを表示するための macOS 版 Scurid App。Linux と Windows では、<strong>Logs &gt; Device</strong> を利用できません。</li>
+<li>ダッシュボードを表示するための macOS 版 Scurid App。Linux と Windows では、<strong>ログ &gt; デバイス</strong> を利用できません。</li>
 </ul>
 <h3 id="install-autonomous-edge-on-the-device">デバイスに Autonomous Edge をインストールする</h3>
 <div class="admonition note">
@@ -5237,15 +5283,8 @@
 <p>通常と異なるサンプルが 1 つあるだけでは、異常として検出されません。各検出器は直近のサンプルを調べ、通常と異なるサンプルの割合が検出器のしきい値に達したときに異常として検出します。ダッシュボードでは、この割合が異常率として表示されます。</p>
 <p>Autonomous Edge は最初の起動時に、デバイスをサンプリングしてベースラインを学習し、その後に検知を開始します。あとから再学習し、停止することなく新しいモデルに切り替えることもできます。</p>
 <h2 id="enable-autonomous-edge">Autonomous Edge を有効にする</h2>
-<ol>
-<li>App で <strong>Settings &gt; Organizations</strong> に移動し、組織を開きます。</li>
-<li><strong>Devices</strong> タブで、監視したいデバイスが一覧にあることを確認します。追加するには、<strong>Add Device</strong> をクリックします。</li>
-<li><strong>AutonomousEdge</strong> タブを開きます。</li>
-<li><strong>Autonomous Edge Intelligence</strong> をオンにします。</li>
-<li><strong>Save</strong> をクリックします。</li>
-<li><strong>Enable Autonomous Edge Intelligence</strong> で <strong>Confirm</strong> をクリックします。</li>
-</ol>
-<p>組織内の各エージェントは、次にサーバーと同期したときに設定を取得し、デバイス上で <code>autonomous-edge</code> サービスを起動します。<strong>AutonomousEdge</strong> タブには、組織のデバイスが <strong>Retrain</strong> と <strong>Reset</strong> のコントロールとともに一覧表示されるようになります。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>組織内の各エージェントは、次にサーバーと同期したときに設定を取得し、デバイス上で <code>autonomous-edge</code> サービスを起動します。<strong>AutonomousEdge</strong> タブには、組織のデバイスが <strong>再学習</strong> と <strong>リセット</strong> のコントロールとともに一覧表示されるようになります。</p>
 <div class="admonition note">
 <p class="admonition-title">あとから追加するデバイス</p>
 <p>設定は、保存した時点で組織に含まれているデバイスに適用されます。Autonomous Edge がすでにオンになっている組織にデバイスを追加した場合は、<strong>Autonomous Edge Intelligence</strong> をオフにして保存し、もう一度オンにして保存してください。</p>
@@ -5253,20 +5292,20 @@
 <h3 id="turn-autonomous-edge-off">Autonomous Edge をオフにする</h3>
 <ol>
 <li><strong>AutonomousEdge</strong> タブで、<strong>Autonomous Edge Intelligence</strong> をオフにします。</li>
-<li><strong>Save</strong> をクリックし、続けて <strong>Confirm</strong> をクリックします。</li>
+<li><strong>保存</strong> をクリックし、続けて <strong>確認</strong> をクリックします。</li>
 </ol>
 <p>組織内の各エージェントが、デバイス上の <code>autonomous-edge</code> サービスを停止します。</p>
 <h2 id="read-the-dashboard">ダッシュボードを読む</h2>
 <p>ダッシュボードは Scurid がホストしています。App を実行するコンピューターがダッシュボードを読み込むには、インターネットアクセスが必要です。</p>
 <ol>
-<li>macOS 版の App で、<strong>Logs &gt; Device</strong> に移動します。</li>
-<li>初回は、<strong>Grafana Login</strong> フォームで <strong>Username</strong> と <strong>Password</strong> の入力を求められます。任意のユーザー名とパスワードを入力します。サーバーはこれらを使ってダッシュボードのログインを作成し、保存します。</li>
-<li><strong>Load Dashboard</strong> をクリックします。</li>
+<li>macOS 版の App で、<strong>ログ &gt; デバイス</strong> に移動します。</li>
+<li>初回は、<strong>Grafanaログイン</strong> フォームで <strong>ユーザー名</strong> と <strong>パスワード</strong> の入力を求められます。任意のユーザー名とパスワードを入力します。サーバーはこれらを使ってダッシュボードのログインを作成し、保存します。</li>
+<li><strong>ダッシュボードを読み込む</strong> をクリックします。</li>
 <li><strong>agentDID</strong> でエージェントを選びます。</li>
 </ol>
-<p>次回以降は保存されたログインが使われるため、<strong>Load Dashboard</strong> をクリックするだけです。</p>
+<p>次回以降は保存されたログインが使われるため、<strong>ダッシュボードを読み込む</strong> をクリックするだけです。</p>
 <p>ダッシュボードは直近 1 時間の表示で開き、5 秒ごとに更新されます。</p>
-<p>保存されたログインとダッシュボードを削除するには、<strong>CleanUp</strong> をクリックし、続けて <strong>Delete</strong> をクリックします。この操作は元に戻せません。削除後は、新しいログインを作成できます。</p>
+<p>保存されたログインとダッシュボードを削除するには、<strong>クリーンアップ</strong> をクリックし、続けて <strong>削除</strong> をクリックします。この操作は元に戻せません。削除後は、新しいログインを作成できます。</p>
 <h3 id="current-status">Current Status</h3>
 <table>
 <thead>
@@ -5380,20 +5419,20 @@
 <p>各異常には、カテゴリが 1 つ割り当てられます。</p>
 <h2 id="retrain-or-reset">再学習またはリセット</h2>
 <p>新しいソフトウェアをインストールしたあとなど、デバイスの通常の動作が変わり、想定どおりの動作に対してダッシュボードが異常を報告し続ける場合は、デバイスを再学習させます。</p>
-<p>再学習とリセットは、<strong>Save</strong> をクリックしなくても、選択したデバイスに即座に適用されます。必要な場合にのみ使用してください。</p>
+<p>再学習とリセットは、<strong>保存</strong> をクリックしなくても、選択したデバイスに即座に適用されます。必要な場合にのみ使用してください。</p>
 <h3 id="retrain">再学習</h3>
 <ol>
-<li><strong>Settings &gt; Organizations</strong> に移動し、組織を開いて <strong>AutonomousEdge</strong> タブを開きます。</li>
-<li>デバイスの行で、<strong>Retrain</strong> をオンにします。</li>
-<li><strong>Start Device Retraining</strong> で <strong>Start Retraining</strong> をクリックします。</li>
+<li><strong>設定 &gt; 組織</strong> に移動し、組織を開いて <strong>AutonomousEdge</strong> タブを開きます。</li>
+<li>デバイスの行で、<strong>再学習</strong> をオンにします。</li>
+<li><strong>デバイスの再学習を開始</strong> で <strong>再学習を開始</strong> をクリックします。</li>
 </ol>
 <p>エージェントは、次にサーバーと同期したときにリクエストを Autonomous Edge に渡します。Autonomous Edge は、現在のモデルで検知を続けながら、デバイスを再びサンプリングして新しいモデルを学習します。その後 2 つのモデルを比較し、新しいモデルが受け入れられた場合にのみ切り替えます。それ以外の場合は、現在のモデルを使い続けます。</p>
-<p><strong>Retrain</strong> スイッチはオンのままになります。あとで新しいリクエストを送信するには、スイッチをオフにして <strong>Stop Retraining</strong> で確定し、もう一度オンにします。</p>
+<p><strong>再学習</strong> スイッチはオンのままになります。あとで新しいリクエストを送信するには、スイッチをオフにして <strong>再学習を停止</strong> で確定し、もう一度オンにします。</p>
 <h3 id="reset">リセット</h3>
 <ol>
-<li><strong>AutonomousEdge</strong> タブのデバイスの行で、<strong>Reset</strong> の横にあるリセット対象を <strong>Autoencoder</strong>、<strong>moving_average</strong>、<strong>Both</strong> から選びます。</li>
+<li><strong>AutonomousEdge</strong> タブのデバイスの行で、<strong>リセット</strong> の横にあるリセット対象を <strong>Autoencoder</strong>、<strong>moving_average</strong>、<strong>Both</strong> から選びます。</li>
 <li>その横にあるスイッチをオンにします。</li>
-<li><strong>Start Device Reset</strong> で <strong>Start Reset</strong> をクリックします。</li>
+<li><strong>デバイスのリセットを開始</strong> で <strong>リセットを開始</strong> をクリックします。</li>
 </ol>
 <p>エージェントは、次にサーバーと同期したときにリクエストを Autonomous Edge に渡します。</p>
 <div class="admonition note">
@@ -5404,7 +5443,7 @@
 <h3 id="monitoring-status-shows-no-connection">Monitoring Status に「No connection」と表示される</h3>
 <p>ダッシュボードが、直近 20 秒間デバイスからデータを受信していません。次の点を確認してください。</p>
 <ol>
-<li><strong>組織で Autonomous Edge がオンになっている。</strong> <strong>AutonomousEdge</strong> タブで <strong>Autonomous Edge Intelligence</strong> がオンになっており、<strong>Save</strong> をクリックしていること。</li>
+<li><strong>組織で Autonomous Edge がオンになっている。</strong> <strong>AutonomousEdge</strong> タブで <strong>Autonomous Edge Intelligence</strong> がオンになっており、<strong>保存</strong> をクリックしていること。</li>
 <li><strong>保存した時点でデバイスが組織に含まれていた。</strong> あとから追加した場合は、<a href="#enable-autonomous-edge">Autonomous Edge を有効にする</a>の説明に従って、設定をいったんオフにしてから再びオンにします。</li>
 <li><strong>エージェントが接続されている。</strong> エージェントが設定を取得するのは、サーバーと同期したときだけです。</li>
 <li>
@@ -5430,16 +5469,16 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Please provide both username and password.</strong></td>
+<td><strong>ユーザー名とパスワードの両方を入力してください。</strong></td>
 <td>両方のフィールドを入力します。</td>
 </tr>
 <tr>
-<td><strong>No saved Grafana credentials found. Enter username/password first.</strong></td>
-<td>ダッシュボードのログインがまだ存在しません。ユーザー名とパスワードを入力し、<strong>Load Dashboard</strong> をクリックします。</td>
+<td><strong>保存済みのGrafana認証情報が見つかりません。先にユーザー名とパスワードを入力してください。</strong></td>
+<td>ダッシュボードのログインがまだ存在しません。ユーザー名とパスワードを入力し、<strong>ダッシュボードを読み込む</strong> をクリックします。</td>
 </tr>
 <tr>
-<td><strong>Saved Grafana record is incomplete. Enter username/password and try again.</strong></td>
-<td>ユーザー名とパスワードを入力し、もう一度 <strong>Load Dashboard</strong> をクリックします。</td>
+<td><strong>保存済みのGrafanaレコードが不完全です。ユーザー名とパスワードを入力して、もう一度お試しください。</strong></td>
+<td>ユーザー名とパスワードを入力し、もう一度 <strong>ダッシュボードを読み込む</strong> をクリックします。</td>
 </tr>
 </tbody>
 </table>
@@ -5452,10 +5491,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5480,6 +5524,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

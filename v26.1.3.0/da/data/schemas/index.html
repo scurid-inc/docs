@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4748,7 +4750,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4863,12 +4867,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="define-data-structures">Definér datastrukturer</h1>
-<p>En datastruktur beskriver de felter, en enhed sender. Du opretter den én gang i Scurid App, tildeler den til agenter og gemmer en ny version, når felterne ændres.</p>
-<p>I appen findes datastrukturer på siden <strong>Storage Metadata</strong>.</p>
+<p>Opret en datastruktur, der beskriver de felter, en enhed sender.</p>
+<ol>
+<li><strong>Åbn Lagermetadata.</strong> Åbn <strong>Data &gt; Lagermetadata</strong>.</li>
+<li><strong>Start en struktur.</strong> Klik på <strong>Ny datastruktur</strong>.</li>
+<li><strong>Giv den et navn.</strong> Indtast et <strong>Navn</strong>. Appen giver ikke mulighed for at omdøbe en struktur senere.</li>
+<li><strong>Tilføj felterne.</strong> Tilføj dine felter til skabelonen i <strong>Felter</strong>. Lad den være uændret for en struktur i fri form.</li>
+<li><strong>Opret den.</strong> Klik på <strong>Opret</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Storage Metadata", "title": "Lagermetadata", "body": [
+    {"t": "select", "label": "Datastruktur", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "Ny datastruktur", "primary": true}]}]},
+  {"nav": "Storage Metadata", "title": "Lagermetadata", "body": [
+    {"t": "select", "label": "Datastruktur", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "Ny datastruktur", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "Lagermetadata", "body": [
+    {"t": "text", "text": "Ny datastruktur"},
+    {"t": "field", "label": "Navn", "value": "my_sensor", "hl": true},
+    {"t": "text", "text": "Felter", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", …}", "mono": true}]},
+  {"nav": "Storage Metadata", "title": "Lagermetadata", "body": [
+    {"t": "text", "text": "Ny datastruktur"},
+    {"t": "field", "label": "Navn", "value": "my_sensor"},
+    {"t": "text", "text": "Felter", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true, "hl": true},
+    {"t": "text", "text": "INT · STRING · DECIMAL · BOOL · FLOAT", "muted": true}]},
+  {"nav": "Storage Metadata", "title": "Lagermetadata", "body": [
+    {"t": "text", "text": "Ny datastruktur"},
+    {"t": "field", "label": "Navn", "value": "my_sensor"},
+    {"t": "text", "text": "Felter", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true},
+    {"t": "buttons", "items": [{"label": "Annuller"}, {"label": "Opret", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>Du opretter en datastruktur én gang i Scurid App, tildeler den til agenter og gemmer en ny version, når felterne ændres.</p>
+<p>I appen findes datastrukturer på siden <strong>Lagermetadata</strong>.</p>
 <h2 id="typed-and-free-form-structures">Typebestemte strukturer og strukturer i fri form</h2>
 <p>En datastruktur er et JSON-objekt, der knytter hvert feltnavn til en type:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -4891,12 +4935,12 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Typed</strong></td>
+<td><strong>Typebestemt</strong></td>
 <td>De reserverede felter plus dine egne.</td>
 <td>Et fladt JSON-objekt med kun dine felter. Hver værdi skal passe til sin type. Felter kan udelades.</td>
 </tr>
 <tr>
-<td><strong>Free-form</strong></td>
+<td><strong>Fri form</strong></td>
 <td>Kun de reserverede felter.</td>
 <td>Ethvert JSON-objekt uden de reserverede felter.</td>
 </tr>
@@ -4937,32 +4981,27 @@
 <h3 id="field-names">Feltnavne</h3>
 <p>Et feltnavn begynder med et bogstav eller <code>_</code> og indeholder kun bogstaver, cifre, <code>_</code> og <code>$</code>. To navne må ikke kun adskille sig ved store og små bogstaver.</p>
 <h2 id="create-a-structure">Opret en struktur</h2>
-<ol>
-<li>Åbn <strong>Data &gt; Storage Metadata</strong>.</li>
-<li>Klik på <strong>New data structure</strong>.</li>
-<li>Indtast et <strong>Name</strong>. Appen giver ikke mulighed for at omdøbe en struktur senere.</li>
-<li>Tilføj dine felter til skabelonen i <strong>Fields</strong>. Skabelonen indeholder allerede de fire reserverede felter. Lad den være uændret for en struktur i fri form.</li>
-<li>Klik på <strong>Create</strong>.</li>
-</ol>
-<p>Appen bekræfter, at strukturen er gemt som version 1, og viser den med mærkatet <strong>Typed</strong> eller <strong>Free-form</strong>.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Skabelonen i <strong>Felter</strong> indeholder allerede de fire reserverede felter.</p>
+<p>Appen bekræfter, at strukturen er gemt som version 1, og viser den med mærkatet <strong>Typebestemt</strong> eller <strong>Fri form</strong>.</p>
 <h2 id="edit-fields-and-save-a-new-version">Redigér felter, og gem en ny version</h2>
 <p>En gemt version ændres aldrig. Når du redigerer felterne, oprettes den næste version under samme navn.</p>
 <ol>
-<li>Åbn <strong>Data &gt; Storage Metadata</strong>.</li>
-<li>Vælg strukturen i <strong>Data structure</strong>.</li>
-<li>Klik på <strong>Edit fields</strong>.</li>
+<li>Åbn <strong>Data &gt; Lagermetadata</strong>.</li>
+<li>Vælg strukturen i <strong>Datastruktur</strong>.</li>
+<li>Klik på <strong>Rediger felter</strong>.</li>
 <li>Ændr felterne.</li>
-<li>Klik på <strong>Save as new version</strong>.</li>
+<li>Klik på <strong>Gem som ny version</strong>.</li>
 </ol>
-<p>Listen <strong>Versions</strong> viser alle versioner med den nyeste først, og hvad hver enkelt har tilføjet (<code>+</code>), fjernet (<code>−</code>) eller givet en ny type (<code>~</code>). Vælg en post i <strong>Version</strong> for at se felterne i en tidligere version, og hvor mange agenter der bruger den.</p>
+<p>Listen <strong>Versioner</strong> viser alle versioner med den nyeste først, og hvad hver enkelt har tilføjet (<code>+</code>), fjernet (<code>−</code>) eller givet en ny type (<code>~</code>). Vælg en post i <strong>Version</strong> for at se felterne i en tidligere version, og hvor mange agenter der bruger den.</p>
 <p>Agenter beholder den version, de har fået tildelt. En ny version når ikke ud til en agent, før du tildeler den.</p>
 <h2 id="assign-a-structure-to-an-agent">Tildel en struktur til en agent</h2>
 <p>Du tildeler en struktur, når du angiver agentens datadestination.</p>
 <ol>
-<li>Åbn <strong>Devices &gt; Agents</strong>, og vælg agenten.</li>
-<li>Åbn fanen <strong>Data Storage</strong>.</li>
-<li>Vælg strukturen under <strong>Data Schema Template</strong>. For en MQTT-destination skal du også vælge dens <strong>Version</strong>.</li>
-<li>Klik på <strong>Update</strong>.</li>
+<li>Åbn <strong>Enheder &gt; Agenter</strong>, og vælg agenten.</li>
+<li>Åbn fanen <strong>Datalagring</strong>.</li>
+<li>Vælg strukturen under <strong>Dataskemaskabelon</strong>. For en MQTT-destination skal du også vælge dens <strong>Version</strong>.</li>
+<li>Klik på <strong>Opdater</strong>.</li>
 </ol>
 <p>Se <a href="../storage-destinations/">Vælg hvor enhedsdata sendes hen</a> for de øvrige indstillinger på denne fane.</p>
 <p>For en MQTT-destination kan du senere vende tilbage og vælge en anden struktur eller version. Hver post indeholder navnet og versionen på den struktur, den blev sendt under, så abonnenter kan skelne dem fra hinanden. For en databasedestination kan strukturen ikke ændres, efter at du har gemt den.</p>
@@ -4993,10 +5032,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5065,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

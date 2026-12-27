@@ -209,6 +209,7 @@ li.is-on .sg__how { display: block; }
 .sg-text.is-muted { color: var(--sg-sub); }
 .sg-text.is-mono { font-family: var(--md-code-font), monospace; background: var(--sg-surface); border: 1px solid var(--sg-line); border-radius: calc(7 * var(--u)); padding: calc(10 * var(--u)) calc(12 * var(--u)); margin-bottom: calc(10 * var(--u)); white-space: pre-wrap; word-break: break-all; }
 .sg-text.sg-hl { padding: calc(8 * var(--u)) calc(10 * var(--u)); border-radius: calc(7 * var(--u)); margin-bottom: calc(10 * var(--u)); }
+.sg-field > div > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; }
 .sg-table div > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sg-table div > span + span { text-align: right; margin-left: calc(12 * var(--u)); }
 .sg-table:not(.is-mono) { font-family: inherit; }

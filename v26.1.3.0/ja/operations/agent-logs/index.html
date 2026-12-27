@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4773,7 +4775,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4899,22 +4903,46 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="collect-logs-from-an-agent">エージェントからログを収集する</h1>
-<p>エージェントにログファイルをサーバーへアップロードさせ、App で検索して読むことができます。次のアップロードを待たずに、実行中のエージェントから最新の行をリクエストすることもできます。</p>
+<p>エージェントにログファイルをサーバーへアップロードさせ、App で検索して読みます。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> App で <strong>エージェント</strong> に移動し、エージェントを開きます。</li>
+<li><strong>ログタブを開く.</strong> <strong>ログ</strong> タブを開きます。</li>
+<li><strong>ログアップロードを有効化.</strong> <strong>ログアップロードを有効にする</strong> をオンにします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 0, "hl": 2}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル"], "on": 2},
+    {"t": "switch", "label": "ログアップロードを有効にする", "on": true, "hl": true},
+    {"t": "switch", "label": "アップロード後にログを削除する", "on": false},
+    {"t": "field", "label": "ログ件数", "value": "50"}]}
+]}
+</script>
+
+<p>次のアップロードを待たずに、実行中のエージェントから最新の行をリクエストすることもできます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>エージェントが承認され、サーバーに接続されていること。</li>
 <li>エージェントがログをフォルダーに書き込んでいること。デフォルトは <code>./log</code> です。変更するには、<code>-log</code> を指定してエージェントを起動します。</li>
 </ul>
 <h2 id="enable-log-upload">ログのアップロードを有効にする</h2>
-<ol>
-<li>App で <strong>Agents</strong> に移動し、エージェントを開きます。</li>
-<li><strong>Logs</strong> タブを開きます。</li>
-<li><strong>Enable log uploads</strong> をオンにします。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
 <p>エージェントは、次にサーバーと同期したときに設定を適用し、アップロードを開始します。</p>
 <h3 id="what-the-agent-uploads">エージェントがアップロードする内容</h3>
 <ul>
@@ -4956,25 +4984,25 @@
 <h2 id="request-the-latest-logs">最新のログをリクエストする</h2>
 <p>実行中のエージェントが直近に記録したログを、書き込み中のファイルの行も含めて読みたい場合に使用します。</p>
 <ol>
-<li><strong>Logs</strong> タブで <strong>Download logs</strong> を見つけます。</li>
-<li><strong>Log count</strong> に、1 から 100 までの行数を入力します。デフォルトは 50 です。</li>
-<li>ダウンロードアイコン <strong>Download latest logs</strong> をクリックします。</li>
+<li><strong>ログ</strong> タブで <strong>ログをダウンロード</strong> を見つけます。</li>
+<li><strong>ログ件数</strong> に、1 から 100 までの行数を入力します。デフォルトは 50 です。</li>
+<li>ダウンロードアイコン <strong>最新のログをダウンロード</strong> をクリックします。</li>
 </ol>
-<p><strong>Success</strong> メッセージが表示され、リクエストが送信されたことを確認できます。一覧は 10 秒後に更新されます。</p>
-<p><strong>Failed</strong> と表示された場合は、エージェントが接続されていることを確認してから、もう一度試してください。</p>
+<p><strong>成功</strong> メッセージが表示され、リクエストが送信されたことを確認できます。一覧は 10 秒後に更新されます。</p>
+<p><strong>失敗</strong> と表示された場合は、エージェントが接続されていることを確認してから、もう一度試してください。</p>
 <h2 id="search-and-read-log-lines">ログの行を検索して読む</h2>
 <ol>
-<li><strong>Time Period</strong> で <strong>24h</strong>、<strong>7d</strong>、<strong>30d</strong> のいずれかを選びます。デフォルトは直近 24 時間です。</li>
-<li>絞り込むには、<strong>Search logs by specific log or log file name</strong> に入力します。</li>
-<li>エントリをクリックして展開し、その行を読みます。各エントリには <strong>Event Time</strong> が UTC で表示されます。</li>
-<li>長いエントリの場合は、<strong>Load more</strong> をクリックして続きの行を読みます。</li>
+<li><strong>期間</strong> で <strong>24h</strong>、<strong>7d</strong>、<strong>30d</strong> のいずれかを選びます。デフォルトは直近 24 時間です。</li>
+<li>絞り込むには、<strong>ログまたはログファイル名で検索</strong> に入力します。</li>
+<li>エントリをクリックして展開し、その行を読みます。各エントリには <strong>イベント時刻</strong> が UTC で表示されます。</li>
+<li>長いエントリの場合は、<strong>さらに読み込む</strong> をクリックして続きの行を読みます。</li>
 </ol>
-<p>一覧を再読み込みするには、更新アイコン <strong>Refresh logs</strong> をクリックします。</p>
-<p>一覧に <strong>No logs found for this agent.</strong> と表示される場合、選択した期間内にエージェントがログをアップロードしていません。</p>
+<p>一覧を再読み込みするには、更新アイコン <strong>ログを更新</strong> をクリックします。</p>
+<p>一覧に <strong>このエージェントのログは見つかりませんでした。</strong> と表示される場合、選択した期間内にエージェントがログをアップロードしていません。</p>
 <h2 id="delete-logs-after-upload">アップロード後にログを削除する</h2>
 <p>デバイスのディスク容量を空けるために、エージェントはアップロードした各ログファイルを削除できます。</p>
 <ol>
-<li><strong>Logs</strong> タブで <strong>Delete logs after upload</strong> をオンにします。</li>
+<li><strong>ログ</strong> タブで <strong>アップロード後にログを削除する</strong> をオンにします。</li>
 </ol>
 <p>エージェントは、次にサーバーと同期したときに設定を適用します。削除するのはアップロード済みのファイルだけです。書き込み中のファイルと、初回のアップロードで対象外となった古いファイルは保持されます。</p>
 <h2 id="related">関連項目</h2>
@@ -4988,10 +5016,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5016,6 +5049,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

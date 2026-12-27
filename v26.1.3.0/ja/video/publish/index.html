@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4717,7 +4719,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4804,31 +4808,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="publish-video-to-another-rtsp-server">別の RTSP サーバーに配信する</h1>
+<p>Scurid Server から、エージェントのビデオを自社で運用する RTSP サーバーにプッシュします。たとえば、ビデオ管理システムや、RTSP の取り込みに対応したメディアサーバーが対象です。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> App で <strong>エージェント</strong> を開き、エージェントを選択します。</li>
+<li><strong>映像配信を開く.</strong> <span class="sg-d"><strong>映像配信</strong> タブを開きます。</span><span class="sg-p"><strong>映像配信</strong> をタップします。</span></li>
+<li><strong>パブリッシャーを開く.</strong> <strong>パブリッシャー</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>します。</li>
+<li><strong>配信先を入力.</strong> <strong>配信先URL</strong> に、RTSP サーバーのアドレスを入力します。</li>
+<li><strong>パブリッシャーを有効化.</strong> <strong>パブリッシャーを有効にする</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>します。App に <strong>パブリッシャー設定を保存しました。</strong> と表示され、<strong>設定</strong> が <strong>有効</strong> に変わります。</li>
+<li><strong>状態を確認.</strong> <strong>状態を更新</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>して、<strong>実際</strong> を確認します。<strong>配信中</strong> は、サーバーが接続してビデオを送信していることを意味します。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [{"t": "chips", "items": ["承認済み   3", "保留中   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 0, "hl": 4}], "phone": {"body": [{"t": "rows", "items": [{"label": "概要"}, {"label": "一般情報"}, {"label": "コンテキスト"}]}, {"t": "text", "text": "データとキャプチャ", "muted": true}, {"t": "rows", "items": [{"label": "カメラ"}, {"label": "映像配信", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0, "hl": 1}, {"t": "chips", "items": ["アプリ: 利用可能", "サードパーティ: 配信停止中"], "on": 0}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 0, "hl": 1}, {"t": "chips", "items": ["アプリ: 利用可能", "サードパーティ: 配信停止中"], "on": 0}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 無効", "実際: 無効"], "on": -1}, {"t": "field", "label": "配信先URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "パブリッシャーを有効にする", "primary": true}, {"label": "状態を更新"}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 無効", "実際: 無効"], "on": -1}, {"t": "field", "label": "配信先URL", "value": "rtsp://203.0.113.20:8554/dock-1", "hl": true}, {"t": "buttons", "items": [{"label": "パブリッシャーを有効にする", "primary": true}, {"label": "状態を更新"}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 無効", "実際: 無効"], "on": -1}, {"t": "field", "label": "配信先URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "パブリッシャーを有効にする", "primary": true, "hl": true}, {"label": "状態を更新"}]}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 無効", "実際: 無効"], "on": -1}, {"t": "field", "label": "配信先URL", "value": "rtsp://203.0.113.20:8554/dock-1"}, {"t": "buttons", "items": [{"label": "パブリッシャーを有効にする", "primary": true, "hl": true}, {"label": "状態を更新"}]}]}},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "組織", "カメラ", "映像配信"], "on": 4}, {"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 有効", "実際: 配信中"], "on": -1}, {"t": "buttons", "items": [{"label": "配信先を保存", "primary": true}, {"label": "パブリッシャーを無効にする"}, {"label": "状態を更新", "hl": true}]}, {"t": "text", "text": "パブリッシャー設定を保存しました。", "muted": true}], "phone": {"crumb": "Line 01 Rover", "title": "映像配信", "status": "", "body": [{"t": "tabs", "items": ["ソースアクセス", "パブリッシャー"], "on": 1}, {"t": "chips", "items": ["設定: 有効", "実際: 配信中"], "on": -1}, {"t": "buttons", "items": [{"label": "配信先を保存", "primary": true}, {"label": "パブリッシャーを無効にする"}, {"label": "状態を更新", "hl": true}]}, {"t": "text", "text": "パブリッシャー設定を保存しました。", "muted": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>Scurid Server から、エージェントのビデオを自社で運用する RTSP サーバーにプッシュします。たとえば、ビデオ管理システムや、RTSP の取り込みに対応したメディアサーバーが対象です。接続を開くのは Scurid Server です。エージェントがビデオをもう一度アップロードすることはなく、サーバーが別のコピーを保存することもありません。</p>
+<p>接続を開くのは Scurid Server です。エージェントがビデオをもう一度アップロードすることはなく、サーバーが別のコピーを保存することもありません。</p>
 <p>各エージェントに設定できる配信先は 1 つです。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>カメラが接続され、<strong>Enable camera capture</strong> と <strong>Forward captured video</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。両方がオンになるまで、App ではパブリッシャーを有効にできません。</li>
+<li>カメラが接続され、<strong>カメラキャプチャを有効にする</strong> と <strong>キャプチャした映像を転送する</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。両方がオンになるまで、App ではパブリッシャーを有効にできません。</li>
 <li>Scurid Server が <code>-video-rtsp-publish-cidrs</code> を指定して起動されていて、配信先の IP アドレスが指定された範囲のいずれかに含まれていること。<a href="#allowed-destinations">許可される配信先</a>を参照してください。</li>
 <li>配信先が、ユーザー名やパスワードなしで RTSP のパブリッシュ (ANNOUNCE と RECORD) を受け付けること。</li>
 <li>カメラが H.264、H.265、または MJPEG を使用していること。</li>
 </ul>
 <h2 id="set-the-destination">配信先を設定する</h2>
-<ol>
-<li>App で <strong>Agents</strong> を開き、エージェントを選択します。</li>
-<li><strong>Video delivery</strong> タブを開きます。</li>
-<li><strong>Publisher</strong> をクリックします。</li>
-<li><strong>Destination URL</strong> に、RTSP サーバーのアドレスを入力します。</li>
-</ol>
-<p>同じ設定は、<strong>Device Data</strong> の <strong>Live view</strong> タブで <strong>Publisher status</strong> をクリックして開くこともできます。</p>
+<p>手順は、このページ上部のガイドにあります。 手順 1 ～ 4 で配信先を設定します。</p>
+<p>iPhone と iPad では、<strong>エージェント</strong> タブからエージェントを開き、<strong>映像配信</strong> をタップします。</p>
+<p>同じ設定は、<strong>デバイスデータ</strong> の <strong>ライブビュー</strong> タブで <strong>パブリッシャーの状態</strong> をクリックして開くこともできます。</p>
 <p>配信先は、次の形式である必要があります。</p>
 <div class="highlight"><pre><span></span><code>rtsp://203.0.113.20:8554/cameras/dock-1
 </code></pre></div>
@@ -4864,21 +4888,17 @@
 </table>
 <p>配信先に送信されるビデオは暗号化されず、配信先の認証も行われません。信頼できるネットワーク上でのみ配信してください。</p>
 <h2 id="enable-and-disable-publishing">配信を有効または無効にする</h2>
-<p>配信を開始するには:</p>
-<ol>
-<li><strong>Destination URL</strong> を入力します。</li>
-<li><strong>Enable publisher</strong> をクリックします。</li>
-</ol>
-<p>App に <strong>Publisher settings saved.</strong> と表示され、<strong>Desired</strong> が <strong>Enabled</strong> に変わります。サーバーが接続を開始します。設定を保存しても、接続が機能することの証明にはなりません。<a href="#publisher-status">パブリッシャーの状態</a>を確認してください。</p>
-<p>配信先を変更するには、<strong>Destination URL</strong> を編集して <strong>Save destination</strong> をクリックします。サーバーは現在の接続を停止し、新しいアドレスに接続します。</p>
-<p>配信を停止するには、<strong>Disable publisher</strong> をクリックします。サーバーは接続を閉じ、保存されている配信先を消去します。</p>
+<p>配信を開始するには、このページ上部のガイドの手順 4 と 5 に従います。</p>
+<p>App に <strong>パブリッシャー設定を保存しました。</strong> と表示され、<strong>設定</strong> が <strong>有効</strong> に変わります。サーバーが接続を開始します。設定を保存しても、接続が機能することの証明にはなりません。<a href="#publisher-status">パブリッシャーの状態</a>を確認してください。</p>
+<p>配信先を変更するには、<strong>配信先URL</strong> を編集して <strong>配信先を保存</strong> をクリックします。サーバーは現在の接続を停止し、新しいアドレスに接続します。</p>
+<p>配信を停止するには、<strong>パブリッシャーを無効にする</strong> をクリックします。サーバーは接続を閉じ、保存されている配信先を消去します。</p>
 <p>パブリッシャーの設定は、サーバーに保存されます。サーバーの再起動後、サーバーは、パブリッシャーが有効になっているすべてのエージェントについて配信を再開します。</p>
 <p>配信先は App での再生には使用されません。また、配信先を保存しても、カメラの設定や<a href="../rtsps-access/">サードパーティアクセスモード</a>は変更されません。</p>
 <h2 id="publisher-status">パブリッシャーの状態</h2>
-<p><strong>Publisher</strong> タブには、2 つの値が表示されます。更新するには <strong>Refresh status</strong> をクリックします。</p>
+<p><strong>パブリッシャー</strong> タブには、2 つの値が表示されます。更新するには <strong>状態を更新</strong> をクリックします。</p>
 <ul>
-<li><strong>Desired</strong> は、設定した内容です: <strong>Enabled</strong> または <strong>Disabled</strong>。</li>
-<li><strong>Effective</strong> は、サーバーが現在行っていることです。</li>
+<li><strong>設定</strong> は、設定した内容です: <strong>有効</strong> または <strong>無効</strong>。</li>
+<li><strong>実際</strong> は、サーバーが現在行っていることです。</li>
 </ul>
 <table>
 <thead>
@@ -4889,41 +4909,41 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Disabled</strong></td>
+<td><strong>無効</strong></td>
 <td>配信はオフです。</td>
 </tr>
 <tr>
-<td><strong>Starting</strong></td>
+<td><strong>開始中</strong></td>
 <td>サーバーが、エージェントからのライブビデオを待っているか、配信先に接続しています。</td>
 </tr>
 <tr>
-<td><strong>Publishing</strong></td>
+<td><strong>配信中</strong></td>
 <td>サーバーが接続され、ビデオを送信しています。</td>
 </tr>
 <tr>
-<td><strong>Retrying</strong></td>
+<td><strong>再試行中</strong></td>
 <td>接続が失敗したか、中断されました。サーバーは、試行の間隔を 1 秒から最大 30 秒まで空けながら、自動的に再試行します。</td>
 </tr>
 <tr>
-<td><strong>Error</strong></td>
-<td>配信は有効ですが、サーバー上で実行されていません。再び開始するには、<strong>Save destination</strong> をクリックします。</td>
+<td><strong>エラー</strong></td>
+<td>配信は有効ですが、サーバー上で実行されていません。再び開始するには、<strong>配信先を保存</strong> をクリックします。</td>
 </tr>
 </tbody>
 </table>
 <p>ボタンの下のメッセージに、詳細が表示されます。たとえば、<code>waiting for verified live video</code> や <code>RTSP publisher interrupted; retrying</code> などです。メッセージに配信先 URL が含まれることはありません。</p>
-<p>状態が <strong>Starting</strong> のままの場合、サーバーにそのエージェントのライブビデオがありません。エージェントがオンラインであること、キャプチャと転送がオンであることを確認してください。<strong>Retrying</strong> のままの場合は、配信先が実行中で、Scurid Server から到達でき、そのパスで認証なしの RTSP パブリッシュを受け付けることを確認してください。</p>
+<p>状態が <strong>開始中</strong> のままの場合、サーバーにそのエージェントのライブビデオがありません。エージェントがオンラインであること、キャプチャと転送がオンであることを確認してください。<strong>再試行中</strong> のままの場合は、配信先が実行中で、Scurid Server から到達でき、そのパスで認証なしの RTSP パブリッシュを受け付けることを確認してください。</p>
 <h2 id="allowed-destinations">許可される配信先</h2>
 <p>サーバーは、サーバーの運用者が許可した IP 範囲にのみ配信します。範囲は、<code>-video-rtsp-publish-cidrs</code> フラグに CIDR 範囲のカンマ区切りリストとして設定します。</p>
 <div class="highlight"><pre><span></span><code>-video-rtsp-publish-cidrs<span class="w"> </span><span class="m">203</span>.0.113.0/24,10.50.0.0/16
 </code></pre></div>
 <ul>
 <li>フラグが設定されていない場合、どのエージェントでもパブリッシャーを有効にできません。</li>
-<li>範囲外の配信先を入力すると、App に <strong>The server rejected these settings. Check the values and try again.</strong> と表示されます。</li>
+<li>範囲外の配信先を入力すると、App に <strong>サーバーがこの設定を拒否しました。値を確認して、もう一度お試しください。</strong> と表示されます。</li>
 <li>リスト内の範囲が有効な CIDR でない場合、サーバーは起動しません。</li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">リストを絞り込む前にパブリッシャーを無効にする</p>
-<p>サーバーは、起動時に、有効になっているすべてのパブリッシャーを復元します。有効なパブリッシャーの配信先が許可された範囲に含まれなくなっている場合、サーバーは起動しません。範囲またはフラグを削除する前に、その範囲に配信している各エージェントで <strong>Disable publisher</strong> をクリックしてください。</p>
+<p>サーバーは、起動時に、有効になっているすべてのパブリッシャーを復元します。有効なパブリッシャーの配信先が許可された範囲に含まれなくなっている場合、サーバーは起動しません。範囲またはフラグを削除する前に、その範囲に配信している各エージェントで <strong>パブリッシャーを無効にする</strong> をクリックしてください。</p>
 </div>
 <p>その他のビデオ関連のフラグについては、<a href="../rtsps-access/#server-flags">サーバーフラグ</a>を参照してください。</p>
 
@@ -4933,10 +4953,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4961,6 +4986,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

@@ -14,6 +14,23 @@
   ];
   var PHONE_TABS = ["Agents", "Identities", "Manage", "Settings"];
   var NARROW = "(max-width: 59.9844em)";
+  // The guide's own controls follow the page language. Labels inside the drawn App stay as the page writes them.
+  var TEXT = {
+    en: { next: "Next step   \u2192", restart: "Start again", back: "Back", sample: "Sample data", desktop: "Desktop" },
+    da: { next: "N\u00e6ste trin   \u2192", restart: "Start forfra", back: "Tilbage", sample: "Eksempeldata", desktop: "Desktop" },
+    ja: { next: "\u6b21\u306e\u30b9\u30c6\u30c3\u30d7   \u2192", restart: "\u6700\u521d\u306b\u623b\u308b", back: "\u623b\u308b", sample: "\u30b5\u30f3\u30d7\u30eb\u30c7\u30fc\u30bf", desktop: "\u30c7\u30b9\u30af\u30c8\u30c3\u30d7" },
+    ko: { next: "\ub2e4\uc74c \ub2e8\uacc4   \u2192", restart: "\ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc", back: "\ub4a4\ub85c", sample: "\uc0d8\ud50c \ub370\uc774\ud130", desktop: "\ub370\uc2a4\ud06c\ud1b1" }
+  };
+  // The App's own menu and tab names in each language (from the App's language files). Pages name
+  // a menu item by its English name; the drawing shows it in the page language.
+  var NAMES = {
+    da: {"Devices": "Enheder", "Logs": "Logge", "Settings": "Indstillinger", "Agents": "Agenter", "Identities": "Identiteter", "Storage Metadata": "Lagermetadata", "Device Data": "Enhedsdata", "File Transfer": "Filoverf\u00f8rsel", "Identity": "Identitet", "Device": "Enhed", "General": "Generelt", "Storage": "Lager", "Roles": "Roller", "Users": "Brugere", "Organizations": "Organisationer", "Integrations": "Integrationer", "Over the air update": "OTA-opdatering", "About": "Om", "Manage": "Administrer"},
+    ja: {"Devices": "\u30c7\u30d0\u30a4\u30b9", "Data": "\u30c7\u30fc\u30bf", "Logs": "\u30ed\u30b0", "Settings": "\u8a2d\u5b9a", "Agents": "\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8", "Identities": "\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3", "Storage Metadata": "\u30b9\u30c8\u30ec\u30fc\u30b8\u30e1\u30bf\u30c7\u30fc\u30bf", "Device Data": "\u30c7\u30d0\u30a4\u30b9\u30c7\u30fc\u30bf", "File Transfer": "\u30d5\u30a1\u30a4\u30eb\u8ee2\u9001", "App": "\u30a2\u30d7\u30ea", "Identity": "\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3", "Device": "\u30c7\u30d0\u30a4\u30b9", "General": "\u4e00\u822c", "Storage": "\u30b9\u30c8\u30ec\u30fc\u30b8", "Server": "\u30b5\u30fc\u30d0\u30fc", "Roles": "\u30ed\u30fc\u30eb", "Users": "\u30e6\u30fc\u30b6\u30fc", "Organizations": "\u7d44\u7e54", "Integrations": "\u9023\u643a", "Over the air update": "OTA\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8", "About": "\u30d0\u30fc\u30b8\u30e7\u30f3\u60c5\u5831", "Manage": "\u7ba1\u7406"},
+    ko: {"Devices": "\ub514\ubc14\uc774\uc2a4", "Data": "\ub370\uc774\ud130", "Logs": "\ub85c\uadf8", "Settings": "\uc124\uc815", "Agents": "\uc5d0\uc774\uc804\ud2b8", "Identities": "\uc544\uc774\ub374\ud2f0\ud2f0", "Storage Metadata": "\uc2a4\ud1a0\ub9ac\uc9c0 \uba54\ud0c0\ub370\uc774\ud130", "Device Data": "\ub514\ubc14\uc774\uc2a4 \ub370\uc774\ud130", "File Transfer": "\ud30c\uc77c \uc804\uc1a1", "App": "\uc571", "Identity": "\uc544\uc774\ub374\ud2f0\ud2f0", "Device": "\ub514\ubc14\uc774\uc2a4", "General": "\uc77c\ubc18", "Storage": "\uc2a4\ud1a0\ub9ac\uc9c0", "Server": "\uc11c\ubc84", "Roles": "\uc5ed\ud560", "Users": "\uc0ac\uc6a9\uc790", "Organizations": "\uc870\uc9c1", "Integrations": "\ud1b5\ud569", "Over the air update": "OTA \uc5c5\ub370\uc774\ud2b8", "About": "\uc815\ubcf4", "Manage": "\uad00\ub9ac"}
+  };
+  var LANG = (document.documentElement.lang || "en").slice(0, 2);
+  function name(k) { var n = NAMES[LANG]; return (n && n[k]) || k; }
+  var T = TEXT[(document.documentElement.lang || "en").slice(0, 2)] || TEXT.en;
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -72,7 +89,7 @@
       var d = el("div", "sg-field" + (select ? " is-select" : ""));
       if (w.label) d.appendChild(el("label", "", w.label));
       var has = w.value != null && w.value !== "";
-      mark(d.appendChild(el("div", has ? "" : "is-empty", has ? w.value : (w.placeholder || ""))), w.hl);
+      mark(d.appendChild(el("div", has ? "" : "is-empty")), w.hl).appendChild(el("span", "", has ? w.value : (w.placeholder || "")));
       return d;
     },
     select: function (w) { return PART.field(w, true); },
@@ -118,10 +135,10 @@
     MENU.forEach(function (m, i) { if (m[1].indexOf(nav) >= 0) g = i; });
     var groups = g <= 1 ? [0, 1] : g === 2 ? [1, 2] : [3];
     groups.forEach(function (gi) {
-      side.appendChild(el("em", "", MENU[gi][0]));
+      side.appendChild(el("em", "", name(MENU[gi][0])));
       var items = MENU[gi][1], at = items.indexOf(nav), from = 0;
       if (items.length > 7) from = Math.min(Math.max(at - 3, 0), items.length - 7);
-      items.slice(from, from + 7).forEach(function (it) { side.appendChild(el("span", it === nav ? "is-on" : "", it)); });
+      items.slice(from, from + 7).forEach(function (it) { side.appendChild(el("span", it === nav ? "is-on" : "", name(it))); });
     });
     return side;
   }
@@ -151,8 +168,8 @@
     var src = Array.prototype.slice.call(list.children);
     if (!src.length || specs.length !== src.length) { if (window.console) console.error("guide: " + src.length + " steps but " + specs.length + " screens"); return; }
     var hasPhone = data.phone !== false && specs.every(function (s) { return s.phone !== false; });
-    var L = { next: g.getAttribute("data-next-label") || "Next step   \u2192", restart: g.getAttribute("data-restart-label") || "Start again",
-      back: g.getAttribute("data-back-label") || "Back", sample: g.getAttribute("data-sample-label") || "Sample data" };
+    var L = { next: g.getAttribute("data-next-label") || T.next, restart: g.getAttribute("data-restart-label") || T.restart,
+      back: g.getAttribute("data-back-label") || T.back, sample: g.getAttribute("data-sample-label") || T.sample };
 
     // left column
     var text = el("div", "sg__text"); text.appendChild(h1);
@@ -182,7 +199,7 @@
     var bar = inner.appendChild(el("div", "sg__bar")), plat = bar.appendChild(el("div", "sg__plat"));
     plat.setAttribute("role", "group");
     var plats = [];
-    [["desktop", "Desktop"], ["phone", "iPhone"]].forEach(function (p) {
+    [["desktop", T.desktop], ["phone", "iPhone"]].forEach(function (p) {
       if (p[0] === "phone" && !hasPhone) return;
       var b = el("button", "", p[1]); b.type = "button"; b.setAttribute("data-platform", p[0]);
       b.addEventListener("click", function () { platform(p[0]); }); plat.appendChild(b); plats.push(b);
@@ -203,7 +220,7 @@
       var st = disp.appendChild(el("div", "sg-phone__status")); st.appendChild(el("span", "", "9:41")); st.appendChild(el("i")); st.appendChild(el("b"));
       pScreens = disp.appendChild(el("div", "sg-screens"));
       pTabs = disp.appendChild(el("div", "sg-phone__tabs")).appendChild(el("div"));
-      PHONE_TABS.forEach(function (t) { pTabs.appendChild(el("span", "", t)); });
+      PHONE_TABS.forEach(function (t) { pTabs.appendChild(el("span", "", name(t))).setAttribute("data-tab", t); });
     }
     specs.forEach(function (spec, i) {
       dScreens.appendChild(screen(merged(spec, null), i + 1));
@@ -215,7 +232,9 @@
     g.classList.add("sg--ready");
     // with many steps the list is taller than the preview: keep the preview in view beside it
     if (src.length > 5) g.classList.add("sg--long");
-    if (h1.textContent.length > 24) g.classList.add("sg--longtitle");
+    // wide (CJK) characters take about two Latin ones
+    var wide = (h1.textContent.match(/[\u1100-\uffdc]/g) || []).length;
+    if (h1.textContent.length + wide > 24) g.classList.add("sg--longtitle");
 
     var last = src.length;
     function step() { return parseInt(g.getAttribute("data-step"), 10) || 1; }
@@ -234,21 +253,42 @@
       if (cur && !cur.querySelector(".sg-hl")) { var on = sideHost.querySelector("span.is-on"); if (on) mark(on, true); }
       if (hasPhone) {
         var tab = phoneTab(merged(spec, spec.phone));
-        Array.prototype.forEach.call(pTabs.children, function (x) { x.classList.toggle("is-on", x.textContent === tab); });
+        Array.prototype.forEach.call(pTabs.children, function (x) { x.classList.toggle("is-on", x.getAttribute("data-tab") === tab); });
         var pcur = pScreens.querySelector(".sg-screen.is-on");
         Array.prototype.forEach.call(pTabs.children, function (x) {
-          var need = x.textContent === tab && pcur && !pcur.querySelector(".sg-hl");
+          var need = x.getAttribute("data-tab") === tab && pcur && !pcur.querySelector(".sg-hl");
           x.classList.toggle("sg-hl", !!need); if (need) x.setAttribute("data-next", ""); else x.removeAttribute("data-next");
         });
       }
       back.disabled = s === 1;
       next.textContent = s === last ? L.restart : L.next;
       now.innerHTML = hows[s - 1].innerHTML;
+      fit();
+    }
+    // Labels are longer in some languages. A row that does not fit is drawn smaller; if it still does
+    // not fit it is scrolled, as the App does, so that the control the step is about stays in view.
+    function fit() {
+      g.querySelectorAll(".sg-app.is-on .sg-screen.is-on .sg-tabs, .sg-app.is-on .sg-screen.is-on .sg-filter, .sg-app.is-on .sg-screen.is-on .sg-btns").forEach(function (row) {
+        row.style.zoom = ""; row.style.overflow = "hidden"; row.scrollLeft = 0;
+        if (!row.clientWidth || row.scrollWidth <= row.clientWidth + 1) return;
+        var k = Math.max(row.clientWidth / row.scrollWidth, 0.72);
+        row.style.zoom = k;
+        var key = row.querySelector(".sg-hl") || row.querySelector(".is-on, b");
+        if (key && row.scrollWidth > row.clientWidth + 1) {
+          var over = key.getBoundingClientRect().right - row.getBoundingClientRect().right;
+          if (over > 0) row.scrollLeft = over / k + 8;
+        }
+      });
+      // a single label or value that would be cut is drawn smaller
+      g.querySelectorAll(".sg-app.is-on .sg-screen.is-on .sg-list span, .sg-app.is-on .sg-screen.is-on .sg-list em, .sg-app.is-on .sg-screen.is-on .sg-table span, .sg-app.is-on .sg-screen.is-on .sg-field > div > span").forEach(function (x) {
+        x.style.zoom = "";
+        if (x.clientWidth && x.scrollWidth > x.clientWidth + 1) x.style.zoom = Math.max(x.clientWidth / x.scrollWidth, 0.72);
+      });
     }
     function platform(p) {
       g.setAttribute("data-platform", p);
       plats.forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-platform") === p)); });
-      g.querySelectorAll(".sg-app").forEach(function (x) { x.classList.toggle("is-on", x.getAttribute("data-app") === p); });
+      g.querySelectorAll(".sg-app").forEach(function (x) { x.classList.toggle("is-on", x.getAttribute("data-app") === p); });      fit();
     }
     back.addEventListener("click", function () { show(step() - 1); });
     next.addEventListener("click", function () { show(step() === last ? 1 : step() + 1); });

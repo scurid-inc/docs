@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4734,7 +4736,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4838,60 +4842,72 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="play-recorded-sessions">録画セッションを再生する</h1>
+<p>時間範囲で録画を探し、App から再生します。</p>
+<ol>
+<li><strong>デバイスデータを開く.</strong> App で <strong>デバイスデータ</strong> を開きます。</li>
+<li><strong>エージェントを選ぶ.</strong> <strong>エージェント</strong> で、カメラを所有するエージェントを選択します。</li>
+<li><strong>録画セッションを開く.</strong> <strong>録画セッション</strong> タブを開きます。App は、エージェントのすべての録画セッションを一覧表示します。</li>
+<li><strong>範囲を設定.</strong> リストを絞り込むには、<strong>開始 · UTC</strong> に開始時刻を、<strong>終了 · UTC（この時刻を含まない）</strong> に終了時刻を入力します。フィールドを空のままにすると、その側の範囲は制限されません。</li>
+<li><strong>範囲を適用.</strong> <strong>範囲を適用</strong> をクリックします。リストには、範囲と重なるすべてのセッションが表示されます。</li>
+<li><strong>セッションを開く.</strong> セッションの行で <strong>セッションを開く</strong> をクリックします。</li>
+<li><strong>セッションを再生.</strong> <strong>セッションを再生</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 1}, {"t": "field", "label": "開始 · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS", "hl": true}, {"t": "field", "label": "終了 · UTC（この時刻を含まない）", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "範囲を適用", "primary": true}, {"label": "範囲をクリア"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 1}, {"t": "field", "label": "開始 · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "field", "label": "終了 · UTC（この時刻を含まない）", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "範囲を適用", "primary": true, "hl": true}, {"label": "範囲をクリア"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 1}, {"t": "text", "text": "適用中の範囲: 02 Mar 2026, 08:00:00 – 02 Mar 2026, 12:00:00 · UTC", "muted": true}, {"t": "text", "text": "一致するセッション 2件"}, {"t": "rows", "chevron": false, "items": [{"label": "セッション cam-0412", "action": "セッションを開く", "hl": true}, {"label": "セッション cam-0413", "action": "セッションを開く"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 1}, {"t": "text", "text": "セッション cam-0412"}, {"t": "text", "text": "録画の再生", "muted": true}, {"t": "buttons", "items": [{"label": "セッションを再生", "primary": true, "hl": true}]}, {"t": "rows", "chevron": false, "items": [{"label": "セッションの状態", "value": "終了"}, {"label": "連続性", "value": "欠落の報告なし"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>時間範囲で録画を探し、App から再生します。録画セッションとは、カメラからの連続した 1 つの録画のことです。エージェントがカメラに接続するたびに、新しいセッションが始まります。</p>
+<p>録画セッションとは、カメラからの連続した 1 つの録画のことです。エージェントがカメラに接続するたびに、新しいセッションが始まります。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>カメラが接続され、<strong>Forward captured video</strong> がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
+<li>カメラが接続され、<strong>キャプチャした映像を転送する</strong> がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
 <li>Scurid Server が RTSPS リスナーを有効にして実行されていること。App は、そのリスナーを通じて録画を再生します。<a href="../rtsps-access/#server-flags">サーバーフラグ</a>を参照してください。</li>
 <li>カメラが H.264、H.265、または MJPEG を使用していること。他のコーデックの録画は一覧に表示されますが、再生できません。</li>
 </ul>
 <h2 id="find-a-session">セッションを探す</h2>
-<ol>
-<li>App で <strong>Device Data</strong> を開きます。</li>
-<li><strong>Agent</strong> で、カメラを所有するエージェントを選択します。</li>
-<li>
-<p><strong>Recorded sessions</strong> タブを開きます。</p>
-<p>App は、エージェントのすべての録画セッションを一覧表示します。</p>
-</li>
-<li>
-<p>リストを絞り込むには、<strong>From · UTC</strong> に開始時刻を、<strong>Until · UTC (exclusive)</strong> に終了時刻を入力します。<code>YYYY-MM-DD HH:MM:SS</code> の形式を使用するか、カレンダーアイコンをクリックして日時を選択します。フィールドを空のままにすると、その側の範囲は制限されません。</p>
-</li>
-<li><strong>Apply range</strong> をクリックします。</li>
-</ol>
-<p>時刻はすべて UTC です。リストには、範囲と重なるすべてのセッションが表示され、<strong>Applied range</strong> には適用中の範囲が表示されます。すべてのセッションを再び一覧表示するには、<strong>Clear range</strong> をクリックします。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>各時刻は <code>YYYY-MM-DD HH:MM:SS</code> の形式で入力するか、カレンダーアイコンをクリックして日時を選択します。</p>
+<p>時刻はすべて UTC です。リストには、範囲と重なるすべてのセッションが表示され、<strong>適用中の範囲</strong> には適用中の範囲が表示されます。すべてのセッションを再び一覧表示するには、<strong>範囲をクリア</strong> をクリックします。</p>
 <p>各セッションの行には、次の内容が表示されます。</p>
 <ul>
-<li>セッション ID と、その開始時刻および終了時刻。<strong>Open</strong> は、終了時刻がまだ報告されていないことを意味します。</li>
+<li>セッション ID と、その開始時刻および終了時刻。<strong>継続中</strong> は、終了時刻がまだ報告されていないことを意味します。</li>
 <li><a href="#verification-status">検証ステータス</a>。</li>
 <li>コーデック、セッションの状態、および<a href="#gaps-and-continuity">ギャップ</a>の概要。</li>
 </ul>
 <p>リストの上にあるタイムラインには、範囲内のセッションが表示されます。青は終了したセッション、紫はギャップのあるセッション、琥珀色は欠落したメディアを表します。</p>
 <h3 id="older-sessions-with-no-known-end">終了時刻が不明な古いセッション</h3>
-<p>セッションが <strong>From</strong> より前に開始され、終了時刻を報告していない場合、App は、そのセッションが範囲内で録画されたかどうかを確認できません。これらのセッションは、<strong>Older sessions · end not known</strong> の下に別途一覧表示されます。範囲の一致対象と範囲再生からは除外されます。1 つずつ開くことはできます。</p>
+<p>セッションが <strong>開始 · UTC</strong> より前に開始され、終了時刻を報告していない場合、App は、そのセッションが範囲内で録画されたかどうかを確認できません。これらのセッションは、<strong>古いセッション · 終了時刻不明</strong> の下に別途一覧表示されます。範囲の一致対象と範囲再生からは除外されます。1 つずつ開くことはできます。</p>
 <h2 id="play-a-session-or-a-range">セッションまたは範囲を再生する</h2>
-<p>1 つのセッションを再生するには:</p>
-<ol>
-<li>セッションの行で <strong>Open session</strong> をクリックします。</li>
-<li><strong>Play session</strong> をクリックします。</li>
-</ol>
+<p>1 つのセッションを再生するには、このページ上部のガイドの手順 6 と 7 に従います。</p>
 <p>適用中の範囲内のすべてを再生するには:</p>
 <ol>
-<li>リストに <strong>All matching sessions received</strong> と表示されるまで待ちます。</li>
+<li>リストに <strong>一致するセッションをすべて受信しました</strong> と表示されるまで待ちます。</li>
 <li>
-<p><strong>Play selected range</strong> をクリックします。</p>
-<p>App は、一致するセッションを範囲内に限定して時系列順に再生します。プレーヤーには、再生中の部分が表示されます。例: <strong>Selected range · part 2 of 5</strong>。</p>
+<p><strong>選択した範囲を再生</strong> をクリックします。</p>
+<p>App は、一致するセッションを範囲内に限定して時系列順に再生します。プレーヤーには、再生中の部分が表示されます。例: <strong>選択した範囲 · パート 2 / 5</strong>。</p>
 </li>
 </ol>
-<p>再生を終了するには <strong>Stop</strong> をクリックします。再生が最後まで達すると、プレーヤーに <strong>Playback finished.</strong> と表示されます。</p>
-<p>接続中は、プレーヤーに <strong>Connecting securely…</strong> と表示され、続いて <strong>Secure playback</strong> と表示されます。接続が切れた場合は、<strong>Reconnect</strong> をクリックします。</p>
+<p>再生を終了するには <strong>停止</strong> をクリックします。再生が最後まで達すると、プレーヤーに <strong>再生が終了しました。</strong> と表示されます。</p>
+<p>接続中は、プレーヤーに <strong>安全に接続中…</strong> と表示され、続いて <strong>安全な再生</strong> と表示されます。接続が切れた場合は、<strong>再接続</strong> をクリックします。</p>
 <h2 id="gaps-and-continuity">ギャップと連続性</h2>
 <p>App は、欠落したメディアをまたいでビデオをつなぎ合わせることはありません。映像が欠落していることが分かるように、再生は各ギャップで停止します。</p>
 <table>
@@ -4903,40 +4919,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>No gaps reported</strong></td>
+<td><strong>欠落の報告なし</strong></td>
 <td>セッション内で欠落したメディアは検出されませんでした。</td>
 </tr>
 <tr>
-<td><strong>N known gaps</strong></td>
-<td>表示された区間でメディアが欠落しています。セッションページの <strong>Continuity</strong> に、各ギャップの開始と終了が一覧表示されます。</td>
+<td><strong>既知の欠落 N件</strong></td>
+<td>表示された区間でメディアが欠落しています。セッションページの <strong>連続性</strong> に、各ギャップの開始と終了が一覧表示されます。</td>
 </tr>
 <tr>
-<td><strong>Gaps reported · timing unavailable</strong></td>
+<td><strong>欠落の報告あり · 時刻情報なし</strong></td>
 <td>メディアが欠落していますが、区間が不明です。このセッションは再生されません。</td>
 </tr>
 <tr>
-<td><strong>Recovery not known</strong></td>
+<td><strong>復旧時刻不明</strong></td>
 <td>ギャップに開始はありますが、終了が不明です。</td>
 </tr>
 <tr>
-<td><strong>Incomplete tail</strong></td>
+<td><strong>末尾が不完全</strong></td>
 <td>録画がピクチャの途中で終了しました。再生は、最後の完全なピクチャの後で停止します。</td>
 </tr>
 <tr>
-<td><strong>Incomplete</strong></td>
+<td><strong>不完全</strong></td>
 <td>セッションでメディアが欠落しています。</td>
 </tr>
 <tr>
-<td><strong>Estimated timing</strong></td>
+<td><strong>推定時刻</strong></td>
 <td>カメラが時計を報告しなかったため、時刻はエージェントがビデオを受信した時点に基づいています。時刻には <code>≈</code> が付きます。</td>
 </tr>
 </tbody>
 </table>
 <p>再生中:</p>
 <ul>
-<li>セッション内のギャップでは、プレーヤーに <strong>Playback stopped at a gap</strong> と欠落した区間が表示されます。次に利用できる部分を再生するには、<strong>Continue after gap</strong> をクリックします。</li>
-<li>範囲内の 2 つのセッションの間では、プレーヤーは停止し、その区間のセッションが返されなかったことを報告します。<strong>Continue after gap</strong> をクリックします。</li>
-<li>録画が選択した終了時刻より前に終わった場合、プレーヤーに <strong>Recording ended before the selected boundary. Remaining media may be missing.</strong> と表示されます。後続の部分がある場合は、<strong>Continue to next part</strong> をクリックします。</li>
+<li>セッション内のギャップでは、プレーヤーに <strong>欠落箇所で再生を停止しました</strong> と欠落した区間が表示されます。次に利用できる部分を再生するには、<strong>欠落箇所の後から続行</strong> をクリックします。</li>
+<li>範囲内の 2 つのセッションの間では、プレーヤーは停止し、その区間のセッションが返されなかったことを報告します。<strong>欠落箇所の後から続行</strong> をクリックします。</li>
+<li>録画が選択した終了時刻より前に終わった場合、プレーヤーに <strong>選択した終了位置より前に録画が終了しました。残りのメディアが欠落している可能性があります。</strong> と表示されます。後続の部分がある場合は、<strong>次のパートへ進む</strong> をクリックします。</li>
 </ul>
 <p>2 つのセッションの間の時間は、エージェントがキャプチャしていなかった時間です。たとえば、カメラに到達できなかった場合や、<a href="../camera-setup/#local-storage-capacity">ローカルストレージ容量</a>がいっぱいだった場合です。</p>
 <h2 id="verification-status">検証ステータス</h2>
@@ -4950,19 +4966,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Merkle committed</strong></td>
+<td><strong>マークルコミット済み</strong></td>
 <td>利用可能なすべてのピクチャが検証され、コミット済みバッチに含まれています。</td>
 </tr>
 <tr>
-<td><strong>Frames verified</strong></td>
+<td><strong>フレーム検証済み</strong></td>
 <td>利用可能なすべてのピクチャが検証されています。一部のバッチはまだコミットされていません。</td>
 </tr>
 <tr>
-<td><strong>Partially verified</strong></td>
+<td><strong>一部検証済み</strong></td>
 <td>一部のピクチャが、まだ個別に検証されていません。再生できるのは検証済みのピクチャだけです。欠落したメディアはギャップとして表示されます。</td>
 </tr>
 <tr>
-<td><strong>Verification not reported</strong></td>
+<td><strong>検証状況の報告なし</strong></td>
 <td>サーバーがステータスを報告していません。</td>
 </tr>
 </tbody>
@@ -4978,26 +4994,24 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Session state</strong></td>
-<td><strong>Ended</strong>、<strong>Open · end not known</strong>、または <strong>End not finalized</strong>。</td>
+<td><strong>セッションの状態</strong></td>
+<td><strong>終了</strong>、<strong>継続中 · 終了時刻不明</strong>、または <strong>終了未確定</strong>。</td>
 </tr>
 <tr>
-<td><strong>Continuity</strong></td>
+<td><strong>連続性</strong></td>
 <td>ギャップの概要と、既知のギャップのリスト。</td>
 </tr>
 <tr>
-<td><strong>Video codecs</strong></td>
+<td><strong>映像コーデック</strong></td>
 <td>録画に含まれるコーデック。</td>
 </tr>
 <tr>
-<td><strong>Camera media ID</strong></td>
+<td><strong>カメラメディアID</strong></td>
 <td>エージェント上のカメラストリームの識別子。</td>
 </tr>
 </tbody>
 </table>
-<p>ステータスを再読み込みするには、<strong>Refresh session</strong> をクリックします。再生中にセッションのギャップが変化すると、再生が停止し、更新するよう求められます。</p>
-
-
+<p>ステータスを再読み込みするには、<strong>セッションを更新</strong> をクリックします。再生中にセッションのギャップが変化すると、再生が停止し、更新するよう求められます。</p>
 
 
 
@@ -5006,7 +5020,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -5031,6 +5052,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

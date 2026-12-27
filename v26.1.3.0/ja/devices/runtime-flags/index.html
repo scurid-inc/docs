@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4714,7 +4716,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,15 +4794,48 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-<h1 id="view-an-agents-runtime-flags">エージェントのランタイムフラグを表示する</h1>
+
+<div class="sg">
+<h1 id="view-an-agents-runtime-flags">ランタイムフラグを表示する</h1>
+<p>承認済みの Edge Agent がどのように起動されたかを、デバイスにサインインせずに確認します。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> <strong>エージェント</strong> で、承認済みリストから Line 01 Rover を選択します。</li>
+<li><strong>フラグを探す.</strong> エージェント名の下にある <strong>フラグ</strong> を<span class="sg-d">クリック</span><span class="sg-p">タップ</span>して、最後に報告された設定を表示します。</li>
+<li><strong>間隔を確認.</strong> <strong>syncrate</strong> を確認します。この例では、エージェントは 10 秒ごとにチェックインします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 0", "承認済み 3"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "フラグ", "icon": "flag", "hl": true}], "note": "Scurid Edge Agent"},
+    {"t": "rows", "items": [{"label": "概要", "bold": true}, {"label": "一般情報"}, {"label": "コンテキスト"}]}]},
+  {"nav": "Agents", "crumb": "エージェント   /   Line 01 Rover", "title": "ランタイムフラグ", "body": [
+    {"t": "table", "head": ["フラグ", "値"], "rows": [["address", "localhost"], ["name", "line01-rover"], ["port", ":4040"], ["syncrate", "10s"]], "hl": 3}],
+   "stamp": "最終レポート   09:40 UTC"}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。一般提供までに詳細が変更される場合があります。</p>
 </div>
-<p>Edge Agent が現在どのフラグで実行されているかを、エージェント自身の報告に基づいて確認できます。デバイスにログインせずに、どのように起動されたかを確かめるときに使います。</p>
+<p>フラグはエージェント自身が報告するため、デバイスがどのように起動されたかを確認できます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>エージェントが承認済みである必要があります。エージェントは承認後にのみフラグを報告します。</li>
@@ -4806,12 +4843,12 @@
 </ul>
 <h2 id="open-the-runtime-flags">ランタイムフラグを開く</h2>
 <ol>
-<li><strong>Agents</strong> に移動し、エージェントを開きます。</li>
-<li>ヘッダーのエージェント名の下にある <strong>Flags</strong> をクリックします。</li>
+<li><strong>エージェント</strong> に移動し、エージェントを開きます。</li>
+<li>ヘッダーのエージェント名の下にある <strong>フラグ</strong> をクリックします。</li>
 </ol>
-<p><strong>Runtime flags</strong> パネルが開き、<strong>FLAG</strong> と <strong>VALUE</strong> の表がフラグ名順に表示されます。パネルは読み取り専用です。フラグを変更するには、デバイス上で新しい値を指定してエージェントを再起動します。</p>
-<p>パネルを閉じるには、もう一度 <strong>Flags</strong> をクリックするか、閉じるボタンをクリックします。</p>
-<p>iPhone と iPad では、<strong>Agents</strong> タブからエージェントを開き、<strong>Flags</strong> をタップします。</p>
+<p><strong>ランタイムフラグ</strong> パネルが開き、<strong>フラグ</strong> と <strong>値</strong> の表がフラグ名順に表示されます。パネルは読み取り専用です。フラグを変更するには、デバイス上で新しい値を指定してエージェントを再起動します。</p>
+<p>パネルを閉じるには、もう一度 <strong>フラグ</strong> をクリックするか、閉じるボタンをクリックします。</p>
+<p>iPhone と iPad では、<strong>エージェント</strong> タブからエージェントを開き、<strong>フラグ</strong> をタップします。</p>
 <p><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-dark.png#only-dark" width="260" /><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-light.png#only-light" width="260" />
 <img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-dark.png#only-dark" width="260" /><img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-light.png#only-light" width="260" /></p>
 <h2 id="what-is-reported">報告される内容</h2>
@@ -4820,8 +4857,8 @@
 <table>
 <thead>
 <tr>
-<th>FLAG</th>
-<th>VALUE</th>
+<th>フラグ</th>
+<th>値</th>
 </tr>
 </thead>
 <tbody>
@@ -4859,15 +4896,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Last reported</strong> と日時</td>
+<td><strong>最終レポート</strong> と日時</td>
 <td>値はエージェントの最新の報告によるものです。</td>
 </tr>
 <tr>
-<td><strong>No flag report yet</strong> と <strong>Awaiting first report</strong></td>
+<td><strong>フラグのレポートはまだありません</strong> と <strong>最初のレポートを待機中</strong></td>
 <td>サーバーにこのエージェントからの報告がありません。エージェントがオフラインであるか、まだ承認されていないか、フラグを報告しないバージョンを実行している可能性があります。</td>
 </tr>
 <tr>
-<td><strong>No flags defined</strong></td>
+<td><strong>フラグは定義されていません</strong></td>
 <td>エージェントが空のリストを報告しました。</td>
 </tr>
 </tbody>
@@ -4888,10 +4925,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4916,6 +4958,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

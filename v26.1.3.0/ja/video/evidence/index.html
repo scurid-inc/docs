@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4745,7 +4747,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4860,18 +4864,44 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="verify-video-evidence">ビデオ証拠を検証する</h1>
+<p>バッチを探し、フレームとその署名付き証拠を確認して、フレームをバッチのルートに結び付ける Merkle 証明を読みます。</p>
+<ol>
+<li><strong>デバイスデータを開く.</strong> App で <strong>デバイスデータ</strong> を開きます。</li>
+<li><strong>エージェントを選ぶ.</strong> <strong>エージェント</strong> で、カメラを所有するエージェントを選択します。</li>
+<li><strong>バッチを開く.</strong> <strong>映像バッチ</strong> タブのまま、バッチの行をクリックします。</li>
+<li><strong>フレームを表示.</strong> <strong>フレームを表示</strong> をクリックします。</li>
+<li><strong>フレームを開く.</strong> フレームリストでフレームを探して開きます。</li>
+<li><strong>証明を確認.</strong> <strong>マークル証明を確認</strong> をクリックします。</li>
+<li><strong>パスを読む.</strong> <strong>包含パス</strong> には、フレームのリーフからバッチのルートまでのパスが表示されます。ノードを選択すると、その詳細が表示されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}, {"t": "table", "mono": false, "head": ["バッチID", "リーフ", "ルートハッシュ"], "hl": 0, "rows": [["batch-0412", "1024", "9f2c41a07b…5d3e1a"], ["batch-0413", "1024", "c07d19e2a4…81b0f6"], ["batch-0414", "311", "4e8a35f1d0…a92c7d"]]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}, {"t": "text", "text": "バッチ batch-0412"}, {"t": "text", "text": "保存済みコミットメント", "muted": true}, {"t": "text", "text": "9f2c41a07b6e58d3c1a94f0e27b8d6a5134c7e90ab2f6d18e4c35b7a905d3e1a", "mono": true}, {"t": "buttons", "items": [{"label": "ルートハッシュをコピー"}, {"label": "フレームを表示", "primary": true, "hl": true}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}, {"t": "text", "text": "フレーム · batch-0412"}, {"t": "table", "mono": false, "head": ["フレーム", "リーフ", "撮影日時 (UTC)"], "hl": 0, "rows": [["フレーム 1", "0", "02 Mar 2026, 08:00:00.000"], ["フレーム 2", "1", "02 Mar 2026, 08:00:00.040"], ["フレーム 3", "2", "02 Mar 2026, 08:00:00.080"]]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}, {"t": "text", "text": "フレーム 1"}, {"t": "rows", "chevron": false, "items": [{"label": "撮影日時 (UTC)", "value": "02 Mar 2026, 08:00:00.000"}, {"label": "リーフインデックス · 0始まり", "value": "0"}]}, {"t": "buttons", "items": [{"label": "マークル証明を確認", "primary": true, "hl": true}]}, {"t": "text", "text": "リーフ 0 / 1,024 · バッチ batch-0412", "muted": true}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}, {"t": "text", "text": "マークル証明"}, {"t": "text", "text": "包含パス", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "保存済みルート · 1,024リーフ"}, {"label": "兄弟ノード 1"}, {"label": "リーフ 0", "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>キャプチャされたフレームはデバイス上で署名され、Merkle ルートとともにバッチ単位でコミットされるため、フレームが記録され、改ざんされていないことを証明できます。このページでは、バッチを探す方法、フレームとその署名付き証拠を確認する方法、およびフレームをバッチのルートに結び付ける Merkle 証明の読み方を説明します。</p>
+<p>キャプチャされたフレームはデバイス上で署名され、Merkle ルートとともにバッチ単位でコミットされるため、フレームが記録され、改ざんされていないことを証明できます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>カメラが接続され、<strong>Forward captured video</strong> がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
+<li>カメラが接続され、<strong>キャプチャした映像を転送する</strong> がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
 <li>エージェントが Scurid Server にビデオを送信済みであること。</li>
 </ul>
 <h2 id="how-video-evidence-works">ビデオ証拠の仕組み</h2>
@@ -4915,11 +4945,7 @@
 <p>App は、サーバーが返す署名付き証拠と Merkle 証明を表示します。お使いのコンピューター上でハッシュを再計算したり、署名をチェックしたりすることはありません。独自に検証するには、証明画面の値と上記のハッシュルールを使用してください。</p>
 </div>
 <h2 id="video-batches">ビデオバッチ</h2>
-<ol>
-<li>App で <strong>Device Data</strong> を開きます。</li>
-<li><strong>Agent</strong> で、カメラを所有するエージェントを選択します。</li>
-<li><strong>Video batches</strong> タブのままにします。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。 手順 1 ～ 3 でバッチを開きます。</p>
 <p>リストには、エージェントのコミット済みバッチがバッチ ID の順に表示されます。</p>
 <table>
 <thead>
@@ -4930,38 +4956,35 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Batch ID</strong></td>
+<td><strong>バッチID</strong></td>
 <td>バッチの識別子。</td>
 </tr>
 <tr>
-<td><strong>Leaves</strong></td>
+<td><strong>リーフ</strong></td>
 <td>バッチ内のフレーム数。</td>
 </tr>
 <tr>
-<td><strong>Algorithm</strong></td>
+<td><strong>アルゴリズム</strong></td>
 <td>Merkle アルゴリズム <code>RFC6962_SHA256_V1</code>。</td>
 </tr>
 <tr>
-<td><strong>Root hash</strong></td>
+<td><strong>ルートハッシュ</strong></td>
 <td>バッチの Merkle ルート (短縮表示)。</td>
 </tr>
 </tbody>
 </table>
-<p>ページを開いた後にコミットされたバッチを読み込むには、<strong>Refresh</strong> をクリックします。読み込みが途中で止まった場合、App は受信済みのバッチを保持し、<strong>Batch loading interrupted</strong> と <strong>Retry</strong> ボタンを表示します。</p>
+<p>ページを開いた後にコミットされたバッチを読み込むには、<strong>更新</strong> をクリックします。読み込みが途中で止まった場合、App は受信済みのバッチを保持し、<strong>バッチの読み込みが中断されました</strong> と <strong>再試行</strong> ボタンを表示します。</p>
 <p>バッチを開くには、その行をクリックします。バッチページには次の内容が表示されます。</p>
 <ul>
-<li><strong>Stored commitment</strong>: 完全な <strong>Root hash</strong>。コピーするには <strong>Copy root hash</strong> をクリックします。</li>
-<li><strong>Batch information</strong>: リーフの数、<strong>Algorithm</strong>、<strong>Agent DID</strong>、<strong>Batch ID</strong>。</li>
+<li><strong>保存済みコミットメント</strong>: 完全な <strong>ルートハッシュ</strong>。コピーするには <strong>ルートハッシュをコピー</strong> をクリックします。</li>
+<li><strong>バッチ情報</strong>: リーフの数、<strong>アルゴリズム</strong>、<strong>エージェントDID</strong>、<strong>バッチID</strong>。</li>
 </ul>
 <p>表示されるのは、コミット済みバッチだけです。サーバーが受信済みでまだコミットしていないビデオは、一覧に表示されません。</p>
 <h2 id="inspect-a-frame">フレームを確認する</h2>
-<ol>
-<li>バッチを開き、<strong>View frames</strong> をクリックします。</li>
-<li>フレームリストで、フレームを探します。リストはリーフインデックスの順に並び、<strong>Frame</strong>、<strong>Leaf</strong>、<strong>Captured (UTC)</strong>、<strong>Size</strong>、<strong>Encoding</strong> が表示されます。</li>
-<li>フレームを開きます。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。 手順 4 と 5 でフレームを開きます。</p>
+<p>フレームリストはリーフインデックスの順に並び、<strong>フレーム</strong>、<strong>リーフ</strong>、<strong>撮影日時 (UTC)</strong>、<strong>サイズ</strong>、<strong>エンコード</strong> が表示されます。</p>
 <p>フレームページは 2 つの部分で構成されます。</p>
-<p><strong>Frame metadata</strong></p>
+<p><strong>フレームメタデータ</strong></p>
 <table>
 <thead>
 <tr>
@@ -4971,40 +4994,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Frame ID</strong></td>
+<td><strong>フレームID</strong></td>
 <td>サーバーがフレームに付けた識別子。</td>
 </tr>
 <tr>
-<td><strong>Captured at (UTC)</strong></td>
+<td><strong>撮影日時 (UTC)</strong></td>
 <td>エージェントが署名したキャプチャ時刻。</td>
 </tr>
 <tr>
-<td><strong>Encoding</strong></td>
+<td><strong>エンコード</strong></td>
 <td>フレームのコーデック。</td>
 </tr>
 <tr>
-<td><strong>Encoded size</strong></td>
+<td><strong>エンコード後のサイズ</strong></td>
 <td>エンコードされたフレームのサイズ (バイト単位)。</td>
 </tr>
 <tr>
-<td><strong>Frame number</strong></td>
+<td><strong>フレーム番号</strong></td>
 <td>フレームのシーケンス番号。</td>
 </tr>
 <tr>
-<td><strong>Leaf index · zero-based</strong></td>
+<td><strong>リーフインデックス · 0始まり</strong></td>
 <td>バッチの Merkle ツリー内でのフレームの位置。</td>
 </tr>
 <tr>
-<td><strong>Agent DID</strong></td>
+<td><strong>エージェントDID</strong></td>
 <td>フレームに署名したアイデンティティ。</td>
 </tr>
 <tr>
-<td><strong>Batch ID</strong></td>
+<td><strong>バッチID</strong></td>
 <td>フレームを含むバッチ。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Frame evidence</strong></p>
+<p><strong>フレームの証拠</strong></p>
 <table>
 <thead>
 <tr>
@@ -5014,29 +5037,26 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Frame digest · SHA-256</strong></td>
+<td><strong>フレームダイジェスト · SHA-256</strong></td>
 <td>フレームのダイジェスト。</td>
 </tr>
 <tr>
-<td><strong>Signature</strong></td>
+<td><strong>署名</strong></td>
 <td>フレームとともに署名が提供されたかどうか。</td>
 </tr>
 <tr>
-<td><strong>Signed evidence</strong></td>
+<td><strong>署名付き証拠</strong></td>
 <td>署名付き証拠エンベロープのサイズ。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>View raw evidence</strong> をクリックすると、元の署名値と署名付き証拠エンベロープが Base64 で表示されます。</p>
-<p><strong>Previous</strong> と <strong>Next</strong> を使って、バッチ内のフレームを移動できます。<strong>Batch position</strong> に現在の位置が表示されます。</p>
+<p><strong>生の証拠データを表示</strong> をクリックすると、元の署名値と署名付き証拠エンベロープが Base64 で表示されます。</p>
+<p><strong>前へ</strong> と <strong>次へ</strong> を使って、バッチ内のフレームを移動できます。<strong>バッチ内の位置</strong> に現在の位置が表示されます。</p>
 <h3 id="frame-preview">フレームプレビュー</h3>
-<p><strong>Frame preview</strong> は表示専用です。証拠の一部ではありません。サーバーは、JPEG と PNG のフレームについてプレビューを生成します。これには MJPEG カメラのビデオも含まれます。H.264 や H.265 などの他のコーデックでは、App はプレビューを利用できないと表示します。その場合も、メタデータと証拠は表示されます。</p>
+<p><strong>フレームプレビュー</strong> は表示専用です。証拠の一部ではありません。サーバーは、JPEG と PNG のフレームについてプレビューを生成します。これには MJPEG カメラのビデオも含まれます。H.264 や H.265 などの他のコーデックでは、App はプレビューを利用できないと表示します。その場合も、メタデータと証拠は表示されます。</p>
 <h2 id="view-a-merkle-proof">Merkle 証明を表示する</h2>
-<ol>
-<li>フレームを開きます。</li>
-<li><strong>Inspect Merkle proof</strong> をクリックします。</li>
-</ol>
-<p><strong>Inclusion path</strong> には、フレームのリーフからバッチのルートまでのパスが表示されます。ノードを選択すると、その詳細を確認できます。</p>
+<p>手順は、このページ上部のガイドにあります。 手順 6 と 7 でフレームの証明を開きます。</p>
+<p><strong>包含パス</strong> には、フレームのリーフからバッチのルートまでのパスが表示されます。ノードを選択すると、その詳細を確認できます。</p>
 <table>
 <thead>
 <tr>
@@ -5046,40 +5066,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Leaf input</strong></td>
-<td><strong>Leaf index · zero-based</strong>、<strong>Leaf hash · hexadecimal</strong>、および <strong>Signed evidence envelope</strong>。<strong>View raw evidence</strong> をクリックすると、エンベロープが Base64 で表示されます。</td>
+<td><strong>リーフ入力</strong></td>
+<td><strong>リーフインデックス · 0始まり</strong>、<strong>リーフハッシュ · 16進数</strong>、および <strong>署名付き証拠エンベロープ</strong>。<strong>生の証拠データを表示</strong> をクリックすると、エンベロープが Base64 で表示されます。</td>
 </tr>
 <tr>
-<td><strong>Sibling</strong></td>
-<td><strong>Sibling hash</strong> と <strong>Sibling position</strong> (現在のノードの左または右)。兄弟ノードは、ツリーの下から上の順に一覧表示されます。</td>
+<td><strong>兄弟</strong></td>
+<td><strong>兄弟ノードのハッシュ</strong> と <strong>兄弟ノードの位置</strong> (現在のノードの左または右)。兄弟ノードは、ツリーの下から上の順に一覧表示されます。</td>
 </tr>
 <tr>
-<td><strong>Intermediate node</strong></td>
+<td><strong>中間ノード</strong></td>
 <td>現在のパスが兄弟ノードと結合される点。証明にこのハッシュは含まれません。自分で計算します。</td>
 </tr>
 <tr>
-<td><strong>Stored root</strong></td>
-<td><strong>Root hash · hexadecimal</strong>、<strong>Algorithm</strong>、<strong>Leaf count</strong>、<strong>Batch ID</strong>。</td>
+<td><strong>保存済みルート</strong></td>
+<td><strong>ルートハッシュ · 16進数</strong>、<strong>アルゴリズム</strong>、<strong>リーフ数</strong>、<strong>バッチID</strong>。</td>
 </tr>
 </tbody>
 </table>
 <p>証明を自分でチェックするには:</p>
 <ol>
 <li>署名付き証拠エンベロープからリーフハッシュを計算します。</li>
-<li>兄弟ノードごとに、下から上へ親ハッシュを計算します。兄弟ノードは、<strong>Sibling position</strong> に示されたとおりに左または右に配置します。</li>
-<li>最終的なハッシュを <strong>Stored root</strong> と比較します。両者は等しくなければなりません。</li>
+<li>兄弟ノードごとに、下から上へ親ハッシュを計算します。兄弟ノードは、<strong>兄弟ノードの位置</strong> に示されたとおりに左または右に配置します。</li>
+<li>最終的なハッシュを <strong>保存済みルート</strong> と比較します。両者は等しくなければなりません。</li>
 </ol>
-<p><strong>Inspect Merkle proof</strong> は、バッチに属し、署名付き証拠を持つフレームでのみ利用できます。</p>
+<p><strong>マークル証明を確認</strong> は、バッチに属し、署名付き証拠を持つフレームでのみ利用できます。</p>
 <h2 id="delete-a-batch">バッチを削除する</h2>
 <p>バッチを削除すると、バッチのコミットメントと、バッチ内に保存されているすべてのフレームが削除されます。この操作は元に戻せません。エージェントは、削除されたバッチを再び作成することはできません。</p>
 <ol>
 <li>バッチを開きます。</li>
-<li><strong>Delete batch</strong> をクリックします。</li>
-<li>確認ダイアログで、バッチ ID と <strong>Agent DID</strong> を確認します。</li>
-<li><strong>Delete batch</strong> をクリックします。</li>
+<li><strong>バッチを削除</strong> をクリックします。</li>
+<li>確認ダイアログで、バッチ ID と <strong>エージェントDID</strong> を確認します。</li>
+<li><strong>バッチを削除</strong> をクリックします。</li>
 </ol>
 <p>サーバーが応答するまで、ウィンドウを開いたままにしてください。その後、バッチはリストから消えます。</p>
-<p>フレームリストから削除することもできます。<strong>View frames</strong> をクリックし、フレームを選択して、<strong>Delete selected</strong> をクリックします。コミット済みバッチを部分的に削除することはできません。バッチのすべてのフレームを選択する必要があり、バッチのコミットメントもそれらと一緒に削除されます。</p>
+<p>フレームリストから削除することもできます。<strong>フレームを表示</strong> をクリックし、フレームを選択して、<strong>選択項目を削除</strong> をクリックします。コミット済みバッチを部分的に削除することはできません。バッチのすべてのフレームを選択する必要があり、バッチのコミットメントもそれらと一緒に削除されます。</p>
 <p>コミット済みのルートとフレームの証拠は編集できません。</p>
 
 
@@ -5088,10 +5108,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5116,6 +5141,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

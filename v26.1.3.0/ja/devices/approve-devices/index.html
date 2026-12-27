@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4769,7 +4771,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4900,12 +4904,61 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="approve-revoke-and-re-verify-devices">デバイスの承認・失効・再検証</h1>
 <p>App で保留中のエージェントとアイデンティティを確認し、どのデバイスを信頼するかを決めます。</p>
-<p>デバイスは 2 段階で信頼されます。まず Edge Agent を承認し、次にそのエージェントが登録するアイデンティティを承認します。エージェントは <strong>Agents</strong> に、アイデンティティは <strong>Identities</strong> に一覧表示されます。</p>
+<ol>
+<li><strong>保留中を表示.</strong> <strong>エージェント</strong> に移動し、<strong>保留中</strong> を選択します。</li>
+<li><strong>エージェントを開く.</strong> エージェントを<span class="sg-d">クリック</span><span class="sg-p">タップ</span>して開きます。</li>
+<li><strong>エージェントを確認.</strong> <strong>一般情報</strong> にはアイデンティティとバージョンが、<strong>コンテキスト</strong> にはエージェントがリクエストとともに送信したハードウェアとネットワークの詳細が表示されます。</li>
+<li><strong>エージェントを承認.</strong> <span class="sg-d"><strong>承認</strong> をクリックします。</span><span class="sg-p"><strong>エージェントの操作</strong>、<strong>承認</strong> の順にタップします。</span></li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 2", "保留中: 1", "失効済み: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 承認済み"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · 承認済み"}]}]}},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 2", "保留中: 1", "失効済み: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "組織なし", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 保留中", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "保留中", "body": [
+    {"t": "tabs", "items": ["概要", "一般情報", "コンテキスト"], "on": 1, "hl": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "エージェントアイデンティティ", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "エージェントバージョン", "value": "v26.1.3.0"}]}],
+   "phone": {"body": [
+    {"t": "rows", "items": [{"label": "エージェントの操作"}]},
+    {"t": "rows", "items": [{"label": "概要"}, {"label": "一般情報", "hl": true}, {"label": "コンテキスト"}]}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "保留中", "body": [
+    {"t": "buttons", "items": [{"label": "承認", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "コンテキスト"], "on": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "エージェントアイデンティティ", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "エージェントバージョン", "value": "v26.1.3.0"}]}],
+   "phone": {"crumb": "エージェント   /   Line 01 Rover", "title": "エージェントの操作", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "承認", "hl": true}]}]}}
+]}
+</script>
+
+<p>デバイスは 2 段階で信頼されます。まず Edge Agent を承認し、次にそのエージェントが登録するアイデンティティを承認します。エージェントは <strong>エージェント</strong> に、アイデンティティは <strong>アイデンティティ</strong> に一覧表示されます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>Edge Agent がデバイス上で実行中で、お使いのサーバーを指している必要があります。<a href="../install-edge-agent/">Edge Agent をインストールする</a>を参照してください。</li>
@@ -4924,38 +4977,38 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Pending</strong></td>
+<td><strong>エージェント</strong></td>
+<td><strong>保留中</strong></td>
 <td>エージェントが登録を要求し、判断を待っています。</td>
-<td><strong>Approve</strong></td>
+<td><strong>承認</strong></td>
 </tr>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Approved</strong></td>
+<td><strong>エージェント</strong></td>
+<td><strong>承認済み</strong></td>
 <td>エージェントは信頼されています。</td>
-<td><strong>Reverify</strong>、<strong>Revoke</strong></td>
+<td><strong>再検証</strong>、<strong>失効</strong></td>
 </tr>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Revoked</strong></td>
+<td><strong>エージェント</strong></td>
+<td><strong>失効済み</strong></td>
 <td>信頼が取り消されました。このエージェントを再び承認することはできません。</td>
 <td>なし</td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Pending</strong></td>
+<td><strong>アイデンティティ</strong></td>
+<td><strong>保留中</strong></td>
 <td>アイデンティティがデバイスによって登録され、判断を待っています。</td>
-<td><strong>Approve</strong>、<strong>Reject</strong></td>
+<td><strong>承認</strong>、<strong>拒否</strong></td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Approved</strong></td>
+<td><strong>アイデンティティ</strong></td>
+<td><strong>承認済み</strong></td>
 <td>アイデンティティは信頼されています。</td>
-<td><strong>Reverify</strong>、<strong>Revoke</strong></td>
+<td><strong>再検証</strong>、<strong>失効</strong></td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Rejected</strong></td>
+<td><strong>アイデンティティ</strong></td>
+<td><strong>拒否済み</strong></td>
 <td>アイデンティティが保留中に拒否されたか、承認後に失効しました。</td>
 <td>なし</td>
 </tr>
@@ -4963,35 +5016,30 @@
 </table>
 <p>アイデンティティが取りうるすべての状態については、<a href="../identity-lifecycle/">アイデンティティのライフサイクル</a>を参照してください。</p>
 <h2 id="approve-a-pending-agent">保留中のエージェントを承認する</h2>
-<ol>
-<li><strong>Agents</strong> に移動し、<strong>Pending</strong> を選択します。</li>
-<li>エージェントをクリックして開きます。</li>
-<li>エージェントを確認します。<strong>General info</strong> にはアイデンティティとバージョンが、<strong>Context</strong> にはエージェントがリクエストとともに送信したハードウェアとネットワークの詳細が表示されます。</li>
-<li><strong>Approve</strong> をクリックします。</li>
-</ol>
-<p>エージェントは <strong>Approved</strong> リストに移動します。デバイスは、エージェントの次回のチェックイン時に承認されたことを知ります。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>エージェントは <strong>承認済み</strong> リストに移動します。デバイスは、エージェントの次回のチェックイン時に承認されたことを知ります。</p>
 <h2 id="approve-or-reject-an-identity">アイデンティティを承認または拒否する</h2>
 <ol>
-<li><strong>Identities</strong> に移動し、<strong>Pending</strong> を選択します。</li>
+<li><strong>アイデンティティ</strong> に移動し、<strong>保留中</strong> を選択します。</li>
 <li>アイデンティティをクリックして開きます。</li>
-<li><strong>General info</strong> と <strong>Context</strong> を確認します。<strong>Agent Identity</strong> には、どのエージェントが登録したかが表示されます。</li>
-<li>任意: 承認を自分の Scurid Server にのみ記録するには、<strong>Store locally</strong> を選択します。</li>
-<li><strong>Approve</strong> をクリックするか、<strong>Reject</strong> をクリックしてから <strong>Confirm</strong> をクリックします。</li>
+<li><strong>一般情報</strong> と <strong>コンテキスト</strong> を確認します。<strong>エージェントアイデンティティ</strong> には、どのエージェントが登録したかが表示されます。</li>
+<li>任意: 承認を自分の Scurid Server にのみ記録するには、<strong>ローカルに保存</strong> を選択します。</li>
+<li><strong>承認</strong> をクリックするか、<strong>拒否</strong> をクリックしてから <strong>確認</strong> をクリックします。</li>
 </ol>
-<p>承認されたアイデンティティは <strong>Approved</strong> リストに移動します。拒否されたアイデンティティは <strong>Rejected</strong> リストに移動し、再び承認することはできません。</p>
+<p>承認されたアイデンティティは <strong>承認済み</strong> リストに移動します。拒否されたアイデンティティは <strong>拒否済み</strong> リストに移動し、再び承認することはできません。</p>
 <p>エージェントが、エージェントあたりのアイデンティティ数に上限のある組織に属している場合、App は承認時に上限を確認します。</p>
 <ul>
-<li>承認によってエージェントの残り枠の大部分を使うことになる場合、App は <strong>Identity budget warning</strong> を表示します。続行するには <strong>Approve</strong> をクリックします。</li>
+<li>承認によってエージェントの残り枠の大部分を使うことになる場合、App は <strong>アイデンティティ予算の警告</strong> を表示します。続行するには <strong>承認</strong> をクリックします。</li>
 <li>エージェントが上限に達している場合、承認は拒否されます。</li>
 </ul>
 <p>上限を変更するには、<a href="../../app/organisation/">組織</a>を参照してください。</p>
 <h2 id="approve-or-revoke-in-bulk">一括で承認または失効させる</h2>
 <p>複数のエージェントまたはアイデンティティをまとめて操作できます。</p>
 <ol>
-<li><strong>Agents</strong> または <strong>Identities</strong> に移動します。</li>
-<li>エントリを承認する場合は <strong>Pending</strong> を、失効させる場合は <strong>Approved</strong> を選択します。</li>
+<li><strong>エージェント</strong> または <strong>アイデンティティ</strong> に移動します。</li>
+<li>エントリを承認する場合は <strong>保留中</strong> を、失効させる場合は <strong>承認済み</strong> を選択します。</li>
 <li>対象にする各エントリのチェックボックスを選択します。選択した件数がバーに表示されます。</li>
-<li>バーの <strong>Approve</strong> または <strong>Revoke</strong> をクリックします。</li>
+<li>バーの <strong>承認</strong> または <strong>失効</strong> をクリックします。</li>
 <li>ダイアログで確定します。</li>
 </ol>
 <p>進行状況パネルに、処理済みのエントリ数が表示されます。アイデンティティ枠のチェックは一括承認にも適用されます。</p>
@@ -5002,25 +5050,25 @@
 <p>失効は元に戻せません。失効したエージェントやアイデンティティを再び承認することはできません。</p>
 </div>
 <ol>
-<li><strong>Agents</strong> または <strong>Identities</strong> に移動し、<strong>Approved</strong> を選択します。</li>
+<li><strong>エージェント</strong> または <strong>アイデンティティ</strong> に移動し、<strong>承認済み</strong> を選択します。</li>
 <li>エントリをクリックして開きます。</li>
-<li><strong>Revoke</strong> をクリックします。</li>
-<li><strong>Confirm</strong> をクリックします。</li>
+<li><strong>失効</strong> をクリックします。</li>
+<li><strong>確認</strong> をクリックします。</li>
 </ol>
-<p>失効したエージェントは <strong>Revoked</strong> リストに移動します。失効したアイデンティティは <strong>Rejected</strong> リストに移動します。</p>
+<p>失効したエージェントは <strong>失効済み</strong> リストに移動します。失効したアイデンティティは <strong>拒否済み</strong> リストに移動します。</p>
 <h2 id="re-verify-a-device">デバイスを再検証する</h2>
 <p>再検証では、承認済みのエージェントまたはアイデンティティをもう一度確認し、最終検証時刻を更新します。</p>
 <ol>
-<li><strong>Agents</strong> または <strong>Identities</strong> に移動し、<strong>Approved</strong> を選択します。</li>
+<li><strong>エージェント</strong> または <strong>アイデンティティ</strong> に移動し、<strong>承認済み</strong> を選択します。</li>
 <li>エントリをクリックして開きます。</li>
-<li><strong>Reverify</strong> をクリックします。</li>
+<li><strong>再検証</strong> をクリックします。</li>
 </ol>
-<p><strong>General info</strong> の <strong>Last Verified</strong> に新しい時刻が表示されます。</p>
+<p><strong>一般情報</strong> の <strong>最終検証</strong> に新しい時刻が表示されます。</p>
 <h2 id="approve-automatically">自動で承認する</h2>
 <p>すでに承認したエージェントから届くデバイスアイデンティティを、手動で確認せずにサーバーに承認させることができます。エージェント自体は、必ず人が承認します。</p>
 <ol>
-<li><strong>Settings &gt; Identity</strong> に移動します。</li>
-<li><strong>Auto Approve</strong> をオンにします。</li>
+<li><strong>設定 &gt; アイデンティティ</strong> に移動します。</li>
+<li><strong>自動承認</strong> をオンにします。</li>
 </ol>
 <p>この設定がオンの間、承認済みエージェントからの新しいアイデンティティは、届いた時点で承認されます。この設定はデフォルトでオフです。<a href="../../app/autonomousDeviceOnboarding/">デバイスを自動でオンボーディングする</a>を参照してください。</p>
 <h2 id="see-also">関連項目</h2>
@@ -5037,10 +5085,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5065,6 +5118,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

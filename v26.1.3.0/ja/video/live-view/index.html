@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4712,7 +4714,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4794,31 +4798,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="watch-live-video">ライブビデオを見る</h1>
+<p>App からエージェントのカメラのライブ映像を見ます。</p>
+<ol>
+<li><strong>デバイスデータを開く.</strong> App で <strong>デバイスデータ</strong> を開きます。</li>
+<li><strong>エージェントを選ぶ.</strong> <strong>エージェント</strong> で、カメラを所有するエージェントを選択します。</li>
+<li><strong>ライブビューを開く.</strong> <strong>ライブビュー</strong> タブを開きます。</li>
+<li><strong>利用可能か確認.</strong> <strong>Appでの再生</strong> に <strong>利用可能</strong> と表示されていることを確認します。</li>
+<li><strong>ライブ再生.</strong> <strong>ライブ再生</strong> をクリックします。プレーヤーに <strong>安全に接続中…</strong> と表示され、続いて <strong>安全な再生</strong> とライブビデオが表示されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "select", "label": "エージェント", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 0, "hl": 2}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "Appでの再生", "value": "利用可能", "hl": true}, {"label": "サードパーティアクセス", "value": "配信していません"}]}, {"t": "text", "text": "ライブ映像を表示できます", "muted": true}, {"t": "buttons", "items": [{"label": "ライブ再生", "primary": true}, {"label": "ソース設定"}, {"label": "パブリッシャーの状態"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [{"t": "tabs", "items": ["映像バッチ", "録画セッション", "ライブビュー", "データベースエントリ"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "Appでの再生", "value": "利用可能"}, {"label": "サードパーティアクセス", "value": "配信していません"}]}, {"t": "text", "text": "ライブ映像を表示できます", "muted": true}, {"t": "buttons", "items": [{"label": "ライブ再生", "primary": true, "hl": true}, {"label": "ソース設定"}, {"label": "パブリッシャーの状態"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>App からエージェントのカメラのライブ映像を見ます。App が再生するのは、Scurid Server がエージェントから受信して検証したビデオであり、カメラへの直接接続ではありません。数秒の遅延が生じます。</p>
+<p>App が再生するのは、Scurid Server がエージェントから受信して検証したビデオであり、カメラへの直接接続ではありません。数秒の遅延が生じます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
-<li>カメラが接続され、<strong>Enable camera capture</strong> と <strong>Forward captured video</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
+<li>カメラが接続され、<strong>カメラキャプチャを有効にする</strong> と <strong>キャプチャした映像を転送する</strong> の両方がオンになっていること。<a href="../camera-setup/">カメラを接続する</a>を参照してください。</li>
 <li>Scurid Server が RTSPS リスナーを有効にして実行されていて、お使いのコンピューターからアドバタイズされたアドレスとポートに到達できること。<a href="../rtsps-access/#server-flags">サーバーフラグ</a>を参照してください。</li>
 <li>カメラが H.264、H.265、または MJPEG を使用していること。</li>
 </ul>
 <h2 id="start-live-view">ライブビューを開始する</h2>
-<ol>
-<li>App で <strong>Device Data</strong> を開きます。</li>
-<li><strong>Agent</strong> で、カメラを所有するエージェントを選択します。</li>
-<li><strong>Live view</strong> タブを開きます。</li>
-<li><strong>App playback</strong> に <strong>Available</strong> と表示されていることを確認します。</li>
-<li><strong>Play live</strong> をクリックします。</li>
-</ol>
-<p>プレーヤーに <strong>Connecting securely…</strong> と表示され、続いて <strong>Secure playback</strong> とライブビデオが表示されます。再生を終了するには <strong>Stop</strong> をクリックします。</p>
-<p>サーバーは、5 時間後に再生接続を閉じます。続けるには <strong>Reconnect</strong> をクリックします。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>再生を終了するには <strong>停止</strong> をクリックします。</p>
+<p>サーバーは、5 時間後に再生接続を閉じます。続けるには <strong>再接続</strong> をクリックします。</p>
 <h3 id="if-live-view-is-not-available">ライブビューを利用できない場合</h3>
 <table>
 <thead>
@@ -4829,39 +4849,39 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>App playback</strong> に <strong>Not serving</strong> と表示され、メッセージ <strong>The server is not currently serving live video.</strong> が表示される</td>
-<td>サーバーにこのエージェントの現在のライブビデオがないか、RTSPS リスナーが有効になっていません。エージェントがオンラインであること、キャプチャと転送がオンであること、サーバーフラグが設定されていることを確認します。その後、<strong>Refresh source</strong> をクリックします。</td>
+<td><strong>Appでの再生</strong> に <strong>配信していません</strong> と表示され、メッセージ <strong>サーバーは現在ライブ映像を配信していません。</strong> が表示される</td>
+<td>サーバーにこのエージェントの現在のライブビデオがないか、RTSPS リスナーが有効になっていません。エージェントがオンラインであること、キャプチャと転送がオンであること、サーバーフラグが設定されていることを確認します。その後、<strong>ソースを更新</strong> をクリックします。</td>
 </tr>
 <tr>
-<td><strong>Live source unavailable</strong></td>
-<td>App がソースを読み込めませんでした。<strong>Refresh source</strong> をクリックします。</td>
+<td><strong>ライブソースを利用できません</strong></td>
+<td>App がソースを読み込めませんでした。<strong>ソースを更新</strong> をクリックします。</td>
 </tr>
 <tr>
-<td><strong>This stream uses an unsupported codec. H.264, H.265 and MJPEG are supported.</strong></td>
+<td><strong>このストリームはサポートされていないコーデックを使用しています。H.264、H.265、MJPEGに対応しています。</strong></td>
 <td>カメラが、再生できないコーデックを送信しています。カメラのコーデックを変更します。</td>
 </tr>
 <tr>
-<td><strong>The server certificate could not be verified. Playback stopped.</strong></td>
+<td><strong>サーバー証明書を検証できませんでした。再生を停止しました。</strong></td>
 <td>App が、アドバタイズされた RTSPS アドレスで提示された証明書を信頼していません。アドバタイズされたホスト名がサーバー証明書と一致していることを確認します。<a href="../rtsps-access/#server-flags">サーバーフラグ</a>を参照してください。</td>
 </tr>
 <tr>
-<td><strong>No video arrived. Reconnect to try again.</strong></td>
-<td><strong>Reconnect</strong> をクリックします。繰り返し発生する場合は、エージェントがビデオの転送を続けていることを確認します。</td>
+<td><strong>映像が届きませんでした。再接続してもう一度お試しください。</strong></td>
+<td><strong>再接続</strong> をクリックします。繰り返し発生する場合は、エージェントがビデオの転送を続けていることを確認します。</td>
 </tr>
 <tr>
-<td>タブの名前が <strong>Live view · Coming soon!</strong> になっている</td>
+<td>タブの名前が <strong>ライブビュー · 近日公開</strong> になっている</td>
 <td>この App のビルドには、ライブ再生が含まれていません。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Live view</strong> タブには、次の項目も表示されます。</p>
+<p><strong>ライブビュー</strong> タブには、次の項目も表示されます。</p>
 <ul>
-<li><strong>Third-party access</strong>: 別のシステムがこのビデオを取得できるかどうか。<a href="../rtsps-access/">別のシステムにアクセスを許可する</a>を参照してください。</li>
-<li><strong>App source · RTSPS</strong>: App が再生に使用するアドレス。</li>
-<li><strong>Source settings</strong>: 他のシステム向けのアクセス設定を開きます。</li>
+<li><strong>サードパーティアクセス</strong>: 別のシステムがこのビデオを取得できるかどうか。<a href="../rtsps-access/">別のシステムにアクセスを許可する</a>を参照してください。</li>
+<li><strong>Appソース · RTSPS</strong>: App が再生に使用するアドレス。</li>
+<li><strong>ソース設定</strong>: 他のシステム向けのアクセス設定を開きます。</li>
 </ul>
 <h2 id="publisher-status">パブリッシャーの状態</h2>
-<p><strong>Live view</strong> タブで <strong>Publisher status</strong> をクリックすると、サーバーがこのエージェントのビデオを別の RTSP サーバーにプッシュしているかどうかを確認できます。ダイアログは <strong>Publisher</strong> タブで開き、そこで状態を確認したり、配信先を変更したりできます。</p>
+<p><strong>ライブビュー</strong> タブで <strong>パブリッシャーの状態</strong> をクリックすると、サーバーがこのエージェントのビデオを別の RTSP サーバーにプッシュしているかどうかを確認できます。ダイアログは <strong>パブリッシャー</strong> タブで開き、そこで状態を確認したり、配信先を変更したりできます。</p>
 <p>各状態の意味については、<a href="../publish/#publisher-status">別の RTSP サーバーに配信する</a>を参照してください。</p>
 
 
@@ -4870,10 +4890,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4898,6 +4923,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

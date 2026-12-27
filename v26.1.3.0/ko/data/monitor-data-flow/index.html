@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2071,7 +2073,7 @@
   <a href="#open-data-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Data flow 열기
+        데이터 흐름 열기
       
     </span>
   </a>
@@ -4742,7 +4744,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4764,7 +4768,7 @@
   <a href="#open-data-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Data flow 열기
+        데이터 흐름 열기
       
     </span>
   </a>
@@ -4851,23 +4855,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-data-flow">데이터 흐름 모니터링</h1>
+<p>각 에이전트의 데이터가 서버와 구독자에게 도달하고 있는지, 도달하지 않는다면 어디에서 지연되고 있는지 확인합니다.</p>
+<ol>
+<li><strong>디바이스 데이터 열기.</strong> <strong>데이터 &gt; 디바이스 데이터</strong>를 엽니다.</li>
+<li><strong>데이터 흐름 열기.</strong> <strong>데이터 흐름</strong> 탭을 선택합니다.</li>
+<li><strong>에이전트로 필터링.</strong> 에이전트 하나만 표시하려면 <strong>에이전트</strong>에서 해당 에이전트를 선택합니다. 기본값은 <strong>모든 에이전트</strong>입니다.</li>
+<li><strong>스트림 열기.</strong> 스트림을 클릭하면 에이전트에서 각 구독자까지 레코드를 따라갈 수 있습니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 0, "hl": 3}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 3},
+    {"t": "select", "label": "에이전트", "value": "모든 에이전트", "hl": true},
+    {"t": "text", "text": "스트림", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "정상 흐름"},
+      {"label": "Inspection arm · my_sensor v1", "value": "유휴"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [
+    {"t": "tabs", "items": ["영상 배치", "데이터베이스 항목", "MQTT 전달", "데이터 흐름"], "on": 3},
+    {"t": "select", "label": "에이전트", "value": "모든 에이전트"},
+    {"t": "text", "text": "스트림", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "정상 흐름", "hl": true},
+      {"label": "Inspection arm · my_sensor v1", "value": "유휴"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
 </div>
-<p>각 에이전트의 데이터가 서버와 구독자에게 도달하고 있는지, 도달하지 않는다면 어디에서 지연되고 있는지 확인합니다.</p>
 <p>데이터 흐름은 대상이 MQTT인 에이전트를 다룹니다. <strong>스트림</strong>은 한 에이전트가 데이터 구조의 한 버전으로 보내는 레코드의 모음입니다. 데이터를 데이터베이스에 저장하는 에이전트는 <a href="../view-device-data/">저장된 디바이스 데이터 보기</a>를 참조하세요.</p>
-<h2 id="open-data-flow">Data flow 열기</h2>
+<h2 id="open-data-flow">데이터 흐름 열기</h2>
 <p>관리자 권한이 필요합니다.</p>
-<ol>
-<li><strong>Data &gt; Device Data</strong>를 엽니다.</li>
-<li><strong>Data flow</strong> 탭을 선택합니다.</li>
-<li>에이전트 하나만 표시하려면 <strong>Agent</strong>에서 해당 에이전트를 선택합니다. 기본값은 <strong>All agents</strong>입니다.</li>
-</ol>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
 <p>이 화면은 열려 있는 동안 자동으로 새로 고쳐집니다. 상단의 타일은 표시된 스트림을 요약합니다.</p>
 <table>
 <thead>
@@ -4878,25 +4911,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Streams</strong></td>
+<td><strong>스트림</strong></td>
 <td>스트림 수와 그중 흐름 중, 버퍼링 중, 유휴 상태인 스트림 수입니다.</td>
 </tr>
 <tr>
-<td><strong>Need attention</strong></td>
+<td><strong>조치 필요</strong></td>
 <td>조치가 필요한 상태의 스트림입니다. 정체, 아웃박스 가득 참, 거부 중, 지연, 오프라인 또는 만료 임박 상태가 해당합니다.</td>
 </tr>
 <tr>
-<td><strong>Stored · 24 h</strong></td>
+<td><strong>저장됨 · 24시간</strong></td>
 <td>최근 24시간 동안 서버가 저장한 레코드 수와 페이로드 바이트입니다.</td>
 </tr>
 <tr>
-<td><strong>Waiting on agents</strong></td>
+<td><strong>에이전트에서 대기 중</strong></td>
 <td>에이전트의 아웃박스에 있으며 서버가 아직 확인하지 않은 레코드입니다.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="stream-states">스트림 상태</h2>
-<p><strong>Streams</strong> 목록의 각 스트림에는 하나의 상태가 있습니다. 여러 상태가 해당하면 App은 이 표에서 가장 먼저 나오는 상태를 표시합니다.</p>
+<p><strong>스트림</strong> 목록의 각 스트림에는 하나의 상태가 있습니다. 여러 상태가 해당하면 App은 이 표에서 가장 먼저 나오는 상태를 표시합니다.</p>
 <table>
 <thead>
 <tr>
@@ -4907,47 +4940,47 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Outbox full</strong></td>
+<td><strong>아웃박스 가득 참</strong></td>
 <td>에이전트의 아웃박스가 95% 이상 찼습니다. 에이전트가 디바이스의 새 데이터를 거부합니다.</td>
 <td>에이전트가 밀린 레코드를 업로드할 수 있도록 서버 연결을 복구합니다.</td>
 </tr>
 <tr>
-<td><strong>Stalled at agent</strong></td>
+<td><strong>에이전트에서 정체</strong></td>
 <td>레코드가 에이전트에서 대기 중인데 서버가 5분 동안 하나도 확인하지 않았거나, 레코드가 대기 중인 상태에서 에이전트가 보고를 중단했습니다.</td>
 <td>에이전트가 실행 중이고 서버에 연결할 수 있는지 확인합니다.</td>
 </tr>
 <tr>
-<td><strong>Rejecting</strong></td>
+<td><strong>거부 중</strong></td>
 <td>최근 5분 동안 레코드가 거부되었습니다. 서버가 거부했거나(서명, 데이터 구조, 또는 서명이 필수인데 서명되지 않은 경우), 행이 데이터 구조에 맞지 않아 에이전트가 거부한 경우입니다.</td>
-<td>디바이스가 전송하는 내용을 에이전트의 <a href="../schemas/">데이터 구조</a> 및 <strong>Sign records</strong> 설정과 비교합니다.</td>
+<td>디바이스가 전송하는 내용을 에이전트의 <a href="../schemas/">데이터 구조</a> 및 <strong>레코드 서명</strong> 설정과 비교합니다.</td>
 </tr>
 <tr>
-<td><strong>Retention at risk</strong></td>
+<td><strong>보존 기한 임박</strong></td>
 <td>구독자의 가장 오래된 대기 레코드가 보존 기간의 80%를 사용했습니다. 구독자가 따라잡지 못하면 읽히지 않은 채 만료됩니다.</td>
 <td>구독자를 다시 온라인 상태로 만들거나, 새 레코드에 대해 <a href="../mqtt/delivery-and-retention/#set-the-retention-period">보존 기간을 연장</a>합니다.</td>
 </tr>
 <tr>
-<td><strong>Subscriber offline</strong></td>
+<td><strong>구독자 오프라인</strong></td>
 <td>구독자의 연결이 끊겼고 레코드가 구독자를 기다리고 있습니다.</td>
 <td>구독자의 MQTT 클라이언트를 다시 연결합니다.</td>
 </tr>
 <tr>
-<td><strong>Subscriber lagging</strong></td>
+<td><strong>구독자 지연</strong></td>
 <td>연결된 구독자가 5분 넘게 뒤처져 있습니다.</td>
 <td>클라이언트가 메시지를 확인 응답하고 전송 속도를 따라가는지 확인합니다.</td>
 </tr>
 <tr>
-<td><strong>Buffering on agent</strong></td>
+<td><strong>에이전트에서 버퍼링 중</strong></td>
 <td>레코드가 에이전트의 아웃박스에서 대기 중이며 업로드가 진행되고 있습니다.</td>
 <td>없습니다. 장애 이후에는 정상적인 상태입니다.</td>
 </tr>
 <tr>
-<td><strong>Flowing</strong></td>
+<td><strong>정상 흐름</strong></td>
 <td>최근 5분 동안 레코드가 도착했고 위의 어느 상태에도 해당하지 않습니다.</td>
 <td>없습니다.</td>
 </tr>
 <tr>
-<td><strong>Idle</strong></td>
+<td><strong>유휴</strong></td>
 <td>대기 중인 레코드가 없고 5분 동안 도착한 레코드도 없습니다.</td>
 <td>데이터가 와야 하는 상황이 아니라면 없습니다.</td>
 </tr>
@@ -4965,24 +4998,24 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent</strong></td>
+<td><strong>에이전트</strong></td>
 <td>에이전트의 아웃박스에서 대기 중인 레코드 수, 가장 오래된 레코드의 경과 시간, 아웃박스 사용률입니다. 아웃박스를 보고하지 않는 에이전트에는 <em>no report from this agent</em>가 표시됩니다.</td>
 </tr>
 <tr>
-<td><strong>Server</strong></td>
+<td><strong>서버</strong></td>
 <td>최근 5분 동안의 초당 저장 레코드 수, 최근 24시간 동안 저장된 레코드 수, 거부된 레코드 수입니다.</td>
 </tr>
 <tr>
-<td><strong>Data log</strong></td>
+<td><strong>데이터 로그</strong></td>
 <td>서버가 현재 구독자를 위해 보관 중인 레코드 수, 가장 오래된 레코드의 경과 시간, 보존 기간입니다.</td>
 </tr>
 <tr>
-<td><strong>Subscribers</strong></td>
+<td><strong>구독자</strong></td>
 <td>이 에이전트의 구독자 수와 그중 최신 상태인 구독자 수, 오프라인인 구독자 수입니다.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Subscribers</strong> 카드에는 스트림의 각 구독자가 배지와 함께 나열됩니다.</p>
+<p><strong>구독자</strong> 카드에는 스트림의 각 구독자가 배지와 함께 나열됩니다.</p>
 <table>
 <thead>
 <tr>
@@ -4992,27 +5025,27 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>최신 상태</strong></td>
 <td>연결되어 있으며 저장된 모든 레코드를 확인 응답했습니다.</td>
 </tr>
 <tr>
-<td><strong>Behind</strong></td>
+<td><strong>지연</strong></td>
 <td>연결되어 있지만 아직 확인 응답하지 않은 레코드가 있습니다. 해당 행에 레코드 수와 가장 오래된 레코드의 만료 시점이 표시됩니다.</td>
 </tr>
 <tr>
-<td><strong>Offline</strong></td>
+<td><strong>오프라인</strong></td>
 <td>연결되어 있지 않습니다.</td>
 </tr>
 </tbody>
 </table>
 <p>각 행에는 구독자가 확인 응답한 가장 높은 <code>seq</code>, 전달 속도, 확인 응답이 없어 다시 전송된 레코드 수도 표시됩니다.</p>
-<p><strong>Records stored</strong> 차트는 최근 <strong>2 days</strong>, <strong>7 days</strong> 또는 <strong>30 days</strong> 동안 저장된 레코드를 보여 줍니다. 그 아래에는 최근 24시간의 합계, 즉 저장된 레코드, 거부된 레코드, 두 번 전송된 레코드 수가 표시됩니다. 두 번 전송된 레코드는 에이전트가 재연결 후 다시 업로드한 중복 레코드이며, 서버가 이를 버립니다.</p>
+<p><strong>저장된 레코드</strong> 차트는 최근 <strong>2일</strong>, <strong>7일</strong> 또는 <strong>30일</strong> 동안 저장된 레코드를 보여 줍니다. 그 아래에는 최근 24시간의 합계, 즉 저장된 레코드, 거부된 레코드, 두 번 전송된 레코드 수가 표시됩니다. 두 번 전송된 레코드는 에이전트가 재연결 후 다시 업로드한 중복 레코드이며, 서버가 이를 버립니다.</p>
 <h2 id="subscriber-delivery">구독자 전달</h2>
-<p><strong>MQTT delivery</strong> 탭은 같은 데이터를 구독자의 관점에서 보여 줍니다.</p>
+<p><strong>MQTT 전달</strong> 탭은 같은 데이터를 구독자의 관점에서 보여 줍니다.</p>
 <ol>
-<li><strong>Data &gt; Device Data</strong>를 엽니다.</li>
-<li><strong>MQTT delivery</strong> 탭을 선택합니다.</li>
-<li><strong>Subscriber</strong>에서 구독자를 선택합니다.</li>
+<li><strong>데이터 &gt; 디바이스 데이터</strong>를 엽니다.</li>
+<li><strong>MQTT 전달</strong> 탭을 선택합니다.</li>
+<li><strong>구독자</strong>에서 구독자를 선택합니다.</li>
 </ol>
 <p>헤더에는 구독자의 연결 여부와 인증서 상태가 표시되며, 연결된 구독자의 경우 주소와 MQTT 버전도 표시됩니다.</p>
 <table>
@@ -5024,28 +5057,28 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Last delivered</strong></td>
+<td><strong>마지막 전달</strong></td>
 <td>구독자가 마지막으로 레코드를 확인 응답한 시점입니다.</td>
 </tr>
 <tr>
-<td><strong>Waiting</strong></td>
+<td><strong>대기 중</strong></td>
 <td>구독자를 위해 저장되었지만 구독자가 아직 확인 응답하지 않은 레코드입니다.</td>
 </tr>
 <tr>
-<td><strong>Today</strong></td>
+<td><strong>오늘</strong></td>
 <td>UTC 자정 이후 확인 응답된 레코드 수와 페이로드 바이트입니다.</td>
 </tr>
 <tr>
-<td><strong>Rate</strong></td>
+<td><strong>속도</strong></td>
 <td>최근 5분 동안의 초당 레코드 수입니다.</td>
 </tr>
 <tr>
-<td><strong>Skipped</strong></td>
+<td><strong>건너뜀</strong></td>
 <td>먼저 만료되었거나 업로드 시 거부되어 구독자가 받지 못한 레코드 수이며, 서버가 시작된 이후부터 집계됩니다.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Recent data</strong>에는 구독자의 에이전트가 보낸 최신 레코드가 최신순으로 나열됩니다. 각 레코드에는 캡처 시간, 에이전트, 데이터 구조, <code>seq</code>, 페이로드가 두 개의 배지와 함께 표시됩니다.</p>
+<p><strong>최근 데이터</strong>에는 구독자의 에이전트가 보낸 최신 레코드가 최신순으로 나열됩니다. 각 레코드에는 캡처 시간, 에이전트, 데이터 구조, <code>seq</code>, 페이로드가 두 개의 배지와 함께 표시됩니다.</p>
 <table>
 <thead>
 <tr>
@@ -5055,21 +5088,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Verified</strong>, <strong>Unsigned</strong> 또는 <strong>Signature invalid</strong></td>
+<td><strong>확인됨</strong>, <strong>서명 없음</strong> 또는 <strong>서명이 유효하지 않음</strong></td>
 <td>레코드의 서명을 검사한 결과입니다.</td>
 </tr>
 <tr>
-<td><strong>Delivered</strong> 또는 <strong>Waiting</strong></td>
+<td><strong>전달됨</strong> 또는 <strong>대기 중</strong></td>
 <td>구독자가 레코드를 확인 응답했는지 여부입니다.</td>
 </tr>
 </tbody>
 </table>
 <p>레코드를 클릭하면 전체 페이로드와 토픽을 볼 수 있습니다.</p>
 <h2 id="one-agents-delivery">한 에이전트의 전달</h2>
-<p>데이터 대상이 MQTT인 에이전트의 경우, 에이전트의 <strong>Overview</strong> 탭에서 디바이스에서 각 구독자까지 레코드가 이동하는 과정을 볼 수 있습니다. 이 탭에서는 구독자를 <strong>Customer systems</strong>라고 부릅니다.</p>
+<p>데이터 대상이 MQTT인 에이전트의 경우, 에이전트의 <strong>개요</strong> 탭에서 디바이스에서 각 구독자까지 레코드가 이동하는 과정을 볼 수 있습니다. 이 탭에서는 구독자를 <strong>고객 시스템</strong>라고 부릅니다.</p>
 <ol>
-<li><strong>Devices &gt; Agents</strong>를 열고 에이전트를 선택합니다.</li>
-<li><strong>Overview</strong> 탭을 선택합니다.</li>
+<li><strong>디바이스 &gt; 에이전트</strong>를 열고 에이전트를 선택합니다.</li>
+<li><strong>개요</strong> 탭을 선택합니다.</li>
 </ol>
 <p>탭은 열려 있는 동안 10초마다 새로 고쳐집니다. 다음 세 가지 보기 중 하나를 표시합니다.</p>
 <table>
@@ -5082,25 +5115,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Data is flowing.</strong> 또는 <strong>Online, no new data.</strong></td>
+<td><strong>데이터가 전송되고 있습니다.</strong> 또는 <strong>온라인 상태이며 새 데이터가 없습니다.</strong></td>
 <td>에이전트가 온라인입니다. 서버가 최근 1분 안에 해당 에이전트의 레코드를 저장했거나, 에이전트가 최근 90초 안에 아웃박스를 보고했습니다.</td>
-<td><strong>Now</strong>(초당 저장된 레코드 수), <strong>Delivered today</strong>, <strong>Waiting</strong>(에이전트와 서버에 있는 레코드의 합계). 그 아래에 에이전트에서 서버를 거쳐 각 구독자에 이르는 경로, <strong>Streams</strong> 목록, <strong>Stored · last 24 hours</strong>.</td>
+<td><strong>현재</strong>(초당 저장된 레코드 수), <strong>오늘 전송됨</strong>, <strong>대기 중</strong>(에이전트와 서버에 있는 레코드의 합계). 그 아래에 에이전트에서 서버를 거쳐 각 구독자에 이르는 경로, <strong>스트림</strong> 목록, <strong>저장됨 · 최근 24시간</strong>.</td>
 </tr>
 <tr>
-<td><em>N</em> <strong>records not yet delivered.</strong></td>
+<td><strong>레코드 <em>N</em>개가 아직 전송되지 않았습니다.</strong></td>
 <td>에이전트가 오프라인이고 에이전트나 서버에 레코드가 대기 중입니다.</td>
-<td><strong>On the device</strong>와 <strong>On the server</strong>(각 위치에서 대기 중인 레코드), <strong>Expires</strong>(첫 번째 대기 레코드가 만료될 때까지 남은 시간). 그 아래에 에이전트와 각 구독자별로 레코드가 대기 중인 위치.</td>
+<td><strong>디바이스</strong>와 <strong>서버</strong>(각 위치에서 대기 중인 레코드), <strong>만료</strong>(첫 번째 대기 레코드가 만료될 때까지 남은 시간). 그 아래에 에이전트와 각 구독자별로 레코드가 대기 중인 위치.</td>
 </tr>
 <tr>
-<td><strong>All caught up.</strong></td>
+<td><strong>모두 전송되었습니다.</strong></td>
 <td>에이전트가 오프라인이고 대기 중인 레코드가 없습니다.</td>
-<td><strong>Stored · last 24 hours</strong>, <strong>Last record stored</strong>, <strong>Customer systems</strong>, <strong>Kept for customers</strong>(보존 기간).</td>
+<td><strong>저장됨 · 최근 24시간</strong>, <strong>마지막으로 저장된 레코드</strong>, <strong>고객 시스템</strong>, <strong>고객용 보관 기간</strong>(보존 기간).</td>
 </tr>
 </tbody>
 </table>
-<p>두 오프라인 보기에는 유실된(<strong>lost</strong>) 레코드 수도 표시됩니다. 레코드는 서버가 확인하기 전에 에이전트가 버렸을 때, 아웃박스가 가득 차서 에이전트가 거부했을 때, 또는 먼저 만료되었거나 업로드 시 서버가 거부하여 구독자가 더 이상 받을 수 없을 때 유실됩니다.</p>
+<p>두 오프라인 보기에는 유실된(<strong>손실</strong>) 레코드 수도 표시됩니다. 레코드는 서버가 확인하기 전에 에이전트가 버렸을 때, 아웃박스가 가득 차서 에이전트가 거부했을 때, 또는 먼저 만료되었거나 업로드 시 서버가 거부하여 구독자가 더 이상 받을 수 없을 때 유실됩니다.</p>
 <h2 id="alerts">경고</h2>
-<p>서버는 스트림이 다음 조건 중 하나에 들어가면 경고를 발생시키고, 조건이 끝나면 경고를 해제합니다. 각 변경 사항은 Scurid App에 알림으로 한 번 표시되며, 출처는 <strong>Device Data</strong>입니다.</p>
+<p>서버는 스트림이 다음 조건 중 하나에 들어가면 경고를 발생시키고, 조건이 끝나면 경고를 해제합니다. 각 변경 사항은 Scurid App에 알림으로 한 번 표시되며, 출처는 <strong>디바이스 데이터</strong>입니다.</p>
 <table>
 <thead>
 <tr>
@@ -5111,33 +5144,33 @@
 </thead>
 <tbody>
 <tr>
-<td><em>Agent</em> stopped uploading</td>
+<td><em>에이전트</em>의 업로드가 중지되었습니다</td>
 <td>레코드가 에이전트에서 대기 중인데 5분 동안 하나도 확인되지 않았습니다.</td>
-<td><em>Agent</em> is uploading again</td>
+<td><em>에이전트</em>이(가) 업로드를 재개했습니다</td>
 </tr>
 <tr>
-<td><em>Agent</em> data refused</td>
+<td><em>에이전트</em>의 데이터가 거부되었습니다</td>
 <td>레코드가 거부되고 있습니다.</td>
-<td><em>Agent</em> data accepted again</td>
+<td><em>에이전트</em>의 데이터가 다시 수락됩니다</td>
 </tr>
 <tr>
-<td><em>Agent</em> outbox nearly full</td>
+<td><em>에이전트</em>의 아웃박스가 거의 가득 찼습니다</td>
 <td>에이전트의 아웃박스가 80% 이상 찼습니다.</td>
-<td><em>Agent</em> outbox has room again</td>
+<td><em>에이전트</em>의 아웃박스에 다시 여유가 생겼습니다</td>
 </tr>
 <tr>
-<td><em>Subscriber</em> is behind on <em>agent</em></td>
+<td><em>구독자</em>이(가) <em>에이전트</em> 처리에서 지연되고 있습니다</td>
 <td>연결된 구독자가 5분 넘게 뒤처져 있습니다.</td>
-<td><em>Subscriber</em> caught up on <em>agent</em></td>
+<td><em>구독자</em>이(가) <em>에이전트</em> 처리를 따라잡았습니다</td>
 </tr>
 <tr>
-<td><em>Agent</em> records expire unread</td>
+<td><em>에이전트</em>의 레코드가 읽히지 않은 채 만료됩니다</td>
 <td>구독자의 가장 오래된 대기 레코드가 보존 기간의 80%를 사용했습니다.</td>
-<td><em>Agent</em> records no longer at risk</td>
+<td><em>에이전트</em>의 레코드가 더 이상 위험하지 않습니다</td>
 </tr>
 </tbody>
 </table>
-<p>연결이 끊긴 구독자는 화면에 <strong>Subscriber offline</strong>으로 표시되지만 그 자체로는 알림을 발생시키지 않습니다. 구독자가 계속 돌아오지 않으면 데이터가 손실되기 전에 <em>records expire unread</em> 알림을 받게 됩니다.</p>
+<p>연결이 끊긴 구독자는 화면에 <strong>구독자 오프라인</strong>으로 표시되지만 그 자체로는 알림을 발생시키지 않습니다. 구독자가 계속 돌아오지 않으면 데이터가 손실되기 전에 <em>레코드가 읽히지 않은 채 만료됩니다</em> 알림을 받게 됩니다.</p>
 <p><a href="../../operations/notifications/">알림</a>을 참조하세요.</p>
 <h2 id="prometheus-metrics">Prometheus 메트릭</h2>
 <p>서버는 <code>/metrics</code> 엔드포인트에서 다음 메트릭을 노출합니다. 스크레이핑 방법은 <a href="../../monitoring/">서버 메트릭</a>을 참조하세요.</p>
@@ -5214,10 +5247,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5242,6 +5280,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

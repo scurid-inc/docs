@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#pre-requisite" class="md-skip">
+        <a href="#download-files-on-the-device" class="md-skip">
           コンテンツにスキップ
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2595,6 +2597,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2636,6 +2640,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="目次">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4708,7 +4714,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4716,6 +4724,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="目次">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4771,10 +4781,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>デバイスでファイルをダウンロードする</h1>
+
+<div class="sg">
+<h1 id="download-files-on-the-device">デバイスにファイルをダウンロードする</h1>
+<p>Scurid App で承認済みアイデンティティ向けにファイルをステージングし、デバイスが Scurid Edge Agent を通じてダウンロードできるようにします。</p>
+<ol>
+<li><strong>アイデンティティを開く.</strong> App にログインし、<strong>アイデンティティ</strong> で承認済みのアイデンティティを開きます。</li>
+<li><strong>アップロードダイアログを開く.</strong> アイデンティティのヘッダーにあるアップロードアイコン (<strong>ファイルをアップロード</strong>) をクリックします。</li>
+<li><strong>フォルダーを選ぶ.</strong> <strong>エージェントにファイルをアップロード</strong> で <strong>参照</strong> をクリックし、フォルダーを選びます。この場所にあるすべてのファイルがアップロードされます。</li>
+<li><strong>ファイルをアップロード.</strong> <strong>アップロード</strong> をクリックします。<strong>アップロード完了</strong> ダイアログで、ファイルがステージングされたことを確認できます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Identities", "title": "アイデンティティ", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "拒否済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "hl": true},
+      {"name": "Inspection arm"},
+      {"name": "Ground station"}]}]},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "ファイルをアップロード", "hl": true}]},
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "エージェントバージョン", "value": "v26.1.3.0"},
+      {"label": "デバイスパッケージのパス", "value": "不明"}]}]},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "ファイルをアップロード"}]},
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0}],
+   "dialog": {"title": "エージェントにファイルをアップロード", "body": [
+     {"t": "field", "placeholder": "ファイルの場所"},
+     {"t": "buttons", "items": [{"label": "参照", "hl": true}]},
+     {"t": "text", "text": "* この場所にあるすべてのファイルがアップロードされます", "muted": true}],
+    "actions": [{"label": "アップロード", "primary": true}]}},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "buttons", "items": [{"label": "ファイルをアップロード"}]},
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0}],
+   "dialog": {"title": "エージェントにファイルをアップロード", "body": [
+     {"t": "field", "label": "ファイルの場所", "value": "/home/operator/packages/"},
+     {"t": "text", "text": "* この場所にあるすべてのファイルがアップロードされます", "muted": true}],
+    "actions": [{"label": "アップロード", "primary": true, "hl": true}]}}
+]}
+</script>
 
 <p>Scurid プラットフォームでは、特定のアイデンティティコンテキストを指定して IoT エッジデバイスにファイルを配信できます。これにより、同じデバイス上であっても、特定のアイデンティティに紐づく異なる設定を管理し転送できます。デバイスをサービスとしてさまざまなエンドユーザーと共有するシナリオで、デバイスに独自の機能をもたらします。Scurid Edge Agent は、こうした個別の設定とダウンロードを自動的に処理します。</p>
 <h3 id="pre-requisite">前提条件</h3>
@@ -4783,13 +4835,9 @@
 <li>パッケージのダウンロード対象となるアイデンティティが、すでに承認済みであること。  </li>
 </ol>
 <h2 id="step-1-stage-the-files-via-scurid-app">ステップ 1 :  Scurid App でファイルをステージングする</h2>
-<ol>
-<li>App にログインし、対象の承認済みアイデンティティに移動します <img alt="承認済みアイデンティティ" src="../../img/v26-1-3/identity-general-dark.png#only-dark" width="800" /> <img alt="承認済みアイデンティティ" src="../../img/v26-1-3/identity-general-light.png#only-light" width="800" /></li>
-<li>コンテキストメニューをクリックしてパスを追加します <img alt="コンテキストメニュー - パスの追加" src="../../img/contextMenuAddPath.png" width="800" />
-追加したパスはアイデンティティカードに表示されます  <img alt="コンテキストメニュー - パスの追加" src="../../img/approvedIdentityWithPath.png" width="800" /></li>
-<li>もう一度コンテキストメニューをクリックし、Upload Package オプションをクリックしてファイルをアップロードしステージングします <img alt="コンテキストメニュー - パスの追加" src="../../img/uploadPackage.png" width="800" /></li>
-<li>完了です。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p><img alt="承認済みアイデンティティ" src="../../img/v26-1-3/ja/identity-general-dark.png#only-dark" width="800" /> <img alt="承認済みアイデンティティ" src="../../img/v26-1-3/ja/identity-general-light.png#only-light" width="800" /></p>
+<p>アップロードアイコンは、承認済みのアイデンティティにのみ表示されます。アイデンティティの <strong>一般情報</strong> タブに、その <strong>デバイスパッケージのパス</strong> が表示されます。</p>
 <h2 id="step-2-getting-authorized-token">ステップ 2 :  認可トークンを取得する</h2>
 <ol>
 <li>Scurid Edge Agent は <code>DownloadFiles</code> API エンドポイントを公開しており、サーバーから任意のコンテンツをダウンロードできます</li>
@@ -4856,10 +4904,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4884,6 +4937,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

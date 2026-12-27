@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1443,6 +1445,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="アイデンティティの系譜を表示する">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#did-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DID ドキュメント
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -4747,7 +4766,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4818,6 +4839,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="アイデンティティの系譜を表示する">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#did-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DID ドキュメント
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -4856,26 +4894,78 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="rotate-device-identities">デバイスアイデンティティをローテーションする</h1>
+<p>ローテーションポリシーを設定すると、エージェントがスケジュールに従ってアイデンティティに新しい鍵を設定します。アイデンティティの鍵を、最初の鍵から使用中の鍵までたどることもできます。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> <strong>エージェント</strong> に移動し、エージェントを開きます。</li>
+<li><strong>ローテーション設定を探す.</strong> <strong>一般情報</strong> タブを選択し、<strong>アイデンティティのローテーション</strong> までスクロールします。</li>
+<li><strong>スケジュールを設定.</strong> <strong>ローテーション間隔</strong>、<strong>ローテーションの事前開始期間</strong>、<strong>期限超過後の強制ローテーション</strong> に日数を入力します。</li>
+<li><strong>アルゴリズムはそのまま.</strong> <strong>アルゴリズム</strong> は <strong>ECDSA</strong> のままにします。</li>
+<li><strong>受け入れ期間を設定.</strong> <strong>置き換え済みアイデンティティの受け入れ期間</strong> に日数を入力します。</li>
+<li><strong>ポリシーを保存.</strong> <strong>アイデンティティのローテーション</strong> 見出しの横にある保存アイコンをクリックします。App に "アイデンティティのローテーション設定を保存しました" と表示されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "tabs", "items": ["概要", "一般情報", "コンテキスト"], "on": 1, "hl": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "エージェントアイデンティティ", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "エージェントバージョン", "value": "v26.1.3.0"}]},
+    {"t": "text", "text": "アイデンティティのローテーション", "muted": true},
+    {"t": "rows", "chevron": false, "items": [{"label": "次回のローテーション", "value": "未設定"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "text", "text": "アイデンティティのローテーション", "muted": true},
+    {"t": "field", "label": "ローテーション間隔", "value": "90", "hl": true},
+    {"t": "field", "label": "ローテーションの事前開始期間", "value": "7"},
+    {"t": "field", "label": "期限超過後の強制ローテーション", "value": "3"}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "field", "label": "期限超過後の強制ローテーション", "value": "3"},
+    {"t": "text", "text": "アルゴリズム"},
+    {"t": "chips", "items": ["ECDSA", "耐量子 - 近日対応予定"], "on": 0, "hl": 0},
+    {"t": "field", "label": "置き換え済みアイデンティティの受け入れ期間", "placeholder": "0"}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "text", "text": "アルゴリズム"},
+    {"t": "chips", "items": ["ECDSA", "耐量子 - 近日対応予定"], "on": 0},
+    {"t": "field", "label": "置き換え済みアイデンティティの受け入れ期間", "value": "30", "hl": true},
+    {"t": "rows", "chevron": false, "items": [{"label": "次回のローテーション", "value": "未設定"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [
+    {"t": "text", "text": "アイデンティティのローテーション", "muted": true, "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ローテーション間隔", "value": "90 日"},
+      {"label": "ローテーションの事前開始期間", "value": "7 日"},
+      {"label": "期限超過後の強制ローテーション", "value": "3 日"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。一般提供までに詳細が変更される場合があります。</p>
 </div>
-<p>ローテーションポリシーを設定すると、エージェントがスケジュールに従ってアイデンティティを置き換えます。元のアイデンティティから現在のアイデンティティまでの系譜もたどれます。</p>
 <h2 id="how-rotation-works">ローテーションの仕組み</h2>
-<p>ローテーションポリシーは 1 つのエージェントに属し、そのエージェント自身のアイデンティティに適用されます。ポリシーのないエージェントはアイデンティティを保持し続け、ローテーションしません。</p>
+<p>ローテーションポリシーは 1 つのエージェントに属し、そのエージェント自身のアイデンティティに適用されます。ポリシーのないエージェントは鍵を保持し続け、ローテーションしません。</p>
+<p>ローテーションで変わるのは、エージェントのアイデンティティの鍵であり、アイデンティティそのものではありません。エージェントの DID は変わらないため、<strong>承認済み</strong> リストでの位置、組織、データ設定とストリーム、各サブスクライバーのエージェント一覧での位置もそのまま保たれます。</p>
 <p>ポリシーを保存すると、以降は操作しなくても次のように進みます。</p>
 <ol>
 <li>サーバーがポリシーをエージェントに配信します。エージェントは、接続時と、ポリシーが変更されるたびにポリシーを受け取ります。</li>
-<li>ローテーションの開始時期になると、エージェントは新しいアイデンティティを作成し、置き換え対象のアイデンティティを指定してサーバーに登録します。</li>
-<li>サーバーは、リクエストが両方のアイデンティティの保有者から送られたことを確認し、置き換えられるアイデンティティを無効化して、新しいアイデンティティを承認します。</li>
-<li>サーバーはポリシーを新しいアイデンティティに移すため、次のローテーションはこのアイデンティティを起点にスケジュールされます。</li>
-<li>エージェントは新しいアイデンティティに切り替えて再起動します。</li>
+<li>ローテーションの開始時期になると、エージェントは新しい鍵を作成し、その鍵をアイデンティティに追加するようサーバーに要求します。</li>
+<li>サーバーは、アイデンティティの現在の鍵を保持するエージェントからの新しい鍵だけを受け入れます。サーバーは新しい鍵をアイデンティティの DID ドキュメントに追加し、以前の鍵を置き換え済みとしてマークします。</li>
+<li>サーバーは、ローテーションの時点からスケジュールを再開し、エージェントにポリシーを再度送信します。</li>
+<li>以降、エージェントは新しい鍵で署名します。</li>
 </ol>
-<p>この間、エージェントは <strong>Approved</strong> リストに留まります。新しいアイデンティティを手動で承認する必要はありません。</p>
+<p>手動で承認するものはありません。</p>
 <p>スケジュールは、現在のアイデンティティに対してポリシーが最初に保存された時点から数えます。後でポリシーを編集しても、この起点は変わりません。ローテーション後は、そのローテーションの時点から数えます。</p>
 <p>ポリシーから次の 3 つの日付が決まります。</p>
 <table>
@@ -4889,22 +4979,22 @@
 <tbody>
 <tr>
 <td>開始</td>
-<td><strong>Rotate every</strong> から <strong>Start rotation before</strong> を引いた時点</td>
+<td><strong>ローテーション間隔</strong> から <strong>ローテーションの事前開始期間</strong> を引いた時点</td>
 <td>エージェントが置き換えを開始します。</td>
 </tr>
 <tr>
 <td>期日</td>
-<td><strong>Rotate every</strong></td>
+<td><strong>ローテーション間隔</strong></td>
 <td>アイデンティティが予定された使用期間に達しました。</td>
 </tr>
 <tr>
 <td>強制</td>
-<td><strong>Rotate every</strong> に <strong>Force rotation after overdue</strong> を加えた時点</td>
+<td><strong>ローテーション間隔</strong> に <strong>期限超過後の強制ローテーション</strong> を加えた時点</td>
 <td>まだ置き換えが行われていない場合、強制的に置き換えられます。</td>
 </tr>
 </tbody>
 </table>
-<p>たとえば、<strong>Rotate every</strong> を 90 日、<strong>Start rotation before</strong> を 7 日、<strong>Force rotation after overdue</strong> を 3 日に設定し、1 月 1 日にポリシーを保存した場合、開始は 3 月 25 日、期日は 4 月 1 日、強制は 4 月 4 日になります。</p>
+<p>たとえば、<strong>ローテーション間隔</strong> を 90 日、<strong>ローテーションの事前開始期間</strong> を 7 日、<strong>期限超過後の強制ローテーション</strong> を 3 日に設定し、1 月 1 日にポリシーを保存した場合、開始は 3 月 25 日、期日は 4 月 1 日、強制は 4 月 4 日になります。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>ポリシーを保存するには、管理者としてサインインしている必要があります。</li>
@@ -4912,14 +5002,8 @@
 <li>エージェントがサーバーの MQTT ポート (デフォルトは <code>8883</code>) に到達できる必要があります。ポリシーはこの接続を通じて配信されます。<a href="../../reference/ports/">ポート</a>を参照してください。</li>
 </ul>
 <h2 id="set-a-rotation-policy">ローテーションポリシーを設定する</h2>
-<ol>
-<li><strong>Agents</strong> に移動し、エージェントを開きます。</li>
-<li><strong>General info</strong> タブを選択し、<strong>IDENTITY ROTATION</strong> までスクロールします。</li>
-<li><strong>Rotate every</strong>、<strong>Start rotation before</strong>、<strong>Force rotation after overdue</strong>、<strong>Accept replaced identity for</strong> に日数を入力します。</li>
-<li><strong>Algorithm</strong> は <strong>ECDSA</strong> のままにします。</li>
-<li><strong>IDENTITY ROTATION</strong> 見出しの横にある保存アイコンをクリックします。</li>
-</ol>
-<p>App に "Identity rotation saved" と表示されます。<strong>Next rotation</strong> に 3 つの日付 (例: <code>Starts 25/03/2027 · Due 01/04/2027 · Forced 04/04/2027</code>) が表示され、フィールドの下に <strong>Identity lineage</strong> パネルが表示されます。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>App に "アイデンティティのローテーション設定を保存しました" と表示されます。<strong>次回のローテーション</strong> に 3 つの日付 (例: <code>開始 25/03/2027 · 期限 01/04/2027 · 強制 04/04/2027</code>) が表示され、フィールドの下に <strong>アイデンティティの系譜</strong> パネルが表示されます。</p>
 <p>後でポリシーを変更すると、エージェントは新しい値でローテーションの期日が来ているかどうかをただちに確認します。</p>
 <p>ポリシーへの変更は、すべてアイデンティティログに記録されます。</p>
 <h2 id="policy-fields">ポリシーのフィールド</h2>
@@ -4934,33 +5018,33 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Rotate every</strong></td>
+<td><strong>ローテーション間隔</strong></td>
 <td>エージェントがアイデンティティを置き換えるまでの使用期間。</td>
 <td>1 以上</td>
 </tr>
 <tr>
-<td><strong>Start rotation before</strong></td>
+<td><strong>ローテーションの事前開始期間</strong></td>
 <td>新しいアイデンティティが間に合うように、エージェントが置き換えをどれだけ早く開始するか。</td>
-<td>0 以上で、<strong>Rotate every</strong> より小さい値</td>
+<td>0 以上で、<strong>ローテーション間隔</strong> より小さい値</td>
 </tr>
 <tr>
-<td><strong>Force rotation after overdue</strong></td>
+<td><strong>期限超過後の強制ローテーション</strong></td>
 <td>期日を過ぎたアイデンティティを、置き換えが強制されるまでどれだけ使い続けられるか。</td>
 <td>0 以上</td>
 </tr>
 <tr>
-<td><strong>Algorithm</strong></td>
-<td>次回のローテーションで作成されるアイデンティティの鍵アルゴリズム。</td>
+<td><strong>アルゴリズム</strong></td>
+<td>次回のローテーションで作成される鍵の鍵アルゴリズム。</td>
 <td><strong>ECDSA</strong></td>
 </tr>
 <tr>
-<td><strong>Accept replaced identity for</strong></td>
-<td>ローテーション後、置き換えられたアイデンティティをどれだけの期間引き続き使用できるか。</td>
+<td><strong>置き換え済みアイデンティティの受け入れ期間</strong></td>
+<td>ローテーション後、置き換えられた鍵による署名をサーバーがどれだけの期間引き続き受け入れるか。</td>
 <td>0 以上</td>
 </tr>
 <tr>
-<td><strong>Next rotation</strong></td>
-<td>読み取り専用。このアイデンティティに対してポリシーが最初に保存された時点から数えた、開始日、期日、強制日。過去の日付は、ローテーションの期日がすでに来ていることを意味します。ポリシーが保存されていない場合は "Not set" と表示されます。</td>
+<td><strong>次回のローテーション</strong></td>
+<td>読み取り専用。このアイデンティティに対してポリシーが最初に保存された時点から数えた、開始日、期日、強制日。過去の日付は、ローテーションの期日がすでに来ていることを意味します。ポリシーが保存されていない場合は "未設定" と表示されます。</td>
 <td></td>
 </tr>
 </tbody>
@@ -4975,27 +5059,28 @@
 </thead>
 <tbody>
 <tr>
-<td>"At least 1 day"</td>
-<td><strong>Rotate every</strong> が空または 0 です。</td>
+<td>"1日以上"</td>
+<td><strong>ローテーション間隔</strong> が空または 0 です。</td>
 </tr>
 <tr>
-<td>"Shorter than Rotate every"</td>
-<td><strong>Start rotation before</strong> が <strong>Rotate every</strong> 以上です。</td>
+<td>"「ローテーション間隔」より短く"</td>
+<td><strong>ローテーションの事前開始期間</strong> が <strong>ローテーション間隔</strong> 以上です。</td>
 </tr>
 <tr>
-<td>"Whole days"</td>
+<td>"整数の日数"</td>
 <td>フィールドが空か、整数ではありません。</td>
 </tr>
 </tbody>
 </table>
-<p>"Only an administrator can change identity rotation" と表示されて保存に失敗する場合は、管理者アカウントでサインインしてください。</p>
+<p>"アイデンティティのローテーション設定を変更できるのは管理者のみです" と表示されて保存に失敗する場合は、管理者アカウントでサインインしてください。</p>
 <h2 id="view-identity-lineage">アイデンティティの系譜を表示する</h2>
-<p><strong>Identity lineage</strong> パネルには、エージェントの現在のアイデンティティがどこから来たか、いつ置き換えられるかが表示されます。</p>
+<p><strong>アイデンティティの系譜</strong> パネルには、エージェントのアイデンティティ、その鍵、次回のローテーションの期日が表示されます。</p>
 <ol>
-<li><strong>Agents</strong> に移動し、エージェントを開きます。</li>
-<li><strong>General info</strong> タブを選択し、<strong>IDENTITY ROTATION</strong> フィールドの下までスクロールします。</li>
+<li><strong>エージェント</strong> に移動し、エージェントを開きます。</li>
+<li><strong>一般情報</strong> タブを選択し、<strong>アイデンティティのローテーション</strong> フィールドの下までスクロールします。</li>
 </ol>
-<p>パネルは、ポリシーを保存すると表示されます。最大 4 つのボックスが含まれます。</p>
+<p>パネルは、ポリシーを保存すると表示されます。タイトルの下に、エージェントの DID が表示されます。最初のローテーションの後は、ローテーションの回数と最後のローテーションの日時も表示されます (例: <code>ローテーション2回 · 最終ローテーション 01/04/2027 10:00 UTC</code>)。</p>
+<p>パネルには、最大 4 つのボックスが含まれます。</p>
 <table>
 <thead>
 <tr>
@@ -5005,25 +5090,55 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>POLICY</strong></td>
+<td><strong>ポリシー</strong></td>
 <td>ローテーション間隔、ポリシーが保存された日時と保存したユーザー。</td>
 </tr>
 <tr>
-<td><strong>ORIGINAL IDENTITY</strong></td>
-<td>現在のアイデンティティが置き換えたアイデンティティ。<strong>Deactivated</strong> とマークされ、ローテーションの時刻が表示されます。ローテーションが行われた後にのみ表示されます。</td>
+<td><strong>以前のアイデンティティ鍵</strong></td>
+<td>現在の鍵が置き換えた鍵。<strong>置換済み</strong> とマークされ、置き換えられた時刻と、その鍵による署名が受け入れられる期限が表示されます。ローテーションが行われた後にのみ表示されます。</td>
 </tr>
 <tr>
-<td><strong>CURRENT IDENTITY</strong></td>
-<td>エージェントが現在使用しているアイデンティティ。<strong>Active</strong> とマークされ、いつから使用しているかが表示されます。</td>
+<td><strong>現在のアイデンティティ鍵</strong></td>
+<td>アイデンティティが現在署名に使用している鍵。<strong>有効</strong> とマークされ、いつから使用しているかが表示されます。</td>
 </tr>
 <tr>
-<td><strong>NEXT ROTATION</strong></td>
-<td>次回のローテーションの期日。<strong>Scheduled</strong> とマークされ、開始日と強制日が表示されます。開始日が未来である間のみ表示されます。</td>
+<td><strong>次回のローテーション</strong></td>
+<td>次回のローテーションの期日。<strong>予定</strong> とマークされ、開始日と強制日が表示されます。開始日が未来である間のみ表示されます。</td>
 </tr>
 </tbody>
 </table>
-<p>パネルでは、アイデンティティは短縮して表示されます。カーソルを合わせると DID 全体を確認できます。</p>
-<p>置き換えられたアイデンティティが無効化される前に署名したデータは、引き続き検証できます。<a href="../identity-lifecycle/#deactivated-and-compromised">アイデンティティのライフサイクル</a>を参照してください。</p>
+<p>パネルでは、鍵は短縮して表示されます。カーソルを合わせると全体を確認できます。</p>
+<h3 id="did-document">DID ドキュメント</h3>
+<p>ボックスの下の <strong>DIDドキュメント</strong> には、サーバーが記録しているアイデンティティの鍵が一覧表示されます。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>表示内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><em>日時</em>に更新</strong></td>
+<td>ドキュメントが最後に変更された日時。</td>
+</tr>
+<tr>
+<td><code>id</code>、<code>controller</code></td>
+<td>エージェントの DID。</td>
+</tr>
+<tr>
+<td><code>created</code></td>
+<td>アイデンティティが作成された日時。</td>
+</tr>
+<tr>
+<td>鍵の表</td>
+<td>最新の鍵が新しい順に表示されます。列は <strong>鍵</strong>、<strong>用途</strong>、<strong>追加</strong>、<strong>置換</strong>、<strong>有効期限</strong> です。<strong>用途</strong> には、使用中の鍵には <strong>有効</strong>、それ以前の鍵には <strong>置換済み</strong> と表示されます。</td>
+</tr>
+</tbody>
+</table>
+<p>ドキュメントをコピーするには、<strong>JSONをコピー</strong> をクリックします。</p>
+<p>アイデンティティの鍵が表に表示されている数より多い場合は、<strong>全<em>N</em>件の鍵を表示</strong> をクリックします。<strong>アイデンティティ鍵</strong> ダイアログに一覧表示されます。鍵を探すには、<strong>鍵アドレスを検索</strong> に入力します。</p>
+<p>ローテーションの前にエージェントが置き換え済みの鍵で署名したレコードは、引き続き検証できます。サーバーは、<strong>置き換え済みアイデンティティの受け入れ期間</strong> の期間が終わるまで、そのようなレコードを受け入れます。ローテーション後に独自のシステムで署名を確認する方法については、<a href="../../data/mqtt/verify-signatures/#after-a-key-rotation">署名を検証する</a>を参照してください。</p>
 <h2 id="rotation-after-a-compromise">侵害後のローテーション</h2>
 <p>スケジュールされたローテーションは、正常なアイデンティティを置き換えるものです。デバイスの秘密鍵が漏えいしたと考えられる場合は、スケジュールを待たないでください。サーバー API を使うと、管理者は <code>MarkDIDCompromised</code> でアイデンティティを侵害済みとしてマークし、<code>GetCompromisedDIDReport</code> でそのアイデンティティが署名した内容を確認し、<code>ApproveNewDIDAfterCompromise</code> で代わりのアイデンティティを承認できます。これらの操作は App では利用できません。</p>
 <div class="admonition note">
@@ -5042,10 +5157,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5070,6 +5190,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

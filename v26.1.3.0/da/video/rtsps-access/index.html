@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4756,7 +4758,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4882,29 +4886,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="give-another-system-access-to-video">Giv et andet system adgang til video</h1>
+<p>Lad en tredjepartsafspiller eller -optager hente en agents video via RTSPS.</p>
+<ol>
+<li><strong>Åbn en agent.</strong> Åbn <strong>Agenter</strong> i appen, og vælg agenten.</li>
+<li><strong>Åbn Videolevering.</strong> <span class="sg-d">Åbn fanen <strong>Videolevering</strong>.</span><span class="sg-p">Tryk på <strong>Videolevering</strong>.</span></li>
+<li><strong>Find adressen.</strong> Bliv på <strong>Kildeadgang</strong>. <strong>App RTSPS-URL</strong> er RTSPS-adressen på live-kilden.</li>
+<li><strong>Vælg tilstanden.</strong> Vælg <strong>Dedikerede legitimationsoplysninger</strong> under <strong>Tredjepartsadgang</strong>.</li>
+<li><strong>Aktivér adgang.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Aktivér dedikeret adgang</strong>.</li>
+<li><strong>Gem loginoplysningerne.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Kopiér brugernavn</strong> og <strong>Kopiér adgangskode</strong> i dialogen <strong>Gem disse legitimationsoplysninger</strong>, og gem begge værdier et sikkert sted.</li>
+<li><strong>Luk dialogen.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Jeg har gemt dem</strong>. Adgangskoden vises én gang.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [{"t": "chips", "items": ["Godkendt   3", "Afventer   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 0, "hl": 4}], "phone": {"body": [{"t": "rows", "items": [{"label": "Overblik"}, {"label": "Generelle oplysninger"}, {"label": "Kontekst"}]}, {"t": "text", "text": "Data og optagelse", "muted": true}, {"t": "rows", "items": [{"label": "Kamera"}, {"label": "Videolevering", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0, "hl": 0}, {"t": "chips", "items": ["App: tilgængelig", "Tredjepart: leverer ikke"], "on": 0}, {"t": "text", "text": "App RTSPS-URL", "muted": true}, {"t": "text", "text": "rtsps://scurid.example.com:8322/agents/<stream-id>/live", "mono": true}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0, "hl": 0}, {"t": "chips", "items": ["App: tilgængelig", "Tredjepart: leverer ikke"], "on": 0}, {"t": "text", "text": "App RTSPS-URL", "muted": true}, {"t": "text", "text": "rtsps://scurid.example.com:8322/agents/<stream-id>/live", "mono": true}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra", "primary": true}, {"label": "Dedikerede legitimationsoplysninger", "hl": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Gem kildeindstillinger", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra", "primary": true}, {"label": "Dedikerede legitimationsoplysninger", "hl": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Gem kildeindstillinger", "primary": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true, "hl": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true, "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true}]}]}, "dialog": {"title": "Gem disse legitimationsoplysninger", "body": [{"t": "rows", "chevron": false, "items": [{"label": "Brugernavn", "value": "viewer-4f2a9c"}, {"label": "Adgangskode", "value": "sample-password"}]}, {"t": "buttons", "items": [{"label": "Kopiér brugernavn", "hl": true}, {"label": "Kopiér adgangskode"}]}], "actions": [{"label": "Jeg har gemt dem", "primary": true}]}},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Organisation", "Kamera", "Videolevering"], "on": 4}, {"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true}]}], "phone": {"crumb": "Line 01 Rover", "title": "Videolevering", "status": "", "body": [{"t": "tabs", "items": ["Kildeadgang", "Publisher"], "on": 0}, {"t": "text", "text": "Tredjepartsadgang"}, {"t": "buttons", "items": [{"label": "Fra"}, {"label": "Dedikerede legitimationsoplysninger", "primary": true}, {"label": "Privat / VPN"}, {"label": "Ubegrænset"}]}, {"t": "buttons", "items": [{"label": "Aktivér dedikeret adgang", "primary": true}]}]}, "dialog": {"title": "Gem disse legitimationsoplysninger", "body": [{"t": "rows", "chevron": false, "items": [{"label": "Brugernavn", "value": "viewer-4f2a9c"}, {"label": "Adgangskode", "value": "sample-password"}]}, {"t": "buttons", "items": [{"label": "Kopiér brugernavn"}, {"label": "Kopiér adgangskode"}]}], "actions": [{"label": "Jeg har gemt dem", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Lad en tredjepartsafspiller eller -optager hente en agents video via RTSPS. Det andet system forbinder til Scurid Server, ikke til kameraet eller enheden. Hver agent har én live-kilde med en stabil adresse.</p>
+<p>Det andet system forbinder til Scurid Server, ikke til kameraet eller enheden. Hver agent har én live-kilde med en stabil adresse.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
-<li>Et kamera er tilsluttet, og både <strong>Enable camera capture</strong> og <strong>Forward captured video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
+<li>Et kamera er tilsluttet, og både <strong>Aktivér kameraoptagelse</strong> og <strong>Videresend optaget video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
 <li>Scurid Server kører med den listener, du har brug for. Se <a href="#server-flags">Serverflag</a>.</li>
 <li>Det andet system kan nå serverens annoncerede adresse og port og understøtter RTSP over TCP.</li>
 <li>Kameraet bruger H.264, H.265 eller MJPEG.</li>
 </ul>
 <h2 id="the-rtsps-address">RTSPS-adressen</h2>
-<ol>
-<li>Åbn <strong>Agents</strong> i appen, og vælg agenten.</li>
-<li>Åbn fanen <strong>Video delivery</strong>.</li>
-<li>Bliv på <strong>Source access</strong>.</li>
-</ol>
-<p>Du kan åbne de samme indstillinger fra fanen <strong>Live view</strong> i <strong>Device Data</strong> ved at klikke på <strong>Source settings</strong>.</p>
+<p>Trinnene står i guiden øverst på denne side. Trin 1 til 3 åbner <strong>Kildeadgang</strong>.</p>
+<p>På iPhone og iPad skal du åbne agenten fra fanen <strong>Agenter</strong> og trykke på <strong>Videolevering</strong>.</p>
+<p>Du kan åbne de samme indstillinger fra fanen <strong>Livevisning</strong> i <strong>Enhedsdata</strong> ved at klikke på <strong>Kildeindstillinger</strong>.</p>
 <p>Siden viser:</p>
 <table>
 <thead>
@@ -4915,19 +4942,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>App: available</strong> / <strong>App: not serving</strong></td>
+<td><strong>App: tilgængelig</strong> / <strong>App: leverer ikke</strong></td>
 <td>Om serveren har live-video for denne agent på RTSPS-listeneren.</td>
 </tr>
 <tr>
-<td><strong>Third-party: serving</strong> / <strong>Third-party: not serving</strong></td>
+<td><strong>Tredjepart: leverer</strong> / <strong>Tredjepart: leverer ikke</strong></td>
 <td>Om en tredjepartsadgangstilstand er slået til, og der er live-video tilgængelig.</td>
 </tr>
 <tr>
-<td><strong>App RTSPS URL</strong></td>
-<td>RTSPS-adressen på live-kilden. <strong>Not available</strong> betyder, at RTSPS-listeneren ikke er aktiveret.</td>
+<td><strong>App RTSPS-URL</strong></td>
+<td>RTSPS-adressen på live-kilden. <strong>Ikke tilgængelig</strong> betyder, at RTSPS-listeneren ikke er aktiveret.</td>
 </tr>
 <tr>
-<td><strong>Third-party URL</strong></td>
+<td><strong>Tredjeparts-URL</strong></td>
 <td>Den adresse, du skal give det andet system. Den vises, når du har slået en tredjepartsadgangstilstand til.</td>
 </tr>
 </tbody>
@@ -4936,7 +4963,7 @@
 <div class="highlight"><pre><span></span><code>rtsps://scurid.example.com:8322/agents/&lt;stream-id&gt;/live
 </code></pre></div>
 <p>Stream-id'et er en tilfældig identifikator, som serveren genererer til agenten. Det forbliver det samme, selv om kameraet forbinder igen, eller loginoplysningerne roteres. URL'en indeholder aldrig et brugernavn eller en adgangskode.</p>
-<p>Vælg én tilstand under <strong>Third-party access</strong>:</p>
+<p>Vælg én tilstand under <strong>Tredjepartsadgang</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -4947,22 +4974,22 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Off</strong></td>
+<td><strong>Fra</strong></td>
 <td>Ingen tredjepartsadgang.</td>
 <td>Ingen</td>
 </tr>
 <tr>
-<td><strong>Dedicated credentials</strong></td>
+<td><strong>Dedikerede legitimationsoplysninger</strong></td>
 <td>Klienter, der præsenterer det genererede brugernavn og den genererede adgangskode.</td>
 <td><code>rtsps://</code></td>
 </tr>
 <tr>
-<td><strong>Private / VPN</strong></td>
+<td><strong>Privat / VPN</strong></td>
 <td>Klienter, hvis IP-adresse ligger i de intervaller, du angiver. Ingen adgangskode.</td>
 <td><code>rtsp://</code></td>
 </tr>
 <tr>
-<td><strong>Unrestricted</strong></td>
+<td><strong>Ubegrænset</strong></td>
 <td>Enhver klient, der kan nå RTSP-porten. Ingen adgangskode.</td>
 <td><code>rtsp://</code></td>
 </tr>
@@ -4970,14 +4997,9 @@
 </table>
 <h2 id="access-with-dedicated-credentials">Adgang med dedikerede loginoplysninger</h2>
 <p>Brug denne tilstand, når det andet system forbinder over et netværk, du ikke kontrollerer. Den kræver RTSPS-listeneren.</p>
-<ol>
-<li>Vælg <strong>Dedicated credentials</strong> under <strong>Third-party access</strong>.</li>
-<li>Klik på <strong>Enable dedicated access</strong>.</li>
-<li>Klik på <strong>Copy username</strong> og <strong>Copy password</strong> i dialogen <strong>Save these credentials</strong>, og gem begge værdier et sikkert sted.</li>
-<li>Klik på <strong>I have saved them</strong>.</li>
-</ol>
+<p>Trin 4 til 7 i guiden øverst på denne side aktiverer denne tilstand.</p>
 <p>Adgangskoden vises én gang. Du kan ikke hente den frem senere. Hvis du mister den, skal du <a href="#rotate-credentials">rotere loginoplysningerne</a>.</p>
-<p>Giv det andet system tre værdier: <strong>Third-party URL</strong>, brugernavnet og adgangskoden. Indtast brugernavnet og adgangskoden i systemets egne felter til loginoplysninger. Sæt dem ikke ind i URL'en. Serveren afviser en anmodning, hvis URL indeholder loginoplysninger.</p>
+<p>Giv det andet system tre værdier: <strong>Tredjeparts-URL</strong>, brugernavnet og adgangskoden. Indtast brugernavnet og adgangskoden i systemets egne felter til loginoplysninger. Sæt dem ikke ind i URL'en. Serveren afviser en anmodning, hvis URL indeholder loginoplysninger.</p>
 <p>Serveren accepterer kun disse loginoplysninger over RTSPS og bruger RTSP Basic-autentificering. En forbindelse, der sender et forkert brugernavn eller en forkert adgangskode, afvises. Loginoplysningerne er adskilt fra dit login til appen.</p>
 <p>Sådan tester du adressen fra en computer med FFmpeg installeret:</p>
 <div class="highlight"><pre><span></span><code>ffplay<span class="w"> </span>-rtsp_transport<span class="w"> </span>tcp<span class="w"> </span><span class="s2">"rtsps://scurid.example.com:8322/agents/&lt;stream-id&gt;/live"</span>
@@ -4986,11 +5008,11 @@
 <h2 id="restrict-by-ip-range">Begræns efter IP-interval</h2>
 <p>Brug denne tilstand, når det andet system er på dit private netværk eller VPN og ikke kan sende loginoplysninger. Den kræver den ukrypterede RTSP-listener.</p>
 <ol>
-<li>Vælg <strong>Private / VPN</strong> under <strong>Third-party access</strong>.</li>
-<li>Indtast klientintervallerne, adskilt med kommaer, i <strong>Allowed client networks · CIDRs</strong>. For eksempel: <code>10.20.0.0/16, 192.168.5.14/32</code>.</li>
-<li>Klik på <strong>Save allowed networks</strong>.</li>
+<li>Vælg <strong>Privat / VPN</strong> under <strong>Tredjepartsadgang</strong>.</li>
+<li>Indtast klientintervallerne, adskilt med kommaer, i <strong>Tilladte klientnetværk · CIDR'er</strong>. For eksempel: <code>10.20.0.0/16, 192.168.5.14/32</code>.</li>
+<li>Klik på <strong>Gem tilladte netværk</strong>.</li>
 </ol>
-<p>Appen viser <strong>Source settings saved.</strong>, og <strong>Third-party URL</strong> skifter til en <code>rtsp://</code>-adresse.</p>
+<p>Appen viser <strong>Kildeindstillingerne er gemt.</strong>, og <strong>Tredjeparts-URL</strong> skifter til en <code>rtsp://</code>-adresse.</p>
 <p>Regler for intervallerne:</p>
 <ul>
 <li>Indtast fra 1 til 64 intervaller.</li>
@@ -4998,27 +5020,27 @@
 <li>Skriv hvert interval i netværksform. Brug for eksempel <code>10.20.0.0/16</code>, ikke <code>10.20.3.1/16</code>.</li>
 <li>Hvert interval skal ligge inden for en privat adresseblok eller en VPN-adresseblok: <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, <code>192.168.0.0/16</code>, <code>100.64.0.0/10</code> eller <code>fc00::/7</code>.</li>
 </ul>
-<p>Hvis en post bryder en regel, viser appen <strong>The server rejected these settings. Check the values and try again.</strong></p>
+<p>Hvis en post bryder en regel, viser appen <strong>Serveren afviste disse indstillinger. Kontrollér værdierne, og prøv igen.</strong></p>
 <p>Klienter inden for intervallerne forbinder uden adgangskode, og videoen er ikke krypteret. Klienter uden for intervallerne afvises. Serveren kontrollerer forbindelsens kildeadresse, som den ser ud, når den ankommer til serveren, så en klient bag NAT eller en proxy matches ud fra den oversatte adresse.</p>
 <h3 id="unrestricted-access">Ubegrænset adgang</h3>
-<p><strong>Unrestricted</strong> lader enhver, der kan nå RTSP-porten, se streamen uden adgangskode og uden netværksbegrænsning. Brug den kun på et isoleret netværk. Den kræver den ukrypterede RTSP-listener.</p>
+<p><strong>Ubegrænset</strong> lader enhver, der kan nå RTSP-porten, se streamen uden adgangskode og uden netværksbegrænsning. Brug den kun på et isoleret netværk. Den kræver den ukrypterede RTSP-listener.</p>
 <ol>
-<li>Vælg <strong>Unrestricted</strong>.</li>
-<li>Klik på <strong>Review unrestricted access</strong>.</li>
-<li>Læs advarslen, og klik på <strong>I understand · Enable unrestricted access</strong>.</li>
+<li>Vælg <strong>Ubegrænset</strong>.</li>
+<li>Klik på <strong>Gennemgå ubegrænset adgang</strong>.</li>
+<li>Læs advarslen, og klik på <strong>Jeg forstår · Aktivér ubegrænset adgang</strong>.</li>
 </ol>
 <h3 id="turn-third-party-access-off">Slå tredjepartsadgang fra</h3>
 <ol>
-<li>Vælg <strong>Off</strong>.</li>
-<li>Klik på <strong>Save source settings</strong>.</li>
+<li>Vælg <strong>Fra</strong>.</li>
+<li>Klik på <strong>Gem kildeindstillinger</strong>.</li>
 </ol>
-<p>Afspilning i appen bliver ved med at virke. Dedikerede loginoplysninger slettes. Hvis du senere aktiverer <strong>Dedicated credentials</strong> igen, genererer serveren et nyt brugernavn og en ny adgangskode.</p>
+<p>Afspilning i appen bliver ved med at virke. Dedikerede loginoplysninger slettes. Hvis du senere aktiverer <strong>Dedikerede legitimationsoplysninger</strong> igen, genererer serveren et nyt brugernavn og en ny adgangskode.</p>
 <h2 id="rotate-credentials">Rotér loginoplysninger</h2>
 <p>Rotér loginoplysningerne, når adgangskoden kan være blevet kompromitteret, eller når du har mistet den.</p>
 <ol>
-<li>Klik på <strong>Rotate credentials</strong> på <strong>Source access</strong>. Knappen vises kun, når <strong>Dedicated credentials</strong> er den gemte tilstand.</li>
-<li>Klik på <strong>Rotate credentials</strong> i bekræftelsesdialogen.</li>
-<li>Gem det nye brugernavn og den nye adgangskode fra dialogen <strong>Save these credentials</strong>, og klik derefter på <strong>I have saved them</strong>.</li>
+<li>Klik på <strong>Rotér legitimationsoplysninger</strong> på <strong>Kildeadgang</strong>. Knappen vises kun, når <strong>Dedikerede legitimationsoplysninger</strong> er den gemte tilstand.</li>
+<li>Klik på <strong>Rotér legitimationsoplysninger</strong> i bekræftelsesdialogen.</li>
+<li>Gem det nye brugernavn og den nye adgangskode fra dialogen <strong>Gem disse legitimationsoplysninger</strong>, og klik derefter på <strong>Jeg har gemt dem</strong>.</li>
 <li>Opdatér det andet system med de nye værdier.</li>
 </ol>
 <p>Den tidligere adgangskode holder op med at virke med det samme. Stream-URL'en ændres ikke.</p>
@@ -5036,7 +5058,7 @@
 <tr>
 <td><code>-video-rtsps-listen</code></td>
 <td><code>:8322</code></td>
-<td>Den adresse, RTSPS-listeneren binder til. Påkrævet for livevisning i appen, afspilning af optagelser og <strong>Dedicated credentials</strong>.</td>
+<td>Den adresse, RTSPS-listeneren binder til. Påkrævet for livevisning i appen, afspilning af optagelser og <strong>Dedikerede legitimationsoplysninger</strong>.</td>
 </tr>
 <tr>
 <td><code>-video-rtsps-advertise</code></td>
@@ -5046,7 +5068,7 @@
 <tr>
 <td><code>-video-rtsp-listen</code></td>
 <td><code>:8554</code></td>
-<td>Den adresse, den ukrypterede RTSP-listener binder til. Påkrævet for <strong>Private / VPN</strong> og <strong>Unrestricted</strong>.</td>
+<td>Den adresse, den ukrypterede RTSP-listener binder til. Påkrævet for <strong>Privat / VPN</strong> og <strong>Ubegrænset</strong>.</td>
 </tr>
 <tr>
 <td><code>-video-rtsp-advertise</code></td>
@@ -5069,9 +5091,7 @@
 <li>RTSPS-listeneren bruger serverens eksisterende TLS-certifikat. Det annoncerede værtsnavn skal kunne slås op fra klienten og svare til certifikatet.</li>
 <li>Serveren lukker hver afspilningsforbindelse efter fem timer. Klienten skal forbinde igen.</li>
 </ul>
-<p>Hvis en tilstands listener ikke er aktiveret, mislykkes det at gemme den tilstand, og appen viser <strong>The server prerequisites are not met. Refresh the agent and delivery settings.</strong></p>
-
-
+<p>Hvis en tilstands listener ikke er aktiveret, mislykkes det at gemme den tilstand, og appen viser <strong>Serverens forudsætninger er ikke opfyldt. Opdater agenten og leveringsindstillingerne.</strong></p>
 
 
 
@@ -5080,7 +5100,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -5105,6 +5132,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

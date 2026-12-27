@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4714,7 +4716,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,15 +4794,48 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-<h1 id="view-an-agents-runtime-flags">에이전트의 런타임 플래그 보기</h1>
+
+<div class="sg">
+<h1 id="view-an-agents-runtime-flags">런타임 플래그 보기</h1>
+<p>디바이스에 로그인하지 않고도 승인된 Edge Agent가 어떻게 시작되었는지 확인합니다.</p>
+<ol>
+<li><strong>에이전트 열기.</strong> <strong>에이전트</strong>의 승인된 목록에서 Line 01 Rover를 선택합니다.</li>
+<li><strong>플래그 찾기.</strong> 에이전트 이름 아래의 <strong>플래그</strong>를 <span class="sg-d">클릭</span><span class="sg-p">탭</span>하여 마지막으로 보고된 설정을 확인합니다.</li>
+<li><strong>간격 확인.</strong> <strong>syncrate</strong>를 확인합니다. 이 예에서 에이전트는 10초마다 체크인합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 0", "폐기됨: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 0", "승인됨 3"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]}},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [
+    {"t": "buttons", "items": [{"label": "플래그", "icon": "flag", "hl": true}], "note": "Scurid Edge Agent"},
+    {"t": "rows", "items": [{"label": "개요", "bold": true}, {"label": "일반 정보"}, {"label": "컨텍스트"}]}]},
+  {"nav": "Agents", "crumb": "에이전트   /   Line 01 Rover", "title": "런타임 플래그", "body": [
+    {"t": "table", "head": ["플래그", "값"], "rows": [["address", "localhost"], ["name", "line01-rover"], ["port", ":4040"], ["syncrate", "10s"]], "hl": 3}],
+   "stamp": "마지막 보고   09:40 UTC"}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
 </div>
-<p>Edge Agent가 현재 어떤 플래그로 실행 중인지 에이전트가 직접 보고한 내용으로 확인합니다. 디바이스에 로그인하지 않고도 디바이스가 어떻게 시작되었는지 확인할 때 사용합니다.</p>
+<p>플래그는 에이전트가 직접 보고하므로 디바이스가 어떻게 시작되었는지 알 수 있습니다.</p>
 <h2 id="before-you-begin">시작하기 전에</h2>
 <ul>
 <li>에이전트가 승인되어 있어야 합니다. 에이전트는 승인된 후에만 플래그를 보고합니다.</li>
@@ -4806,12 +4843,12 @@
 </ul>
 <h2 id="open-the-runtime-flags">런타임 플래그 열기</h2>
 <ol>
-<li><strong>Agents</strong>로 이동하여 에이전트를 엽니다.</li>
-<li>헤더의 에이전트 이름 아래에서 <strong>Flags</strong>를 클릭합니다.</li>
+<li><strong>에이전트</strong>로 이동하여 에이전트를 엽니다.</li>
+<li>헤더의 에이전트 이름 아래에서 <strong>플래그</strong>를 클릭합니다.</li>
 </ol>
-<p><strong>Runtime flags</strong> 패널이 열리고 <strong>FLAG</strong>와 <strong>VALUE</strong>로 구성된 표가 플래그 이름순으로 표시됩니다. 이 패널은 읽기 전용입니다. 플래그를 변경하려면 디바이스에서 새 값으로 에이전트를 다시 시작하세요.</p>
-<p>패널을 닫으려면 <strong>Flags</strong>를 다시 클릭하거나 닫기 버튼을 클릭합니다.</p>
-<p>iPhone 및 iPad에서는 <strong>Agents</strong> 탭에서 에이전트를 열고 <strong>Flags</strong>를 탭합니다.</p>
+<p><strong>런타임 플래그</strong> 패널이 열리고 <strong>플래그</strong>와 <strong>값</strong>으로 구성된 표가 플래그 이름순으로 표시됩니다. 이 패널은 읽기 전용입니다. 플래그를 변경하려면 디바이스에서 새 값으로 에이전트를 다시 시작하세요.</p>
+<p>패널을 닫으려면 <strong>플래그</strong>를 다시 클릭하거나 닫기 버튼을 클릭합니다.</p>
+<p>iPhone 및 iPad에서는 <strong>에이전트</strong> 탭에서 에이전트를 열고 <strong>플래그</strong>를 탭합니다.</p>
 <p><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-dark.png#only-dark" width="260" /><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-light.png#only-light" width="260" />
 <img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-dark.png#only-dark" width="260" /><img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-light.png#only-light" width="260" /></p>
 <h2 id="what-is-reported">보고되는 내용</h2>
@@ -4820,8 +4857,8 @@
 <table>
 <thead>
 <tr>
-<th>FLAG</th>
-<th>VALUE</th>
+<th>플래그</th>
+<th>값</th>
 </tr>
 </thead>
 <tbody>
@@ -4859,15 +4896,15 @@
 </thead>
 <tbody>
 <tr>
-<td>날짜 및 시간과 함께 <strong>Last reported</strong></td>
+<td>날짜 및 시간과 함께 <strong>마지막 보고</strong></td>
 <td>값은 에이전트의 가장 최근 보고에서 가져온 것입니다.</td>
 </tr>
 <tr>
-<td><strong>No flag report yet</strong> 및 <strong>Awaiting first report</strong></td>
+<td><strong>플래그 보고가 아직 없습니다</strong> 및 <strong>첫 보고 대기 중</strong></td>
 <td>서버에 이 에이전트의 보고가 없습니다. 에이전트가 오프라인이거나, 아직 승인되지 않았거나, 플래그를 보고하지 않는 버전을 실행 중일 수 있습니다.</td>
 </tr>
 <tr>
-<td><strong>No flags defined</strong></td>
+<td><strong>정의된 플래그가 없습니다</strong></td>
 <td>에이전트가 빈 목록을 보고했습니다.</td>
 </tr>
 </tbody>
@@ -4888,10 +4925,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4916,6 +4958,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

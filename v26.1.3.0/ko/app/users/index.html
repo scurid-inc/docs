@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1632,6 +1634,45 @@
     <span class="md-ellipsis">
       
         디바이스 사용자의 비밀번호 재설정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="디바이스 사용자의 비밀번호 재설정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reset-password-of-a-device-user-with-username-and-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 이름과 비밀번호를 사용하는 디바이스 사용자의 비밀번호 재설정
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-a-device-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디바이스 사용자 삭제
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assign-user-to-a-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디바이스에 사용자 할당
       
     </span>
   </a>
@@ -4745,7 +4786,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4844,6 +4887,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="디바이스 사용자의 비밀번호 재설정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reset-password-of-a-device-user-with-username-and-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        사용자 이름과 비밀번호를 사용하는 디바이스 사용자의 비밀번호 재설정
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-a-device-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디바이스 사용자 삭제
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assign-user-to-a-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디바이스에 사용자 할당
+      
+    </span>
+  </a>
+  
 </li>
       
     </ul>
@@ -4860,49 +4942,71 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="team-members-and-device-users">팀 구성원 및 디바이스 사용자</h1>
+<p>사용자 이름과 비밀번호로 로그인하는 디바이스 사용자를 등록합니다.</p>
+<ol>
+<li><strong>사용자 열기.</strong> <span class="sg-d"><strong>설정</strong> 메뉴에서 <strong>사용자</strong>를 클릭합니다.</span><span class="sg-p"><strong>관리</strong> 탭에서 <strong>사용자</strong>를 탭합니다.</span></li>
+<li><strong>사용자 추가.</strong> <strong>디바이스 사용자</strong>에서 <strong>사용자 추가</strong>를 <span class="sg-d">클릭</span><span class="sg-p">탭</span>합니다.</li>
+<li><strong>방법 선택.</strong> <span class="sg-d"><strong>사용자 이름과 비밀번호 사용</strong>을 선택합니다.</span><span class="sg-p"><strong>사용자 이름 및 비밀번호</strong>를 탭합니다.</span></li>
+<li><strong>세부 정보 입력.</strong> 사용자의 이메일, 이름, 성, 사용자 이름 및 비밀번호를 입력합니다.</li>
+<li><strong>등록.</strong> <span class="sg-d"><strong>등록</strong>을 클릭합니다.</span><span class="sg-p"><strong>사용자 등록</strong>을 탭합니다.</span> 확인 메시지가 나타나고 사용자가 등록됩니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Users", "title": "사용자", "body": [{"t": "text", "text": "사용자를 관리합니다.", "muted": true}, {"t": "tabs", "items": ["디바이스 사용자", "팀 구성원"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일로 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true}]}], "phone": {"title": "관리", "body": [{"t": "text", "text": "사용자 및 권한", "muted": true}, {"t": "rows", "items": [{"label": "사용자", "hl": true}, {"label": "역할"}]}, {"t": "text", "text": "워크스페이스", "muted": true}, {"t": "rows", "items": [{"label": "조직"}]}]}},
+  {"nav": "Users", "title": "사용자", "body": [{"t": "text", "text": "사용자를 관리합니다.", "muted": true}, {"t": "tabs", "items": ["디바이스 사용자", "팀 구성원"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일로 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true, "hl": true}]}], "phone": {"crumb": "관리", "body": [{"t": "tabs", "items": ["디바이스 사용자", "팀 멤버"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true, "hl": true}]}]}},
+  {"nav": "Users", "title": "사용자", "body": [{"t": "text", "text": "사용자를 관리합니다.", "muted": true}, {"t": "tabs", "items": ["디바이스 사용자", "팀 구성원"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일로 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true}]}], "dialog": {"title": "새 디바이스 사용자 추가", "body": [{"t": "rows", "items": [{"label": "얼굴 생체 인증 사용"}, {"label": "사용자 이름과 비밀번호 사용", "hl": true}]}]}, "phone": {"crumb": "관리   /   사용자", "title": "디바이스 사용자 추가", "dialog": null, "body": [{"t": "rows", "items": [{"label": "얼굴 생체 인식 등록"}, {"label": "사용자 이름 및 비밀번호", "hl": true}]}]}},
+  {"nav": "Users", "title": "사용자", "body": [{"t": "text", "text": "사용자를 관리합니다.", "muted": true}, {"t": "tabs", "items": ["디바이스 사용자", "팀 구성원"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일로 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true}]}], "dialog": {"title": "새 디바이스 사용자 추가", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "이메일", "hl": true}, {"t": "field", "placeholder": "이름"}, {"t": "field", "placeholder": "성"}, {"t": "field", "placeholder": "사용자 이름"}, {"t": "field", "placeholder": "비밀번호"}], "actions": [{"label": "취소"}, {"label": "등록", "primary": true}]}, "phone": {"crumb": "관리   /   사용자", "title": "자격 증명으로 등록", "dialog": null, "body": [{"t": "field", "label": "이메일", "value": "operator@example.com", "hl": true}, {"t": "field", "label": "이름", "value": "Test"}, {"t": "field", "label": "성", "value": "Operator"}, {"t": "field", "label": "사용자 이름", "value": "operator01"}, {"t": "field", "label": "비밀번호", "value": "••••••••••••••"}]}},
+  {"nav": "Users", "title": "사용자", "body": [{"t": "text", "text": "사용자를 관리합니다.", "muted": true}, {"t": "tabs", "items": ["디바이스 사용자", "팀 구성원"], "on": 0}, {"t": "field", "placeholder": "이름 또는 이메일로 검색"}, {"t": "buttons", "items": [{"label": "사용자 추가", "primary": true}]}], "dialog": {"title": "새 디바이스 사용자 추가", "body": [{"t": "field", "value": "operator@example.com", "placeholder": "이메일"}, {"t": "field", "value": "Test", "placeholder": "이름"}, {"t": "field", "value": "Operator", "placeholder": "성"}, {"t": "field", "value": "operator01", "placeholder": "사용자 이름"}, {"t": "field", "value": "••••••••••••••", "placeholder": "비밀번호"}], "actions": [{"label": "취소"}, {"label": "등록", "primary": true, "hl": true}]}, "phone": {"crumb": "관리   /   사용자", "title": "자격 증명으로 등록", "dialog": null, "body": [{"t": "field", "label": "사용자 이름", "value": "operator01"}, {"t": "field", "label": "비밀번호", "value": "••••••••••••••"}, {"t": "buttons", "items": [{"label": "사용자 등록", "primary": true, "hl": true}]}]}}
+]}
+</script>
+
 <p>Scurid Server와 App을 사용하여 조직의 사용자를 만들고 함께 작업하도록 초대할 수 있습니다.</p>
 <h3 id="pre-requisites">사전 요구 사항</h3>
 <p>Scurid Server와 App을 성공적으로 설치하고 구성했는지 확인합니다.</p>
 <h2 id="creating-and-inviting-a-user">사용자 만들기 및 초대</h2>
 <ol>
 <li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="온보딩 과정" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Settings</code>, <code>Users</code>를 차례로 클릭한 다음 <strong>Team Members</strong> 탭을 열고 <strong>Add team member</strong>를 클릭합니다. <img alt="온보딩 과정" src="../../../img/v26-1-3/users-team-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/users-team-light.png#only-light" /></li>
-<li>필요한 세부 정보를 입력하고 <code>Invite</code>를 클릭합니다. <img alt="온보딩 과정" src="../../../img/v26-1-3/user-invite-team-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/user-invite-team-light.png#only-light" /></li>
+<li><code>설정</code>, <code>사용자</code>를 차례로 클릭한 다음 <strong>팀 구성원</strong> 탭을 열고 <strong>팀 구성원 추가</strong>를 클릭합니다. <img alt="온보딩 과정" src="../../../img/v26-1-3/ko/users-team-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/ko/users-team-light.png#only-light" /></li>
+<li>필요한 세부 정보를 입력하고 <code>초대</code>를 클릭합니다. <img alt="온보딩 과정" src="../../../img/v26-1-3/ko/user-invite-team-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/ko/user-invite-team-light.png#only-light" /></li>
 <li>사용자는 24시간 동안 유효한 초대 코드가 담긴 이메일을 받습니다. 사용자가 24시간 이내에 초대 절차를 완료하지 못한 경우 초대 양식을 다시 작성하여 초대 코드를 재전송할 수 있습니다.</li>
 </ol>
 <h2 id="accepting-an-invite">초대 수락</h2>
 <ol>
 <li><a href="https://scurid.com/downloads">다운로드</a>에서 App을 다운로드합니다.</li>
-<li>App을 실행하고 <code>Sign in</code>으로 전환합니다.</li>
+<li>App을 실행하고 <code>로그인</code>으로 전환합니다.</li>
 <li>다음을 클릭합니다 <img alt="초대 수락" src="../../../img/v23-0-2/scurid-launch.png" /></li>
-<li>초대받은 서버와 포트를 입력하고 <code>Next</code>를 클릭합니다. <img alt="초대 수락" src="../../../img/v23-0-2/existing-server-info.png" /></li>
-<li>이메일로 받은 초대 코드를 포함하여 양식을 작성하고 <code>Next</code>를 클릭합니다. <img alt="초대 수락" src="../../../img/v23-0-2/accept-user-invite-form.png" /></li>
-<li>완료되면 App이 다시 로드되어 로그인 페이지가 표시됩니다. <code>Sign in</code>을 클릭하고 방금 만든 이메일과 비밀번호로 로그인합니다. <img alt="초대 수락" src="../../../img/v23-0-2/invited-user-login.png" /></li>
+<li>초대받은 서버와 포트를 입력하고 <code>다음</code>을 클릭합니다. <img alt="초대 수락" src="../../../img/v23-0-2/existing-server-info.png" /></li>
+<li>이메일로 받은 초대 코드를 포함하여 양식을 작성하고 <code>다음</code>을 클릭합니다. <img alt="초대 수락" src="../../../img/v23-0-2/accept-user-invite-form.png" /></li>
+<li>완료되면 App이 다시 로드되어 로그인 페이지가 표시됩니다. <code>로그인</code>을 클릭하고 방금 만든 이메일과 비밀번호로 로그인합니다. <img alt="초대 수락" src="../../../img/v23-0-2/invited-user-login.png" /></li>
 </ol>
 <h2 id="add-a-device-user">디바이스 사용자 추가</h2>
 <h3 id="add-a-device-user-with-username-and-password">사용자 이름과 비밀번호로 디바이스 사용자 추가</h3>
-<ol>
-<li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="온보딩 과정" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Users</code>를 클릭합니다. <img alt="온보딩 과정" src="../../../img/v26-1-3/users-device-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/users-device-light.png#only-light" /></li>
-<li><code>Add user</code> 버튼을 클릭하면 팝업 상자가 나타납니다.</li>
-<li><code>With Username and Password</code>를 선택합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-options-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-options-light.png#only-light" /></li>
-<li>사용자 세부 정보를 입력하고 <code>Enroll</code>을 클릭합니다 <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-credentials-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-credentials-light.png#only-light" /></li>
-<li>확인 메시지가 나타나고 사용자가 등록됩니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserfour.png" /></li>
-<li>새로 추가된 사용자를 목록에서 확인할 수 있습니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserfive.png" /></li>
-</ol>
+<p>단계는 이 페이지 상단의 가이드에 있습니다. 시작하기 전에 Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다.</p>
+<p><img alt="온보딩 과정" src="../../../img/v23-0-2/login.png" /></p>
+<p><img alt="온보딩 과정" src="../../../img/v26-1-3/ko/users-device-dark.png#only-dark" /> <img alt="온보딩 과정" src="../../../img/v26-1-3/ko/users-device-light.png#only-light" /></p>
+<p><img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-options-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-options-light.png#only-light" /></p>
+<p><img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-credentials-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-credentials-light.png#only-light" /></p>
+<p>확인 메시지가 나타나고 사용자가 등록됩니다.</p>
+<p><img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserfour.png" /></p>
+<p>새로 추가된 사용자를 목록에서 확인할 수 있습니다.</p>
+<p><img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserfive.png" /></p>
 <h3 id="add-a-device-user-with-biometrics">생체 인식으로 디바이스 사용자 추가</h3>
 <ol>
 <li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="디바이스 사용자 등록" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Users</code>를 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/users-device-light.png#only-light" /></li>
-<li><code>Add user</code> 버튼을 클릭하면 팝업 상자가 나타납니다.</li>
-<li><code>With Facial Biometric</code>를 선택합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-options-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-options-light.png#only-light" /></li>
-<li>양식에 사용자의 세부 정보를 입력하고 <code>Enroll</code>을 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-biometric-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/user-add-biometric-light.png#only-light" /></li>
+<li><code>사용자</code>를 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/users-device-light.png#only-light" /></li>
+<li><code>사용자 추가</code> 버튼을 클릭하면 팝업 상자가 나타납니다.</li>
+<li><code>얼굴 생체 인증 사용</code>을 선택합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-options-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-options-light.png#only-light" /></li>
+<li>양식에 사용자의 세부 정보를 입력하고 <code>등록</code>을 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-biometric-dark.png#only-dark" /> <img alt="디바이스 사용자 등록" src="../../../img/v26-1-3/ko/user-add-biometric-light.png#only-light" /></li>
 <li>입력한 이메일로 초대가 전송됩니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserfifteen.png" />.</li>
-<li>이메일에 포함된 링크로 이동하여 <code>Continue</code>를 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devusersixteen.png" />.</li>
+<li>이메일에 포함된 링크로 이동하여 <code>계속</code>을 클릭합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devusersixteen.png" />.</li>
 <li><code>Accept</code>를 클릭하여 이용 약관에 동의합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devuserseventeen.png" />.</li>
 <li>웹 카메라 액세스를 허용합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devusereighteen.png" />.</li>
 <li>포털이 사용자의 얼굴 생체 정보를 캡처하도록 허용합니다. <img alt="디바이스 사용자 등록" src="../../../img/v26-1-2/devusertwenty.png" />.</li>
@@ -4910,32 +5014,32 @@
 <li>이제 사용자가 디바이스 사용자 목록에 나타납니다.</li>
 </ol>
 <h2 id="reset-password-of-a-device-user">디바이스 사용자의 비밀번호 재설정</h2>
-<h1 id="reset-password-of-a-device-user-with-username-and-password">사용자 이름과 비밀번호를 사용하는 디바이스 사용자의 비밀번호 재설정</h1>
+<h3 id="reset-password-of-a-device-user-with-username-and-password">사용자 이름과 비밀번호를 사용하는 디바이스 사용자의 비밀번호 재설정</h3>
 <ol>
 <li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Users</code>를 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-3/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-3/users-device-light.png#only-light" /></li>
+<li><code>사용자</code>를 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-3/ko/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-3/ko/users-device-light.png#only-light" /></li>
 <li>등록된 사용자 목록에서 사용자를 선택합니다.</li>
-<li>Reset password를 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devusersix.png" /></li>
-<li>Send code를 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devuserseven.png" /></li>
+<li>비밀번호 재설정을 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devusersix.png" /></li>
+<li>코드 보내기를 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devuserseven.png" /></li>
 <li>사용자의 등록된 이메일로 코드가 전송됩니다.</li>
-<li>비밀번호 재설정 양식에 새 비밀번호와 받은 코드를 입력하고 <code>Update password</code> 버튼을 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devusernine.png" /></li>
+<li>비밀번호 재설정 양식에 새 비밀번호와 받은 코드를 입력하고 <code>비밀번호 업데이트</code> 버튼을 클릭합니다. <img alt="디바이스 사용자 비밀번호 재설정" src="../../../img/v26-1-2/devusernine.png" /></li>
 <li>이제 비밀번호가 재설정되었습니다!</li>
 </ol>
 <h2 id="delete-a-device-user">디바이스 사용자 삭제</h2>
 <ol>
 <li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Users</code>를 클릭합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-3/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-3/users-device-light.png#only-light" /></li>
+<li><code>사용자</code>를 클릭합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-3/ko/users-device-dark.png#only-dark" /> <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-3/ko/users-device-light.png#only-light" /></li>
 <li>등록된 사용자 목록에서 사용자를 선택합니다.</li>
 <li>오른쪽 상단의 삭제 아이콘을 클릭합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-2/devuserten.png" /></li>
-<li><code>Confirm</code> 버튼을 클릭합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-2/devusereleven.png" /></li>
+<li><code>확인</code> 버튼을 클릭합니다. <img alt="디바이스 사용자 삭제" src="../../../img/v26-1-2/devusereleven.png" /></li>
 <li>사용자가 삭제되었습니다!</li>
 </ol>
 <h2 id="assign-user-to-a-device">디바이스에 사용자 할당</h2>
 <ol>
 <li>Scurid App을 열고 온보딩 과정에서 만든 패스프레이즈로 로그인합니다. <img alt="디바이스 사용자 할당" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Agents</code>를 클릭하고 사용자를 추가할 에이전트를 선택합니다. 에이전트를 선택하려면 에이전트 모달을 클릭합니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/agents-card-dark.png#only-dark" /> <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/agents-card-light.png#only-light" />.</li>
-<li><code>User Access</code> 탭을 클릭합니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/agent-user-access-dark.png#only-dark" /> <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/agent-user-access-light.png#only-light" />.</li>
-<li><code>User Access</code> 섹션 아래에 사용 가능한 사용자 목록이 표시됩니다.</li>
+<li><code>에이전트</code>를 클릭하고 사용자를 추가할 에이전트를 선택합니다. 에이전트를 선택하려면 에이전트 모달을 클릭합니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/ko/agents-card-dark.png#only-dark" /> <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/ko/agents-card-light.png#only-light" />.</li>
+<li><code>사용자 액세스</code> 탭을 클릭합니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/ko/agent-user-access-dark.png#only-dark" /> <img alt="디바이스 사용자 할당" src="../../../img/v26-1-3/ko/agent-user-access-light.png#only-light" />.</li>
+<li><code>사용자 액세스</code> 섹션 아래에 사용 가능한 사용자 목록이 표시됩니다.</li>
 <li>추가할 사용자의 맨 오른쪽에 있는 추가 아이콘을 클릭합니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-2/devusertwentyfour.png" />.</li>
 <li>이제 사용자가 디바이스에 추가되었습니다. <img alt="디바이스 사용자 할당" src="../../../img/v26-1-2/devusertwentyfive.png" />.</li>
 </ol>
@@ -4946,10 +5050,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4974,6 +5083,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

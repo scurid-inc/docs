@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4734,7 +4736,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4838,60 +4842,72 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="play-recorded-sessions">녹화된 세션 재생</h1>
+<p>시간 범위로 녹화를 찾아 App에서 재생합니다.</p>
+<ol>
+<li><strong>디바이스 데이터 열기.</strong> App에서 <strong>디바이스 데이터</strong>를 엽니다.</li>
+<li><strong>에이전트 선택.</strong> <strong>에이전트</strong>에서 카메라를 소유한 에이전트를 선택합니다.</li>
+<li><strong>녹화된 세션 열기.</strong> <strong>녹화된 세션</strong> 탭을 엽니다. App에 해당 에이전트의 녹화된 세션이 모두 나열됩니다.</li>
+<li><strong>범위 설정.</strong> 목록을 좁히려면 <strong>시작 · UTC</strong>에 시작 시간을, <strong>종료 · UTC(해당 시각 제외)</strong>에 종료 시간을 입력합니다. 한쪽에 제한을 두지 않으려면 해당 필드를 비워 둡니다.</li>
+<li><strong>범위 적용.</strong> <strong>범위 적용</strong>을 클릭합니다. 목록에 범위와 겹치는 모든 세션이 표시됩니다.</li>
+<li><strong>세션 열기.</strong> 세션 행에서 <strong>세션 열기</strong>를 클릭합니다.</li>
+<li><strong>세션 재생.</strong> <strong>세션 재생</strong>을 클릭합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 1}, {"t": "field", "label": "시작 · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS", "hl": true}, {"t": "field", "label": "종료 · UTC(해당 시각 제외)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "범위 적용", "primary": true}, {"label": "범위 지우기"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 1}, {"t": "field", "label": "시작 · UTC", "value": "2026-03-02 08:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "field", "label": "종료 · UTC(해당 시각 제외)", "value": "2026-03-02 12:00:00", "placeholder": "YYYY-MM-DD HH:MM:SS"}, {"t": "buttons", "items": [{"label": "범위 적용", "primary": true, "hl": true}, {"label": "범위 지우기"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 1}, {"t": "text", "text": "적용된 범위: 02 Mar 2026, 08:00:00 – 02 Mar 2026, 12:00:00 · UTC", "muted": true}, {"t": "text", "text": "일치하는 세션 2개"}, {"t": "rows", "chevron": false, "items": [{"label": "세션 cam-0412", "action": "세션 열기", "hl": true}, {"label": "세션 cam-0413", "action": "세션 열기"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 1}, {"t": "text", "text": "세션 cam-0412"}, {"t": "text", "text": "녹화 재생", "muted": true}, {"t": "buttons", "items": [{"label": "세션 재생", "primary": true, "hl": true}]}, {"t": "rows", "chevron": false, "items": [{"label": "세션 상태", "value": "종료됨"}, {"label": "연속성", "value": "보고된 공백 없음"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
 </div>
-<p>시간 범위로 녹화를 찾아 App에서 재생합니다. 녹화된 세션은 카메라에서 이어진 하나의 연속 녹화입니다. 에이전트가 카메라에 연결할 때마다 새 세션이 시작됩니다.</p>
+<p>녹화된 세션은 카메라에서 이어진 하나의 연속 녹화입니다. 에이전트가 카메라에 연결할 때마다 새 세션이 시작됩니다.</p>
 <h2 id="before-you-begin">시작하기 전에</h2>
 <ul>
-<li>카메라가 연결되어 있고 <strong>Forward captured video</strong>가 켜져 있어야 합니다. <a href="../camera-setup/">카메라 연결</a>을 참조하세요.</li>
+<li>카메라가 연결되어 있고 <strong>캡처한 영상 전달</strong>이 켜져 있어야 합니다. <a href="../camera-setup/">카메라 연결</a>을 참조하세요.</li>
 <li>Scurid Server가 RTSPS 리스너를 활성화한 상태로 실행 중이어야 합니다. App은 이 리스너를 통해 녹화를 재생합니다. <a href="../rtsps-access/#server-flags">서버 플래그</a>를 참조하세요.</li>
 <li>카메라가 H.264, H.265 또는 MJPEG를 사용해야 합니다. 다른 코덱의 녹화는 목록에 표시되지만 재생할 수 없습니다.</li>
 </ul>
 <h2 id="find-a-session">세션 찾기</h2>
-<ol>
-<li>App에서 <strong>Device Data</strong>를 엽니다.</li>
-<li><strong>Agent</strong>에서 카메라를 소유한 에이전트를 선택합니다.</li>
-<li>
-<p><strong>Recorded sessions</strong> 탭을 엽니다.</p>
-<p>App에 해당 에이전트의 녹화된 세션이 모두 나열됩니다.</p>
-</li>
-<li>
-<p>목록을 좁히려면 <strong>From · UTC</strong>에 시작 시간을, <strong>Until · UTC (exclusive)</strong>에 종료 시간을 입력합니다. <code>YYYY-MM-DD HH:MM:SS</code> 형식을 사용하거나 달력 아이콘을 클릭하여 날짜와 시간을 선택합니다. 한쪽에 제한을 두지 않으려면 해당 필드를 비워 둡니다.</p>
-</li>
-<li><strong>Apply range</strong>를 클릭합니다.</li>
-</ol>
-<p>모든 시간은 UTC입니다. 목록에는 범위와 겹치는 모든 세션이 표시되며, <strong>Applied range</strong>에는 적용 중인 범위가 표시됩니다. 모든 세션을 다시 나열하려면 <strong>Clear range</strong>를 클릭합니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p>각 시간은 <code>YYYY-MM-DD HH:MM:SS</code> 형식으로 입력하거나 달력 아이콘을 클릭하여 날짜와 시간을 선택합니다.</p>
+<p>모든 시간은 UTC입니다. 목록에는 범위와 겹치는 모든 세션이 표시되며, <strong>적용된 범위</strong>에는 적용 중인 범위가 표시됩니다. 모든 세션을 다시 나열하려면 <strong>범위 지우기</strong>를 클릭합니다.</p>
 <p>각 세션 행에는 다음이 표시됩니다.</p>
 <ul>
-<li>세션 ID와 시작 및 종료 시간. <strong>Open</strong>은 종료 시간이 아직 보고되지 않았음을 의미합니다.</li>
+<li>세션 ID와 시작 및 종료 시간. <strong>진행 중</strong>은 종료 시간이 아직 보고되지 않았음을 의미합니다.</li>
 <li><a href="#verification-status">검증 상태</a>.</li>
 <li>코덱, 세션 상태, <a href="#gaps-and-continuity">갭</a> 요약.</li>
 </ul>
 <p>목록 위의 타임라인에는 범위 내의 세션이 표시됩니다. 파란색은 종료된 세션, 보라색은 갭이 있는 세션, 호박색은 누락된 미디어입니다.</p>
 <h3 id="older-sessions-with-no-known-end">종료 시점을 알 수 없는 이전 세션</h3>
-<p>세션이 <strong>From</strong> 이전에 시작되었고 종료 시간을 보고하지 않은 경우, App은 해당 세션이 지정한 범위 안에서 녹화되었는지 확인할 수 없습니다. 이러한 세션은 <strong>Older sessions · end not known</strong> 아래에 별도로 나열됩니다. 범위 일치 결과와 범위 재생에서는 제외됩니다. 하나씩 열어 볼 수는 있습니다.</p>
+<p>세션이 <strong>시작</strong> 이전에 시작되었고 종료 시간을 보고하지 않은 경우, App은 해당 세션이 지정한 범위 안에서 녹화되었는지 확인할 수 없습니다. 이러한 세션은 <strong>이전 세션 · 종료 시각 알 수 없음</strong> 아래에 별도로 나열됩니다. 범위 일치 결과와 범위 재생에서는 제외됩니다. 하나씩 열어 볼 수는 있습니다.</p>
 <h2 id="play-a-session-or-a-range">세션 또는 범위 재생</h2>
-<p>세션 하나를 재생하려면:</p>
-<ol>
-<li>세션 행에서 <strong>Open session</strong>을 클릭합니다.</li>
-<li><strong>Play session</strong>을 클릭합니다.</li>
-</ol>
+<p>세션 하나를 재생하려면 이 페이지 상단 가이드의 6단계와 7단계를 따르세요.</p>
 <p>적용된 범위의 모든 내용을 재생하려면:</p>
 <ol>
-<li>목록에 <strong>All matching sessions received</strong>가 표시될 때까지 기다립니다.</li>
+<li>목록에 <strong>일치하는 모든 세션 수신됨</strong>이 표시될 때까지 기다립니다.</li>
 <li>
-<p><strong>Play selected range</strong>를 클릭합니다.</p>
-<p>App은 일치하는 세션을 범위 내로 한정하여 시간순으로 재생합니다. 플레이어에는 재생 중인 부분이 표시됩니다. 예: <strong>Selected range · part 2 of 5</strong>.</p>
+<p><strong>선택한 범위 재생</strong>을 클릭합니다.</p>
+<p>App은 일치하는 세션을 범위 내로 한정하여 시간순으로 재생합니다. 플레이어에는 재생 중인 부분이 표시됩니다. 예: <strong>선택한 범위 · 5개 중 2번째 부분</strong>.</p>
 </li>
 </ol>
-<p>재생을 끝내려면 <strong>Stop</strong>을 클릭합니다. 재생이 끝에 도달하면 플레이어에 <strong>Playback finished.</strong>가 표시됩니다.</p>
-<p>연결하는 동안 플레이어에 <strong>Connecting securely…</strong>가 표시된 다음 <strong>Secure playback</strong>이 표시됩니다. 연결이 끊기면 <strong>Reconnect</strong>를 클릭합니다.</p>
+<p>재생을 끝내려면 <strong>중지</strong>를 클릭합니다. 재생이 끝에 도달하면 플레이어에 <strong>재생이 완료되었습니다.</strong>가 표시됩니다.</p>
+<p>연결하는 동안 플레이어에 <strong>보안 연결 중…</strong>가 표시된 다음 <strong>보안 재생</strong>이 표시됩니다. 연결이 끊기면 <strong>다시 연결</strong>을 클릭합니다.</p>
 <h2 id="gaps-and-continuity">갭과 연속성</h2>
 <p>App은 누락된 미디어를 건너뛰어 비디오를 이어 붙이지 않습니다. 영상이 누락되었음을 알 수 있도록 재생은 각 갭에서 멈춥니다.</p>
 <table>
@@ -4903,40 +4919,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>No gaps reported</strong></td>
+<td><strong>보고된 공백 없음</strong></td>
 <td>세션 내에서 누락된 미디어가 감지되지 않았습니다.</td>
 </tr>
 <tr>
-<td><strong>N known gaps</strong></td>
-<td>나열된 구간에서 미디어가 누락되었습니다. 세션 페이지의 <strong>Continuity</strong> 아래에 각 갭의 시작과 끝이 나열됩니다.</td>
+<td><strong>알려진 공백 N개</strong></td>
+<td>나열된 구간에서 미디어가 누락되었습니다. 세션 페이지의 <strong>연속성</strong> 아래에 각 갭의 시작과 끝이 나열됩니다.</td>
 </tr>
 <tr>
-<td><strong>Gaps reported · timing unavailable</strong></td>
+<td><strong>공백 보고됨 · 시각 정보 없음</strong></td>
 <td>미디어가 누락되었지만 구간을 알 수 없습니다. 이 세션은 재생되지 않습니다.</td>
 </tr>
 <tr>
-<td><strong>Recovery not known</strong></td>
+<td><strong>복구 시각 알 수 없음</strong></td>
 <td>갭의 시작은 있지만 끝을 알 수 없습니다.</td>
 </tr>
 <tr>
-<td><strong>Incomplete tail</strong></td>
+<td><strong>끝부분 불완전</strong></td>
 <td>화면 도중에 녹화가 끝났습니다. 재생은 마지막으로 완전한 화면 다음에 멈춥니다.</td>
 </tr>
 <tr>
-<td><strong>Incomplete</strong></td>
+<td><strong>불완전</strong></td>
 <td>세션에 누락된 미디어가 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Estimated timing</strong></td>
+<td><strong>추정 시각</strong></td>
 <td>카메라가 시계를 보고하지 않아 시간이 에이전트가 비디오를 수신한 시점을 기준으로 합니다. 시간은 <code>≈</code>로 표시됩니다.</td>
 </tr>
 </tbody>
 </table>
 <p>재생 중:</p>
 <ul>
-<li>세션 내의 갭에서는 플레이어에 누락된 구간과 함께 <strong>Playback stopped at a gap</strong>이 표시됩니다. 다음으로 사용 가능한 부분을 재생하려면 <strong>Continue after gap</strong>을 클릭합니다.</li>
-<li>범위 내의 두 세션 사이에서는 플레이어가 멈추고 해당 구간에 대해 반환된 세션이 없다고 알립니다. <strong>Continue after gap</strong>을 클릭합니다.</li>
-<li>녹화가 선택한 종료 시점 전에 끝나면 플레이어에 <strong>Recording ended before the selected boundary. Remaining media may be missing.</strong>이 표시됩니다. 이어지는 부분이 더 있으면 <strong>Continue to next part</strong>를 클릭합니다.</li>
+<li>세션 내의 갭에서는 플레이어에 누락된 구간과 함께 <strong>공백에서 재생이 중지됨</strong>이 표시됩니다. 다음으로 사용 가능한 부분을 재생하려면 <strong>공백 이후 계속</strong>을 클릭합니다.</li>
+<li>범위 내의 두 세션 사이에서는 플레이어가 멈추고 해당 구간에 대해 반환된 세션이 없다고 알립니다. <strong>공백 이후 계속</strong>을 클릭합니다.</li>
+<li>녹화가 선택한 종료 시점 전에 끝나면 플레이어에 <strong>선택한 경계 전에 녹화가 종료되었습니다. 나머지 미디어가 누락되었을 수 있습니다.</strong>가 표시됩니다. 이어지는 부분이 더 있으면 <strong>다음 부분으로 계속</strong>을 클릭합니다.</li>
 </ul>
 <p>두 세션 사이의 시간은 에이전트가 캡처하지 않은 시간입니다. 예를 들어 카메라에 접근할 수 없었거나 <a href="../camera-setup/#local-storage-capacity">로컬 스토리지 용량</a>이 가득 찬 경우입니다.</p>
 <h2 id="verification-status">검증 상태</h2>
@@ -4950,19 +4966,19 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Merkle committed</strong></td>
+<td><strong>머클 커밋됨</strong></td>
 <td>사용 가능한 모든 화면이 검증되었고 커밋된 배치에 포함되어 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Frames verified</strong></td>
+<td><strong>프레임 검증됨</strong></td>
 <td>사용 가능한 모든 화면이 검증되었습니다. 일부 배치는 아직 커밋되지 않았습니다.</td>
 </tr>
 <tr>
-<td><strong>Partially verified</strong></td>
+<td><strong>부분 검증됨</strong></td>
 <td>일부 화면이 아직 개별적으로 검증되지 않았습니다. 검증된 화면만 재생할 수 있습니다. 누락된 미디어는 갭으로 표시됩니다.</td>
 </tr>
 <tr>
-<td><strong>Verification not reported</strong></td>
+<td><strong>검증 상태 보고되지 않음</strong></td>
 <td>서버가 상태를 보고하지 않았습니다.</td>
 </tr>
 </tbody>
@@ -4978,26 +4994,24 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Session state</strong></td>
-<td><strong>Ended</strong>, <strong>Open · end not known</strong> 또는 <strong>End not finalized</strong>.</td>
+<td><strong>세션 상태</strong></td>
+<td><strong>종료됨</strong>, <strong>진행 중 · 종료 시각 알 수 없음</strong> 또는 <strong>종료 미확정</strong>.</td>
 </tr>
 <tr>
-<td><strong>Continuity</strong></td>
+<td><strong>연속성</strong></td>
 <td>갭 요약과 알려진 갭의 목록.</td>
 </tr>
 <tr>
-<td><strong>Video codecs</strong></td>
+<td><strong>영상 코덱</strong></td>
 <td>녹화에 포함된 코덱.</td>
 </tr>
 <tr>
-<td><strong>Camera media ID</strong></td>
+<td><strong>카메라 미디어 ID</strong></td>
 <td>에이전트에서의 카메라 스트림 식별자.</td>
 </tr>
 </tbody>
 </table>
-<p>상태를 다시 불러오려면 <strong>Refresh session</strong>을 클릭합니다. 재생 중에 세션의 갭이 변경되면 재생이 멈추고 새로 고침을 요청합니다.</p>
-
-
+<p>상태를 다시 불러오려면 <strong>세션 새로 고침</strong>을 클릭합니다. 재생 중에 세션의 갭이 변경되면 재생이 멈추고 새로 고침을 요청합니다.</p>
 
 
 
@@ -5006,7 +5020,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -5031,6 +5052,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

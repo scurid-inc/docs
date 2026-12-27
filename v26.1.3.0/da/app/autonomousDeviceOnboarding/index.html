@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#features" class="md-skip">
+        <a href="#onboard-devices-automatically" class="md-skip">
           Gå til indholdet
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1153,6 +1155,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1194,6 +1198,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Indholdsfortegnelse">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4783,7 +4789,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4791,6 +4799,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="Indholdsfortegnelse">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4930,10 +4940,56 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>Onboard enheder automatisk</h1>
+
+<div class="sg">
+<h1 id="onboard-devices-automatically">Onboard enheder automatisk</h1>
+<p>Godkend en ny Edge Agent i appen, og lad derefter serveren godkende de identiteter, som agenten registrerer.</p>
+<ol>
+<li><strong>Vis afventende agenter.</strong> Når agenten er startet på enheden, skal du gå til <strong>Agenter</strong> og vælge <strong>Afventer</strong>.</li>
+<li><strong>Åbn agenten.</strong> Vælg den agent, der skal gennemgås. Sammen med sin identitet sender agenten også de tilhørende hardwareoplysninger.</li>
+<li><strong>Godkend agenten.</strong> <span class="sg-d">Klik på <strong>Godkend</strong>.</span><span class="sg-p">Tryk på <strong>Agenthandlinger</strong> og derefter på <strong>Godkend</strong>.</span> Agenten findes derefter på listen <strong>Godkendt</strong>.</li>
+<li><strong>Åbn identitetsindstillingerne.</strong> <span class="sg-d">Gå til <strong>Indstillinger &gt; Identitet</strong>.</span><span class="sg-p">Åbn fanen <strong>Indstillinger</strong>, og tryk på <strong>Identitetsgodkendelse</strong>.</span></li>
+<li><strong>Slå Automatisk godkendelse til.</strong> Slå <strong>Automatisk godkendelse</strong> til. Nye identiteter fra godkendte agenter godkendes derefter uden manuel gennemgang.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Godkendt"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · Godkendt"}]}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Ingen organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Afventer", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 0}],
+   "phone": {"crumb": "Agenter   /   Line 01 Rover", "title": "Agenthandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}]}]}},
+  {"nav": "Identity", "title": "Identitet", "body": [
+    {"t": "switch", "label": "Automatisk godkendelse", "on": false}],
+   "phone": {"title": "Indstillinger", "body": [
+    {"t": "rows", "items": [{"label": "Serverforbindelse"}, {"label": "Identitetsgodkendelse", "hl": true}, {"label": "Server"}]}]}},
+  {"nav": "Identity", "title": "Identitet", "body": [
+    {"t": "switch", "label": "Automatisk godkendelse", "on": true, "hl": true}],
+   "phone": {"crumb": "Indstillinger", "title": "Identitetsgodkendelse"}}
+]}
+</script>
 
 <p>Agent-frameworket gør det som en del af kernefunktionaliteten muligt for dine enheder selv at generere en identitet og anmode om handlinger i identitetsworkflowet.</p>
 <h2 id="features">Funktioner</h2>
@@ -4954,11 +5010,10 @@
 <h2 id="step-2-agent-workflow-via-scurid-app-or-apis">Trin 2 – Agent-workflow via Scurid App eller API'er</h2>
 <p>Når agenten er installeret og kører korrekt på IoT-hardware, sender den en onboarding-anmodning, som kan gennemgås enten via <code>Scurid App</code> eller <code>Scurid Backend's APIs</code>  </p>
 <h3 id="scurid-app">Scurid App</h3>
-<ol>
-<li>Start appen for at gennemgå de afventende agenter <img alt="afventende agenter" src="../../../img/v26-1-3/agents-pending-dark.png#only-dark" width="800" /> <img alt="afventende agenter" src="../../../img/v26-1-3/agents-pending-light.png#only-light" width="800" /></li>
-<li>Vælg den agent, der skal gennemgås og godkendes. Bemærk, at agenten sammen med sin identitet også sender de tilhørende hardwareoplysninger <img alt="afventende agenter" src="../../../img/pendingAgentDetails.png" width="800" /> </li>
-<li>Når agenten er godkendt, er den klar til brug på listen over godkendte agenter <img alt="afventende agenter" src="../../../img/v26-1-3/agents-card-dark.png#only-dark" width="800" /> <img alt="afventende agenter" src="../../../img/v26-1-3/agents-card-light.png#only-light" width="800" /></li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p><img alt="afventende agenter" src="../../../img/v26-1-3/da/agents-pending-dark.png#only-dark" width="800" /> <img alt="afventende agenter" src="../../../img/v26-1-3/da/agents-pending-light.png#only-light" width="800" /></p>
+<p><img alt="afventende agenter" src="../../../img/pendingAgentDetails.png" width="800" /></p>
+<p><img alt="afventende agenter" src="../../../img/v26-1-3/da/agents-card-dark.png#only-dark" width="800" /> <img alt="afventende agenter" src="../../../img/v26-1-3/da/agents-card-light.png#only-light" width="800" /></p>
 <h3 id="scurid-backends-apis">Scurid-backendens API'er</h3>
 <p>Backenden stiller følgende workflow-API'er for agent-id'er til rådighed under <code>PlatformAPIv2</code>, som kan integreres i din egen IoT-platform eller analyseplatform </p>
 <h4 id="related-apis">Relaterede API'er</h4>
@@ -4984,10 +5039,9 @@
 Som standard er dette slået fra, så identiteterne skal godkendes manuelt. </p>
 <p>For at slå automatisk godkendelse af identiteter til skal du aktivere den nødvendige konfiguration i ID-subsystemet, som kan tilgås via </p>
 <h4 id="option-1-enable-via-apps-ui">Mulighed 1 : Aktivér via appens brugerflade</h4>
-<ol>
-<li>Gå til siden <code>Settings</code> <img alt="generelle indstillinger" src="../../../img/v26-1-3/settings-general-dark.png#only-dark" width="800" /> <img alt="generelle indstillinger" src="../../../img/v26-1-3/settings-general-light.png#only-light" width="800" /></li>
-<li>Skift til Identity, og slå indstillingen <code>Auto Approve</code> til <img alt="id-indstillinger" src="../../../img/v26-1-3/settings-identity-dark.png#only-dark" width="800" /> <img alt="id-indstillinger" src="../../../img/v26-1-3/settings-identity-light.png#only-light" width="800" /> </li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p><img alt="generelle indstillinger" src="../../../img/v26-1-3/da/settings-general-dark.png#only-dark" width="800" /> <img alt="generelle indstillinger" src="../../../img/v26-1-3/da/settings-general-light.png#only-light" width="800" /></p>
+<p><img alt="id-indstillinger" src="../../../img/v26-1-3/da/settings-identity-dark.png#only-dark" width="800" /> <img alt="id-indstillinger" src="../../../img/v26-1-3/da/settings-identity-light.png#only-light" width="800" /></p>
 <h4 id="option-2-enable-via-backend-apis">Mulighed 2 : Aktivér via backendens API'er</h4>
 <ol>
 <li>API-endpointgruppen <code>Subsystems</code>, som indeholder to API'er</li>
@@ -5004,10 +5058,15 @@ Som standard er dette slået fra, så identiteterne skal godkendes manuelt. </p>
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5032,6 +5091,8 @@ Som standard er dette slået fra, så identiteterne skal godkendes manuelt. </p>
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

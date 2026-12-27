@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4784,7 +4786,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4921,10 +4925,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="notifications">通知</h1>
+<p>通知センターで App のライブ通知を読み、通知の対象であるエージェントまたはアイデンティティに移動します。</p>
+<ol>
+<li><strong>通知センターを開く.</strong> ベルのアイコンをクリックします。ベルに表示される数字は未読の通知件数です。</li>
+<li><strong>未読のみ表示.</strong> <strong>未読</strong> をクリックすると、未読の通知だけが表示されます。すべての通知をもう一度表示するには、<strong>すべて</strong> をクリックします。</li>
+<li><strong>通知を読む.</strong> 通知をクリックします。詳細には、メッセージの全文と発生した日時が表示されます。</li>
+<li><strong>エージェントに移動.</strong> 詳細で <strong>エージェントを開く →</strong> または <strong>アイデンティティを開く →</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "buttons", "items": [{"label": "通知", "hl": true}]},
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}]},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "通知", "body": [
+     {"t": "tabs", "items": ["すべて", "未読"], "on": 0, "hl": 1},
+     {"t": "text", "text": "今日", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "エージェントの確認待ち", "value": "たった今"},
+       {"label": "エージェントが承認されました", "value": "12分前"}]}],
+    "actions": [{"label": "すべて既読にする"}, {"label": "バナーを一時停止"}]}},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "通知", "body": [
+     {"t": "tabs", "items": ["すべて", "未読"], "on": 1},
+     {"t": "text", "text": "今日", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "エージェントの確認待ち", "value": "たった今", "hl": true},
+       {"label": "エージェントが承認されました", "value": "12分前"}]}],
+    "actions": [{"label": "すべて既読にする"}, {"label": "バナーを一時停止"}]}},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "通知", "body": [
+     {"t": "text", "text": "エージェントの確認待ち"},
+     {"t": "text", "text": "たった今", "muted": true},
+     {"t": "text", "text": "既読状態はイベントやタスクに影響しません。", "muted": true}],
+    "actions": [{"label": "通知一覧に戻る"}, {"label": "エージェントを開く →", "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 のベータビルドで利用できます。一般提供までに詳細が変更される場合があります。</p>
@@ -4936,10 +4996,8 @@
 <li>インストール版の Scurid App を使用していること。App の Web ビルドではリアルタイム通知を利用できません。</li>
 </ul>
 <h2 id="notification-center">通知センター</h2>
-<ol>
-<li>ベルのアイコンをクリックします。ベルに表示される数字は未読の通知件数です。</li>
-</ol>
-<p><strong>Notifications</strong> パネルが開き、通知が新しい順に <strong>TODAY</strong> と <strong>EARLIER</strong> に分けて表示されます。直近 50 件の通知が保持されます。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>ベルのアイコンをクリックすると <strong>通知</strong> パネルが開き、通知が新しい順に <strong>今日</strong> と <strong>以前</strong> に分けて表示されます。直近 50 件の通知が保持されます。</p>
 <table>
 <thead>
 <tr>
@@ -4950,7 +5008,7 @@
 <tbody>
 <tr>
 <td>未読の通知だけを表示する</td>
-<td><strong>Unread</strong> をクリックします。すべての通知を再び表示するには、<strong>All</strong> をクリックします。</td>
+<td><strong>未読</strong> をクリックします。すべての通知を再び表示するには、<strong>すべて</strong> をクリックします。</td>
 </tr>
 <tr>
 <td>通知を 1 件読む</td>
@@ -4958,16 +5016,16 @@
 </tr>
 <tr>
 <td>エージェントまたはアイデンティティに移動する</td>
-<td>詳細で <strong>Open agent →</strong> または <strong>Open identity →</strong> をクリックします。</td>
+<td>詳細で <strong>エージェントを開く →</strong> または <strong>アイデンティティを開く →</strong> をクリックします。</td>
 </tr>
 <tr>
 <td>すべてを既読にする</td>
-<td><strong>Mark all read</strong> をクリックします。</td>
+<td><strong>すべて既読にする</strong> をクリックします。</td>
 </tr>
 </tbody>
 </table>
 <p>通知を既読にしても、変わるのは自分への表示だけです。承認、却下、その他の変更は一切行われません。レビュー待ちのデバイスは、そのまま待機を続けます。</p>
-<p>詳細に <strong>Agent unavailable</strong> または <strong>Identity unavailable</strong> と表示される場合は、エージェントまたはアイデンティティを開けませんでした。利用できなくなったか、読み込めなかったかのいずれかです。再試行するには、<strong>Retry</strong> をクリックします。</p>
+<p>詳細に <strong>エージェントを利用できません</strong> または <strong>アイデンティティを利用できません</strong> と表示される場合は、エージェントまたはアイデンティティを開けませんでした。利用できなくなったか、読み込めなかったかのいずれかです。再試行するには、<strong>再試行</strong> をクリックします。</p>
 <h2 id="notification-types">通知の種類</h2>
 <h3 id="agents-and-identities">エージェントとアイデンティティ</h3>
 <table>
@@ -4979,59 +5037,59 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent review pending</strong></td>
+<td><strong>エージェントの確認待ち</strong></td>
 <td>エージェントが登録され、レビューを待っているとき。</td>
 </tr>
 <tr>
-<td><strong>Agent approved</strong></td>
+<td><strong>エージェントが承認されました</strong></td>
 <td>エージェントが承認され、接続できるようになったとき。</td>
 </tr>
 <tr>
-<td><strong>Agent rejected</strong></td>
+<td><strong>エージェントが拒否されました</strong></td>
 <td>エージェントが却下されたとき。</td>
 </tr>
 <tr>
-<td><strong>Agent revoked</strong></td>
+<td><strong>エージェントが失効しました</strong></td>
 <td>エージェントが失効され、接続できなくなったとき。</td>
 </tr>
 <tr>
-<td><strong>Agent verified</strong></td>
+<td><strong>エージェントが検証されました</strong></td>
 <td>エージェントがアイデンティティの検証に合格したとき。</td>
 </tr>
 <tr>
-<td><strong>Agent updated</strong></td>
+<td><strong>エージェントが更新されました</strong></td>
 <td>エージェントのアイデンティティレコードが更新されたとき。</td>
 </tr>
 <tr>
-<td><strong>Agent removed</strong></td>
+<td><strong>エージェントが削除されました</strong></td>
 <td>エージェントがサーバーから削除されたとき。</td>
 </tr>
 <tr>
-<td><em>名前</em> <strong>rotated its identity</strong></td>
+<td><strong><em>名前</em> がアイデンティティをローテーションしました</strong></td>
 <td>エージェントがアイデンティティを新しいものに置き換えたとき。</td>
 </tr>
 <tr>
-<td><strong>Identity review pending</strong></td>
+<td><strong>アイデンティティの確認待ち</strong></td>
 <td>デバイスのアイデンティティがレビューを待っているとき。</td>
 </tr>
 <tr>
-<td><strong>Identity approved</strong></td>
+<td><strong>アイデンティティが承認されました</strong></td>
 <td>アイデンティティが承認されたとき。</td>
 </tr>
 <tr>
-<td><strong>Identity rejected</strong></td>
+<td><strong>アイデンティティが拒否されました</strong></td>
 <td>アイデンティティが却下または失効されたとき。</td>
 </tr>
 <tr>
-<td><strong>Identity verified</strong></td>
+<td><strong>アイデンティティが検証されました</strong></td>
 <td>アイデンティティが検証に合格したとき。</td>
 </tr>
 <tr>
-<td><strong>Identity updated</strong></td>
+<td><strong>アイデンティティが更新されました</strong></td>
 <td>アイデンティティのレコードが更新されたとき。</td>
 </tr>
 <tr>
-<td><strong>Identity removed</strong></td>
+<td><strong>アイデンティティが削除されました</strong></td>
 <td>アイデンティティがサーバーから削除されたとき。</td>
 </tr>
 </tbody>
@@ -5047,15 +5105,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>SSH connected</strong></td>
+<td><strong>SSH接続</strong></td>
 <td>エージェントへの SSH セッションが確立されたとき。</td>
 </tr>
 <tr>
-<td><strong>SSH disconnected</strong></td>
+<td><strong>SSH切断</strong></td>
 <td>エージェントへの SSH セッションが終了したとき。</td>
 </tr>
 <tr>
-<td><strong>SSH Status:</strong> <em>ステータス</em></td>
+<td><strong>SSHステータス:</strong> <em>ステータス</em></td>
 <td>エージェントの SSH ステータスが変わったとき。</td>
 </tr>
 </tbody>
@@ -5072,46 +5130,46 @@
 </thead>
 <tbody>
 <tr>
-<td><em>エージェント</em> <strong>stopped uploading</strong></td>
+<td><strong><em>エージェント</em> がアップロードを停止しました</strong></td>
 <td>エージェント上でレコードが送信を待っているのに、サーバーが 5 分間 1 件も確認していないとき、またはエージェントが 2 分間報告していないとき。</td>
 </tr>
 <tr>
-<td><em>エージェント</em> <strong>data refused</strong></td>
+<td><strong><em>エージェント</em> のデータが拒否されました</strong></td>
 <td>署名やデータ構造などが原因で、サーバーがエージェントのレコードを拒否しているとき。</td>
 </tr>
 <tr>
-<td><em>エージェント</em> <strong>outbox nearly full</strong></td>
+<td><strong><em>エージェント</em> のアウトボックスがほぼ満杯です</strong></td>
 <td>エージェントの未送信レコード用バッファーの使用率が 80% 以上になったとき。</td>
 </tr>
 <tr>
-<td><em>サブスクライバー</em> <strong>is behind on</strong> <em>エージェント</em></td>
+<td><strong><em>サブスクライバー</em> が <em>エージェント</em> の処理に遅れています</strong></td>
 <td>サブスクライバーが、エージェントのデータに対して 5 分以上遅れているとき。</td>
 </tr>
 <tr>
-<td><em>エージェント</em> <strong>records expire unread</strong></td>
+<td><strong><em>エージェント</em> のレコードが未読のまま期限切れになります</strong></td>
 <td>サブスクライバーを待っているレコードが、保持期間の 80% を超えて経過したとき。</td>
 </tr>
 </tbody>
 </table>
 <h3 id="server">サーバー</h3>
-<p>管理者には、<strong>Server disk 90% full</strong> や <strong>Agents above normal capacity</strong> などのサーバーアラートも届きます。<a href="../server-performance/#server-alerts">サーバーアラート</a>を参照してください。</p>
+<p>管理者には、<strong>サーバーのディスク使用率が90%です</strong> や <strong>エージェント数が通常の容量を超えています</strong> などのサーバーアラートも届きます。<a href="../server-performance/#server-alerts">サーバーアラート</a>を参照してください。</p>
 <h2 id="banners">バナー</h2>
 <p>新しい通知は、バナーとして 4 秒間スライド表示されます。バナーにカーソルを合わせている間は、表示されたままになります。</p>
 <ul>
-<li>複数の通知が同時に届いた場合は、<strong>3 new notifications</strong> のように 1 つのバナーにまとめられます。</li>
+<li>複数の通知が同時に届いた場合は、<strong>新しい通知3件</strong> のように 1 つのバナーにまとめられます。</li>
 <li>App は、バナーとバナーの間隔を 15 秒以上空けます。</li>
 <li>通知センターを開いている間、バナーは表示されません。</li>
 <li>バナーを早く閉じるには、閉じるアイコンをクリックします。</li>
 </ul>
-<p>エージェントまたはアイデンティティに関するバナーには、<strong>Open agent →</strong> または <strong>Open identity →</strong> のリンクがあります。</p>
+<p>エージェントまたはアイデンティティに関するバナーには、<strong>エージェントを開く →</strong> または <strong>アイデンティティを開く →</strong> のリンクがあります。</p>
 <h2 id="pause-banners">バナーを一時停止する</h2>
 <p>作業を中断されたくないときは、バナーを一時停止します。未読件数と通知センターは引き続き更新されます。</p>
 <ol>
 <li>通知センターを開くか、バナーが表示されるのを待ちます。</li>
-<li><strong>Pause banners</strong> をクリックします。</li>
-<li><strong>15 minutes</strong>、<strong>1 hour</strong>、<strong>Until I turn them on</strong> のいずれかを選びます。</li>
+<li><strong>バナーを一時停止</strong> をクリックします。</li>
+<li><strong>15分</strong>、<strong>1時間</strong>、<strong>オンにするまで</strong> のいずれかを選びます。</li>
 </ol>
-<p>バナーを再びオンにするには、通知センターを開いて <strong>Resume banners</strong> をクリックします。</p>
+<p>バナーを再びオンにするには、通知センターを開いて <strong>バナーを再開</strong> をクリックします。</p>
 <p>一時停止中に届いた通知は、あとからバナーとして表示されることはありません。通知センターで確認してください。</p>
 
 
@@ -5120,10 +5178,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5148,6 +5211,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

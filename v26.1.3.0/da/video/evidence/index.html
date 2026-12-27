@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4745,7 +4747,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4860,18 +4864,44 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="verify-video-evidence">Verificér videobevis</h1>
+<p>Find en batch, inspicér en frame og dens signerede bevis, og læs det Merkle-bevis, der knytter framen til batchens rod.</p>
+<ol>
+<li><strong>Åbn Enhedsdata.</strong> Åbn <strong>Enhedsdata</strong> i appen.</li>
+<li><strong>Vælg agenten.</strong> Vælg den agent, der ejer kameraet, under <strong>Agent</strong>.</li>
+<li><strong>Åbn en batch.</strong> Bliv på fanen <strong>Videobatches</strong>, og klik på batchens række.</li>
+<li><strong>Se framene.</strong> Klik på <strong>Vis frames</strong>.</li>
+<li><strong>Åbn en frame.</strong> Find framen på framelisten, og åbn den.</li>
+<li><strong>Inspicér beviset.</strong> Klik på <strong>Undersøg Merkle-bevis</strong>.</li>
+<li><strong>Læs stien.</strong> <strong>Inklusionssti</strong> viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "table", "mono": false, "head": ["Batch-ID", "Blade", "Rodhash"], "hl": 0, "rows": [["batch-0412", "1024", "9f2c41a07b…5d3e1a"], ["batch-0413", "1024", "c07d19e2a4…81b0f6"], ["batch-0414", "311", "4e8a35f1d0…a92c7d"]]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Batch batch-0412"}, {"t": "text", "text": "Gemt commitment", "muted": true}, {"t": "text", "text": "9f2c41a07b6e58d3c1a94f0e27b8d6a5134c7e90ab2f6d18e4c35b7a905d3e1a", "mono": true}, {"t": "buttons", "items": [{"label": "Kopiér rodhash"}, {"label": "Vis frames", "primary": true, "hl": true}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Frames · batch-0412"}, {"t": "table", "mono": false, "head": ["Frame", "Blad", "Optaget (UTC)"], "hl": 0, "rows": [["Frame 1", "0", "02 Mar 2026, 08:00:00.000"], ["Frame 2", "1", "02 Mar 2026, 08:00:00.040"], ["Frame 3", "2", "02 Mar 2026, 08:00:00.080"]]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Frame 1"}, {"t": "rows", "chevron": false, "items": [{"label": "Optaget (UTC)", "value": "02 Mar 2026, 08:00:00.000"}, {"label": "Bladindeks · nulbaseret", "value": "0"}]}, {"t": "buttons", "items": [{"label": "Undersøg Merkle-bevis", "primary": true, "hl": true}]}, {"t": "text", "text": "Blad 0 af 1,024 · Batch batch-0412", "muted": true}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Merkle-bevis"}, {"t": "text", "text": "Inklusionssti", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "Gemt rod · 1,024 blade"}, {"label": "Søskende 1"}, {"label": "Blad 0", "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Optagede frames signeres på enheden og committes i batches med en Merkle-rod, så du kan bevise, at en frame blev optaget og ikke er blevet ændret. Denne side viser, hvordan du finder en batch, inspicerer en frame og dens signerede bevis og læser det Merkle-bevis, der knytter framen til batchens rod.</p>
+<p>Optagede frames signeres på enheden og committes i batches med en Merkle-rod, så du kan bevise, at en frame blev optaget og ikke er blevet ændret.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
-<li>Et kamera er tilsluttet, og <strong>Forward captured video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
+<li>Et kamera er tilsluttet, og <strong>Videresend optaget video</strong> er slået til. Se <a href="../camera-setup/">Tilslut et kamera</a>.</li>
 <li>Agenten har sendt video til Scurid Server.</li>
 </ul>
 <h2 id="how-video-evidence-works">Sådan fungerer videobevis</h2>
@@ -4915,11 +4945,7 @@
 <p>Appen viser det signerede bevis og det Merkle-bevis, som serveren returnerer. Den genberegner ikke hashene og kontrollerer ikke signaturen på din computer. Hvis du vil verificere uafhængigt, skal du bruge værdierne på bevisskærmen sammen med hashingreglerne ovenfor.</p>
 </div>
 <h2 id="video-batches">Videobatches</h2>
-<ol>
-<li>Åbn <strong>Device Data</strong> i appen.</li>
-<li>Vælg den agent, der ejer kameraet, under <strong>Agent</strong>.</li>
-<li>Bliv på fanen <strong>Video batches</strong>.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side. Trin 1 til 3 åbner en batch.</p>
 <p>Listen viser de committede batches for agenten, sorteret efter batch-id.</p>
 <table>
 <thead>
@@ -4930,38 +4956,35 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Batch ID</strong></td>
+<td><strong>Batch-ID</strong></td>
 <td>Batchens identifikator.</td>
 </tr>
 <tr>
-<td><strong>Leaves</strong></td>
+<td><strong>Blade</strong></td>
 <td>Antallet af frames i batchen.</td>
 </tr>
 <tr>
-<td><strong>Algorithm</strong></td>
+<td><strong>Algoritme</strong></td>
 <td>Merkle-algoritmen, <code>RFC6962_SHA256_V1</code>.</td>
 </tr>
 <tr>
-<td><strong>Root hash</strong></td>
+<td><strong>Rodhash</strong></td>
 <td>Batchens Merkle-rod, forkortet.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Refresh</strong> for at indlæse batches, der er committet, siden du åbnede siden. Hvis indlæsningen stopper undervejs, beholder appen de batches, den har modtaget, og viser <strong>Batch loading interrupted</strong> med knappen <strong>Retry</strong>.</p>
+<p>Klik på <strong>Opdater</strong> for at indlæse batches, der er committet, siden du åbnede siden. Hvis indlæsningen stopper undervejs, beholder appen de batches, den har modtaget, og viser <strong>Indlæsning af batches afbrudt</strong> med knappen <strong>Prøv igen</strong>.</p>
 <p>Klik på en batchs række for at åbne den. Batchsiden viser:</p>
 <ul>
-<li><strong>Stored commitment</strong>: den fulde <strong>Root hash</strong>. Klik på <strong>Copy root hash</strong> for at kopiere den.</li>
-<li><strong>Batch information</strong>: antallet af blade, <strong>Algorithm</strong>, <strong>Agent DID</strong> og <strong>Batch ID</strong>.</li>
+<li><strong>Gemt commitment</strong>: den fulde <strong>Rodhash</strong>. Klik på <strong>Kopiér rodhash</strong> for at kopiere den.</li>
+<li><strong>Batchoplysninger</strong>: antallet af blade, <strong>Algoritme</strong>, <strong>Agent-DID</strong> og <strong>Batch-ID</strong>.</li>
 </ul>
 <p>Kun committede batches vises. Video, som serveren har modtaget, men endnu ikke committet, er ikke med på listen.</p>
 <h2 id="inspect-a-frame">Inspicér en frame</h2>
-<ol>
-<li>Åbn en batch, og klik på <strong>View frames</strong>.</li>
-<li>Find framen på framelisten. Listen er sorteret efter bladindeks og viser <strong>Frame</strong>, <strong>Leaf</strong>, <strong>Captured (UTC)</strong>, <strong>Size</strong> og <strong>Encoding</strong>.</li>
-<li>Åbn framen.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side. Trin 4 og 5 åbner en frame.</p>
+<p>Framelisten er sorteret efter bladindeks og viser <strong>Frame</strong>, <strong>Blad</strong>, <strong>Optaget (UTC)</strong>, <strong>Størrelse</strong> og <strong>Kodning</strong>.</p>
 <p>Framesiden har to dele.</p>
-<p><strong>Frame metadata</strong></p>
+<p><strong>Framemetadata</strong></p>
 <table>
 <thead>
 <tr>
@@ -4971,40 +4994,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Frame ID</strong></td>
+<td><strong>Frame-ID</strong></td>
 <td>Serverens identifikator for framen.</td>
 </tr>
 <tr>
-<td><strong>Captured at (UTC)</strong></td>
+<td><strong>Optaget (UTC)</strong></td>
 <td>Det optagelsestidspunkt, agenten har signeret.</td>
 </tr>
 <tr>
-<td><strong>Encoding</strong></td>
+<td><strong>Kodning</strong></td>
 <td>Framens codec.</td>
 </tr>
 <tr>
-<td><strong>Encoded size</strong></td>
+<td><strong>Kodet størrelse</strong></td>
 <td>Størrelsen på den kodede frame i bytes.</td>
 </tr>
 <tr>
-<td><strong>Frame number</strong></td>
+<td><strong>Framenummer</strong></td>
 <td>Framens sekvensnummer.</td>
 </tr>
 <tr>
-<td><strong>Leaf index · zero-based</strong></td>
+<td><strong>Bladindeks · nulbaseret</strong></td>
 <td>Framens position i batchens Merkle-træ.</td>
 </tr>
 <tr>
-<td><strong>Agent DID</strong></td>
+<td><strong>Agent-DID</strong></td>
 <td>Den identitet, der signerede framen.</td>
 </tr>
 <tr>
-<td><strong>Batch ID</strong></td>
+<td><strong>Batch-ID</strong></td>
 <td>Den batch, der indeholder framen.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Frame evidence</strong></p>
+<p><strong>Bevismateriale for frame</strong></p>
 <table>
 <thead>
 <tr>
@@ -5014,29 +5037,26 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Frame digest · SHA-256</strong></td>
+<td><strong>Framedigest · SHA-256</strong></td>
 <td>Framens digest.</td>
 </tr>
 <tr>
-<td><strong>Signature</strong></td>
+<td><strong>Signatur</strong></td>
 <td>Om der blev leveret en signatur sammen med framen.</td>
 </tr>
 <tr>
-<td><strong>Signed evidence</strong></td>
+<td><strong>Signeret bevismateriale</strong></td>
 <td>Størrelsen på den signerede beviskonvolut.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>View raw evidence</strong> for at vise den oprindelige signaturværdi og den signerede beviskonvolut i Base64.</p>
-<p>Brug <strong>Previous</strong> og <strong>Next</strong> til at bladre gennem batchens frames. <strong>Batch position</strong> viser, hvor du er.</p>
+<p>Klik på <strong>Vis rå bevismateriale</strong> for at vise den oprindelige signaturværdi og den signerede beviskonvolut i Base64.</p>
+<p>Brug <strong>Forrige</strong> og <strong>Næste</strong> til at bladre gennem batchens frames. <strong>Position i batch</strong> viser, hvor du er.</p>
 <h3 id="frame-preview">Forhåndsvisning af frame</h3>
-<p><strong>Frame preview</strong> er kun til visning. Den er ikke en del af beviset. Serveren laver en forhåndsvisning for JPEG- og PNG-frames, hvilket omfatter video fra MJPEG-kameraer. For andre codecs, såsom H.264 og H.265, melder appen, at der ikke er nogen forhåndsvisning. Metadata og bevis vises stadig.</p>
+<p><strong>Forhåndsvisning af frame</strong> er kun til visning. Den er ikke en del af beviset. Serveren laver en forhåndsvisning for JPEG- og PNG-frames, hvilket omfatter video fra MJPEG-kameraer. For andre codecs, såsom H.264 og H.265, melder appen, at der ikke er nogen forhåndsvisning. Metadata og bevis vises stadig.</p>
 <h2 id="view-a-merkle-proof">Se et Merkle-bevis</h2>
-<ol>
-<li>Åbn en frame.</li>
-<li>Klik på <strong>Inspect Merkle proof</strong>.</li>
-</ol>
-<p><strong>Inclusion path</strong> viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.</p>
+<p>Trinnene står i guiden øverst på denne side. Trin 6 og 7 åbner beviset for en frame.</p>
+<p><strong>Inklusionssti</strong> viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.</p>
 <table>
 <thead>
 <tr>
@@ -5046,40 +5066,40 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Leaf input</strong></td>
-<td><strong>Leaf index · zero-based</strong>, <strong>Leaf hash · hexadecimal</strong> og <strong>Signed evidence envelope</strong>. Klik på <strong>View raw evidence</strong> for at vise konvolutten i Base64.</td>
+<td><strong>Bladinput</strong></td>
+<td><strong>Bladindeks · nulbaseret</strong>, <strong>Bladhash · hexadecimal</strong> og <strong>Signeret beviskuvert</strong>. Klik på <strong>Vis rå bevismateriale</strong> for at vise konvolutten i Base64.</td>
 </tr>
 <tr>
-<td><strong>Sibling</strong></td>
-<td><strong>Sibling hash</strong> og <strong>Sibling position</strong> (til venstre eller højre for den aktuelle node). Søskendenoder vises fra bunden af træet til toppen.</td>
+<td><strong>Søskende</strong></td>
+<td><strong>Søskendehash</strong> og <strong>Søskendes position</strong> (til venstre eller højre for den aktuelle node). Søskendenoder vises fra bunden af træet til toppen.</td>
 </tr>
 <tr>
-<td><strong>Intermediate node</strong></td>
+<td><strong>Mellemnode</strong></td>
 <td>Det punkt, hvor den aktuelle sti kombineres med en søskendenode. Beviset indeholder ikke denne hash. Den beregner du selv.</td>
 </tr>
 <tr>
-<td><strong>Stored root</strong></td>
-<td><strong>Root hash · hexadecimal</strong>, <strong>Algorithm</strong>, <strong>Leaf count</strong> og <strong>Batch ID</strong>.</td>
+<td><strong>Gemt rod</strong></td>
+<td><strong>Rodhash · hexadecimal</strong>, <strong>Algoritme</strong>, <strong>Antal blade</strong> og <strong>Batch-ID</strong>.</td>
 </tr>
 </tbody>
 </table>
 <p>Sådan kontrollerer du selv beviset:</p>
 <ol>
 <li>Beregn bladhashen ud fra den signerede beviskonvolut.</li>
-<li>Beregn forælderhashen for hver søskendenode, nedefra og op. Placér søskendenoden til venstre eller højre som vist i <strong>Sibling position</strong>.</li>
-<li>Sammenlign den endelige hash med <strong>Stored root</strong>. De skal være ens.</li>
+<li>Beregn forælderhashen for hver søskendenode, nedefra og op. Placér søskendenoden til venstre eller højre som vist i <strong>Søskendes position</strong>.</li>
+<li>Sammenlign den endelige hash med <strong>Gemt rod</strong>. De skal være ens.</li>
 </ol>
-<p><strong>Inspect Merkle proof</strong> er kun tilgængelig for en frame, der tilhører en batch og har signeret bevis.</p>
+<p><strong>Undersøg Merkle-bevis</strong> er kun tilgængelig for en frame, der tilhører en batch og har signeret bevis.</p>
 <h2 id="delete-a-batch">Slet en batch</h2>
 <p>Når du sletter en batch, fjernes batchens commitment og alle gemte frames i batchen. Det kan ikke fortrydes. Agenten kan ikke oprette en slettet batch igen.</p>
 <ol>
 <li>Åbn batchen.</li>
-<li>Klik på <strong>Delete batch</strong>.</li>
-<li>Kontrollér batch-id'et og <strong>Agent DID</strong> i bekræftelsesdialogen.</li>
-<li>Klik på <strong>Delete batch</strong>.</li>
+<li>Klik på <strong>Slet batch</strong>.</li>
+<li>Kontrollér batch-id'et og <strong>Agent-DID</strong> i bekræftelsesdialogen.</li>
+<li>Klik på <strong>Slet batch</strong>.</li>
 </ol>
 <p>Hold vinduet åbent, indtil serveren svarer. Derefter forsvinder batchen fra listen.</p>
-<p>Du kan også slette fra framelisten: Klik på <strong>View frames</strong>, vælg framene, og klik på <strong>Delete selected</strong>. En committet batch kan ikke slettes delvist. Du skal vælge alle dens frames, og batchens commitment fjernes sammen med dem.</p>
+<p>Du kan også slette fra framelisten: Klik på <strong>Vis frames</strong>, vælg framene, og klik på <strong>Slet valgte</strong>. En committet batch kan ikke slettes delvist. Du skal vælge alle dens frames, og batchens commitment fjernes sammen med dem.</p>
 <p>Committede rødder og framebeviser kan ikke redigeres.</p>
 
 
@@ -5088,10 +5108,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5116,6 +5141,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

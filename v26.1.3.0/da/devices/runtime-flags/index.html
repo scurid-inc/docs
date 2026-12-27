@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4714,7 +4716,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,15 +4794,48 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="view-an-agents-runtime-flags">Se en agents runtime-flag</h1>
+<p>Kontrollér, hvordan en godkendt Edge Agent blev startet, uden at logge ind på enheden.</p>
+<ol>
+<li><strong>Åbn en agent.</strong> Vælg Line 01 Rover på listen over godkendte agenter i <strong>Agenter</strong>.</li>
+<li><strong>Find Flag.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på <strong>Flag</strong> under agentens navn for at se dens senest rapporterede indstillinger.</li>
+<li><strong>Kontrollér intervallet.</strong> Aflæs <strong>syncrate</strong>. I dette eksempel checker agenten ind hvert 10. sekund.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 0", "Godkendt 3"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Flag", "icon": "flag", "hl": true}], "note": "Scurid Edge Agent"},
+    {"t": "rows", "items": [{"label": "Overblik", "bold": true}, {"label": "Generelle oplysninger"}, {"label": "Kontekst"}]}]},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Runtime-flag", "body": [
+    {"t": "table", "head": ["FLAG", "VÆRDI"], "rows": [["address", "localhost"], ["name", "line01-rover"], ["port", ":4040"], ["syncrate", "10s"]], "hl": 3}],
+   "stamp": "Senest rapporteret   09:40 UTC"}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i v26.1.3 beta-builds. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Se de flag, en Edge Agent aktuelt kører med, som agenten selv rapporterer dem. Brug det til at bekræfte, hvordan en enhed blev startet, uden at logge ind på den.</p>
+<p>Flagene rapporteres af agenten selv, så du ser, hvordan enheden blev startet.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Agenten skal være godkendt. En agent rapporterer først sine flag efter godkendelsen.</li>
@@ -4806,12 +4843,12 @@
 </ul>
 <h2 id="open-the-runtime-flags">Åbn runtime-flagene</h2>
 <ol>
-<li>Gå til <strong>Agents</strong>, og åbn agenten.</li>
-<li>Klik på <strong>Flags</strong> i headeren under agentens navn.</li>
+<li>Gå til <strong>Agenter</strong>, og åbn agenten.</li>
+<li>Klik på <strong>Flag</strong> i headeren under agentens navn.</li>
 </ol>
-<p>Panelet <strong>Runtime flags</strong> åbnes med en tabel med <strong>FLAG</strong> og <strong>VALUE</strong>, sorteret efter flagnavn. Panelet er skrivebeskyttet. Hvis du vil ændre et flag, skal du genstarte agenten på enheden med den nye værdi.</p>
-<p>Klik på <strong>Flags</strong> igen eller på lukkeknappen for at lukke panelet.</p>
-<p>På iPhone og iPad skal du åbne agenten fra fanen <strong>Agents</strong> og trykke på <strong>Flags</strong>.</p>
+<p>Panelet <strong>Runtime-flag</strong> åbnes med en tabel med <strong>FLAG</strong> og <strong>VÆRDI</strong>, sorteret efter flagnavn. Panelet er skrivebeskyttet. Hvis du vil ændre et flag, skal du genstarte agenten på enheden med den nye værdi.</p>
+<p>Klik på <strong>Flag</strong> igen eller på lukkeknappen for at lukke panelet.</p>
+<p>På iPhone og iPad skal du åbne agenten fra fanen <strong>Agenter</strong> og trykke på <strong>Flag</strong>.</p>
 <p><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-dark.png#only-dark" width="260" /><img alt="Agent details" src="../../../img/v26-1-3/ios-agent-detail-light.png#only-light" width="260" />
 <img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-dark.png#only-dark" width="260" /><img alt="Runtime flags" src="../../../img/v26-1-3/ios-agent-flags-light.png#only-light" width="260" /></p>
 <h2 id="what-is-reported">Hvad der rapporteres</h2>
@@ -4859,15 +4896,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Last reported</strong> med dato og klokkeslæt</td>
+<td><strong>Senest rapporteret</strong> med dato og klokkeslæt</td>
 <td>Værdierne stammer fra agentens seneste rapport.</td>
 </tr>
 <tr>
-<td><strong>No flag report yet</strong> og <strong>Awaiting first report</strong></td>
+<td><strong>Ingen flagrapport endnu</strong> og <strong>Afventer første rapport</strong></td>
 <td>Serveren har ingen rapport fra denne agent. Agenten kan være offline, endnu ikke godkendt eller køre en version, der ikke rapporterer flag.</td>
 </tr>
 <tr>
-<td><strong>No flags defined</strong></td>
+<td><strong>Ingen flag defineret</strong></td>
 <td>Agenten rapporterede en tom liste.</td>
 </tr>
 </tbody>
@@ -4888,10 +4925,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4916,6 +4958,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

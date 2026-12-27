@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1785,7 +1787,7 @@
   <a href="#open-device-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Åbn Device Data
+        Åbn Enhedsdata
       
     </span>
   </a>
@@ -4709,7 +4711,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4731,7 +4735,7 @@
   <a href="#open-device-data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Åbn Device Data
+        Åbn Enhedsdata
       
     </span>
   </a>
@@ -4785,19 +4789,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="view-stored-device-data">Se gemte enhedsdata</h1>
 <p>Se, hvor mange poster der er gemt i databasen for en agent, og hvilke der ikke bestod signaturverificeringen.</p>
-<p>Denne side dækker agenter, der gemmer data i en SQL- eller NoSQL-database. For agenter, der leverer til MQTT, se <a href="../monitor-data-flow/">Overvåg dataflow</a>.</p>
-<h2 id="open-device-data">Åbn Device Data</h2>
 <ol>
-<li>Åbn <strong>Data &gt; Device Data</strong>.</li>
-<li>Vælg fanen <strong>Database entries</strong>.</li>
-<li>Vælg agenten på listen til højre.</li>
-<li>Vælg perioden med datointervalvælgeren til venstre.</li>
+<li><strong>Åbn Enhedsdata.</strong> Åbn <strong>Data &gt; Enhedsdata</strong>.</li>
+<li><strong>Åbn Databaseposter.</strong> Vælg fanen <strong>Databaseposter</strong>.</li>
+<li><strong>Vælg agenten.</strong> Vælg agenten på listen til højre.</li>
+<li><strong>Vælg perioden.</strong> Vælg perioden med datointervalvælgeren til venstre.</li>
 </ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true}]},
+    {"t": "select", "value": "Line 01 Rover", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Databaseposter i alt:", "value": "1204"},
+      {"label": "Gyldige poster:", "value": "1204"}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [
+    {"t": "tabs", "items": ["Videobatches", "Databaseposter", "MQTT-levering", "Dataflow"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true, "hl": true}]},
+    {"t": "select", "value": "Line 01 Rover"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Databaseposter i alt:", "value": "1204"},
+      {"label": "Gyldige poster:", "value": "1204"}]}]}
+]}
+</script>
+
+<p>Denne side dækker agenter, der gemmer data i en SQL- eller NoSQL-database. For agenter, der leverer til MQTT, se <a href="../monitor-data-flow/">Overvåg dataflow</a>.</p>
+<h2 id="open-device-data">Åbn Enhedsdata</h2>
+<p>Trinnene står i guiden øverst på denne side.</p>
 <p>Klik på opdateringsknappen ved siden af agentlisten for at indlæse nye poster.</p>
 <h2 id="database-entries">Databaseposter</h2>
 <p>Tællerne dækker den valgte agent og periode.</p>
@@ -4810,21 +4842,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Total Database Entries</strong></td>
+<td><strong>Databaseposter i alt</strong></td>
 <td>Alle rækker, der er gemt for agenten.</td>
 </tr>
 <tr>
-<td><strong>Valid Entries</strong></td>
+<td><strong>Gyldige poster</strong></td>
 <td>Rækker, hvis signatur kan verificeres mod agentens identitet.</td>
 </tr>
 <tr>
-<td><strong>Invalid Entries</strong></td>
+<td><strong>Ugyldige poster</strong></td>
 <td>Rækker, hvis signatur ikke kan verificeres.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="invalid-entries">Ugyldige poster</h2>
-<p>Når der er ugyldige poster, vises de under <strong>Invalid Entries</strong>. Udvid en post for at se dens detaljer.</p>
+<p>Når der er ugyldige poster, vises de under <strong>Ugyldige poster</strong>. Udvid en post for at se dens detaljer.</p>
 <table>
 <thead>
 <tr>
@@ -4834,23 +4866,23 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Row Number</strong></td>
+<td><strong>Rækkenummer</strong></td>
 <td>Rækkens nummer i databasen.</td>
 </tr>
 <tr>
-<td><strong>Full Entry Data</strong></td>
+<td><strong>Postens fulde data</strong></td>
 <td>Dataene, som de er gemt.</td>
 </tr>
 <tr>
-<td><strong>Signature</strong></td>
+<td><strong>Signatur</strong></td>
 <td>Den signatur, der blev sendt med rækken.</td>
 </tr>
 <tr>
-<td><strong>Data Collection Timestamp</strong></td>
+<td><strong>Tidsstempel for dataindsamling</strong></td>
 <td>Hvornår agenten indsamlede dataene.</td>
 </tr>
 <tr>
-<td><strong>Time Updated on Server</strong></td>
+<td><strong>Opdateret på serveren</strong></td>
 <td>Hvornår serveren gemte rækken.</td>
 </tr>
 </tbody>
@@ -4868,10 +4900,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4896,6 +4933,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

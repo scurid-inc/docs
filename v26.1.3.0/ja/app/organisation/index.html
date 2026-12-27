@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4728,7 +4730,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4826,50 +4830,156 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="organizations">組織</h1>
-<p>Scurid Server と App を使って、組織を作成できます。</p>
+<p>組織を作成して、デバイスをグループ化し、各エージェントが保持できるアイデンティティの数を制限します。</p>
+<ol>
+<li><strong>組織を開く.</strong> <span class="sg-d"><strong>設定</strong> メニューで <strong>組織</strong> をクリックします。</span><span class="sg-p"><strong>管理</strong> タブで <strong>組織</strong> をタップします。</span></li>
+<li><strong>組織を追加.</strong> <span class="sg-d"><strong>組織を追加</strong> をクリックします。</span><span class="sg-p"><strong>新しい組織</strong> をタップします。</span></li>
+<li><strong>名前を付ける.</strong> <span class="sg-d"><strong>組織名</strong></span><span class="sg-p"><strong>名前</strong></span> を入力します。英数字のみを使用します。</li>
+<li><strong>エージェントごとの上限.</strong> <span class="sg-d"><strong>エージェントあたりの最大アイデンティティ数</strong></span><span class="sg-p"><strong>エージェントあたりの最大アイデンティティ数</strong></span> に、1 つのエージェントに作成できるアイデンティティの最大数を入力します。</li>
+<li><strong>組織の上限.</strong> <strong>最大アイデンティティ数</strong> に、この組織で作成できるアイデンティティの最大数を入力します。</li>
+<li><strong>作成する.</strong> <span class="sg-d"><strong>組織を作成</strong> をクリックします。</span><span class="sg-p"><strong>組織を作成</strong> をタップします。</span> 組織が作成され、既存の組織の一覧に表示されます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "エージェント 2/100 · 最大/エージェント 10"}]}],
+   "phone": {"title": "管理", "status": null, "body": [
+    {"t": "text", "text": "ユーザーと権限", "muted": true},
+    {"t": "rows", "items": [{"label": "ユーザー"}, {"label": "ロール"}]},
+    {"t": "text", "text": "ワークスペース", "muted": true},
+    {"t": "rows", "items": [{"label": "組織", "hl": true}]}]}},
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true, "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "エージェント 2/100 · 最大/エージェント 10"}]}],
+   "phone": {"crumb": "管理", "status": null, "body": [
+    {"t": "field", "placeholder": "組織を検索"},
+    {"t": "rows", "items": [{"label": "TestSite"}]},
+    {"t": "buttons", "items": [{"label": "新しい組織", "primary": true, "hl": true}]}]}},
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
+   "dialog": {"title": "新しい組織を作成", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "組織名", "hl": true},
+    {"t": "field", "placeholder": "エージェントあたりの最大アイデンティティ数"},
+    {"t": "field", "placeholder": "最大アイデンティティ数"}],
+    "actions": [{"label": "キャンセル"}, {"label": "組織を作成", "primary": true}]},
+   "phone": {"crumb": "管理   /   組織", "title": "新しい組織", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "名前", "value": "AssemblyFloor", "hl": true},
+    {"t": "field", "label": "エージェントあたりの最大アイデンティティ数"},
+    {"t": "field", "label": "アイデンティティの最大数"},
+    {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
+   "dialog": {"title": "新しい組織を作成", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "組織名"},
+    {"t": "field", "value": "10", "placeholder": "エージェントあたりの最大アイデンティティ数", "hl": true},
+    {"t": "field", "placeholder": "最大アイデンティティ数"}],
+    "actions": [{"label": "キャンセル"}, {"label": "組織を作成", "primary": true}]},
+   "phone": {"crumb": "管理   /   組織", "title": "新しい組織", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "名前", "value": "AssemblyFloor"},
+    {"t": "field", "label": "エージェントあたりの最大アイデンティティ数", "value": "10", "hl": true},
+    {"t": "field", "label": "アイデンティティの最大数"},
+    {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
+   "dialog": {"title": "新しい組織を作成", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "組織名"},
+    {"t": "field", "value": "10", "placeholder": "エージェントあたりの最大アイデンティティ数"},
+    {"t": "field", "value": "100", "placeholder": "最大アイデンティティ数", "hl": true}],
+    "actions": [{"label": "キャンセル"}, {"label": "組織を作成", "primary": true}]},
+   "phone": {"crumb": "管理   /   組織", "title": "新しい組織", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "名前", "value": "AssemblyFloor"},
+    {"t": "field", "label": "エージェントあたりの最大アイデンティティ数", "value": "10"},
+    {"t": "field", "label": "アイデンティティの最大数", "value": "100", "hl": true},
+    {"t": "buttons", "items": [{"label": "組織を作成", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "組織", "status": "ベータ", "body": [
+    {"t": "text", "text": "組織を管理します。", "muted": true},
+    {"t": "buttons", "items": [{"label": "組織を追加", "primary": true}]}],
+   "dialog": {"title": "新しい組織を作成", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "組織名"},
+    {"t": "field", "value": "10", "placeholder": "エージェントあたりの最大アイデンティティ数"},
+    {"t": "field", "value": "100", "placeholder": "最大アイデンティティ数"}],
+    "actions": [{"label": "キャンセル"}, {"label": "組織を作成", "primary": true, "hl": true}]},
+   "phone": {"crumb": "管理   /   組織", "title": "新しい組織", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "名前", "value": "AssemblyFloor"},
+    {"t": "field", "label": "エージェントあたりの最大アイデンティティ数", "value": "10"},
+    {"t": "field", "label": "アイデンティティの最大数", "value": "100"},
+    {"t": "buttons", "items": [{"label": "組織を作成", "primary": true, "hl": true}]}]}}
+]}
+</script>
+
 <h3 id="pre-requisites">前提条件</h3>
 <ol>
 <li>Scurid Server と App のインストールと設定が正常に完了していることを確認します。</li>
 <li>ユーザーのオンボーディングが正常に完了していることを確認します。</li>
 </ol>
 <h2 id="creating-an-organization">組織を作成する</h2>
-<ol>
-<li>Scurid App を開き、オンボーディング時に作成したパスフレーズでログインします。 <img alt="オンボーディングプロセス" src="../../../img/v23-0-2/login.png" /></li>
-<li><code>Organizations</code> をクリックし、<code>Add Organization</code> をクリックします <img alt="オンボーディングプロセス" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="オンボーディングプロセス" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-<li>必要な情報を入力し、<code>Create Organization</code> をクリックします。 <img alt="組織" src="../../../img/v26-1-3/org-add-dialog-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-add-dialog-light.png#only-light" /></li>
-<li>組織が作成され、既存の組織の一覧に表示されます。 <img alt="組織" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。 開始する前に、Scurid App を開き、オンボーディング時に作成したパスフレーズでログインします。</p>
+<p><img alt="オンボーディングプロセス" src="../../../img/v23-0-2/login.png" /></p>
+<p><img alt="オンボーディングプロセス" src="../../../img/v26-1-3/ja/orgs-list-dark.png#only-dark" /> <img alt="オンボーディングプロセス" src="../../../img/v26-1-3/ja/orgs-list-light.png#only-light" /></p>
+<p><img alt="組織" src="../../../img/v26-1-3/ja/org-add-dialog-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-add-dialog-light.png#only-light" /></p>
+<table>
+<thead>
+<tr>
+<th>フィールド</th>
+<th>入力できる値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>組織名</strong></td>
+<td>英数字のみ。スペースは使用できません。</td>
+</tr>
+<tr>
+<td><strong>エージェントあたりの最大アイデンティティ数</strong></td>
+<td>0 より大きい整数。<strong>最大アイデンティティ数</strong> 以下にします。</td>
+</tr>
+<tr>
+<td><strong>最大アイデンティティ数</strong></td>
+<td>0 より大きい整数。<strong>エージェントあたりの最大アイデンティティ数</strong> 以上にします。</td>
+</tr>
+</tbody>
+</table>
 <h2 id="add-device-to-organization">組織にデバイスを追加する</h2>
 <ol>
-<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-<li><code>Add Device</code> をクリックします <img alt="組織" src="../../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-devices-light.png#only-light" /></li>
+<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-light.png#only-light" /></li>
+<li><strong>デバイスを追加</strong> をクリックします <img alt="組織" src="../../../img/v26-1-3/ja/org-devices-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-devices-light.png#only-light" /></li>
 <li>検索ボックスで、追加するデバイスを検索します。</li>
-<li>デバイスを選択し、<code>Add Selected</code> をクリックします。 <img alt="組織" src="../../../img/v26-1-3/org-add-device-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-add-device-light.png#only-light" /></li>
-<li>デバイスが組織に追加されました。 <img alt="組織" src="../../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-devices-light.png#only-light" />!</li>
+<li>デバイスを選択し、<strong>Add Selected</strong> をクリックします。 <img alt="組織" src="../../../img/v26-1-3/ja/org-add-device-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-add-device-light.png#only-light" /></li>
+<li>デバイスが組織に追加されました。 <img alt="組織" src="../../../img/v26-1-3/ja/org-devices-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-devices-light.png#only-light" /></li>
 </ol>
 <h2 id="check-identities-allotment-status">アイデンティティの割り当て状況を確認する</h2>
 <ol>
-<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li><code>Identities Overview</code> をクリックします <img alt="組織" src="../../../img/v26-1-3/org-identities-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-identities-light.png#only-light" /></li>
+<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-light.png#only-light" />.</li>
+<li><strong>アイデンティティの概要</strong> をクリックします <img alt="組織" src="../../../img/v26-1-3/ja/org-identities-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-identities-light.png#only-light" /></li>
 </ol>
 <h2 id="update-maximum-identities-limit-for-each-agent">エージェントごとのアイデンティティ上限数を更新する</h2>
 <ol>
-<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li><code>Settings</code> をクリックします <img alt="組織" src="../../../img/v26-1-3/org-settings-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-settings-light.png#only-light" /></li>
+<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-light.png#only-light" />.</li>
+<li><strong>設定</strong> をクリックします <img alt="組織" src="../../../img/v26-1-3/ja/org-settings-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-settings-light.png#only-light" /></li>
 <li>数を更新します。</li>
-<li>右下にある  <code>Save</code> ボタンをクリックします。</li>
+<li>右下にある  <strong>保存</strong> ボタンをクリックします。</li>
 <li>エージェントあたりのアイデンティティ上限が更新されました。</li>
 </ol>
 <h2 id="delete-organization">組織を削除する</h2>
 <ol>
-<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li><code>Settings</code> をクリックします <img alt="組織" src="../../../img/v26-1-3/org-settings-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/org-settings-light.png#only-light" /></li>
-<li><code>Delete Organization</code> ボタンをクリックします。</li>
-<li><code>Delete</code> ボタンをクリックします。</li>
+<li>組織の一覧から組織を選択します。 <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/orgs-list-light.png#only-light" />.</li>
+<li><strong>設定</strong> をクリックします <img alt="組織" src="../../../img/v26-1-3/ja/org-settings-dark.png#only-dark" /> <img alt="組織" src="../../../img/v26-1-3/ja/org-settings-light.png#only-light" /></li>
+<li><strong>組織を削除</strong> ボタンをクリックします。</li>
+<li><strong>削除</strong> ボタンをクリックします。</li>
 <li>組織が削除されました。</li>
 </ol>
 
@@ -4879,10 +4989,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4907,6 +5022,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

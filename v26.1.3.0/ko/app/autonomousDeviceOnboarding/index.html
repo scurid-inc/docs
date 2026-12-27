@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#features" class="md-skip">
+        <a href="#onboard-devices-automatically" class="md-skip">
           콘텐츠로 이동
         </a>
       
@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1153,6 +1155,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1194,6 +1198,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="목차">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4783,7 +4789,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4791,6 +4799,8 @@
 <nav class="md-nav md-nav--secondary" aria-label="목차">
   
   
+  
+    
   
   
     <label class="md-nav__title" for="__toc">
@@ -4930,10 +4940,56 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-  <h1>디바이스 자동 온보딩</h1>
+
+<div class="sg">
+<h1 id="onboard-devices-automatically">디바이스 자동 온보딩</h1>
+<p>App에서 새 Edge Agent를 승인한 다음, 에이전트가 등록하는 ID를 서버가 승인하도록 합니다.</p>
+<ol>
+<li><strong>대기 중인 에이전트 표시.</strong> 디바이스에서 에이전트가 시작된 후 <strong>에이전트</strong>로 이동하여 <strong>대기 중</strong>을 선택합니다.</li>
+<li><strong>에이전트 열기.</strong> 검토할 에이전트를 선택합니다. 에이전트는 ID와 함께 관련 하드웨어 세부 정보도 전송합니다.</li>
+<li><strong>에이전트 승인.</strong> <span class="sg-d"><strong>승인</strong>을 클릭합니다.</span><span class="sg-p"><strong>에이전트 작업</strong>을 탭한 다음 <strong>승인</strong>을 탭합니다.</span> 그러면 에이전트를 <strong>승인됨</strong> 목록에서 사용할 수 있습니다.</li>
+<li><strong>아이덴티티 설정 열기.</strong> <span class="sg-d"><strong>설정 &gt; 아이덴티티</strong>로 이동합니다.</span><span class="sg-p"><strong>설정</strong> 탭을 열고 <strong>아이덴티티 승인</strong>을 탭합니다.</span></li>
+<li><strong>자동 승인 켜기.</strong> <strong>자동 승인</strong>을 켭니다. 그러면 승인된 에이전트의 새 ID가 수동 검토 없이 승인됩니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 2", "대기 중: 1", "폐기됨: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 승인됨"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · 승인됨"}]}]}},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 2", "대기 중: 1", "폐기됨: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "조직 없음", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 대기 중", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "대기 중", "body": [
+    {"t": "buttons", "items": [{"label": "승인", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["개요", "일반 정보", "컨텍스트"], "on": 0}],
+   "phone": {"crumb": "에이전트   /   Line 01 Rover", "title": "에이전트 작업", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "승인", "hl": true}]}]}},
+  {"nav": "Identity", "title": "아이덴티티", "body": [
+    {"t": "switch", "label": "자동 승인", "on": false}],
+   "phone": {"title": "설정", "body": [
+    {"t": "rows", "items": [{"label": "서버 연결"}, {"label": "아이덴티티 승인", "hl": true}, {"label": "서버"}]}]}},
+  {"nav": "Identity", "title": "아이덴티티", "body": [
+    {"t": "switch", "label": "자동 승인", "on": true, "hl": true}],
+   "phone": {"crumb": "설정", "title": "아이덴티티 승인"}}
+]}
+</script>
 
 <p>에이전트 프레임워크는 핵심 기능의 일부로, 디바이스가 스스로 ID를 생성하고 ID 워크플로 작업을 요청할 수 있게 합니다.</p>
 <h2 id="features">기능</h2>
@@ -4954,11 +5010,10 @@
 <h2 id="step-2-agent-workflow-via-scurid-app-or-apis">2단계 - Scurid App 또는 API를 통한 에이전트 워크플로</h2>
 <p>에이전트가 IoT 하드웨어에 설치되어 성공적으로 실행되면 온보딩 요청을 보내며, 이 요청은 <code>Scurid App</code> 또는 <code>Scurid Backend's APIs</code>를 통해 검토할 수 있습니다.  </p>
 <h3 id="scurid-app">Scurid App</h3>
-<ol>
-<li>App을 실행하여 대기 중인 에이전트를 검토합니다 <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/agents-pending-dark.png#only-dark" width="800" /> <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/agents-pending-light.png#only-light" width="800" /></li>
-<li>검토하고 승인할 에이전트를 선택합니다. 에이전트는 ID와 함께 관련 하드웨어 세부 정보도 전송합니다 <img alt="대기 중인 에이전트" src="../../../img/pendingAgentDetails.png" width="800" /> </li>
-<li>승인된 에이전트는 승인 목록에서 사용할 수 있습니다 <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/agents-card-dark.png#only-dark" width="800" /> <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/agents-card-light.png#only-light" width="800" /></li>
-</ol>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p><img alt="대기 중인 에이전트" src="../../../img/v26-1-3/ko/agents-pending-dark.png#only-dark" width="800" /> <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/ko/agents-pending-light.png#only-light" width="800" /></p>
+<p><img alt="대기 중인 에이전트" src="../../../img/pendingAgentDetails.png" width="800" /></p>
+<p><img alt="대기 중인 에이전트" src="../../../img/v26-1-3/ko/agents-card-dark.png#only-dark" width="800" /> <img alt="대기 중인 에이전트" src="../../../img/v26-1-3/ko/agents-card-light.png#only-light" width="800" /></p>
 <h3 id="scurid-backends-apis">Scurid 백엔드 API</h3>
 <p>백엔드는 <code>PlatformAPIv2</code> 아래에 다음과 같은 에이전트 ID 관련 워크플로 API 세트를 제공하며, 자체 IoT 플랫폼이나 분석 플랫폼에 통합할 수 있습니다. </p>
 <h4 id="related-apis">관련 API</h4>
@@ -4984,10 +5039,9 @@
 기본적으로 이 기능은 비활성화되어 있으며, ID를 수동으로 승인해야 합니다. </p>
 <p>ID 자동 승인을 활성화하려면 ID 서브시스템에서 필요한 구성을 활성화합니다. 다음 방법으로 접근할 수 있습니다. </p>
 <h4 id="option-1-enable-via-apps-ui">옵션 1: App UI에서 활성화</h4>
-<ol>
-<li><code>Settings</code> 페이지로 이동합니다 <img alt="일반 설정" src="../../../img/v26-1-3/settings-general-dark.png#only-dark" width="800" /> <img alt="일반 설정" src="../../../img/v26-1-3/settings-general-light.png#only-light" width="800" /></li>
-<li>Identity로 전환하고 <code>Auto Approve</code> 설정을 활성화합니다 <img alt="ID 설정" src="../../../img/v26-1-3/settings-identity-dark.png#only-dark" width="800" /> <img alt="ID 설정" src="../../../img/v26-1-3/settings-identity-light.png#only-light" width="800" /> </li>
-</ol>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p><img alt="일반 설정" src="../../../img/v26-1-3/ko/settings-general-dark.png#only-dark" width="800" /> <img alt="일반 설정" src="../../../img/v26-1-3/ko/settings-general-light.png#only-light" width="800" /></p>
+<p><img alt="ID 설정" src="../../../img/v26-1-3/ko/settings-identity-dark.png#only-dark" width="800" /> <img alt="ID 설정" src="../../../img/v26-1-3/ko/settings-identity-light.png#only-light" width="800" /></p>
 <h4 id="option-2-enable-via-backend-apis">옵션 2: 백엔드 API로 활성화</h4>
 <ol>
 <li><code>Subsystems</code>라는 API 엔드포인트 그룹에 두 개의 API가 있습니다.</li>
@@ -5004,10 +5058,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5032,6 +5091,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

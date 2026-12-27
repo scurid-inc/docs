@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4714,7 +4716,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,45 +4794,79 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="organize-identities-with-tags">タグでアイデンティティを整理する</h1>
 <p>タグを作成してアイデンティティに割り当てると、デバイスを見つけたりグループ化したりできます。</p>
+<ol>
+<li><strong>アイデンティティを開く.</strong> <strong>アイデンティティ</strong> に移動し、任意のアイデンティティを開きます。</li>
+<li><strong>タグメニューを開く.</strong> タグアイコンをクリックします。ツールチップは <strong>タグを追加</strong> です。次に <strong>タグを作成</strong> を選択します。</li>
+<li><strong>タグ名を入力.</strong> <strong>新しいタグを作成</strong> ダイアログで、タグ名を入力します。複数のタグを一度に作成するには、<code>warehouse,line3</code> のようにカンマで区切ります。</li>
+<li><strong>タグを作成.</strong> <strong>タグを作成</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Identities", "title": "アイデンティティ", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 0", "拒否済み: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4", "hl": true},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"},
+      {"name": "arm-gripper", "sub": "did:scurid:0xB05e7f33…e64A1"}]}]},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "rover-camera", "status": "承認済み", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "タグを作成", "hl": true}, {"label": "タグを割り当て"}]},
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0}]},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "rover-camera", "status": "承認済み", "body": [
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "デバイスアイデンティティ", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "タグ", "value": "タグが見つかりません"}]}],
+   "dialog": {"title": "新しいタグを作成", "body": [
+      {"t": "field", "placeholder": "タグは「,」で区切ります", "value": "warehouse,line3", "hl": true}],
+    "actions": [{"label": "キャンセル"}, {"label": "タグを作成", "primary": true}]}},
+  {"nav": "Identities", "crumb": "アイデンティティ", "title": "rover-camera", "status": "承認済み", "body": [
+    {"t": "tabs", "items": ["一般情報", "コンテキスト", "追加情報"], "on": 0},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "デバイスアイデンティティ", "value": "did:scurid:0x3F2a91c7…b81D4"},
+      {"label": "タグ", "value": "タグが見つかりません"}]}],
+   "dialog": {"title": "新しいタグを作成", "body": [
+      {"t": "field", "placeholder": "タグは「,」で区切ります", "value": "warehouse,line3"}],
+    "actions": [{"label": "キャンセル"}, {"label": "タグを作成", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <p>タグは、<code>warehouse</code> や <code>line3</code> のような短いラベルです。タグはサーバー全体で共有されます。一度作成したタグは、どのアイデンティティにも割り当てられます。1 つのアイデンティティに複数のタグを付けることができます。</p>
 <h2 id="create-a-tag">タグを作成する</h2>
-<ol>
-<li><strong>Identities</strong> に移動し、任意のアイデンティティを開きます。</li>
-<li>タグアイコンをクリックします。ツールチップは <strong>Add tag</strong> です。</li>
-<li><strong>Create Tag</strong> を選択します。</li>
-<li><strong>Create New Tag</strong> ダイアログで、タグ名を入力します。複数のタグを一度に作成するには、<code>warehouse,line3</code> のようにカンマで区切ります。</li>
-<li><strong>Create tag</strong> をクリックします。</li>
-</ol>
-<p>使用できるのは英字と数字のみで、名前の中にスペースは使えません。名前にそれ以外の文字が含まれていると、ダイアログに "Only alphanumeric characters and comma are allowed" と表示されます。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>使用できるのは英字と数字のみで、名前の中にスペースは使えません。名前にそれ以外の文字が含まれていると、ダイアログに "英数字とカンマのみ使用できます" と表示されます。</p>
 <p>タグを作成しても、割り当ては行われません。作成したタグは、このアイデンティティや他のアイデンティティに割り当てられるようになります。</p>
 <h2 id="assign-a-tag-to-an-identity">アイデンティティにタグを割り当てる</h2>
 <ol>
-<li><strong>Identities</strong> に移動し、アイデンティティを開きます。</li>
-<li>タグアイコンをクリックし、<strong>Assign Tags</strong> を選択します。</li>
-<li><strong>Assign Tags</strong> ダイアログで、リストから 1 つ以上のタグを選択します。アイデンティティにすでに付いているタグは、あらかじめ選択されています。</li>
-<li><strong>Assign tags</strong> をクリックします。</li>
+<li><strong>アイデンティティ</strong> に移動し、アイデンティティを開きます。</li>
+<li>タグアイコンをクリックし、<strong>タグを割り当て</strong> を選択します。</li>
+<li><strong>タグを割り当て</strong> ダイアログで、リストから 1 つ以上のタグを選択します。アイデンティティにすでに付いているタグは、あらかじめ選択されています。</li>
+<li><strong>タグを割り当て</strong> をクリックします。</li>
 </ol>
-<p>割り当てたタグは、アイデンティティの <strong>General info</strong> タブの <strong>Tags</strong> 行に表示されます。タグのないアイデンティティには "0 Tags found" と表示されます。</p>
+<p>割り当てたタグは、アイデンティティの <strong>一般情報</strong> タブの <strong>タグ</strong> 行に表示されます。タグのないアイデンティティには "タグが見つかりません" と表示されます。</p>
 <h2 id="find-identities-by-tag">タグでアイデンティティを検索する</h2>
 <ol>
-<li><strong>Identities</strong> に移動します。</li>
-<li>検索するステータス (<strong>Approved</strong>、<strong>Pending</strong>、<strong>Rejected</strong>) を選択します。</li>
-<li><strong>Search identities by name or tag</strong> というラベルの検索ボックスに、タグ名を入力します。</li>
+<li><strong>アイデンティティ</strong> に移動します。</li>
+<li>検索するステータス (<strong>承認済み</strong>、<strong>保留中</strong>、<strong>拒否済み</strong>) を選択します。</li>
+<li><strong>名前またはタグでアイデンティティを検索</strong> というラベルの検索ボックスに、タグ名を入力します。</li>
 </ol>
 <p>リストには、そのタグを持つアイデンティティと、入力したテキストを名前に含むアイデンティティが表示されます。タグ名は完全に入力してください。タグ名の一部だけでは一致しません。</p>
 <h2 id="delete-a-tag">タグを削除する</h2>
 <p>アイデンティティからタグを外すには、次の手順を行います。</p>
 <ol>
-<li><strong>Identities</strong> に移動し、アイデンティティを開きます。</li>
-<li><strong>General info</strong> タブの <strong>Tags</strong> 行で、タグを探します。</li>
-<li>タグの削除アイコンをクリックします。ツールチップは <strong>Delete</strong> です。</li>
+<li><strong>アイデンティティ</strong> に移動し、アイデンティティを開きます。</li>
+<li><strong>一般情報</strong> タブの <strong>タグ</strong> 行で、タグを探します。</li>
+<li>タグの削除アイコンをクリックします。ツールチップは <strong>削除</strong> です。</li>
 </ol>
-<p>タグは、このアイデンティティからのみ外されます。他のアイデンティティには残り、<strong>Assign Tags</strong> ダイアログでも引き続き選択できます。</p>
+<p>タグは、このアイデンティティからのみ外されます。他のアイデンティティには残り、<strong>タグを割り当て</strong> ダイアログでも引き続き選択できます。</p>
 <p>App は、サーバーからタグを削除しません。</p>
 
 
@@ -4837,10 +4875,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4865,6 +4908,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1582,6 +1584,17 @@
       Indholdsfortegnelse
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#default-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standardroller
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#creating-a-new-role" class="md-nav__link">
@@ -4684,7 +4697,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4701,6 +4716,17 @@
       Indholdsfortegnelse
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#default-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standardroller
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#creating-a-new-role" class="md-nav__link">
@@ -4738,23 +4764,82 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="roles">Roller</h1>
-<p>Scurid App giver nu en nem måde at oprette brugergrupper og konfigurere tilpassede roller på.</p>
+<p>Opret en tilpasset rolle, og angiv, hvad dens brugere kan læse, skrive, opdatere og slette.</p>
+<ol>
+<li><strong>Åbn Roller.</strong> Gå til <strong>Roller</strong> i menuen <strong>Indstillinger</strong>.</li>
+<li><strong>Åbn listen.</strong> Klik på rullelisten <strong>Roller</strong>.</li>
+<li><strong>Navngiv rollen.</strong> Skriv et navn i feltet <strong>Tilføj en ny rolle</strong> nederst på listen.</li>
+<li><strong>Tilføj den.</strong> Klik på knappen <strong>+</strong> ved siden af feltet.</li>
+<li><strong>Vælg rollen.</strong> Vælg den nye rolle i rullelisten <strong>Roller</strong>.</li>
+<li><strong>Angiv adgangsrettighederne.</strong> Vælg <strong>Læs</strong>, <strong>Skriv</strong>, <strong>Opdater</strong> eller <strong>Slet</strong> efter behov under <strong>Enheder</strong>, <strong>Data</strong>, <strong>Logge</strong> og <strong>Indstillinger</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "text", "text": "Administrer dine brugerroller.", "muted": true},
+    {"t": "select", "label": "Roller", "value": "ADMINISTRATOR"},
+    {"t": "text", "text": "Enheder"},
+    {"t": "check", "label": "Læs", "on": true},
+    {"t": "check", "label": "Skriv", "on": true}]},
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "text", "text": "Administrer dine brugerroller.", "muted": true},
+    {"t": "select", "label": "Roller", "value": "ADMINISTRATOR", "hl": true},
+    {"t": "text", "text": "Enheder"},
+    {"t": "check", "label": "Læs", "on": true},
+    {"t": "check", "label": "Skriv", "on": true}]},
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "text", "text": "Roller", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "STANDARD"}]},
+    {"t": "field", "value": "MY CUSTOM ROLE", "placeholder": "Tilføj en ny rolle", "hl": true},
+    {"t": "buttons", "items": [{"label": "+"}]}]},
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "text", "text": "Roller", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "STANDARD"}]},
+    {"t": "field", "value": "MY CUSTOM ROLE", "placeholder": "Tilføj en ny rolle"},
+    {"t": "buttons", "items": [{"label": "+", "hl": true}]}]},
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "text", "text": "Roller", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "MY CUSTOM ROLE", "hl": true},
+      {"label": "STANDARD"}]},
+    {"t": "field", "placeholder": "Tilføj en ny rolle"}]},
+  {"nav": "Roles", "title": "Roller", "body": [
+    {"t": "select", "label": "Roller", "value": "MY CUSTOM ROLE"},
+    {"t": "text", "text": "Enheder"},
+    {"t": "check", "label": "Læs", "on": true},
+    {"t": "check", "label": "Skriv", "on": true, "hl": true},
+    {"t": "check", "label": "Opdater", "on": false},
+    {"t": "check", "label": "Slet", "on": false}]}
+]}
+</script>
+
+<h2 id="default-roles">Standardroller</h2>
 <ol>
 <li>Log ind i Scurid App.</li>
-<li>Gå til <strong>Roles</strong> i menuen <strong>Settings</strong>.</li>
+<li>Gå til <strong>Roller</strong> i menuen <strong>Indstillinger</strong>.</li>
 <li>Se standardrollerne og deres tilladelser.<br />
-<img alt="standardroller" src="../../../img/v26-1-3/roles-default-dark.png#only-dark" /> <img alt="standardroller" src="../../../img/v26-1-3/roles-default-light.png#only-light" /></li>
+<img alt="standardroller" src="../../../img/v26-1-3/da/roles-default-dark.png#only-dark" /> <img alt="standardroller" src="../../../img/v26-1-3/da/roles-default-light.png#only-light" /></li>
 </ol>
 <h2 id="creating-a-new-role">Opret en ny rolle</h2>
-<ol>
-<li>Klik på rullelisten <strong>Roles</strong> for at tilføje en ny rolle, skriv et navn i feltet <strong>Add a new role</strong> nederst på listen, og klik på knappen <strong>+</strong> ved siden af.<br />
-<img alt="tilføj ny rolle" src="../../../img/v26-1-3/roles-dropdown-dark.png#only-dark" /> <img alt="tilføj ny rolle" src="../../../img/v26-1-3/roles-dropdown-light.png#only-light" /></li>
-<li>Tilpas adgangsrettighederne for den nye rolle efter behov.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p><img alt="tilføj ny rolle" src="../../../img/v26-1-3/da/roles-dropdown-dark.png#only-dark" /> <img alt="tilføj ny rolle" src="../../../img/v26-1-3/da/roles-dropdown-light.png#only-light" /></p>
+<p>En ny rolle starter med <strong>Læs</strong> valgt for <strong>Enheder</strong>, <strong>Data</strong>, <strong>Logge</strong> og <strong>Indstillinger</strong>. Hver ændring af en adgangsrettighed gemmes, når du foretager den.</p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
 <p>Standardroller kan ikke slettes.</p>
@@ -4762,11 +4847,10 @@
 <h2 id="deleting-a-role">Slet en rolle</h2>
 <ol>
 <li>Vælg den rolle, du vil slette, i rullelisten.</li>
-<li>Klik på knappen <strong>Delete Role</strong>.<br />
-<img alt="slet rolle" src="../../../img/v26-1-3/roles-custom-dark.png#only-dark" /> <img alt="slet rolle" src="../../../img/v26-1-3/roles-custom-light.png#only-light" /></li>
+<li>Klik på knappen <strong>Slet rolle</strong>.<br />
+<img alt="slet rolle" src="../../../img/v26-1-3/da/roles-custom-dark.png#only-dark" /> <img alt="slet rolle" src="../../../img/v26-1-3/da/roles-custom-light.png#only-light" /></li>
+<li>Klik på <strong>Bekræft</strong>.</li>
 </ol>
-
-
 
 
 
@@ -4775,7 +4859,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -4800,6 +4891,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

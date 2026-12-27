@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4748,7 +4750,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4863,12 +4867,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="define-data-structures">データ構造を定義する</h1>
-<p>データ構造は、デバイスが送信するフィールドを記述したものです。Scurid App で一度作成してエージェントに割り当て、フィールドが変わったときに新しいバージョンを保存します。</p>
-<p>App では、データ構造は <strong>Storage Metadata</strong> ページにあります。</p>
+<p>デバイスが送信するフィールドを記述したデータ構造を作成します。</p>
+<ol>
+<li><strong>ストレージメタデータを開く.</strong> <strong>データ &gt; ストレージメタデータ</strong> を開きます。</li>
+<li><strong>構造を新規作成.</strong> <strong>新しいデータ構造</strong> をクリックします。</li>
+<li><strong>名前を付ける.</strong> <strong>名前</strong> を入力します。App では、後から構造の名前を変更することはできません。</li>
+<li><strong>フィールドを追加.</strong> <strong>フィールド</strong> で、テンプレートに独自のフィールドを追加します。フリーフォーム構造にする場合は、そのまま変更しないでください。</li>
+<li><strong>作成する.</strong> <strong>作成</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Storage Metadata", "title": "ストレージメタデータ", "body": [
+    {"t": "select", "label": "データ構造", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "新しいデータ構造", "primary": true}]}]},
+  {"nav": "Storage Metadata", "title": "ストレージメタデータ", "body": [
+    {"t": "select", "label": "データ構造", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "新しいデータ構造", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "ストレージメタデータ", "body": [
+    {"t": "text", "text": "新しいデータ構造"},
+    {"t": "field", "label": "名前", "value": "my_sensor", "hl": true},
+    {"t": "text", "text": "フィールド", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", …}", "mono": true}]},
+  {"nav": "Storage Metadata", "title": "ストレージメタデータ", "body": [
+    {"t": "text", "text": "新しいデータ構造"},
+    {"t": "field", "label": "名前", "value": "my_sensor"},
+    {"t": "text", "text": "フィールド", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true, "hl": true},
+    {"t": "text", "text": "INT · STRING · DECIMAL · BOOL · FLOAT", "muted": true}]},
+  {"nav": "Storage Metadata", "title": "ストレージメタデータ", "body": [
+    {"t": "text", "text": "新しいデータ構造"},
+    {"t": "field", "label": "名前", "value": "my_sensor"},
+    {"t": "text", "text": "フィールド", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true},
+    {"t": "buttons", "items": [{"label": "キャンセル"}, {"label": "作成", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>データ構造は、Scurid App で一度作成してエージェントに割り当て、フィールドが変わったときに新しいバージョンを保存します。</p>
+<p>App では、データ構造は <strong>ストレージメタデータ</strong> ページにあります。</p>
 <h2 id="typed-and-free-form-structures">型付き構造とフリーフォーム構造</h2>
 <p>データ構造は、各フィールド名を型に対応付ける JSON オブジェクトです。</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -4891,12 +4935,12 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Typed</strong></td>
+<td><strong>型付き</strong></td>
 <td>予約フィールドと独自のフィールド。</td>
 <td>独自のフィールドだけを含むフラットな JSON オブジェクト。各値は型に適合している必要があります。フィールドは省略できます。</td>
 </tr>
 <tr>
-<td><strong>Free-form</strong></td>
+<td><strong>自由形式</strong></td>
 <td>予約フィールドのみ。</td>
 <td>予約フィールドを含まない任意の JSON オブジェクト。</td>
 </tr>
@@ -4937,32 +4981,27 @@
 <h3 id="field-names">フィールド名</h3>
 <p>フィールド名は英字または <code>_</code> で始まり、英字、数字、<code>_</code>、<code>$</code> だけを含みます。大文字と小文字の違いしかない 2 つの名前は使用できません。</p>
 <h2 id="create-a-structure">構造を作成する</h2>
-<ol>
-<li><strong>Data &gt; Storage Metadata</strong> を開きます。</li>
-<li><strong>New data structure</strong> をクリックします。</li>
-<li><strong>Name</strong> を入力します。App では、後から構造の名前を変更することはできません。</li>
-<li><strong>Fields</strong> で、テンプレートに独自のフィールドを追加します。テンプレートには 4 つの予約フィールドがあらかじめ含まれています。フリーフォーム構造にする場合は、そのまま変更しないでください。</li>
-<li><strong>Create</strong> をクリックします。</li>
-</ol>
-<p>App は、構造がバージョン 1 として保存されたことを確認し、<strong>Typed</strong> または <strong>Free-form</strong> のバッジを付けて表示します。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p><strong>フィールド</strong> のテンプレートには、4 つの予約フィールドがあらかじめ含まれています。</p>
+<p>App は、構造がバージョン 1 として保存されたことを確認し、<strong>型付き</strong> または <strong>自由形式</strong> のバッジを付けて表示します。</p>
 <h2 id="edit-fields-and-save-a-new-version">フィールドを編集して新しいバージョンを保存する</h2>
 <p>保存済みのバージョンは変更されません。フィールドを編集すると、同じ名前で次のバージョンが作成されます。</p>
 <ol>
-<li><strong>Data &gt; Storage Metadata</strong> を開きます。</li>
-<li><strong>Data structure</strong> で構造を選択します。</li>
-<li><strong>Edit fields</strong> をクリックします。</li>
+<li><strong>データ &gt; ストレージメタデータ</strong> を開きます。</li>
+<li><strong>データ構造</strong> で構造を選択します。</li>
+<li><strong>フィールドを編集</strong> をクリックします。</li>
 <li>フィールドを変更します。</li>
-<li><strong>Save as new version</strong> をクリックします。</li>
+<li><strong>新しいバージョンとして保存</strong> をクリックします。</li>
 </ol>
-<p><strong>Versions</strong> リストには、すべてのバージョンが新しい順に表示され、それぞれで追加 (<code>+</code>)、削除 (<code>−</code>)、型変更 (<code>~</code>) された内容が示されます。<strong>Version</strong> で項目を選択すると、以前のバージョンのフィールドと、そのバージョンを使用しているエージェントの数を確認できます。</p>
+<p><strong>バージョン</strong> リストには、すべてのバージョンが新しい順に表示され、それぞれで追加 (<code>+</code>)、削除 (<code>−</code>)、型変更 (<code>~</code>) された内容が示されます。<strong>バージョン</strong> で項目を選択すると、以前のバージョンのフィールドと、そのバージョンを使用しているエージェントの数を確認できます。</p>
 <p>エージェントは、割り当てられたバージョンを使い続けます。新しいバージョンは、割り当てるまでエージェントに反映されません。</p>
 <h2 id="assign-a-structure-to-an-agent">構造をエージェントに割り当てる</h2>
 <p>構造は、エージェントのデータの送信先を設定するときに割り当てます。</p>
 <ol>
-<li><strong>Devices &gt; Agents</strong> を開き、エージェントを選択します。</li>
-<li><strong>Data Storage</strong> タブを開きます。</li>
-<li><strong>Data Schema Template</strong> で構造を選択します。送信先が MQTT の場合は、<strong>Version</strong> も選択します。</li>
-<li><strong>Update</strong> をクリックします。</li>
+<li><strong>デバイス &gt; エージェント</strong> を開き、エージェントを選択します。</li>
+<li><strong>データストレージ</strong> タブを開きます。</li>
+<li><strong>データスキーマテンプレート</strong> で構造を選択します。送信先が MQTT の場合は、<strong>バージョン</strong> も選択します。</li>
+<li><strong>更新</strong> をクリックします。</li>
 </ol>
 <p>このタブのその他の設定については、<a href="../storage-destinations/">データの保存先を選ぶ</a>を参照してください。</p>
 <p>送信先が MQTT の場合は、後から別の構造やバージョンを選び直すことができます。各レコードには送信時の構造の名前とバージョンが含まれるため、サブスクライバーはそれらを区別できます。送信先がデータベースの場合、保存後に構造を変更することはできません。</p>
@@ -4993,10 +5032,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5065,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

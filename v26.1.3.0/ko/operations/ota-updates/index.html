@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4767,7 +4769,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4887,15 +4891,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="update-agents-over-the-air">에이전트 OTA 업데이트</h1>
+<p>App에서 새 Edge Agent 릴리스를 디바이스에 배포합니다.</p>
+<ol>
+<li><strong>업데이트 페이지 열기.</strong> <strong>설정 &gt; OTA 업데이트</strong>로 이동합니다.</li>
+<li><strong>에이전트 선택.</strong> 업데이트할 각 에이전트의 확인란을 선택합니다. 목록의 모든 에이전트를 선택하려면 <strong>모두 선택</strong>을 클릭합니다.</li>
+<li><strong>릴리스 선택.</strong> 선택 사항: <strong>대상 버전</strong>에서 에이전트의 릴리스를 선택합니다. 선택하지 않으면 App은 에이전트와 일치하는 최신 릴리스를 사용합니다.</li>
+<li><strong>적용.</strong> <strong>적용</strong>을 클릭합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "최신 에이전트 릴리스: v26.1.3.0"},
+    {"t": "table", "mono": false, "head": ["에이전트 이름", "버전", "대상 버전"], "rows": [
+      ["Line 01 Rover", "v26.1.2.0", "v26.1.3.0"],
+      ["Inspection arm", "v26.1.2.0", "v26.1.3.0"],
+      ["Ground station", "v26.1.3.0", "최신 상태"]]}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "buttons", "items": [{"label": "모두 선택"}], "note": "에이전트 2개 선택됨"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "select", "label": "대상 버전", "value": "v26.1.3.0", "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "select", "label": "대상 버전", "value": "v26.1.3.0"}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "배포 워크플로"},
+    {"t": "text", "text": "배포: 즉시", "muted": true},
+    {"t": "buttons", "items": [{"label": "예약"}, {"label": "적용", "primary": true, "hl": true}], "note": "에이전트 2개 선택됨"}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">실험적 기능</p>
 <p>이 기능은 실험 단계이며 예고 없이 변경될 수 있습니다.</p>
 </div>
-<p>App에서 새 Edge Agent 릴리스를 디바이스에 배포합니다. 에이전트와 대상 릴리스를 선택하면 각 에이전트가 릴리스를 다운로드하고 자신의 바이너리를 교체한 다음 다시 시작합니다.</p>
+<p>에이전트와 대상 릴리스를 선택하면 각 에이전트가 릴리스를 다운로드하고 자신의 바이너리를 교체한 다음 다시 시작합니다.</p>
 <h2 id="before-you-begin">시작하기 전에</h2>
 <ul>
 <li>에이전트가 기본 모드인 <code>-mode auto</code>로 실행되어야 합니다. 이 모드에서는 에이전트가 자신과 함께 업그레이드 관리자를 시작하며, 업그레이드 관리자가 업데이트를 수행합니다.</li>
@@ -4919,8 +4959,8 @@
 <h2 id="check-agent-versions">에이전트 버전 확인</h2>
 <ol>
 <li>
-<p>App에서 <strong>Settings &gt; Over the air update</strong>로 이동합니다.</p>
-<p>상단의 <strong>Latest Agent Release</strong>는 서버가 알고 있는 최신 릴리스를 보여 줍니다. 릴리스 목록을 다시 로드하려면 <strong>Refresh</strong>를 클릭합니다.</p>
+<p>App에서 <strong>설정 &gt; OTA 업데이트</strong>로 이동합니다.</p>
+<p>상단의 <strong>최신 에이전트 릴리스</strong>는 서버가 알고 있는 최신 릴리스를 보여 줍니다. 릴리스 목록을 다시 로드하려면 <strong>새로 고침</strong>을 클릭합니다.</p>
 </li>
 <li>
 <p>표를 읽습니다. 각 행이 에이전트 하나입니다.</p>
@@ -4933,33 +4973,33 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent Name</strong></td>
+<td><strong>에이전트 이름</strong></td>
 <td>에이전트의 이름.</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>조직</strong></td>
 <td>에이전트가 속한 조직.</td>
 </tr>
 <tr>
-<td><strong>Version</strong></td>
+<td><strong>버전</strong></td>
 <td>에이전트가 현재 실행 중인 버전과 등록 당시의 버전.</td>
 </tr>
 <tr>
-<td><strong>Last Seen</strong></td>
+<td><strong>마지막 확인</strong></td>
 <td>에이전트가 마지막으로 연결된 시각.</td>
 </tr>
 <tr>
-<td><strong>Target Version</strong></td>
+<td><strong>대상 버전</strong></td>
 <td>이 에이전트에 배포할 수 있는 릴리스 또는 업데이트 상태.</td>
 </tr>
 </tbody>
 </table>
 </li>
 <li>
-<p>목록을 좁히려면 <strong>Find and Scope</strong>를 사용합니다. <strong>Search by agent, DID, organization or version</strong>에 입력하거나 <strong>Organizations</strong>로 필터링합니다. 모든 필터를 제거하려면 <strong>Reset filters</strong>를 클릭합니다.</p>
+<p>목록을 좁히려면 <strong>검색 및 범위</strong>를 사용합니다. <strong>에이전트, DID, 조직 또는 버전으로 검색</strong>에 입력하거나 <strong>조직</strong>으로 필터링합니다. 모든 필터를 제거하려면 <strong>필터 초기화</strong>를 클릭합니다.</p>
 </li>
 </ol>
-<p><strong>Target Version</strong>에는 다음 중 하나가 표시됩니다.</p>
+<p><strong>대상 버전</strong>에는 다음 중 하나가 표시됩니다.</p>
 <table>
 <thead>
 <tr>
@@ -4969,7 +5009,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>최신 상태</strong></td>
 <td>이 에이전트에 대한 더 새로운 릴리스가 없습니다.</td>
 </tr>
 <tr>
@@ -4977,46 +5017,42 @@
 <td>에이전트의 운영 체제 및 아키텍처와 일치하는 더 새로운 릴리스.</td>
 </tr>
 <tr>
-<td><strong>Configured</strong></td>
+<td><strong>구성됨</strong></td>
 <td>업데이트가 할당되었으며 에이전트가 아직 시작하지 않았습니다.</td>
 </tr>
 <tr>
-<td><strong>OTA in progress</strong></td>
+<td><strong>OTA 진행 중</strong></td>
 <td>에이전트가 업데이트를 적용하는 중이거나 이전 버전으로 되돌아가는 중입니다.</td>
 </tr>
 </tbody>
 </table>
-<p>행의 상태 배지는 에이전트가 마지막으로 보고한 내용을 보여 줍니다: <strong>OTA configured</strong>, <strong>OTA applying</strong>, <strong>OTA applied</strong>, <strong>OTA rolling back</strong>, <strong>OTA rolled back</strong> 또는 <strong>OTA failed</strong>. <strong>OTA failed</strong> 위에 마우스를 올리면 오류를 읽을 수 있습니다.</p>
-<p>App이 에이전트가 실행되는 운영 체제와 아키텍처를 알 수 없는 경우에는 더 새로운 릴리스를 모두 나열하고 사용자가 직접 올바른 릴리스를 선택하도록 요청합니다. <strong>Select all</strong>은 이러한 에이전트를 선택하지 않습니다.</p>
+<p>행의 상태 배지는 에이전트가 마지막으로 보고한 내용을 보여 줍니다: <strong>OTA 구성됨</strong>, <strong>OTA 적용 중</strong>, <strong>OTA 적용됨</strong>, <strong>OTA 롤백 중</strong>, <strong>OTA 롤백됨</strong> 또는 <strong>OTA 실패</strong>. <strong>OTA 실패</strong> 위에 마우스를 올리면 오류를 읽을 수 있습니다.</p>
+<p>App이 에이전트가 실행되는 운영 체제와 아키텍처를 알 수 없는 경우에는 더 새로운 릴리스를 모두 나열하고 사용자가 직접 올바른 릴리스를 선택하도록 요청합니다. <strong>모두 선택</strong>은 이러한 에이전트를 선택하지 않습니다.</p>
 <h2 id="deploy-a-release">릴리스 배포</h2>
-<ol>
-<li><strong>Settings &gt; Over the air update</strong>로 이동합니다.</li>
-<li>업데이트할 각 에이전트의 확인란을 선택합니다. 목록의 모든 에이전트를 선택하려면 <strong>Select all</strong>을 클릭합니다.</li>
-<li>선택 사항: <strong>Target Version</strong>에서 에이전트의 릴리스를 선택합니다. 선택하지 않으면 App은 에이전트와 일치하는 최신 릴리스를 사용합니다. App이 운영 체제와 아키텍처를 알 수 없는 에이전트는 릴리스를 직접 선택해야 합니다.</li>
-<li><strong>Apply</strong>를 클릭합니다.</li>
-</ol>
-<p>App은 <strong>OTA configuration applied to N agent(s).</strong>로 확인한 다음 에이전트가 시작, 완료 또는 실패함에 따라 진행 상황을 보고합니다.</p>
-<p>이미 업데이트가 할당되었거나 업데이트가 진행 중인 에이전트는 건너뜁니다. 일치하는 릴리스가 없는 에이전트도 건너뜁니다. App이 운영 체제와 아키텍처를 알 수 없고 릴리스를 선택하지 않은 에이전트도 마찬가지입니다. App은 이러한 에이전트를 <strong>Skipped N agent(s) due to binary mismatch.</strong>로 보고합니다.</p>
-<p>에이전트가 완료되면 해당 행에 <strong>OTA applied</strong>가 표시되고 <strong>Version</strong>에 새 버전이 표시됩니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p>App이 운영 체제와 아키텍처를 알 수 없는 에이전트는 <strong>대상 버전</strong>에서 릴리스를 직접 선택해야 합니다.</p>
+<p>App은 <strong>에이전트 N개에 OTA 구성을 적용했습니다.</strong>로 확인한 다음 에이전트가 시작, 완료 또는 실패함에 따라 진행 상황을 보고합니다.</p>
+<p>이미 업데이트가 할당되었거나 업데이트가 진행 중인 에이전트는 건너뜁니다. 일치하는 릴리스가 없는 에이전트도 건너뜁니다. App이 운영 체제와 아키텍처를 알 수 없고 릴리스를 선택하지 않은 에이전트도 마찬가지입니다. App은 이러한 에이전트를 <strong>바이너리 불일치로 에이전트 N개를 건너뛰었습니다.</strong>로 보고합니다.</p>
+<p>에이전트가 완료되면 해당 행에 <strong>OTA 적용됨</strong>이 표시되고 <strong>버전</strong>에 새 버전이 표시됩니다.</p>
 <h2 id="schedule-a-deployment">배포 예약</h2>
-<p>기본적으로 <strong>Deployment Workflow</strong>에는 <strong>Deployment: Immediate</strong>가 표시되며 에이전트는 업데이트를 읽는 즉시 시작합니다.</p>
+<p>기본적으로 <strong>배포 워크플로</strong>에는 <strong>배포: 즉시</strong>가 표시되며 에이전트는 업데이트를 읽는 즉시 시작합니다.</p>
 <ol>
-<li><strong>Deployment Workflow</strong>에서 <strong>Schedule</strong>을 클릭합니다.</li>
+<li><strong>배포 워크플로</strong>에서 <strong>예약</strong>을 클릭합니다.</li>
 <li>날짜를 선택한 다음 시간을 선택합니다.</li>
-<li>에이전트를 선택하고 <strong>Apply</strong>를 클릭합니다.</li>
+<li>에이전트를 선택하고 <strong>적용</strong>을 클릭합니다.</li>
 </ol>
 <p>에이전트는 업데이트 구성을 지금 받고 예약된 시각에 업데이트를 시작합니다.</p>
-<p><strong>Apply</strong>를 클릭하기 전에 즉시 배포로 되돌리려면 <strong>Schedule</strong> 옆의 <strong>Clear</strong>를 클릭합니다.</p>
+<p><strong>적용</strong>을 클릭하기 전에 즉시 배포로 되돌리려면 <strong>예약</strong> 옆의 <strong>지우기</strong>를 클릭합니다.</p>
 <h2 id="clear-an-update-configuration">업데이트 구성 지우기</h2>
-<p>에이전트가 아직 시작하지 않은 업데이트는 철회할 수 있습니다. 이때 행에는 <strong>Configured</strong>가 표시됩니다.</p>
+<p>에이전트가 아직 시작하지 않은 업데이트는 철회할 수 있습니다. 이때 행에는 <strong>구성됨</strong>이 표시됩니다.</p>
 <ol>
-<li>에이전트의 행에서 <strong>Configured</strong> 옆의 지우기 아이콘을 클릭합니다.</li>
-<li><strong>Clear OTA Configuration</strong>에서 <strong>Clear</strong>를 클릭합니다.</li>
+<li>에이전트의 행에서 <strong>구성됨</strong> 옆의 지우기 아이콘을 클릭합니다.</li>
+<li><strong>OTA 구성 지우기</strong>에서 <strong>지우기</strong>를 클릭합니다.</li>
 </ol>
-<p>에이전트는 더 이상 업데이트 지시를 받지 않습니다. 행에 <strong>OTA in progress</strong>가 표시되는 동안에는 업데이트를 지울 수 없습니다.</p>
+<p>에이전트는 더 이상 업데이트 지시를 받지 않습니다. 행에 <strong>OTA 진행 중</strong>이 표시되는 동안에는 업데이트를 지울 수 없습니다.</p>
 <h2 id="rollback">롤백</h2>
-<p><strong>Rollback to Previous Version</strong>은 <strong>Deployment Workflow</strong>에 표시되지만 일시적으로 사용할 수 없습니다. App에서 롤백을 시작할 수 없습니다.</p>
-<p>업데이트를 적용하는 도중에 실패하면 에이전트는 여전히 스스로 이전 버전으로 되돌아갑니다. 이 경우 행에 <strong>OTA rolled back</strong> 또는 <strong>OTA failed</strong>가 표시됩니다.</p>
+<p><strong>이전 버전으로 롤백</strong>은 <strong>배포 워크플로</strong>에 표시되지만 일시적으로 사용할 수 없습니다. App에서 롤백을 시작할 수 없습니다.</p>
+<p>업데이트를 적용하는 도중에 실패하면 에이전트는 여전히 스스로 이전 버전으로 되돌아갑니다. 이 경우 행에 <strong>OTA 롤백됨</strong> 또는 <strong>OTA 실패</strong>가 표시됩니다.</p>
 <p>에이전트를 이전 릴리스로 직접 옮기려면 해당 릴리스를 디바이스에 설치합니다. <a href="../../devices/install-edge-agent/">Edge Agent 설치</a>를 참조하세요.</p>
 <h2 id="related">관련 항목</h2>
 <ul>
@@ -5029,10 +5065,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5057,6 +5098,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

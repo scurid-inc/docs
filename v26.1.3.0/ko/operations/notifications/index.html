@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4784,7 +4786,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4921,10 +4925,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="notifications">알림</h1>
+<p>알림 센터에서 App의 실시간 알림을 읽고 알림이 가리키는 에이전트나 ID로 이동합니다.</p>
+<ol>
+<li><strong>알림 센터 열기.</strong> 종 아이콘을 클릭합니다. 종에 표시된 숫자는 읽지 않은 알림의 개수입니다.</li>
+<li><strong>읽지 않은 알림만 표시.</strong> 읽지 않은 알림만 보려면 <strong>읽지 않음</strong>을 클릭합니다. 모든 알림을 다시 보려면 <strong>전체</strong>를 클릭합니다.</li>
+<li><strong>알림 읽기.</strong> 알림을 클릭합니다. 세부 정보에 전체 메시지와 발생 시각이 표시됩니다.</li>
+<li><strong>에이전트로 이동.</strong> 세부 정보에서 <strong>에이전트 열기 →</strong> 또는 <strong>아이덴티티 열기 →</strong>를 클릭합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "buttons", "items": [{"label": "알림", "hl": true}]},
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}]},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "알림", "body": [
+     {"t": "tabs", "items": ["전체", "읽지 않음"], "on": 0, "hl": 1},
+     {"t": "text", "text": "오늘", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "에이전트 검토 대기 중", "value": "방금"},
+       {"label": "에이전트 승인됨", "value": "12분 전"}]}],
+    "actions": [{"label": "모두 읽음으로 표시"}, {"label": "배너 일시 중지"}]}},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "알림", "body": [
+     {"t": "tabs", "items": ["전체", "읽지 않음"], "on": 1},
+     {"t": "text", "text": "오늘", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "에이전트 검토 대기 중", "value": "방금", "hl": true},
+       {"label": "에이전트 승인됨", "value": "12분 전"}]}],
+    "actions": [{"label": "모두 읽음으로 표시"}, {"label": "배너 일시 중지"}]}},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "알림", "body": [
+     {"t": "text", "text": "에이전트 검토 대기 중"},
+     {"t": "text", "text": "방금", "muted": true},
+     {"t": "text", "text": "읽음 상태는 이벤트나 작업을 변경하지 않습니다.", "muted": true}],
+    "actions": [{"label": "알림으로 돌아가기"}, {"label": "에이전트 열기 →", "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
@@ -4936,10 +4996,8 @@
 <li>설치형 Scurid App을 사용해야 합니다. App의 웹 빌드에서는 실시간 알림을 사용할 수 없습니다.</li>
 </ul>
 <h2 id="notification-center">알림 센터</h2>
-<ol>
-<li>종 아이콘을 클릭합니다. 종에 표시된 숫자는 읽지 않은 알림의 개수입니다.</li>
-</ol>
-<p><strong>Notifications</strong> 패널이 열리며, 최신 알림부터 <strong>TODAY</strong>와 <strong>EARLIER</strong>로 묶여 표시됩니다. 패널에는 최근 알림 50개가 보관됩니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p>종 아이콘을 클릭하면 <strong>알림</strong> 패널이 열리며, 최신 알림부터 <strong>오늘</strong>과 <strong>이전</strong>으로 묶여 표시됩니다. 패널에는 최근 알림 50개가 보관됩니다.</p>
 <table>
 <thead>
 <tr>
@@ -4950,7 +5008,7 @@
 <tbody>
 <tr>
 <td>읽지 않은 알림만 보기</td>
-<td><strong>Unread</strong>를 클릭합니다. 모든 알림을 다시 보려면 <strong>All</strong>을 클릭합니다.</td>
+<td><strong>읽지 않음</strong>을 클릭합니다. 모든 알림을 다시 보려면 <strong>전체</strong>를 클릭합니다.</td>
 </tr>
 <tr>
 <td>알림 하나 읽기</td>
@@ -4958,16 +5016,16 @@
 </tr>
 <tr>
 <td>에이전트 또는 ID로 이동</td>
-<td>세부 정보에서 <strong>Open agent →</strong> 또는 <strong>Open identity →</strong>를 클릭합니다.</td>
+<td>세부 정보에서 <strong>에이전트 열기 →</strong> 또는 <strong>아이덴티티 열기 →</strong>를 클릭합니다.</td>
 </tr>
 <tr>
 <td>모두 읽음으로 표시</td>
-<td><strong>Mark all read</strong>를 클릭합니다.</td>
+<td><strong>모두 읽음으로 표시</strong>를 클릭합니다.</td>
 </tr>
 </tbody>
 </table>
 <p>알림을 읽음으로 표시해도 화면에 표시되는 방식만 바뀝니다. 아무것도 승인, 거부 또는 변경되지 않습니다. 검토를 기다리는 디바이스는 계속 대기 상태로 남습니다.</p>
-<p>세부 정보에 <strong>Agent unavailable</strong> 또는 <strong>Identity unavailable</strong>이 표시되면 해당 에이전트나 ID를 열 수 없는 것입니다. 더 이상 사용자에게 제공되지 않거나 로드하지 못한 경우입니다. 다시 시도하려면 <strong>Retry</strong>를 클릭합니다.</p>
+<p>세부 정보에 <strong>에이전트를 사용할 수 없음</strong> 또는 <strong>아이덴티티를 사용할 수 없음</strong>이 표시되면 해당 에이전트나 ID를 열 수 없는 것입니다. 더 이상 사용자에게 제공되지 않거나 로드하지 못한 경우입니다. 다시 시도하려면 <strong>다시 시도</strong>를 클릭합니다.</p>
 <h2 id="notification-types">알림 유형</h2>
 <h3 id="agents-and-identities">에이전트 및 ID</h3>
 <table>
@@ -4979,59 +5037,59 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent review pending</strong></td>
+<td><strong>에이전트 검토 대기 중</strong></td>
 <td>에이전트가 등록되어 검토를 기다리고 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent approved</strong></td>
+<td><strong>에이전트 승인됨</strong></td>
 <td>에이전트가 승인되어 연결할 수 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent rejected</strong></td>
+<td><strong>에이전트 거부됨</strong></td>
 <td>에이전트가 거부되었습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent revoked</strong></td>
+<td><strong>에이전트 폐기됨</strong></td>
 <td>에이전트가 폐기되어 더 이상 연결할 수 없습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent verified</strong></td>
+<td><strong>에이전트 검증됨</strong></td>
 <td>에이전트가 ID 검증을 통과했습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent updated</strong></td>
+<td><strong>에이전트 업데이트됨</strong></td>
 <td>에이전트의 ID 레코드가 업데이트되었습니다.</td>
 </tr>
 <tr>
-<td><strong>Agent removed</strong></td>
+<td><strong>에이전트 제거됨</strong></td>
 <td>에이전트가 서버에서 제거되었습니다.</td>
 </tr>
 <tr>
-<td><em>이름</em> <strong>rotated its identity</strong></td>
+<td><em>이름</em> <strong>이(가) 아이덴티티를 교체했습니다</strong></td>
 <td>에이전트가 자신의 ID를 새 ID로 교체했습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity review pending</strong></td>
+<td><strong>아이덴티티 검토 대기 중</strong></td>
 <td>디바이스 ID가 검토를 기다리고 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity approved</strong></td>
+<td><strong>아이덴티티 승인됨</strong></td>
 <td>ID가 승인되었습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity rejected</strong></td>
+<td><strong>아이덴티티 거부됨</strong></td>
 <td>ID가 거부되었거나 폐기되었습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity verified</strong></td>
+<td><strong>아이덴티티 검증됨</strong></td>
 <td>ID가 검증을 통과했습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity updated</strong></td>
+<td><strong>아이덴티티 업데이트됨</strong></td>
 <td>ID의 레코드가 업데이트되었습니다.</td>
 </tr>
 <tr>
-<td><strong>Identity removed</strong></td>
+<td><strong>아이덴티티 제거됨</strong></td>
 <td>ID가 서버에서 제거되었습니다.</td>
 </tr>
 </tbody>
@@ -5047,15 +5105,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>SSH connected</strong></td>
+<td><strong>SSH 연결됨</strong></td>
 <td>에이전트에 대한 SSH 세션이 수립되었습니다.</td>
 </tr>
 <tr>
-<td><strong>SSH disconnected</strong></td>
+<td><strong>SSH 연결 해제됨</strong></td>
 <td>에이전트에 대한 SSH 세션이 종료되었습니다.</td>
 </tr>
 <tr>
-<td><strong>SSH Status:</strong> <em>상태</em></td>
+<td><strong>SSH 상태:</strong> <em>상태</em></td>
 <td>에이전트의 SSH 상태가 변경되었습니다.</td>
 </tr>
 </tbody>
@@ -5072,46 +5130,46 @@
 </thead>
 <tbody>
 <tr>
-<td><em>에이전트</em> <strong>stopped uploading</strong></td>
+<td><em>에이전트</em> <strong>의 업로드가 중지되었습니다</strong></td>
 <td>에이전트에 레코드가 대기 중인데 서버가 5분 동안 하나도 확인하지 않았거나, 에이전트가 2분 동안 보고하지 않았습니다.</td>
 </tr>
 <tr>
-<td><em>에이전트</em> <strong>data refused</strong></td>
+<td><em>에이전트</em> <strong>의 데이터가 거부되었습니다</strong></td>
 <td>서버가 에이전트의 레코드를 거부하고 있습니다. 예를 들어 서명이나 데이터 구조가 원인일 수 있습니다.</td>
 </tr>
 <tr>
-<td><em>에이전트</em> <strong>outbox nearly full</strong></td>
+<td><em>에이전트</em> <strong>의 아웃박스가 거의 가득 찼습니다</strong></td>
 <td>에이전트의 미전송 레코드 버퍼가 80% 이상 찼습니다.</td>
 </tr>
 <tr>
-<td><em>구독자</em> <strong>is behind on</strong> <em>에이전트</em></td>
+<td><em>구독자</em> <strong>이(가)</strong> <em>에이전트</em> <strong>처리에서 지연되고 있습니다</strong></td>
 <td>구독자가 에이전트의 데이터보다 5분 넘게 뒤처져 있습니다.</td>
 </tr>
 <tr>
-<td><em>에이전트</em> <strong>records expire unread</strong></td>
+<td><em>에이전트</em> <strong>의 레코드가 읽히지 않은 채 만료됩니다</strong></td>
 <td>구독자를 기다리는 레코드가 보존 기간의 80% 넘게 경과했습니다.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="server">서버</h3>
-<p>관리자는 <strong>Server disk 90% full</strong>이나 <strong>Agents above normal capacity</strong>와 같은 서버 경고도 받습니다. <a href="../server-performance/#server-alerts">서버 경고</a>를 참조하세요.</p>
+<p>관리자는 <strong>서버 디스크 사용률 90%</strong>이나 <strong>에이전트 수가 정상 용량을 초과했습니다</strong>와 같은 서버 경고도 받습니다. <a href="../server-performance/#server-alerts">서버 경고</a>를 참조하세요.</p>
 <h2 id="banners">배너</h2>
 <p>새 알림은 배너로 4초 동안 나타납니다. 배너 위에 마우스를 올려 두는 동안에는 배너가 사라지지 않습니다.</p>
 <ul>
-<li>여러 알림이 한꺼번에 도착하면 배너 하나가 이를 요약합니다. 예: <strong>3 new notifications</strong>.</li>
+<li>여러 알림이 한꺼번에 도착하면 배너 하나가 이를 요약합니다. 예: <strong>새 알림 3개</strong>.</li>
 <li>App은 두 배너 사이에 최소 15초의 간격을 둡니다.</li>
 <li>알림 센터가 열려 있는 동안에는 배너가 표시되지 않습니다.</li>
 <li>배너를 일찍 닫으려면 닫기 아이콘을 클릭합니다.</li>
 </ul>
-<p>에이전트나 ID에 대한 배너에는 <strong>Open agent →</strong> 또는 <strong>Open identity →</strong> 링크가 있습니다.</p>
+<p>에이전트나 ID에 대한 배너에는 <strong>에이전트 열기 →</strong> 또는 <strong>아이덴티티 열기 →</strong> 링크가 있습니다.</p>
 <h2 id="pause-banners">배너 일시 중지</h2>
 <p>방해받고 싶지 않을 때는 배너를 일시 중지합니다. 읽지 않은 알림 수와 알림 센터는 계속 업데이트됩니다.</p>
 <ol>
 <li>알림 센터를 열거나 배너가 나타날 때까지 기다립니다.</li>
-<li><strong>Pause banners</strong>를 클릭합니다.</li>
-<li><strong>15 minutes</strong>, <strong>1 hour</strong> 또는 <strong>Until I turn them on</strong>을 선택합니다.</li>
+<li><strong>배너 일시 중지</strong>를 클릭합니다.</li>
+<li><strong>15분</strong>, <strong>1시간</strong> 또는 <strong>다시 켤 때까지</strong>를 선택합니다.</li>
 </ol>
-<p>배너를 다시 켜려면 알림 센터를 열고 <strong>Resume banners</strong>를 클릭합니다.</p>
+<p>배너를 다시 켜려면 알림 센터를 열고 <strong>배너 다시 켜기</strong>를 클릭합니다.</p>
 <p>일시 중지 중에 도착한 알림은 나중에 배너로 표시되지 않습니다. 알림 센터에서 확인하세요.</p>
 
 
@@ -5120,10 +5178,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5148,6 +5211,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

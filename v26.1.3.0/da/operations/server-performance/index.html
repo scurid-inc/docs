@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4790,7 +4792,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4933,22 +4937,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-and-limit-server-load">Overvåg og begræns serverbelastningen</h1>
+<p>Se tilstanden for serverens maskine, hukommelse, forbindelser og kapacitet, og sæt grænser for, hvor mange data agenter kan sende på én gang.</p>
+<ol>
+<li><strong>Åbn serverindstillingerne.</strong> Gå til <strong>Indstillinger &gt; Server</strong> i appen.</li>
+<li><strong>Åbn Kapacitet.</strong> Klik på <strong>Kapacitet</strong>.</li>
+<li><strong>Redigér grænserne.</strong> Klik på <strong>Rediger grænser</strong>.</li>
+<li><strong>Angiv grænserne.</strong> Angiv grænserne. Lad et felt stå tomt for ingen grænse.</li>
+<li><strong>Gem.</strong> Klik på <strong>Gem</strong>. Grænserne gælder med det samme.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Server", "title": "Server", "status": "Sund", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "Forbindelser", "value": "5"}]},
+    {"t": "text", "text": "Kapacitet · agenter, der uploader enhedsdata"},
+    {"t": "buttons", "items": [{"label": "Kapacitet"}]}]},
+  {"nav": "Server", "title": "Server", "status": "Sund", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "CPU", "value": "12%"},
+      {"label": "Forbindelser", "value": "5"}]},
+    {"t": "text", "text": "Kapacitet · agenter, der uploader enhedsdata"},
+    {"t": "buttons", "items": [{"label": "Kapacitet", "hl": true}]}]},
+  {"nav": "Server", "crumb": "Server", "title": "Kapacitet", "body": [
+    {"t": "text", "text": "Ydelsesgrænser på denne server"},
+    {"t": "buttons", "items": [{"label": "Rediger grænser", "hl": true}]},
+    {"t": "table", "mono": false, "head": ["Grænse", "Indstillet til", "Nu"], "rows": [
+      ["Agenter, der uploader samtidigt", "Ingen grænse", "3"],
+      ["Agenter, der afvikler efterslæb samtidigt", "16", ""],
+      ["Normal kapacitet", "Ikke angivet", ""]]}]},
+  {"nav": "Server", "crumb": "Kapacitet", "title": "Ydelsesgrænser", "body": [
+    {"t": "field", "label": "Normal kapacitet", "value": "40", "hl": true},
+    {"t": "field", "label": "Agenter, der uploader samtidigt", "value": "50"},
+    {"t": "field", "label": "Poster pr. sekund"},
+    {"t": "field", "label": "Andel til afvikling af efterslæb"}]},
+  {"nav": "Server", "crumb": "Kapacitet", "title": "Ydelsesgrænser", "body": [
+    {"t": "field", "label": "Andel til afvikling af efterslæb"},
+    {"t": "field", "label": "Agenter, der afvikler efterslæb samtidigt"},
+    {"t": "buttons", "items": [{"label": "Annuller"}, {"label": "Gem", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Se tilstanden for serverens maskine, hukommelse, forbindelser og kapacitet, og sæt grænser for, hvor mange data agenter kan sende på én gang.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
-<li>Du er logget ind i appen som administrator. Andre brugere ser <strong>For administrators</strong> i stedet for siden.</li>
+<li>Du er logget ind i appen som administrator. Andre brugere ser <strong>For administratorer</strong> i stedet for siden.</li>
 </ul>
 <h2 id="open-server-settings">Åbn serverindstillingerne</h2>
 <ol>
-<li>Gå til <strong>Settings &gt; Server</strong> i appen.</li>
+<li>Gå til <strong>Indstillinger &gt; Server</strong> i appen.</li>
 </ol>
 <p>Siden åbner med oversigten. Sidehovedet viser serverens værtsnavn, dens CPU, hukommelse, disk, operativsystem og Scurid Server-version, hvor længe den har kørt, og en tilstandsstatus.</p>
 <table>
@@ -4960,15 +5008,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Healthy</strong></td>
+<td><strong>Sund</strong></td>
 <td>CPU, hukommelse og disk ligger alle under deres advarselstærskler.</td>
 </tr>
 <tr>
-<td><strong>Needs attention</strong></td>
+<td><strong>Kræver opmærksomhed</strong></td>
 <td>CPU er over 70 %, hukommelsen er over 90 %, eller disken er mere end 85 % fuld.</td>
 </tr>
 <tr>
-<td><strong>No data yet</strong></td>
+<td><strong>Ingen data endnu</strong></td>
 <td>Appen har ikke modtaget en måling fra serveren.</td>
 </tr>
 </tbody>
@@ -4987,7 +5035,7 @@
 <td>CPU-forbrug, antallet af CPU'er og den gennemsnitlige belastning (load average).</td>
 </tr>
 <tr>
-<td><strong>Memory</strong></td>
+<td><strong>Hukommelse</strong></td>
 <td>Hukommelse i brug, samlet hukommelse og den hukommelse, Scurid Server-processen bruger.</td>
 </tr>
 <tr>
@@ -4995,7 +5043,7 @@
 <td>Diskplads i brug, samlet størrelse, procent fuld og den aktuelle skrivehastighed.</td>
 </tr>
 <tr>
-<td><strong>Connections</strong></td>
+<td><strong>Forbindelser</strong></td>
 <td>Forbundne agenter, abonnenter og apps.</td>
 </tr>
 </tbody>
@@ -5003,12 +5051,12 @@
 <h3 id="read-the-history">Læs historikken</h3>
 <p>Diagrammet nederst i oversigten viser, hvordan én måling har ændret sig over tid.</p>
 <ol>
-<li>Vælg en måling: <strong>CPU</strong>, <strong>Memory</strong>, <strong>Disk</strong> eller <strong>Records/s</strong>.</li>
-<li>Vælg en periode: <strong>1 hour</strong>, <strong>24 hours</strong> eller <strong>30 days</strong>.</li>
+<li>Vælg en måling: <strong>CPU</strong>, <strong>Hukommelse</strong>, <strong>Disk</strong> eller <strong>Poster/s</strong>.</li>
+<li>Vælg en periode: <strong>1 time</strong>, <strong>24 timer</strong> eller <strong>30 dage</strong>.</li>
 </ol>
 <p>Under diagrammet ser du spidsværdien og gennemsnittet for perioden.</p>
 <h2 id="capacity-health">Kapacitetstilstand</h2>
-<p>Kortet <strong>Capacity · agents uploading device data</strong> sammenligner de agenter, der uploader enhedsdata lige nu, med det, serveren er sat op til at håndtere.</p>
+<p>Kortet <strong>Kapacitet · agenter, der uploader enhedsdata</strong> sammenligner de agenter, der uploader enhedsdata lige nu, med det, serveren er sat op til at håndtere.</p>
 <table>
 <thead>
 <tr>
@@ -5018,29 +5066,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Deployed</strong></td>
+<td><strong>Udrullet</strong></td>
 <td>Agenter, der uploader enhedsdata nu, og antallet af poster, der gemmes pr. sekund.</td>
 </tr>
 <tr>
-<td><strong>Normal capacity</strong></td>
-<td>Det antal agenter, serveren håndterer uden problemer, og hvor mange flere der er plads til. <strong>Not set</strong>, indtil du angiver det.</td>
+<td><strong>Normal kapacitet</strong></td>
+<td>Det antal agenter, serveren håndterer uden problemer, og hvor mange flere der er plads til. <strong>Ikke angivet</strong>, indtil du angiver det.</td>
 </tr>
 <tr>
-<td><strong>Maximum</strong></td>
-<td>Grænsen for agenter, der uploader på én gang, og hvor mange flere der er plads til. <strong>No limit</strong>, indtil du sætter en.</td>
+<td><strong>Maksimum</strong></td>
+<td>Grænsen for agenter, der uploader på én gang, og hvor mange flere der er plads til. <strong>Ingen grænse</strong>, indtil du sætter en.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Capacity</strong> for at se detaljerne. Visningen <strong>Capacity</strong> viser den ledige kapacitet målt i agenter og en tabel, <strong>Performance limits on this server</strong>, med hver grænse, hvad den er sat til, og den aktuelle værdi.</p>
-<p><strong>Normal capacity</strong> er et tal, du selv angiver, ikke et tal, serveren beregner. Sæt det til det antal agenter, hvor din server holder sin CPU under 70 % og gemmer 99 % af posterne inden for 2 sekunder.</p>
+<p>Klik på <strong>Kapacitet</strong> for at se detaljerne. Visningen <strong>Kapacitet</strong> viser den ledige kapacitet målt i agenter og en tabel, <strong>Ydelsesgrænser på denne server</strong>, med hver grænse, hvad den er sat til, og den aktuelle værdi.</p>
+<p><strong>Normal kapacitet</strong> er et tal, du selv angiver, ikke et tal, serveren beregner. Sæt det til det antal agenter, hvor din server holder sin CPU under 70 % og gemmer 99 % af posterne inden for 2 sekunder.</p>
 <h2 id="performance-limits">Ydelsesgrænser</h2>
 <p>Ydelsesgrænser beskytter serveren. De har ikke noget med din licens at gøre. De gemmes på serveren og gælder for alle agenter.</p>
 <p>Som standard er der ikke sat nogen grænse, bortset fra de 16 agenter, der kan sende en backlog samtidig.</p>
-<ol>
-<li>Gå til <strong>Settings &gt; Server</strong>, og klik på <strong>Capacity</strong>.</li>
-<li>Klik på <strong>Edit limits</strong>.</li>
-<li>
-<p>Angiv grænserne. Lad et felt stå tomt for ingen grænse.</p>
+<p>Trinnene står i guiden øverst på denne side. Lad et felt stå tomt for ingen grænse.</p>
 <table>
 <thead>
 <tr>
@@ -5051,42 +5095,37 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Normal capacity</strong></td>
+<td><strong>Normal kapacitet</strong></td>
 <td>Det antal agenter, der vises som normalt i appen. Serveren rejser en advarsel, når flere agenter uploader.</td>
 <td>Ikke sat, ingen advarsel</td>
 </tr>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>Agenter, der uploader samtidigt</strong></td>
 <td>Det højeste antal agenter, der uploader enhedsdata samtidig.</td>
 <td>Ingen grænse</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>Poster pr. sekund</strong></td>
 <td>Det højeste antal poster, serveren gemmer pr. sekund, for alle agenter tilsammen.</td>
 <td>Ingen grænse</td>
 </tr>
 <tr>
-<td><strong>Share for draining backlogs</strong></td>
-<td>Den procentdel af <strong>Records per second</strong>, som agenter, der sender en backlog, kan bruge tilsammen.</td>
+<td><strong>Andel til afvikling af efterslæb</strong></td>
+<td>Den procentdel af <strong>Poster pr. sekund</strong>, som agenter, der sender en backlog, kan bruge tilsammen.</td>
 <td>50 %</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>Agenter, der afvikler efterslæb samtidigt</strong></td>
 <td>Det højeste antal agenter, der sender en backlog samtidig. Højst 10000.</td>
 <td>16</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p>Klik på <strong>Save</strong>.</p>
-</li>
-</ol>
-<p>Grænserne gælder med det samme. Visningen <strong>Capacity</strong> viser, hvem der sidst ændrede dem, og hvornår.</p>
-<p>Når <strong>Agents uploading at once</strong> er sat, kan <strong>Normal capacity</strong> ikke være højere end den.</p>
+<p>Grænserne gælder med det samme. Visningen <strong>Kapacitet</strong> viser, hvem der sidst ændrede dem, og hvornår.</p>
+<p>Når <strong>Agenter, der uploader samtidigt</strong> er sat, kan <strong>Normal kapacitet</strong> ikke være højere end den.</p>
 <h3 id="backlogs">Backlogs</h3>
 <p>En agent, der har været afbrudt, beholder sine poster og sender dem, når den genopretter forbindelsen. Serveren behandler en batch som en backlog, når dens ældste post blev registreret for mere end et minut siden.</p>
-<p><strong>Share for draining backlogs</strong> og <strong>Agents draining at once</strong> forhindrer disse agenter i at bruge hele posthastigheden, så agenter, der sender aktuelle data, ikke bliver holdt tilbage efter et udfald. <strong>Share for draining backlogs</strong> har kun effekt, når <strong>Records per second</strong> er sat. <strong>Agents draining at once</strong> gælder altid.</p>
+<p><strong>Andel til afvikling af efterslæb</strong> og <strong>Agenter, der afvikler efterslæb samtidigt</strong> forhindrer disse agenter i at bruge hele posthastigheden, så agenter, der sender aktuelle data, ikke bliver holdt tilbage efter et udfald. <strong>Andel til afvikling af efterslæb</strong> har kun effekt, når <strong>Poster pr. sekund</strong> er sat. <strong>Agenter, der afvikler efterslæb samtidigt</strong> gælder altid.</p>
 <h2 id="what-agents-do-when-a-limit-is-reached">Hvad agenter gør, når en grænse nås</h2>
 <p>Serveren kasserer aldrig data på grund af en grænse.</p>
 <table>
@@ -5098,15 +5137,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agents uploading at once</strong></td>
+<td><strong>Agenter, der uploader samtidigt</strong></td>
 <td>Serveren afviser upload fra enhver yderligere agent. Agenten beholder sine poster og prøver igen senere.</td>
 </tr>
 <tr>
-<td><strong>Records per second</strong></td>
+<td><strong>Poster pr. sekund</strong></td>
 <td>Serveren udskyder bekræftelsen af batches. Agenten beholder posterne, indtil serveren bekræfter dem.</td>
 </tr>
 <tr>
-<td><strong>Agents draining at once</strong></td>
+<td><strong>Agenter, der afvikler efterslæb samtidigt</strong></td>
 <td>Yderligere agenter med en backlog venter på deres tur.</td>
 </tr>
 </tbody>
@@ -5136,7 +5175,7 @@
 </tr>
 <tr>
 <td>Kapacitet</td>
-<td>Flere agenter uploader enhedsdata end <strong>Normal capacity</strong>. Rejses kun, når <strong>Normal capacity</strong> er sat.</td>
+<td>Flere agenter uploader enhedsdata end <strong>Normal kapacitet</strong>. Rejses kun, når <strong>Normal kapacitet</strong> er sat.</td>
 </tr>
 </tbody>
 </table>
@@ -5152,10 +5191,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5180,6 +5224,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

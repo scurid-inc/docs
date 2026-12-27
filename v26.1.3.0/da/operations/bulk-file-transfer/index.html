@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4745,7 +4747,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4843,11 +4847,69 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="send-files-to-many-agents">Send filer til mange agenter</h1>
-<p>Overfør en lokal mappe til flere agenter i ét trin. Hver valgt agent henter de samme filer til den samme sti på sin enhed.</p>
+<p>Overfør en lokal mappe til flere agenter i ét trin.</p>
+<ol>
+<li><strong>Åbn Filoverførsel.</strong> Gå til <strong>Data &gt; Filoverførsel</strong> i appen.</li>
+<li><strong>Vælg mappen.</strong> Klik på <strong>Gennemse</strong> ved siden af <strong>Filplacering</strong>, og vælg den mappe, der skal sendes. Du kan også skrive stien.</li>
+<li><strong>Angiv hentningsstien.</strong> Angiv i <strong>Downloadsti på agenten</strong> den sti på enheden, hvor agenten gemmer filerne.</li>
+<li><strong>Indstil kontakterne.</strong> Indstil <strong>Automatisk oprettelse af sti</strong> og <strong>Bevar filer</strong>. Begge er slået fra som standard.</li>
+<li><strong>Vælg agenterne.</strong> Markér under <strong>Vælg agenter til masseoverførsel:</strong> afkrydsningsfeltet for hver agent, der skal modtage filerne.</li>
+<li><strong>Start overførslen.</strong> Klik på <strong>Start masseoverførsel af filer</strong>. Et <strong>Upload sat i kø</strong>-kort vises med en nedtælling på 3 sekunder, og derefter uploader appen mappen.</li>
+<li><strong>Læs resultatet.</strong> Når overførslen er afsluttet, viser en dialogboks <strong>Overførsel fuldført</strong> eller <strong>Overførsel afsluttet med fejl</strong>. Klik på <strong>OK</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "field", "placeholder": "Filplacering"},
+    {"t": "field", "placeholder": "Downloadsti på agenten"},
+    {"t": "switch", "label": "Automatisk oprettelse af sti", "on": false},
+    {"t": "switch", "label": "Bevar filer", "on": false}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "field", "placeholder": "Filplacering"},
+    {"t": "buttons", "items": [{"label": "Gennemse", "hl": true}]},
+    {"t": "field", "placeholder": "Downloadsti på agenten"}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "field", "label": "Filplacering", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Downloadsti på agenten", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "Automatisk oprettelse af sti", "on": false},
+    {"t": "switch", "label": "Bevar filer", "on": false}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "field", "label": "Filplacering", "value": "/home/operator/packages"},
+    {"t": "field", "label": "Downloadsti på agenten", "value": "/opt/scurid/packages"},
+    {"t": "switch", "label": "Automatisk oprettelse af sti", "on": true, "hl": true},
+    {"t": "switch", "label": "Bevar filer", "on": false}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "text", "text": "Vælg agenter til masseoverførsel:"},
+    {"t": "field", "placeholder": "Søg efter agent via DID eller navn"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "text", "text": "Vælg agenter til masseoverførsel:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "Start masseoverførsel af filer", "primary": true, "hl": true}]}]},
+  {"nav": "File Transfer", "title": "Filoverførsel", "body": [
+    {"t": "text", "text": "Vælg agenter til masseoverførsel:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}],
+   "dialog": {"title": "Overførsel fuldført", "body": [
+     {"t": "text", "text": "Filerne blev uploadet til 2 agent(er)."}],
+    "actions": [{"label": "OK", "hl": true}]}}
+]}
+</script>
+
+<p>Hver valgt agent henter de samme filer til den samme sti på sin enhed.</p>
 <p>Se <a href="../../app/file_management/">Filhåndtering</a>, hvis du vil sende filer til en enkelt agent eller lære, hvordan filsynkronisering fungerer.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
@@ -4858,14 +4920,10 @@
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Overførslen ændrer hver agents filindstillinger</p>
-<p>Den hentningssti samt de indstillinger for <strong>Automatic path creation</strong> og <strong>File persistence</strong>, du vælger her, erstatter de filindstillinger, der er gemt for alle de agenter, du vælger.</p>
+<p>Den hentningssti samt de indstillinger for <strong>Automatisk oprettelse af sti</strong> og <strong>Bevar filer</strong>, du vælger her, erstatter de filindstillinger, der er gemt for alle de agenter, du vælger.</p>
 </div>
 <h2 id="choose-the-folder-and-download-path">Vælg mappe og hentningssti</h2>
-<ol>
-<li>Gå til <strong>Data &gt; File Transfer</strong> i appen.</li>
-<li>Klik på <strong>Browse</strong> ved siden af <strong>File location</strong>, og vælg den mappe, der skal sendes. Du kan også skrive stien.</li>
-<li>Angiv i <strong>Download path on agent</strong> den sti på enheden, hvor agenten gemmer filerne.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
 <p>Begge felter er obligatoriske.</p>
 <h2 id="automatic-path-creation-and-file-persistence">Automatisk oprettelse af sti og filpersistens</h2>
 <p>To kontakter styrer, hvordan agenterne håndterer filerne. Begge er slået fra som standard.</p>
@@ -4879,34 +4937,26 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Automatic path creation</strong></td>
+<td><strong>Automatisk oprettelse af sti</strong></td>
 <td>Agenten opretter hentningsstien, hvis den ikke findes.</td>
 <td>Hentningsstien skal allerede findes på enheden.</td>
 </tr>
 <tr>
-<td><strong>File persistence</strong></td>
+<td><strong>Bevar filer</strong></td>
 <td>Filerne bliver på serveren, og agenten holder hentningsstien synkroniseret med dem. Hvis en fil slettes på enheden, henter agenten den igen.</td>
 <td>Agenten henter hver fil én gang. Serveren sletter filen efter en vellykket hentning.</td>
 </tr>
 </tbody>
 </table>
-<p>Slå <strong>File persistence</strong> til for enheder på ustabile netværk.</p>
+<p>Slå <strong>Bevar filer</strong> til for enheder på ustabile netværk.</p>
 <h2 id="select-agents">Vælg agenter</h2>
-<ol>
-<li>Find agenterne under <strong>Select Agents for Bulk Transfer:</strong>. Skriv et navn eller en DID i <strong>Search for agent via DID or name</strong> for at indsnævre listen.</li>
-<li>Markér afkrydsningsfeltet for hver agent, der skal modtage filerne.</li>
-</ol>
-<p>Hver række viser agentens navn, dens DID, hvornår den blev godkendt, og dens <strong>Current download path on agent</strong>. De senest godkendte agenter står øverst.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Skriv et navn eller en DID i <strong>Søg efter agent via DID eller navn</strong> for at indsnævre listen under <strong>Vælg agenter til masseoverførsel:</strong>.</p>
+<p>Hver række viser agentens navn, dens DID, hvornår den blev godkendt, og dens <strong>Nuværende downloadsti på agenten</strong>. De senest godkendte agenter står øverst.</p>
 <h2 id="follow-the-transfer">Følg overførslen</h2>
-<ol>
-<li>
-<p>Klik på <strong>Start Bulk File Transfer</strong>.</p>
-<p>Et <strong>Upload queued</strong>-kort vises med en nedtælling på 3 sekunder. Det viser antallet af enheder og <strong>Per-device payload</strong>, som er mappens samlede størrelse.</p>
-</li>
-<li>
-<p>Klik på <strong>Cancel</strong> på kortet for at stoppe, før noget bliver sendt.</p>
-</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Når du har klikket på <strong>Start masseoverførsel af filer</strong>, vises et <strong>Upload sat i kø</strong>-kort med en nedtælling på 3 sekunder. Det viser antallet af enheder og <strong>Datamængde pr. enhed</strong>, som er mappens samlede størrelse.</p>
+<p>Klik på <strong>Annuller</strong> på kortet for at stoppe, før noget bliver sendt.</p>
 <p>Efter nedtællingen uploader appen mappen for én agent ad gangen. Formularen er låst, indtil den sidste upload er afsluttet.</p>
 <p>Når overførslen er afsluttet, ser du en af disse dialogbokse:</p>
 <table>
@@ -4918,16 +4968,16 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Transfer Complete</strong></td>
+<td><strong>Overførsel fuldført</strong></td>
 <td>Filerne blev uploadet for alle valgte agenter.</td>
 </tr>
 <tr>
-<td><strong>Transfer Finished with Errors</strong></td>
+<td><strong>Overførsel afsluttet med fejl</strong></td>
 <td>Mindst én agent fejlede. Dialogboksen viser, hvor mange agenter der lykkedes, hvor mange der fejlede, og den første fejl.</td>
 </tr>
 </tbody>
 </table>
-<p>Hver mislykket upload skrives også til appens log med agentens DID og fejlen. Gå til <strong>Logs &gt; App</strong> for at læse den.</p>
+<p>Hver mislykket upload skrives også til appens log med agentens DID og fejlen. Gå til <strong>Logge &gt; App</strong> for at læse den.</p>
 <p>Dialogboksen rapporterer uploaden fra appen til serveren. Hver agent henter filerne bagefter, næste gang den synkroniserer med serveren.</p>
 <h2 id="troubleshooting">Fejlfinding</h2>
 <table>
@@ -4939,27 +4989,27 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>No Agents Selected</strong></td>
+<td><strong>Ingen agenter valgt</strong></td>
 <td>Vælg mindst én agent.</td>
 </tr>
 <tr>
-<td><strong>Missing Details</strong></td>
-<td>Udfyld både <strong>File location</strong> og <strong>Download path on agent</strong>.</td>
+<td><strong>Manglende oplysninger</strong></td>
+<td>Udfyld både <strong>Filplacering</strong> og <strong>Downloadsti på agenten</strong>.</td>
 </tr>
 <tr>
-<td><strong>Subfolders Not Supported</strong></td>
+<td><strong>Undermapper understøttes ikke</strong></td>
 <td>Vælg en mappe, der kun indeholder filer, eller komprimér undermapperne til et arkiv.</td>
 </tr>
 <tr>
-<td><strong>No Files Found</strong></td>
+<td><strong>Ingen filer fundet</strong></td>
 <td>Mappen er tom, eller alle dens filer er tomme.</td>
 </tr>
 <tr>
-<td><strong>Unable To Read Files</strong></td>
-<td>Kontrollér, at stien i <strong>File location</strong> findes, og at du kan læse den.</td>
+<td><strong>Filerne kunne ikke læses</strong></td>
+<td>Kontrollér, at stien i <strong>Filplacering</strong> findes, og at du kan læse den.</td>
 </tr>
 <tr>
-<td><strong>Invalid Selection</strong></td>
+<td><strong>Ugyldigt valg</strong></td>
 <td>Du har valgt en fil. Vælg en mappe.</td>
 </tr>
 </tbody>
@@ -4971,10 +5021,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4999,6 +5054,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4748,7 +4750,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4863,12 +4867,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="define-data-structures">데이터 구조 정의</h1>
-<p>데이터 구조는 디바이스가 전송하는 필드를 기술합니다. Scurid App에서 한 번 생성하여 에이전트에 할당하고, 필드가 변경되면 새 버전을 저장합니다.</p>
-<p>App에서 데이터 구조는 <strong>Storage Metadata</strong> 페이지에 있습니다.</p>
+<p>디바이스가 전송하는 필드를 기술하는 데이터 구조를 생성합니다.</p>
+<ol>
+<li><strong>스토리지 메타데이터 열기.</strong> <strong>데이터 &gt; 스토리지 메타데이터</strong>를 엽니다.</li>
+<li><strong>구조 시작.</strong> <strong>새 데이터 구조</strong>를 클릭합니다.</li>
+<li><strong>이름 입력.</strong> <strong>이름</strong>을 입력합니다. App에서는 나중에 구조의 이름을 바꿀 수 없습니다.</li>
+<li><strong>필드 추가.</strong> <strong>필드</strong>에서 템플릿에 필드를 추가합니다. 자유 형식 구조를 만들려면 템플릿을 그대로 둡니다.</li>
+<li><strong>생성.</strong> <strong>생성</strong>을 클릭합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Storage Metadata", "title": "스토리지 메타데이터", "body": [
+    {"t": "select", "label": "데이터 구조", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "새 데이터 구조", "primary": true}]}]},
+  {"nav": "Storage Metadata", "title": "스토리지 메타데이터", "body": [
+    {"t": "select", "label": "데이터 구조", "value": "line_status"},
+    {"t": "buttons", "items": [{"label": "새 데이터 구조", "primary": true, "hl": true}]}]},
+  {"nav": "Storage Metadata", "title": "스토리지 메타데이터", "body": [
+    {"t": "text", "text": "새 데이터 구조"},
+    {"t": "field", "label": "이름", "value": "my_sensor", "hl": true},
+    {"t": "text", "text": "필드", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", …}", "mono": true}]},
+  {"nav": "Storage Metadata", "title": "스토리지 메타데이터", "body": [
+    {"t": "text", "text": "새 데이터 구조"},
+    {"t": "field", "label": "이름", "value": "my_sensor"},
+    {"t": "text", "text": "필드", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true, "hl": true},
+    {"t": "text", "text": "INT · STRING · DECIMAL · BOOL · FLOAT", "muted": true}]},
+  {"nav": "Storage Metadata", "title": "스토리지 메타데이터", "body": [
+    {"t": "text", "text": "새 데이터 구조"},
+    {"t": "field", "label": "이름", "value": "my_sensor"},
+    {"t": "text", "text": "필드", "muted": true},
+    {"t": "text", "text": "{\"agent_did\": \"STRING\", … \"temperature\": \"FLOAT\"}", "mono": true},
+    {"t": "buttons", "items": [{"label": "취소"}, {"label": "생성", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>데이터 구조는 Scurid App에서 한 번 생성하여 에이전트에 할당하고, 필드가 변경되면 새 버전을 저장합니다.</p>
+<p>App에서 데이터 구조는 <strong>스토리지 메타데이터</strong> 페이지에 있습니다.</p>
 <h2 id="typed-and-free-form-structures">타입 지정 구조와 자유 형식 구조</h2>
 <p>데이터 구조는 각 필드 이름을 타입에 매핑하는 JSON 객체입니다.</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -4891,12 +4935,12 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Typed</strong></td>
+<td><strong>형식 지정</strong></td>
 <td>예약 필드와 직접 정의한 필드.</td>
 <td>직접 정의한 필드만 포함하는 평면 JSON 객체. 각 값은 해당 타입에 맞아야 합니다. 필드는 생략할 수 있습니다.</td>
 </tr>
 <tr>
-<td><strong>Free-form</strong></td>
+<td><strong>자유 형식</strong></td>
 <td>예약 필드만.</td>
 <td>예약 필드를 포함하지 않는 모든 JSON 객체.</td>
 </tr>
@@ -4937,32 +4981,27 @@
 <h3 id="field-names">필드 이름</h3>
 <p>필드 이름은 문자 또는 <code>_</code>로 시작하며 문자, 숫자, <code>_</code>, <code>$</code>만 포함할 수 있습니다. 두 이름이 대소문자만 다른 경우는 허용되지 않습니다.</p>
 <h2 id="create-a-structure">구조 생성</h2>
-<ol>
-<li><strong>Data &gt; Storage Metadata</strong>를 엽니다.</li>
-<li><strong>New data structure</strong>를 클릭합니다.</li>
-<li><strong>Name</strong>을 입력합니다. App에서는 나중에 구조의 이름을 바꿀 수 없습니다.</li>
-<li><strong>Fields</strong>에서 템플릿에 필드를 추가합니다. 템플릿에는 네 개의 예약 필드가 이미 들어 있습니다. 자유 형식 구조를 만들려면 템플릿을 그대로 둡니다.</li>
-<li><strong>Create</strong>를 클릭합니다.</li>
-</ol>
-<p>App은 구조가 버전 1로 저장되었음을 확인하고 <strong>Typed</strong> 또는 <strong>Free-form</strong> 배지와 함께 표시합니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p><strong>필드</strong>의 템플릿에는 네 개의 예약 필드가 이미 들어 있습니다.</p>
+<p>App은 구조가 버전 1로 저장되었음을 확인하고 <strong>형식 지정</strong> 또는 <strong>자유 형식</strong> 배지와 함께 표시합니다.</p>
 <h2 id="edit-fields-and-save-a-new-version">필드 편집 및 새 버전 저장</h2>
 <p>저장된 버전은 변경되지 않습니다. 필드를 편집하면 같은 이름으로 다음 버전이 생성됩니다.</p>
 <ol>
-<li><strong>Data &gt; Storage Metadata</strong>를 엽니다.</li>
-<li><strong>Data structure</strong>에서 구조를 선택합니다.</li>
-<li><strong>Edit fields</strong>를 클릭합니다.</li>
+<li><strong>데이터 &gt; 스토리지 메타데이터</strong>를 엽니다.</li>
+<li><strong>데이터 구조</strong>에서 구조를 선택합니다.</li>
+<li><strong>필드 편집</strong>을 클릭합니다.</li>
 <li>필드를 변경합니다.</li>
-<li><strong>Save as new version</strong>을 클릭합니다.</li>
+<li><strong>새 버전으로 저장</strong>을 클릭합니다.</li>
 </ol>
-<p><strong>Versions</strong> 목록에는 모든 버전이 최신순으로 표시되며, 각 버전에서 추가(<code>+</code>), 제거(<code>−</code>) 또는 타입 변경(<code>~</code>)된 내용이 함께 표시됩니다. <strong>Version</strong>에서 항목을 선택하면 이전 버전의 필드와 해당 버전을 사용하는 에이전트 수를 볼 수 있습니다.</p>
+<p><strong>버전</strong> 목록에는 모든 버전이 최신순으로 표시되며, 각 버전에서 추가(<code>+</code>), 제거(<code>−</code>) 또는 타입 변경(<code>~</code>)된 내용이 함께 표시됩니다. <strong>버전</strong>에서 항목을 선택하면 이전 버전의 필드와 해당 버전을 사용하는 에이전트 수를 볼 수 있습니다.</p>
 <p>에이전트는 할당받은 버전을 유지합니다. 새 버전은 직접 할당하기 전까지 에이전트에 적용되지 않습니다.</p>
 <h2 id="assign-a-structure-to-an-agent">에이전트에 구조 할당</h2>
 <p>구조는 에이전트의 데이터 대상을 설정할 때 할당합니다.</p>
 <ol>
-<li><strong>Devices &gt; Agents</strong>를 열고 에이전트를 선택합니다.</li>
-<li><strong>Data Storage</strong> 탭을 엽니다.</li>
-<li><strong>Data Schema Template</strong>에서 구조를 선택합니다. MQTT 대상의 경우 <strong>Version</strong>도 선택합니다.</li>
-<li><strong>Update</strong>를 클릭합니다.</li>
+<li><strong>디바이스 &gt; 에이전트</strong>를 열고 에이전트를 선택합니다.</li>
+<li><strong>데이터 스토리지</strong> 탭을 엽니다.</li>
+<li><strong>데이터 스키마 템플릿</strong>에서 구조를 선택합니다. MQTT 대상의 경우 <strong>버전</strong>도 선택합니다.</li>
+<li><strong>업데이트</strong>를 클릭합니다.</li>
 </ol>
 <p>이 탭의 다른 설정은 <a href="../storage-destinations/">디바이스 데이터 대상 선택</a>을 참조하세요.</p>
 <p>MQTT 대상의 경우 나중에 다시 돌아와 다른 구조나 버전을 선택할 수 있습니다. 각 레코드에는 전송 시 사용된 구조의 이름과 버전이 담겨 있으므로 구독자가 이를 구분할 수 있습니다. 데이터베이스 대상의 경우 저장한 후에는 구조를 변경할 수 없습니다.</p>
@@ -4993,10 +5032,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5065,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

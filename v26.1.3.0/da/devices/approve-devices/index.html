@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4769,7 +4771,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4900,12 +4904,61 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="approve-revoke-and-re-verify-devices">Godkend, tilbagekald og genverificér enheder</h1>
 <p>Gennemgå afventende agenter og identiteter i appen, og beslut, hvilke enheder der er betroede.</p>
-<p>En enhed bliver betroet i to trin. Du godkender først Edge Agent og derefter de identiteter, som agenten registrerer. Agenter vises under <strong>Agents</strong> og identiteter under <strong>Identities</strong>.</p>
+<ol>
+<li><strong>Vis afventende agenter.</strong> Gå til <strong>Agenter</strong>, og vælg <strong>Afventer</strong>.</li>
+<li><strong>Åbn agenten.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på agenten for at åbne den.</li>
+<li><strong>Gennemgå agenten.</strong> <strong>Generelle oplysninger</strong> viser dens identitet og version, og <strong>Kontekst</strong> viser de hardware- og netværksoplysninger, som agenten sendte med sin anmodning.</li>
+<li><strong>Godkend agenten.</strong> <span class="sg-d">Klik på <strong>Godkend</strong>.</span><span class="sg-p">Tryk på <strong>Agenthandlinger</strong> og derefter på <strong>Godkend</strong>.</span></li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Godkendt"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · Godkendt"}]}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Ingen organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Afventer", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Afventer", "body": [
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 1, "hl": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Agentidentitet", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "Agentversion", "value": "v26.1.3.0"}]}],
+   "phone": {"body": [
+    {"t": "rows", "items": [{"label": "Agenthandlinger"}]},
+    {"t": "rows", "items": [{"label": "Overblik"}, {"label": "Generelle oplysninger", "hl": true}, {"label": "Kontekst"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 1},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Agentidentitet", "value": "did:scurid:0x7b3E90aC…41f2D"},
+      {"label": "Agentversion", "value": "v26.1.3.0"}]}],
+   "phone": {"crumb": "Agenter   /   Line 01 Rover", "title": "Agenthandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}]}]}}
+]}
+</script>
+
+<p>En enhed bliver betroet i to trin. Du godkender først Edge Agent og derefter de identiteter, som agenten registrerer. Agenter vises under <strong>Agenter</strong> og identiteter under <strong>Identiteter</strong>.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Edge Agent skal køre på enheden og pege mod din server. Se <a href="../install-edge-agent/">Installér Edge Agent</a>.</li>
@@ -4924,38 +4977,38 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Pending</strong></td>
+<td><strong>Agenter</strong></td>
+<td><strong>Afventer</strong></td>
 <td>Agenten har anmodet om registrering og venter på din beslutning.</td>
-<td><strong>Approve</strong></td>
+<td><strong>Godkend</strong></td>
 </tr>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Approved</strong></td>
+<td><strong>Agenter</strong></td>
+<td><strong>Godkendt</strong></td>
 <td>Agenten er betroet.</td>
-<td><strong>Reverify</strong>, <strong>Revoke</strong></td>
+<td><strong>Verificér igen</strong>, <strong>Tilbagekald</strong></td>
 </tr>
 <tr>
-<td><strong>Agents</strong></td>
-<td><strong>Revoked</strong></td>
+<td><strong>Agenter</strong></td>
+<td><strong>Tilbagekaldt</strong></td>
 <td>Tilliden er trukket tilbage. Agenten kan ikke godkendes igen.</td>
 <td>Ingen</td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Pending</strong></td>
+<td><strong>Identiteter</strong></td>
+<td><strong>Afventer</strong></td>
 <td>Identiteten er registreret af en enhed og venter på din beslutning.</td>
-<td><strong>Approve</strong>, <strong>Reject</strong></td>
+<td><strong>Godkend</strong>, <strong>Afvis</strong></td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Approved</strong></td>
+<td><strong>Identiteter</strong></td>
+<td><strong>Godkendt</strong></td>
 <td>Identiteten er betroet.</td>
-<td><strong>Reverify</strong>, <strong>Revoke</strong></td>
+<td><strong>Verificér igen</strong>, <strong>Tilbagekald</strong></td>
 </tr>
 <tr>
-<td><strong>Identities</strong></td>
-<td><strong>Rejected</strong></td>
+<td><strong>Identiteter</strong></td>
+<td><strong>Afvist</strong></td>
 <td>Identiteten blev afvist, mens den afventede, eller tilbagekaldt efter godkendelse.</td>
 <td>Ingen</td>
 </tr>
@@ -4963,35 +5016,30 @@
 </table>
 <p>Se <a href="../identity-lifecycle/">Identitetens livscyklus</a> for alle de tilstande, en identitet kan være i.</p>
 <h2 id="approve-a-pending-agent">Godkend en afventende agent</h2>
-<ol>
-<li>Gå til <strong>Agents</strong>, og vælg <strong>Pending</strong>.</li>
-<li>Klik på agenten for at åbne den.</li>
-<li>Gennemgå agenten. <strong>General info</strong> viser dens identitet og version, og <strong>Context</strong> viser de hardware- og netværksoplysninger, som agenten sendte med sin anmodning.</li>
-<li>Klik på <strong>Approve</strong>.</li>
-</ol>
-<p>Agenten flyttes til listen <strong>Approved</strong>. Enheden får besked om godkendelsen, næste gang agenten checker ind.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Agenten flyttes til listen <strong>Godkendt</strong>. Enheden får besked om godkendelsen, næste gang agenten checker ind.</p>
 <h2 id="approve-or-reject-an-identity">Godkend eller afvis en identitet</h2>
 <ol>
-<li>Gå til <strong>Identities</strong>, og vælg <strong>Pending</strong>.</li>
+<li>Gå til <strong>Identiteter</strong>, og vælg <strong>Afventer</strong>.</li>
 <li>Klik på identiteten for at åbne den.</li>
-<li>Gennemgå <strong>General info</strong> og <strong>Context</strong>. <strong>Agent Identity</strong> viser, hvilken agent der har registreret den.</li>
-<li>Valgfrit: Vælg <strong>Store locally</strong> for kun at registrere godkendelsen på din Scurid Server.</li>
-<li>Klik på <strong>Approve</strong>, eller klik på <strong>Reject</strong> og derefter på <strong>Confirm</strong>.</li>
+<li>Gennemgå <strong>Generelle oplysninger</strong> og <strong>Kontekst</strong>. <strong>Agentidentitet</strong> viser, hvilken agent der har registreret den.</li>
+<li>Valgfrit: Vælg <strong>Gem lokalt</strong> for kun at registrere godkendelsen på din Scurid Server.</li>
+<li>Klik på <strong>Godkend</strong>, eller klik på <strong>Afvis</strong> og derefter på <strong>Bekræft</strong>.</li>
 </ol>
-<p>En godkendt identitet flyttes til listen <strong>Approved</strong>. En afvist identitet flyttes til listen <strong>Rejected</strong> og kan ikke godkendes igen.</p>
+<p>En godkendt identitet flyttes til listen <strong>Godkendt</strong>. En afvist identitet flyttes til listen <strong>Afvist</strong> og kan ikke godkendes igen.</p>
 <p>Hvis agenten tilhører en organisation med en grænse for antal identiteter pr. agent, kontrollerer appen grænsen, når du godkender:</p>
 <ul>
-<li>Hvis godkendelsen vil bruge en stor del af agentens resterende budget, viser appen <strong>Identity budget warning</strong>. Klik på <strong>Approve</strong> for at fortsætte.</li>
+<li>Hvis godkendelsen vil bruge en stor del af agentens resterende budget, viser appen <strong>Advarsel om identitetsbudget</strong>. Klik på <strong>Godkend</strong> for at fortsætte.</li>
 <li>Hvis agenten har nået sin grænse, afvises godkendelsen.</li>
 </ul>
 <p>Se <a href="../../app/organisation/">Organisationer</a> for at ændre grænsen.</p>
 <h2 id="approve-or-revoke-in-bulk">Godkend eller tilbagekald flere ad gangen</h2>
 <p>Du kan udføre en handling på flere agenter eller identiteter på én gang.</p>
 <ol>
-<li>Gå til <strong>Agents</strong> eller <strong>Identities</strong>.</li>
-<li>Vælg <strong>Pending</strong> for at godkende poster eller <strong>Approved</strong> for at tilbagekalde dem.</li>
+<li>Gå til <strong>Agenter</strong> eller <strong>Identiteter</strong>.</li>
+<li>Vælg <strong>Afventer</strong> for at godkende poster eller <strong>Godkendt</strong> for at tilbagekalde dem.</li>
 <li>Markér afkrydsningsfeltet på hver post, du vil have med. En bjælke viser, hvor mange der er valgt.</li>
-<li>Klik på <strong>Approve</strong> eller <strong>Revoke</strong> i bjælken.</li>
+<li>Klik på <strong>Godkend</strong> eller <strong>Tilbagekald</strong> i bjælken.</li>
 <li>Bekræft i dialogboksen.</li>
 </ol>
 <p>Et statuspanel viser, hvor mange poster der er behandlet. Kontrollen af identitetsbudgettet gælder også for massegodkendelser.</p>
@@ -5002,25 +5050,25 @@
 <p>En tilbagekaldelse kan ikke fortrydes. En tilbagekaldt agent eller identitet kan ikke godkendes igen.</p>
 </div>
 <ol>
-<li>Gå til <strong>Agents</strong> eller <strong>Identities</strong>, og vælg <strong>Approved</strong>.</li>
+<li>Gå til <strong>Agenter</strong> eller <strong>Identiteter</strong>, og vælg <strong>Godkendt</strong>.</li>
 <li>Klik på posten for at åbne den.</li>
-<li>Klik på <strong>Revoke</strong>.</li>
-<li>Klik på <strong>Confirm</strong>.</li>
+<li>Klik på <strong>Tilbagekald</strong>.</li>
+<li>Klik på <strong>Bekræft</strong>.</li>
 </ol>
-<p>En tilbagekaldt agent flyttes til listen <strong>Revoked</strong>. En tilbagekaldt identitet flyttes til listen <strong>Rejected</strong>.</p>
+<p>En tilbagekaldt agent flyttes til listen <strong>Tilbagekaldt</strong>. En tilbagekaldt identitet flyttes til listen <strong>Afvist</strong>.</p>
 <h2 id="re-verify-a-device">Genverificér en enhed</h2>
 <p>En genverificering kontrollerer en godkendt agent eller identitet igen og opdaterer tidspunktet for den seneste verificering.</p>
 <ol>
-<li>Gå til <strong>Agents</strong> eller <strong>Identities</strong>, og vælg <strong>Approved</strong>.</li>
+<li>Gå til <strong>Agenter</strong> eller <strong>Identiteter</strong>, og vælg <strong>Godkendt</strong>.</li>
 <li>Klik på posten for at åbne den.</li>
-<li>Klik på <strong>Reverify</strong>.</li>
+<li>Klik på <strong>Verificér igen</strong>.</li>
 </ol>
-<p><strong>Last Verified</strong> under <strong>General info</strong> viser det nye tidspunkt.</p>
+<p><strong>Sidst verificeret</strong> under <strong>Generelle oplysninger</strong> viser det nye tidspunkt.</p>
 <h2 id="approve-automatically">Godkend automatisk</h2>
 <p>Du kan lade serveren godkende enhedsidentiteter uden manuel gennemgang, når de kommer fra en agent, du allerede har godkendt. Selve agenterne godkendes altid af en person.</p>
 <ol>
-<li>Gå til <strong>Settings &gt; Identity</strong>.</li>
-<li>Slå <strong>Auto Approve</strong> til.</li>
+<li>Gå til <strong>Indstillinger &gt; Identitet</strong>.</li>
+<li>Slå <strong>Automatisk godkendelse</strong> til.</li>
 </ol>
 <p>Mens indstillingen er slået til, godkendes nye identiteter fra godkendte agenter, efterhånden som de kommer ind. Indstillingen er slået fra som standard. Se <a href="../../app/autonomousDeviceOnboarding/">Onboard enheder automatisk</a>.</p>
 <h2 id="see-also">Se også</h2>
@@ -5037,10 +5085,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5065,6 +5118,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

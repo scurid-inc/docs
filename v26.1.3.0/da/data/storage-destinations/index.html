@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4753,7 +4755,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4873,11 +4877,33 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="choose-where-device-data-goes">Vælg hvor enhedsdata sendes hen</h1>
-<p>Hver agent sender sine data til én destination: en SQL-database, en NoSQL-database eller MQTT-abonnenter. Du angiver destinationen pr. agent i Scurid App.</p>
+<p>Angiv, hvor en agent sender sine data hen: en SQL-database, en NoSQL-database eller MQTT-abonnenter.</p>
+<ol>
+<li><strong>Åbn en agent.</strong> Åbn <strong>Enheder &gt; Agenter</strong>, og vælg agenten.</li>
+<li><strong>Åbn Datalagring.</strong> Åbn fanen <strong>Datalagring</strong>.</li>
+<li><strong>Vælg destinationen.</strong> Vælg <strong>SQL</strong>, <strong>NoSQL</strong> eller <strong>MQTT</strong> under <strong>Datadestination</strong>.</li>
+<li><strong>Udfyld felterne.</strong> Udfyld felterne for dit valg. For <strong>MQTT</strong> skal du vælge <strong>Dataskemaskabelon</strong> og dens <strong>Version</strong>.</li>
+<li><strong>Gem.</strong> Klik på <strong>Opdater</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [{"t": "chips", "items": ["Godkendt   3", "Afventer   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer", "Kontekst", "Datalagring"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer", "Kontekst", "Datalagring"], "on": 5}, {"t": "text", "text": "Datadestination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer", "Kontekst", "Datalagring"], "on": 5}, {"t": "text", "text": "Datadestination"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Dataskemaskabelon", "value": "my_sensor", "hl": true}, {"t": "select", "label": "Version", "value": "v1 · nyeste"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "Godkendt", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "Dataskemaskabelon", "value": "my_sensor"}, {"t": "switch", "label": "Signér poster", "on": true}, {"t": "buttons", "items": [{"label": "Opdater", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>Du angiver destinationen pr. agent i Scurid App.</p>
 <h2 id="destinations-at-a-glance">Destinationer i overblik</h2>
 <table>
 <thead>
@@ -4919,12 +4945,12 @@
 <h2 id="configure-storage-on-the-server">Konfigurér lager på serveren</h2>
 <p>En databasedestination kræver først en forbindelse til den pågældende database. MQTT kræver ingen lagerkonfiguration.</p>
 <ol>
-<li>Åbn <strong>Settings &gt; Storage</strong>.</li>
-<li>Klik på <strong>Self-hosted</strong> eller <strong>Cloud-hosted</strong> på kortet for din database.</li>
+<li>Åbn <strong>Indstillinger &gt; Lager</strong>.</li>
+<li>Klik på <strong>Selvhostet</strong> eller <strong>Cloud-hostet</strong> på kortet for din database.</li>
 <li>Udfyld forbindelsen som beskrevet nedenfor.</li>
 </ol>
 <h2 id="cockroachdb">CockroachDB</h2>
-<p>Klik på <strong>Self-hosted</strong> på kortet <strong>CockroachDB</strong>, og udfyld:</p>
+<p>Klik på <strong>Selvhostet</strong> på kortet <strong>CockroachDB</strong>, og udfyld:</p>
 <table>
 <thead>
 <tr>
@@ -4934,30 +4960,30 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>Databasenavn</strong></td>
 <td>Den database, enhedsdata skal gemmes i.</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>Database-URL</strong></td>
 <td>Databasens adresse.</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>Brugernavn</strong></td>
 <td>Databasebrugeren.</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>Adgangskode</strong></td>
 <td>Den pågældende brugers adgangskode.</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>Alias/navn</strong></td>
 <td>Et navn til denne forbindelse i appen.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Save</strong>.</p>
+<p>Klik på <strong>Gem</strong>.</p>
 <h2 id="mongodb">MongoDB</h2>
-<p>Klik på <strong>Self-hosted</strong> på kortet <strong>MongoDB</strong>, og udfyld:</p>
+<p>Klik på <strong>Selvhostet</strong> på kortet <strong>MongoDB</strong>, og udfyld:</p>
 <table>
 <thead>
 <tr>
@@ -4967,43 +4993,43 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>Databasenavn</strong></td>
 <td>Den database, enhedsdata skal gemmes i.</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>Database-URL</strong></td>
 <td>Databasens adresse.</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>Brugernavn</strong></td>
 <td>Databasebrugeren.</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>Adgangskode</strong></td>
 <td>Den pågældende brugers adgangskode.</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>Alias/navn</strong></td>
 <td>Et navn til denne forbindelse i appen.</td>
 </tr>
 <tr>
-<td><strong>Max Pool Size</strong></td>
+<td><strong>Maks. poolstørrelse</strong></td>
 <td>Det største antal forbindelser, serveren åbner.</td>
 </tr>
 <tr>
-<td><strong>ConnectTimeout (ms)</strong></td>
+<td><strong>Forbindelsestimeout (ms)</strong></td>
 <td>Hvor længe serveren venter på en forbindelse, i millisekunder.</td>
 </tr>
 <tr>
-<td><strong>Auth Source</strong></td>
+<td><strong>Godkendelseskilde</strong></td>
 <td>Den database, der indeholder brugeren, for eksempel <code>admin</code>.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Save</strong>.</p>
+<p>Klik på <strong>Gem</strong>.</p>
 <h2 id="influxdb">InfluxDB</h2>
 <p>InfluxDB-forbindelser er navngivne konfigurationer. En agent får tildelt én konfiguration.</p>
-<p>Klik på <strong>Self-hosted</strong> på kortet <strong>InfluxDB</strong>, vælg <strong>Create new configuration</strong>, og udfyld:</p>
+<p>Klik på <strong>Selvhostet</strong> på kortet <strong>InfluxDB</strong>, vælg <strong>Opret ny konfiguration</strong>, og udfyld:</p>
 <table>
 <thead>
 <tr>
@@ -5013,45 +5039,41 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database URL</strong></td>
+<td><strong>Database-URL</strong></td>
 <td>InfluxDB-serverens adresse.</td>
 </tr>
 <tr>
-<td><strong>Server Token</strong></td>
+<td><strong>Servertoken</strong></td>
 <td>Et InfluxDB API-token.</td>
 </tr>
 <tr>
-<td><strong>Config Name</strong></td>
+<td><strong>Konfigurationsnavn</strong></td>
 <td>Et navn til denne konfiguration. Navne er entydige.</td>
 </tr>
 <tr>
-<td><strong>Bucket Name</strong></td>
+<td><strong>Bucket-navn</strong></td>
 <td>Den bucket, der skal skrives til.</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>Organisation</strong></td>
 <td>InfluxDB-organisationen.</td>
 </tr>
 <tr>
-<td><strong>Retention Period Hours</strong></td>
+<td><strong>Opbevaringsperiode (timer)</strong></td>
 <td>Hvor længe InfluxDB opbevarer dataene, i timer.</td>
 </tr>
 </tbody>
 </table>
-<p>Klik på <strong>Add configuration</strong>.</p>
+<p>Klik på <strong>Tilføj konfiguration</strong>.</p>
 <h2 id="cloud-hosted-databases">Cloud-hostede databaser</h2>
 <div class="admonition note">
 <p class="admonition-title">Kladde</p>
 <p>Dette afsnit er under udarbejdelse.</p>
 </div>
 <h2 id="set-the-destination-for-an-agent">Angiv destinationen for en agent</h2>
-<ol>
-<li><a href="../schemas/">Definér en datastruktur</a> for agentens data. InfluxDB bruger ikke nogen.</li>
-<li>Åbn <strong>Devices &gt; Agents</strong>, og vælg agenten.</li>
-<li>Åbn fanen <strong>Data Storage</strong>.</li>
-<li>Vælg <strong>SQL</strong>, <strong>NoSQL</strong> eller <strong>MQTT</strong> under <strong>Data Destination</strong>.</li>
-<li>
-<p>Udfyld felterne for dit valg:</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Før du angiver destinationen, skal du <a href="../schemas/">definere en datastruktur</a> for agentens data. InfluxDB bruger ikke nogen.</p>
+<p>Felterne afhænger af den destination, du vælger:</p>
 <table>
 <thead>
 <tr>
@@ -5062,32 +5084,27 @@
 <tbody>
 <tr>
 <td><strong>SQL</strong></td>
-<td><strong>Database Name</strong>: CockroachDB. <strong>Hosted Location</strong>: <strong>Cloud</strong> eller <strong>On Premise</strong>. <strong>Data Schema Template</strong>: én struktur. <strong>Data Storage Name</strong>: tabelnavnet.</td>
+<td><strong>Databasenavn</strong>: CockroachDB. <strong>Hostingplacering</strong>: <strong>Cloud</strong> eller <strong>Lokalt (on-premise)</strong>. <strong>Dataskemaskabelon</strong>: én struktur. <strong>Navn på datalager</strong>: tabelnavnet.</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>, MongoDB</td>
-<td><strong>Database Name</strong>: MongoDB. <strong>Data Schema Template</strong>: en eller flere strukturer. <strong>Data Storage Name</strong>: et eller flere navne, adskilt med kommaer.</td>
+<td><strong>Databasenavn</strong>: MongoDB. <strong>Dataskemaskabelon</strong>: en eller flere strukturer. <strong>Navn på datalager</strong>: et eller flere navne, adskilt med kommaer.</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>, InfluxDB</td>
-<td><strong>Database Name</strong>: InfluxDB. <strong>Configuration Name</strong>: den InfluxDB-konfiguration, der skal skrives til.</td>
+<td><strong>Databasenavn</strong>: InfluxDB. <strong>Konfigurationsnavn</strong>: den InfluxDB-konfiguration, der skal skrives til.</td>
 </tr>
 <tr>
 <td><strong>MQTT</strong></td>
-<td><strong>Data Schema Template</strong>: én struktur og dens <strong>Version</strong>. <strong>Sign records</strong>: slået til som standard.</td>
+<td><strong>Dataskemaskabelon</strong>: én struktur og dens <strong>Version</strong>. <strong>Signér poster</strong>: slået til som standard.</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p>Klik på <strong>Update</strong>.</p>
-</li>
-</ol>
-<p>Et <strong>Data Storage Name</strong> kan indeholde bogstaver, cifre og <code>_</code>.</p>
-<p>For en databasedestination kan indstillingerne ikke ændres, efter at du har klikket på <strong>Update</strong>. For MQTT kan du senere vælge en anden struktur eller version og slå <strong>Sign records</strong> til eller fra. Agenten opfanger ændringen uden genstart.</p>
+<p>Et <strong>Navn på datalager</strong> kan indeholde bogstaver, cifre og <code>_</code>.</p>
+<p>For en databasedestination kan indstillingerne ikke ændres, efter at du har klikket på <strong>Opdater</strong>. For MQTT kan du senere vælge en anden struktur eller version og slå <strong>Signér poster</strong> til eller fra. Agenten opfanger ændringen uden genstart.</p>
 <p>Når du har sat en agent til MQTT, skal du <a href="../mqtt/add-subscriber/">tilføje en abonnent</a> for at modtage dens data.</p>
 <h2 id="signed-and-unsigned-records">Signerede og usignerede poster</h2>
-<p><strong>MQTT.</strong> Når <strong>Sign records</strong> er slået til, signerer agenten hver post med nøglen til sit DID, og abonnenter kan <a href="../mqtt/verify-signatures/">verificere signaturen</a>. Serveren afviser usignerede poster fra den agent. Slå kontakten fra for at levere poster uden signatur. De indeholder stadig digestet af deres payload, et sekvensnummer og registreringstidspunktet, men de beviser ikke, hvilken enhed der har sendt dem.</p>
+<p><strong>MQTT.</strong> Når <strong>Signér poster</strong> er slået til, signerer agenten hver post med nøglen til sit DID, og abonnenter kan <a href="../mqtt/verify-signatures/">verificere signaturen</a>. Serveren afviser usignerede poster fra den agent. Slå kontakten fra for at levere poster uden signatur. De indeholder stadig digestet af deres payload, et sekvensnummer og registreringstidspunktet, men de beviser ikke, hvilken enhed der har sendt dem.</p>
 <p><strong>Databaser.</strong> Agenten signerer hver række. Serveren kontrollerer signaturen, når den gemmer rækken, undtagen for rækker, der gemmes i InfluxDB, som den ikke kontrollerer. En række, hvis signatur ikke kan verificeres, gemmes, tælles som en ugyldig post og rapporteres i app-loggen, højst én gang om dagen for hver agent. Se <a href="../view-device-data/">Se gemte enhedsdata</a>. Hvis du i stedet vil afvise sådanne rækker, skal du starte serveren med <code>-data-reject-invalid-signatures</code>. Se <a href="../../server/flags/">Serverflag</a>.</p>
 
 
@@ -5096,10 +5113,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5124,6 +5146,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

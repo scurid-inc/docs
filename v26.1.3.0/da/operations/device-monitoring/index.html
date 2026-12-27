@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -3204,7 +3206,7 @@
   <a href="#logs-device-is-greyed-out" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Logs &gt; Device er nedtonet
+        Logge &gt; Enhed er nedtonet
       
     </span>
   </a>
@@ -3215,7 +3217,7 @@
   <a href="#load-dashboard-shows-an-error" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Load Dashboard viser en fejl
+        Indlæs dashboard viser en fejl
       
     </span>
   </a>
@@ -4918,7 +4920,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -5141,7 +5145,7 @@
   <a href="#logs-device-is-greyed-out" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Logs &gt; Device er nedtonet
+        Logge &gt; Enhed er nedtonet
       
     </span>
   </a>
@@ -5152,7 +5156,7 @@
   <a href="#load-dashboard-shows-an-error" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Load Dashboard viser en fejl
+        Indlæs dashboard viser en fejl
       
     </span>
   </a>
@@ -5189,22 +5193,64 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-devices-with-autonomous-edge">Overvåg enheder med Autonomous Edge</h1>
+<p>Slå Autonomous Edge til for en organisation, så dens enheder rapporterer anomalier til Enhedsovervågning-dashboardet i appen.</p>
+<ol>
+<li><strong>Åbn organisationen.</strong> Gå til <strong>Indstillinger &gt; Organisationer</strong> i appen, og åbn organisationen.</li>
+<li><strong>Kontrollér enhederne.</strong> Kontrollér på fanen <strong>Enheder</strong>, at de enheder, du vil overvåge, står på listen. Klik på <strong>Tilføj enhed</strong> for at tilføje en.</li>
+<li><strong>Åbn AutonomousEdge.</strong> Åbn fanen <strong>AutonomousEdge</strong>.</li>
+<li><strong>Slå det til.</strong> Slå <strong>Autonomous Edge Intelligence</strong> til.</li>
+<li><strong>Gem.</strong> Klik på <strong>Gem</strong>.</li>
+<li><strong>Bekræft.</strong> Klik på <strong>Bekræft</strong> i <strong>Aktivér Autonomous Edge Intelligence</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
+    {"t": "rows", "items": [{"label": "Assembly floor", "hl": true}, {"label": "Test site"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 0},
+    {"t": "buttons", "items": [{"label": "Tilføj enhed"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover", "hl": true}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 0, "hl": 3},
+    {"t": "buttons", "items": [{"label": "Tilføj enhed"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover"}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true, "hl": true},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true, "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true}],
+   "dialog": {"title": "Aktivér Autonomous Edge Intelligence", "body": [
+     {"t": "text", "text": "Er du sikker på, at du vil aktivere Autonomous Edge Intelligence for organisationen \"Assembly floor\"?"}],
+    "actions": [{"label": "Bekræft", "primary": true, "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Eksperimentel</p>
 <p>Denne funktion er eksperimentel og kan ændre sig uden varsel.</p>
 </div>
-<p>Autonomous Edge kører på enheden og lærer, hvordan normal adfærd ser ud for netop den enhed. Når CPU-, hukommelses- eller netværksaktiviteten afviger fra det normale, rejser den en anomali, klassificerer den og rapporterer den til Device Monitoring-dashboardet i appen.</p>
+<p>Autonomous Edge kører på enheden og lærer, hvordan normal adfærd ser ud for netop den enhed. Når CPU-, hukommelses- eller netværksaktiviteten afviger fra det normale, rejser den en anomali, klassificerer den og rapporterer den til Enhedsovervågning-dashboardet i appen.</p>
 <p>Detektionen kører på selve enheden. Resultaterne sendes over netværket, så dashboardet viser kun en enhed, mens enheden er forbundet.</p>
 <h2 id="requirements">Krav</h2>
 <ul>
 <li>En Linux-enhed, der kører Scurid Edge Agent. Autonomous Edge understøttes kun på agenter, der kører på Linux.</li>
 <li>Autonomous Edge installeret på enheden som tjenesten <code>autonomous-edge</code>. Agenten starter og stopper denne tjeneste.</li>
 <li>Agenten er tildelt en organisation. Du slår Autonomous Edge til for en hel organisation, ikke for en enkelt enhed.</li>
-<li>Scurid App på macOS for at læse dashboardet. På Linux og Windows er <strong>Logs &gt; Device</strong> ikke tilgængelig.</li>
+<li>Scurid App på macOS for at læse dashboardet. På Linux og Windows er <strong>Logge &gt; Enhed</strong> ikke tilgængelig.</li>
 </ul>
 <h3 id="install-autonomous-edge-on-the-device">Installér Autonomous Edge på enheden</h3>
 <div class="admonition note">
@@ -5237,15 +5283,8 @@
 <p>En enkelt usædvanlig måling rejser ikke en anomali. Hver detektor ser på sine seneste målinger, og en anomali rejses, når andelen af usædvanlige målinger når detektorens tærskel. Dashboardet viser denne andel som anomaliratioen.</p>
 <p>Når Autonomous Edge starter første gang, tager den målinger på enheden for at lære en baseline og begynder derefter at detektere. Den kan senere træne igen og skifte til den nye model uden at stoppe.</p>
 <h2 id="enable-autonomous-edge">Aktivér Autonomous Edge</h2>
-<ol>
-<li>Gå til <strong>Settings &gt; Organizations</strong> i appen, og åbn organisationen.</li>
-<li>Kontrollér på fanen <strong>Devices</strong>, at de enheder, du vil overvåge, står på listen. Klik på <strong>Add Device</strong> for at tilføje en.</li>
-<li>Åbn fanen <strong>AutonomousEdge</strong>.</li>
-<li>Slå <strong>Autonomous Edge Intelligence</strong> til.</li>
-<li>Klik på <strong>Save</strong>.</li>
-<li>Klik på <strong>Confirm</strong> i <strong>Enable Autonomous Edge Intelligence</strong>.</li>
-</ol>
-<p>Hver agent i organisationen henter indstillingen, næste gang den synkroniserer med serveren, og starter tjenesten <code>autonomous-edge</code> på sin enhed. Fanen <strong>AutonomousEdge</strong> viser nu organisationens enheder med deres <strong>Retrain</strong>- og <strong>Reset</strong>-kontroller.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Hver agent i organisationen henter indstillingen, næste gang den synkroniserer med serveren, og starter tjenesten <code>autonomous-edge</code> på sin enhed. Fanen <strong>AutonomousEdge</strong> viser nu organisationens enheder med deres <strong>Genoptræn</strong>- og <strong>Nulstil</strong>-kontroller.</p>
 <div class="admonition note">
 <p class="admonition-title">Enheder, du tilføjer senere</p>
 <p>Indstillingen anvendes på de enheder, der er i organisationen, når du gemmer. Når du har tilføjet en enhed til en organisation, hvor Autonomous Edge allerede er slået til, skal du slå <strong>Autonomous Edge Intelligence</strong> fra og gemme og derefter slå den til og gemme igen.</p>
@@ -5253,20 +5292,20 @@
 <h3 id="turn-autonomous-edge-off">Slå Autonomous Edge fra</h3>
 <ol>
 <li>Slå <strong>Autonomous Edge Intelligence</strong> fra på fanen <strong>AutonomousEdge</strong>.</li>
-<li>Klik på <strong>Save</strong> og derefter på <strong>Confirm</strong>.</li>
+<li>Klik på <strong>Gem</strong> og derefter på <strong>Bekræft</strong>.</li>
 </ol>
 <p>Hver agent i organisationen stopper tjenesten <code>autonomous-edge</code> på sin enhed.</p>
 <h2 id="read-the-dashboard">Læs dashboardet</h2>
 <p>Dashboardet hostes af Scurid. Den computer, der kører appen, skal have internetadgang for at indlæse det.</p>
 <ol>
-<li>Gå til <strong>Logs &gt; Device</strong> i appen på macOS.</li>
-<li>Første gang beder formularen <strong>Grafana Login</strong> om <strong>Username</strong> og <strong>Password</strong>. Angiv et brugernavn og en adgangskode efter eget valg. Serveren opretter dashboard-loginnet med dem og gemmer det.</li>
-<li>Klik på <strong>Load Dashboard</strong>.</li>
+<li>Gå til <strong>Logge &gt; Enhed</strong> i appen på macOS.</li>
+<li>Første gang beder formularen <strong>Grafana-login</strong> om <strong>Brugernavn</strong> og <strong>Adgangskode</strong>. Angiv et brugernavn og en adgangskode efter eget valg. Serveren opretter dashboard-loginnet med dem og gemmer det.</li>
+<li>Klik på <strong>Indlæs dashboard</strong>.</li>
 <li>Vælg agenten i <strong>agentDID</strong>.</li>
 </ol>
-<p>Næste gang bruges det gemte login, og du klikker blot på <strong>Load Dashboard</strong>.</p>
+<p>Næste gang bruges det gemte login, og du klikker blot på <strong>Indlæs dashboard</strong>.</p>
 <p>Dashboardet åbner med den seneste time og opdateres hvert 5. sekund.</p>
-<p>Klik på <strong>CleanUp</strong> og derefter på <strong>Delete</strong> for at slette det gemte login og dashboardet. Det kan ikke fortrydes. Derefter kan du oprette et nyt login.</p>
+<p>Klik på <strong>Ryd op</strong> og derefter på <strong>Slet</strong> for at slette det gemte login og dashboardet. Det kan ikke fortrydes. Derefter kan du oprette et nyt login.</p>
 <h3 id="current-status">Current Status</h3>
 <table>
 <thead>
@@ -5380,20 +5419,20 @@
 <p>Hver anomali får én kategori.</p>
 <h2 id="retrain-or-reset">Gentræn eller nulstil</h2>
 <p>Gentræn en enhed, når dens normale adfærd har ændret sig, for eksempel efter at du har installeret ny software på den, og dashboardet bliver ved med at rapportere anomalier for adfærd, du forventer.</p>
-<p>Gentræning og nulstilling træder i kraft med det samme på den valgte enhed, uden at du klikker på <strong>Save</strong>. Brug dem kun, når det er nødvendigt.</p>
+<p>Gentræning og nulstilling træder i kraft med det samme på den valgte enhed, uden at du klikker på <strong>Gem</strong>. Brug dem kun, når det er nødvendigt.</p>
 <h3 id="retrain">Gentræning</h3>
 <ol>
-<li>Gå til <strong>Settings &gt; Organizations</strong>, åbn organisationen, og åbn fanen <strong>AutonomousEdge</strong>.</li>
-<li>Slå <strong>Retrain</strong> til i enhedens række.</li>
-<li>Klik på <strong>Start Retraining</strong> i <strong>Start Device Retraining</strong>.</li>
+<li>Gå til <strong>Indstillinger &gt; Organisationer</strong>, åbn organisationen, og åbn fanen <strong>AutonomousEdge</strong>.</li>
+<li>Slå <strong>Genoptræn</strong> til i enhedens række.</li>
+<li>Klik på <strong>Start genoptræning</strong> i <strong>Start genoptræning af enhed</strong>.</li>
 </ol>
 <p>Agenten sender anmodningen videre til Autonomous Edge, næste gang den synkroniserer med serveren. Autonomous Edge tager igen målinger på enheden og træner en ny model, mens den nuværende model fortsætter med at detektere. Derefter sammenligner den de to og skifter kun til den nye model, hvis den nye model accepteres. Ellers beholder den den nuværende.</p>
-<p>Kontakten <strong>Retrain</strong> forbliver slået til. For at sende en ny anmodning senere skal du slå den fra, bekræfte med <strong>Stop Retraining</strong> og slå den til igen.</p>
+<p>Kontakten <strong>Genoptræn</strong> forbliver slået til. For at sende en ny anmodning senere skal du slå den fra, bekræfte med <strong>Stop genoptræning</strong> og slå den til igen.</p>
 <h3 id="reset">Nulstilling</h3>
 <ol>
-<li>På fanen <strong>AutonomousEdge</strong> skal du i enhedens række vælge, hvad der skal nulstilles, ved siden af <strong>Reset</strong>: <strong>Autoencoder</strong>, <strong>moving_average</strong> eller <strong>Both</strong>.</li>
+<li>På fanen <strong>AutonomousEdge</strong> skal du i enhedens række vælge, hvad der skal nulstilles, ved siden af <strong>Nulstil</strong>: <strong>Autoencoder</strong>, <strong>moving_average</strong> eller <strong>Both</strong>.</li>
 <li>Slå kontakten ved siden af til.</li>
-<li>Klik på <strong>Start Reset</strong> i <strong>Start Device Reset</strong>.</li>
+<li>Klik på <strong>Start nulstilling</strong> i <strong>Start nulstilling af enhed</strong>.</li>
 </ol>
 <p>Agenten sender anmodningen videre til Autonomous Edge, næste gang den synkroniserer med serveren.</p>
 <div class="admonition note">
@@ -5404,7 +5443,7 @@
 <h3 id="monitoring-status-shows-no-connection">Monitoring Status viser "No connection"</h3>
 <p>Dashboardet har ikke modtaget data fra enheden inden for de seneste 20 sekunder. Kontrollér følgende:</p>
 <ol>
-<li><strong>Autonomous Edge er slået til for organisationen.</strong> På fanen <strong>AutonomousEdge</strong> er <strong>Autonomous Edge Intelligence</strong> slået til, og du har klikket på <strong>Save</strong>.</li>
+<li><strong>Autonomous Edge er slået til for organisationen.</strong> På fanen <strong>AutonomousEdge</strong> er <strong>Autonomous Edge Intelligence</strong> slået til, og du har klikket på <strong>Gem</strong>.</li>
 <li><strong>Enheden var i organisationen, da du gemte.</strong> Hvis du tilføjede den senere, skal du slå indstillingen fra og til igen som beskrevet i <a href="#enable-autonomous-edge">Aktivér Autonomous Edge</a>.</li>
 <li><strong>Agenten er forbundet.</strong> Agenten henter kun indstillingen, når den synkroniserer med serveren.</li>
 <li>
@@ -5418,9 +5457,9 @@
 </li>
 <li><strong>Enheden kan nå netværket.</strong> Autonomous Edge detekterer uden forbindelse, men dashboardet viser kun de data, der når frem.</li>
 </ol>
-<h3 id="logs-device-is-greyed-out">Logs &gt; Device er nedtonet</h3>
-<p>Device Monitoring i appen er kun tilgængelig på macOS. På Linux og Windows er menupunktet deaktiveret.</p>
-<h3 id="load-dashboard-shows-an-error">Load Dashboard viser en fejl</h3>
+<h3 id="logs-device-is-greyed-out">Logge &gt; Enhed er nedtonet</h3>
+<p>Enhedsovervågning i appen er kun tilgængelig på macOS. På Linux og Windows er menupunktet deaktiveret.</p>
+<h3 id="load-dashboard-shows-an-error">Indlæs dashboard viser en fejl</h3>
 <table>
 <thead>
 <tr>
@@ -5430,16 +5469,16 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Please provide both username and password.</strong></td>
+<td><strong>Angiv både brugernavn og adgangskode.</strong></td>
 <td>Udfyld begge felter.</td>
 </tr>
 <tr>
-<td><strong>No saved Grafana credentials found. Enter username/password first.</strong></td>
-<td>Der findes endnu ikke noget dashboard-login. Angiv et brugernavn og en adgangskode, og klik på <strong>Load Dashboard</strong>.</td>
+<td><strong>Der blev ikke fundet gemte Grafana-loginoplysninger. Indtast først brugernavn og adgangskode.</strong></td>
+<td>Der findes endnu ikke noget dashboard-login. Angiv et brugernavn og en adgangskode, og klik på <strong>Indlæs dashboard</strong>.</td>
 </tr>
 <tr>
-<td><strong>Saved Grafana record is incomplete. Enter username/password and try again.</strong></td>
-<td>Angiv et brugernavn og en adgangskode, og klik på <strong>Load Dashboard</strong> igen.</td>
+<td><strong>Den gemte Grafana-post er ufuldstændig. Indtast brugernavn og adgangskode, og prøv igen.</strong></td>
+<td>Angiv et brugernavn og en adgangskode, og klik på <strong>Indlæs dashboard</strong> igen.</td>
 </tr>
 </tbody>
 </table>
@@ -5452,10 +5491,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5480,6 +5524,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

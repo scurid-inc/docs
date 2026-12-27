@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4745,7 +4747,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4843,11 +4847,69 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="send-files-to-many-agents">複数のエージェントにファイルを送信する</h1>
-<p>ローカルフォルダーを、1 回の操作で複数のエージェントに転送します。選択した各エージェントは、同じファイルをデバイス上の同じパスにダウンロードします。</p>
+<p>ローカルフォルダーを、1 回の操作で複数のエージェントに転送します。</p>
+<ol>
+<li><strong>ファイル転送を開く.</strong> App で <strong>データ &gt; ファイル転送</strong> に移動します。</li>
+<li><strong>フォルダーを選ぶ.</strong> <strong>ファイルの場所</strong> の横にある <strong>参照</strong> をクリックし、送信するフォルダーを選びます。パスを直接入力することもできます。</li>
+<li><strong>ダウンロードパスを入力.</strong> <strong>エージェント上のダウンロードパス</strong> に、エージェントがファイルを保存するデバイス上のパスを入力します。</li>
+<li><strong>スイッチを設定.</strong> <strong>パスの自動作成</strong> と <strong>ファイルの永続化</strong> を設定します。どちらもデフォルトではオフです。</li>
+<li><strong>エージェントを選択.</strong> <strong>一括転送するエージェントを選択:</strong> で、ファイルを受け取る各エージェントのチェックボックスをオンにします。</li>
+<li><strong>転送を開始.</strong> <strong>一括ファイル転送を開始</strong> をクリックします。<strong>アップロードを待機中</strong> カードが 3 秒のカウントダウンとともに表示され、その後 App がフォルダーをアップロードします。</li>
+<li><strong>結果を確認.</strong> 転送が終わると、ダイアログに <strong>転送完了</strong> または <strong>転送はエラーありで終了しました</strong> が表示されます。<strong>OK</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "field", "placeholder": "ファイルの場所"},
+    {"t": "field", "placeholder": "エージェント上のダウンロードパス"},
+    {"t": "switch", "label": "パスの自動作成", "on": false},
+    {"t": "switch", "label": "ファイルの永続化", "on": false}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "field", "placeholder": "ファイルの場所"},
+    {"t": "buttons", "items": [{"label": "参照", "hl": true}]},
+    {"t": "field", "placeholder": "エージェント上のダウンロードパス"}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "field", "label": "ファイルの場所", "value": "/home/operator/packages"},
+    {"t": "field", "label": "エージェント上のダウンロードパス", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "パスの自動作成", "on": false},
+    {"t": "switch", "label": "ファイルの永続化", "on": false}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "field", "label": "ファイルの場所", "value": "/home/operator/packages"},
+    {"t": "field", "label": "エージェント上のダウンロードパス", "value": "/opt/scurid/packages"},
+    {"t": "switch", "label": "パスの自動作成", "on": true, "hl": true},
+    {"t": "switch", "label": "ファイルの永続化", "on": false}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "text", "text": "一括転送するエージェントを選択:"},
+    {"t": "field", "placeholder": "DIDまたは名前でエージェントを検索"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "text", "text": "一括転送するエージェントを選択:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "一括ファイル転送を開始", "primary": true, "hl": true}]}]},
+  {"nav": "File Transfer", "title": "ファイル転送", "body": [
+    {"t": "text", "text": "一括転送するエージェントを選択:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}],
+   "dialog": {"title": "転送完了", "body": [
+     {"t": "text", "text": "2台のエージェントにファイルをアップロードしました。"}],
+    "actions": [{"label": "OK", "hl": true}]}}
+]}
+</script>
+
+<p>選択した各エージェントは、同じファイルをデバイス上の同じパスにダウンロードします。</p>
 <p>1 つのエージェントにファイルを送信する場合や、ファイル同期の仕組みについては、<a href="../../app/file_management/">ファイル管理</a>を参照してください。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
@@ -4858,14 +4920,10 @@
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">転送により各エージェントのファイル設定が変更されます</p>
-<p>ここで選択したダウンロードパス、<strong>Automatic path creation</strong>、<strong>File persistence</strong> は、選択したすべてのエージェントに保存されているファイル設定を置き換えます。</p>
+<p>ここで選択したダウンロードパス、<strong>パスの自動作成</strong>、<strong>ファイルの永続化</strong> は、選択したすべてのエージェントに保存されているファイル設定を置き換えます。</p>
 </div>
 <h2 id="choose-the-folder-and-download-path">フォルダーとダウンロードパスを選ぶ</h2>
-<ol>
-<li>App で <strong>Data &gt; File Transfer</strong> に移動します。</li>
-<li><strong>File location</strong> の横にある <strong>Browse</strong> をクリックし、送信するフォルダーを選びます。パスを直接入力することもできます。</li>
-<li><strong>Download path on agent</strong> に、エージェントがファイルを保存するデバイス上のパスを入力します。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
 <p>どちらのフィールドも必須です。</p>
 <h2 id="automatic-path-creation-and-file-persistence">パスの自動作成とファイルの永続化</h2>
 <p>エージェントによるファイルの扱いは、2 つのスイッチで制御します。どちらもデフォルトではオフです。</p>
@@ -4879,34 +4937,26 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Automatic path creation</strong></td>
+<td><strong>パスの自動作成</strong></td>
 <td>ダウンロードパスが存在しない場合、エージェントが作成します。</td>
 <td>ダウンロードパスがデバイス上にあらかじめ存在している必要があります。</td>
 </tr>
 <tr>
-<td><strong>File persistence</strong></td>
+<td><strong>ファイルの永続化</strong></td>
 <td>ファイルはサーバーに残り、エージェントはダウンロードパスをサーバー上のファイルと同期した状態に保ちます。デバイス上でファイルが削除されると、エージェントは再びダウンロードします。</td>
 <td>エージェントは各ファイルを 1 回だけダウンロードします。ダウンロードが成功すると、サーバーはファイルを削除します。</td>
 </tr>
 </tbody>
 </table>
-<p>ネットワークが不安定なデバイスでは、<strong>File persistence</strong> をオンにしてください。</p>
+<p>ネットワークが不安定なデバイスでは、<strong>ファイルの永続化</strong> をオンにしてください。</p>
 <h2 id="select-agents">エージェントを選択する</h2>
-<ol>
-<li><strong>Select Agents for Bulk Transfer:</strong> でエージェントを探します。一覧を絞り込むには、<strong>Search for agent via DID or name</strong> に名前または DID を入力します。</li>
-<li>ファイルを受け取る各エージェントのチェックボックスをオンにします。</li>
-</ol>
-<p>各行には、エージェント名、DID、承認日時、<strong>Current download path on agent</strong> が表示されます。承認日時の新しいエージェントから順に表示されます。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p><strong>一括転送するエージェントを選択:</strong> の一覧を絞り込むには、<strong>DIDまたは名前でエージェントを検索</strong> に名前または DID を入力します。</p>
+<p>各行には、エージェント名、DID、承認日時、<strong>エージェント上の現在のダウンロードパス</strong> が表示されます。承認日時の新しいエージェントから順に表示されます。</p>
 <h2 id="follow-the-transfer">転送の進行状況を確認する</h2>
-<ol>
-<li>
-<p><strong>Start Bulk File Transfer</strong> をクリックします。</p>
-<p><strong>Upload queued</strong> カードが 3 秒のカウントダウンとともに表示されます。カードには、デバイスの数と <strong>Per-device payload</strong> (フォルダーの合計サイズ) が表示されます。</p>
-</li>
-<li>
-<p>何も送信されないうちに中止するには、カードの <strong>Cancel</strong> をクリックします。</p>
-</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p><strong>一括ファイル転送を開始</strong> をクリックすると、<strong>アップロードを待機中</strong> カードが 3 秒のカウントダウンとともに表示されます。カードには、デバイスの数と <strong>デバイスあたりのデータ量</strong> (フォルダーの合計サイズ) が表示されます。</p>
+<p>何も送信されないうちに中止するには、カードの <strong>キャンセル</strong> をクリックします。</p>
 <p>カウントダウンが終わると、App はエージェントごとに順番にフォルダーをアップロードします。最後のアップロードが終わるまで、フォームはロックされます。</p>
 <p>転送が終わると、次のいずれかのダイアログが表示されます。</p>
 <table>
@@ -4918,16 +4968,16 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Transfer Complete</strong></td>
+<td><strong>転送完了</strong></td>
 <td>選択したすべてのエージェントについて、ファイルがアップロードされました。</td>
 </tr>
 <tr>
-<td><strong>Transfer Finished with Errors</strong></td>
+<td><strong>転送はエラーありで終了しました</strong></td>
 <td>1 つ以上のエージェントで失敗しました。ダイアログには、成功したエージェントの数、失敗したエージェントの数、最初のエラーが表示されます。</td>
 </tr>
 </tbody>
 </table>
-<p>失敗したアップロードはすべて、エージェントの DID とエラーとともに App ログにも書き込まれます。確認するには、<strong>Logs &gt; App</strong> に移動します。</p>
+<p>失敗したアップロードはすべて、エージェントの DID とエラーとともに App ログにも書き込まれます。確認するには、<strong>ログ &gt; アプリ</strong> に移動します。</p>
 <p>ダイアログが報告するのは、App からサーバーへのアップロードの結果です。各エージェントは、そのあとサーバーと次に同期したときにファイルをダウンロードします。</p>
 <h2 id="troubleshooting">トラブルシューティング</h2>
 <table>
@@ -4939,27 +4989,27 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>No Agents Selected</strong></td>
+<td><strong>エージェントが選択されていません</strong></td>
 <td>エージェントを 1 つ以上選択します。</td>
 </tr>
 <tr>
-<td><strong>Missing Details</strong></td>
-<td><strong>File location</strong> と <strong>Download path on agent</strong> の両方を入力します。</td>
+<td><strong>入力が不足しています</strong></td>
+<td><strong>ファイルの場所</strong> と <strong>エージェント上のダウンロードパス</strong> の両方を入力します。</td>
 </tr>
 <tr>
-<td><strong>Subfolders Not Supported</strong></td>
+<td><strong>サブフォルダーには対応していません</strong></td>
 <td>ファイルだけを含むフォルダーを選ぶか、サブフォルダーをアーカイブに圧縮します。</td>
 </tr>
 <tr>
-<td><strong>No Files Found</strong></td>
+<td><strong>ファイルが見つかりません</strong></td>
 <td>フォルダーが空であるか、フォルダー内のファイルがすべて空です。</td>
 </tr>
 <tr>
-<td><strong>Unable To Read Files</strong></td>
-<td><strong>File location</strong> のパスが存在し、読み取り可能であることを確認します。</td>
+<td><strong>ファイルを読み取れません</strong></td>
+<td><strong>ファイルの場所</strong> のパスが存在し、読み取り可能であることを確認します。</td>
 </tr>
 <tr>
-<td><strong>Invalid Selection</strong></td>
+<td><strong>無効な選択</strong></td>
 <td>ファイルが選択されています。フォルダーを選んでください。</td>
 </tr>
 </tbody>
@@ -4971,10 +5021,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4999,6 +5054,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

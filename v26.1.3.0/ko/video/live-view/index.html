@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4712,7 +4714,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4794,31 +4798,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="watch-live-video">라이브 비디오 보기</h1>
+<p>App에서 에이전트의 카메라를 실시간으로 봅니다.</p>
+<ol>
+<li><strong>디바이스 데이터 열기.</strong> App에서 <strong>디바이스 데이터</strong>를 엽니다.</li>
+<li><strong>에이전트 선택.</strong> <strong>에이전트</strong>에서 카메라를 소유한 에이전트를 선택합니다.</li>
+<li><strong>라이브 보기 열기.</strong> <strong>라이브 보기</strong> 탭을 엽니다.</li>
+<li><strong>사용 가능 여부 확인.</strong> <strong>App 재생</strong>에 <strong>사용 가능</strong>이 표시되는지 확인합니다.</li>
+<li><strong>실시간 재생.</strong> <strong>라이브 재생</strong>을 클릭합니다. 플레이어에 <strong>보안 연결 중…</strong>가 표시된 다음, 라이브 비디오와 함께 <strong>보안 재생</strong>이 표시됩니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "select", "label": "에이전트", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 0, "hl": 2}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "App 재생", "value": "사용 가능", "hl": true}, {"label": "타사 액세스", "value": "제공 안 함"}]}, {"t": "text", "text": "라이브 영상을 볼 준비가 되었습니다", "muted": true}, {"t": "buttons", "items": [{"label": "라이브 재생", "primary": true}, {"label": "소스 설정"}, {"label": "게시자 상태"}]}]},
+  {"nav": "Device Data", "title": "디바이스 데이터", "body": [{"t": "tabs", "items": ["영상 배치", "녹화된 세션", "라이브 보기", "데이터베이스 항목"], "on": 2}, {"t": "rows", "chevron": false, "items": [{"label": "App 재생", "value": "사용 가능"}, {"label": "타사 액세스", "value": "제공 안 함"}]}, {"t": "text", "text": "라이브 영상을 볼 준비가 되었습니다", "muted": true}, {"t": "buttons", "items": [{"label": "라이브 재생", "primary": true, "hl": true}, {"label": "소스 설정"}, {"label": "게시자 상태"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">베타</p>
 <p>v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.</p>
 </div>
-<p>App에서 에이전트의 카메라를 실시간으로 봅니다. App은 카메라에 직접 연결하는 것이 아니라, Scurid Server가 에이전트에서 수신하여 검증한 비디오를 재생합니다. 몇 초의 지연이 있을 수 있습니다.</p>
+<p>App은 카메라에 직접 연결하는 것이 아니라, Scurid Server가 에이전트에서 수신하여 검증한 비디오를 재생합니다. 몇 초의 지연이 있을 수 있습니다.</p>
 <h2 id="before-you-begin">시작하기 전에</h2>
 <ul>
-<li>카메라가 연결되어 있고 <strong>Enable camera capture</strong>와 <strong>Forward captured video</strong>가 모두 켜져 있어야 합니다. <a href="../camera-setup/">카메라 연결</a>을 참조하세요.</li>
+<li>카메라가 연결되어 있고 <strong>카메라 캡처 사용</strong>과 <strong>캡처한 영상 전달</strong>이 모두 켜져 있어야 합니다. <a href="../camera-setup/">카메라 연결</a>을 참조하세요.</li>
 <li>Scurid Server가 RTSPS 리스너를 활성화한 상태로 실행 중이고, 사용자의 컴퓨터가 공개(advertise)된 주소와 포트에 접근할 수 있어야 합니다. <a href="../rtsps-access/#server-flags">서버 플래그</a>를 참조하세요.</li>
 <li>카메라가 H.264, H.265 또는 MJPEG를 사용해야 합니다.</li>
 </ul>
 <h2 id="start-live-view">라이브 뷰 시작</h2>
-<ol>
-<li>App에서 <strong>Device Data</strong>를 엽니다.</li>
-<li><strong>Agent</strong>에서 카메라를 소유한 에이전트를 선택합니다.</li>
-<li><strong>Live view</strong> 탭을 엽니다.</li>
-<li><strong>App playback</strong>에 <strong>Available</strong>이 표시되는지 확인합니다.</li>
-<li><strong>Play live</strong>를 클릭합니다.</li>
-</ol>
-<p>플레이어에 <strong>Connecting securely…</strong>가 표시된 다음, 라이브 비디오와 함께 <strong>Secure playback</strong>이 표시됩니다. 재생을 끝내려면 <strong>Stop</strong>을 클릭합니다.</p>
-<p>서버는 5시간 후에 재생 연결을 닫습니다. 계속하려면 <strong>Reconnect</strong>를 클릭합니다.</p>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p>재생을 끝내려면 <strong>중지</strong>를 클릭합니다.</p>
+<p>서버는 5시간 후에 재생 연결을 닫습니다. 계속하려면 <strong>다시 연결</strong>을 클릭합니다.</p>
 <h3 id="if-live-view-is-not-available">라이브 뷰를 사용할 수 없는 경우</h3>
 <table>
 <thead>
@@ -4829,39 +4849,39 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>App playback</strong>에 <strong>Not serving</strong>이 표시되고 <strong>The server is not currently serving live video.</strong> 메시지가 나타납니다.</td>
-<td>서버에 이 에이전트의 현재 라이브 비디오가 없거나 RTSPS 리스너가 활성화되어 있지 않습니다. 에이전트가 온라인인지, 캡처와 전달이 켜져 있는지, 서버 플래그가 설정되어 있는지 확인합니다. 그런 다음 <strong>Refresh source</strong>를 클릭합니다.</td>
+<td><strong>App 재생</strong>에 <strong>제공 안 함</strong>이 표시되고 <strong>서버가 현재 라이브 영상을 제공하고 있지 않습니다.</strong> 메시지가 나타납니다.</td>
+<td>서버에 이 에이전트의 현재 라이브 비디오가 없거나 RTSPS 리스너가 활성화되어 있지 않습니다. 에이전트가 온라인인지, 캡처와 전달이 켜져 있는지, 서버 플래그가 설정되어 있는지 확인합니다. 그런 다음 <strong>소스 새로 고침</strong>을 클릭합니다.</td>
 </tr>
 <tr>
-<td><strong>Live source unavailable</strong></td>
-<td>App이 소스를 불러오지 못했습니다. <strong>Refresh source</strong>를 클릭합니다.</td>
+<td><strong>라이브 소스를 사용할 수 없음</strong></td>
+<td>App이 소스를 불러오지 못했습니다. <strong>소스 새로 고침</strong>을 클릭합니다.</td>
 </tr>
 <tr>
-<td><strong>This stream uses an unsupported codec. H.264, H.265 and MJPEG are supported.</strong></td>
+<td><strong>이 스트림은 지원되지 않는 코덱을 사용합니다. H.264, H.265 및 MJPEG가 지원됩니다.</strong></td>
 <td>카메라가 재생할 수 없는 코덱을 전송합니다. 카메라의 코덱을 변경합니다.</td>
 </tr>
 <tr>
-<td><strong>The server certificate could not be verified. Playback stopped.</strong></td>
+<td><strong>서버 인증서를 확인할 수 없습니다. 재생이 중지되었습니다.</strong></td>
 <td>App이 공개된 RTSPS 주소에서 제시된 인증서를 신뢰하지 않습니다. 공개된 호스트 이름이 서버 인증서와 일치하는지 확인합니다. <a href="../rtsps-access/#server-flags">서버 플래그</a>를 참조하세요.</td>
 </tr>
 <tr>
-<td><strong>No video arrived. Reconnect to try again.</strong></td>
-<td><strong>Reconnect</strong>를 클릭합니다. 반복되면 에이전트가 여전히 비디오를 전달하고 있는지 확인합니다.</td>
+<td><strong>영상이 수신되지 않았습니다. 다시 연결하여 시도하십시오.</strong></td>
+<td><strong>다시 연결</strong>을 클릭합니다. 반복되면 에이전트가 여전히 비디오를 전달하고 있는지 확인합니다.</td>
 </tr>
 <tr>
-<td>탭 이름이 <strong>Live view · Coming soon!</strong>으로 표시됩니다.</td>
+<td>탭 이름이 <strong>라이브 보기 · 출시 예정</strong>으로 표시됩니다.</td>
 <td>이 App 빌드에는 라이브 재생이 포함되어 있지 않습니다.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Live view</strong> 탭에는 다음도 표시됩니다.</p>
+<p><strong>라이브 보기</strong> 탭에는 다음도 표시됩니다.</p>
 <ul>
-<li><strong>Third-party access</strong>: 다른 시스템이 이 비디오를 가져갈 수 있는지 여부. <a href="../rtsps-access/">다른 시스템에 액세스 권한 부여</a>를 참조하세요.</li>
-<li><strong>App source · RTSPS</strong>: App이 재생에 사용하는 주소.</li>
-<li><strong>Source settings</strong>: 다른 시스템을 위한 액세스 설정을 엽니다.</li>
+<li><strong>타사 액세스</strong>: 다른 시스템이 이 비디오를 가져갈 수 있는지 여부. <a href="../rtsps-access/">다른 시스템에 액세스 권한 부여</a>를 참조하세요.</li>
+<li><strong>App 소스 · RTSPS</strong>: App이 재생에 사용하는 주소.</li>
+<li><strong>소스 설정</strong>: 다른 시스템을 위한 액세스 설정을 엽니다.</li>
 </ul>
 <h2 id="publisher-status">게시자 상태</h2>
-<p><strong>Live view</strong> 탭에서 <strong>Publisher status</strong>를 클릭하면 서버가 이 에이전트의 비디오를 다른 RTSP 서버로 푸시하고 있는지 확인할 수 있습니다. 대화 상자는 <strong>Publisher</strong> 탭에서 열리며, 여기에서 상태를 확인하고 대상을 변경할 수 있습니다.</p>
+<p><strong>라이브 보기</strong> 탭에서 <strong>게시자 상태</strong>를 클릭하면 서버가 이 에이전트의 비디오를 다른 RTSP 서버로 푸시하고 있는지 확인할 수 있습니다. 대화 상자는 <strong>퍼블리셔</strong> 탭에서 열리며, 여기에서 상태를 확인하고 대상을 변경할 수 있습니다.</p>
 <p>각 상태의 의미는 <a href="../publish/#publisher-status">다른 RTSP 서버로 비디오 게시</a>를 참조하세요.</p>
 
 
@@ -4870,10 +4890,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4898,6 +4923,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

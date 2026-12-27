@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1582,6 +1584,17 @@
       목차
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#default-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 역할
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#creating-a-new-role" class="md-nav__link">
@@ -4684,7 +4697,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4701,6 +4716,17 @@
       목차
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#default-roles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 역할
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#creating-a-new-role" class="md-nav__link">
@@ -4738,23 +4764,82 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="roles">역할</h1>
-<p>이제 Scurid App에서 사용자 그룹을 만들고 사용자 지정 역할을 구성하는 작업을 쉽게 할 수 있습니다.</p>
+<p>사용자 지정 역할을 만들고 해당 사용자가 읽고, 쓰고, 업데이트하고, 삭제할 수 있는 항목을 설정합니다.</p>
+<ol>
+<li><strong>역할 열기.</strong> <strong>설정</strong> 메뉴에서 <strong>역할</strong>로 이동합니다.</li>
+<li><strong>목록 열기.</strong> <strong>역할</strong> 드롭다운을 클릭합니다.</li>
+<li><strong>역할 이름 지정.</strong> 목록 맨 아래의 <strong>새 역할 추가</strong> 필드에 이름을 입력합니다.</li>
+<li><strong>추가.</strong> 필드 옆에 있는 <strong>+</strong> 버튼을 클릭합니다.</li>
+<li><strong>역할 선택.</strong> <strong>역할</strong> 드롭다운에서 새 역할을 선택합니다.</li>
+<li><strong>액세스 권한 설정.</strong> <strong>디바이스</strong>, <strong>데이터</strong>, <strong>로그</strong> 및 <strong>설정</strong>에서 필요에 따라 <strong>읽기</strong>, <strong>쓰기</strong>, <strong>업데이트</strong> 또는 <strong>삭제</strong>를 선택합니다.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "text", "text": "사용자 역할을 관리합니다.", "muted": true},
+    {"t": "select", "label": "역할", "value": "ADMINISTRATOR"},
+    {"t": "text", "text": "디바이스"},
+    {"t": "check", "label": "읽기", "on": true},
+    {"t": "check", "label": "쓰기", "on": true}]},
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "text", "text": "사용자 역할을 관리합니다.", "muted": true},
+    {"t": "select", "label": "역할", "value": "ADMINISTRATOR", "hl": true},
+    {"t": "text", "text": "디바이스"},
+    {"t": "check", "label": "읽기", "on": true},
+    {"t": "check", "label": "쓰기", "on": true}]},
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "text", "text": "역할", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "STANDARD"}]},
+    {"t": "field", "value": "MY CUSTOM ROLE", "placeholder": "새 역할 추가", "hl": true},
+    {"t": "buttons", "items": [{"label": "+"}]}]},
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "text", "text": "역할", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "STANDARD"}]},
+    {"t": "field", "value": "MY CUSTOM ROLE", "placeholder": "새 역할 추가"},
+    {"t": "buttons", "items": [{"label": "+", "hl": true}]}]},
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "text", "text": "역할", "muted": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "ADMINISTRATOR", "bold": true},
+      {"label": "GUEST"},
+      {"label": "MY CUSTOM ROLE", "hl": true},
+      {"label": "STANDARD"}]},
+    {"t": "field", "placeholder": "새 역할 추가"}]},
+  {"nav": "Roles", "title": "역할", "body": [
+    {"t": "select", "label": "역할", "value": "MY CUSTOM ROLE"},
+    {"t": "text", "text": "디바이스"},
+    {"t": "check", "label": "읽기", "on": true},
+    {"t": "check", "label": "쓰기", "on": true, "hl": true},
+    {"t": "check", "label": "업데이트", "on": false},
+    {"t": "check", "label": "삭제", "on": false}]}
+]}
+</script>
+
+<h2 id="default-roles">기본 역할</h2>
 <ol>
 <li>Scurid App에 로그인합니다.</li>
-<li><strong>Settings</strong> 메뉴에서 <strong>Roles</strong>로 이동합니다.</li>
+<li><strong>설정</strong> 메뉴에서 <strong>역할</strong>로 이동합니다.</li>
 <li>기본 역할과 해당 권한을 확인합니다.<br />
-<img alt="기본 역할" src="../../../img/v26-1-3/roles-default-dark.png#only-dark" /> <img alt="기본 역할" src="../../../img/v26-1-3/roles-default-light.png#only-light" /></li>
+<img alt="기본 역할" src="../../../img/v26-1-3/ko/roles-default-dark.png#only-dark" /> <img alt="기본 역할" src="../../../img/v26-1-3/ko/roles-default-light.png#only-light" /></li>
 </ol>
 <h2 id="creating-a-new-role">새 역할 만들기</h2>
-<ol>
-<li>새 역할을 추가하려면 <strong>Roles</strong> 드롭다운을 클릭하고 목록 맨 아래의 <strong>Add a new role</strong> 필드에 이름을 입력한 다음 옆에 있는 <strong>+</strong> 버튼을 클릭합니다.<br />
-<img alt="새 역할 추가" src="../../../img/v26-1-3/roles-dropdown-dark.png#only-dark" /> <img alt="새 역할 추가" src="../../../img/v26-1-3/roles-dropdown-light.png#only-light" /></li>
-<li>필요에 따라 새 역할의 액세스 권한을 조정합니다.</li>
-</ol>
+<p>단계는 이 페이지 상단의 가이드에 있습니다.</p>
+<p><img alt="새 역할 추가" src="../../../img/v26-1-3/ko/roles-dropdown-dark.png#only-dark" /> <img alt="새 역할 추가" src="../../../img/v26-1-3/ko/roles-dropdown-light.png#only-light" /></p>
+<p>새 역할은 <strong>디바이스</strong>, <strong>데이터</strong>, <strong>로그</strong> 및 <strong>설정</strong>에 <strong>읽기</strong>가 선택된 상태로 시작합니다. 액세스 권한의 각 변경 사항은 변경하는 즉시 저장됩니다.</p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
 <p>기본 역할은 삭제할 수 없습니다.</p>
@@ -4762,11 +4847,10 @@
 <h2 id="deleting-a-role">역할 삭제</h2>
 <ol>
 <li>드롭다운에서 삭제할 역할을 선택합니다.</li>
-<li><strong>Delete Role</strong> 버튼을 클릭합니다.<br />
-<img alt="역할 삭제" src="../../../img/v26-1-3/roles-custom-dark.png#only-dark" /> <img alt="역할 삭제" src="../../../img/v26-1-3/roles-custom-light.png#only-light" /></li>
+<li><strong>역할 삭제</strong> 버튼을 클릭합니다.<br />
+<img alt="역할 삭제" src="../../../img/v26-1-3/ko/roles-custom-dark.png#only-dark" /> <img alt="역할 삭제" src="../../../img/v26-1-3/ko/roles-custom-light.png#only-light" /></li>
+<li><strong>확인</strong>을 클릭합니다.</li>
 </ol>
-
-
 
 
 
@@ -4775,7 +4859,14 @@
 
 
   
+  
 
+
+
+  
+
+
+  
 
 
 
@@ -4800,6 +4891,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="하단/푸터" >
         

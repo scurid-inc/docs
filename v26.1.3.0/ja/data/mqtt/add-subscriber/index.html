@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4783,7 +4785,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4931,34 +4935,81 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="add-a-subscriber">サブスクライバーを追加する</h1>
+<p>デバイスデータを受信するシステムごとにサブスクライバーを作成し、クライアント証明書を発行します。</p>
+<ol>
+<li><strong>一般設定を開く.</strong> <strong>設定 &gt; 一般</strong> を開きます。</li>
+<li><strong>サブスクライバーを管理.</strong> <strong>サブスクライバー</strong> の行で <strong>管理</strong> をクリックします。</li>
+<li><strong>サブスクライバーを追加.</strong> <strong>サブスクライバーを追加</strong> をクリックします。</li>
+<li><strong>名前を付ける.</strong> <strong>名前</strong> を 100 文字以内で入力します。たとえば、受信側システムの名前を入力します。</li>
+<li><strong>組織を選ぶ.</strong> <strong>組織</strong> を選択します。どの組織にも属さないエージェントの場合は、<strong>組織なし</strong> を選択します。</li>
+<li><strong>エージェントを選択.</strong> <strong>エージェント</strong> で、サブスクライバーがデータを受信するエージェントをすべて選択します。</li>
+<li><strong>形式を選ぶ.</strong> <strong>メッセージ形式</strong> を選択します。</li>
+<li><strong>続行する.</strong> <strong>続行</strong> をクリックします。App はサブスクライバーを作成し、<strong>クライアント証明書</strong> のステップを開きます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "一般", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "顧客データアドレス", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "データ保持期間", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "サブスクライバー", "action": "管理"}]}]},
+  {"nav": "General", "title": "一般", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "顧客データアドレス", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "データ保持期間", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "サブスクライバー", "action": "管理", "hl": true}]}]},
+  {"nav": "General", "crumb": "一般", "title": "サブスクライバー", "body": [
+    {"t": "buttons", "items": [{"label": "サブスクライバーを追加", "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Plant historian", "value": "Assembly floor · 2 件のエージェント"}]}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system", "hl": true},
+    {"t": "select", "label": "組織", "placeholder": "選択"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system"},
+    {"t": "select", "label": "組織", "value": "Assembly floor", "hl": true},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "text", "text": "エージェント", "muted": true},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system"},
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf", "hl": true}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"},
+    {"t": "buttons", "items": [{"label": "続行", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>デバイスデータを受信するシステムごとにサブスクライバーを作成し、クライアント証明書を発行します。手順を終えると、そのシステムが接続するために必要なファイルと設定がそろいます。</p>
+<p>手順を終えると、そのシステムが接続するために必要なファイルと設定がそろいます。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>管理者として Scurid App にサインインしていること。他のユーザーにはこれらの設定は表示されません。</li>
 <li>データの送信先が <strong>MQTT</strong> の承認済みエージェントが 1 つ以上あること。<a href="../../storage-destinations/">データの保存先を選ぶ</a>を参照してください。</li>
-<li><strong>Settings &gt; General</strong> に <strong>Customer data address</strong> の行が表示されていること。表示されていない場合、サーバーは MQTT 配信を提供していません。</li>
+<li><strong>設定 &gt; 一般</strong> に <strong>顧客データアドレス</strong> の行が表示されていること。表示されていない場合、サーバーは MQTT 配信を提供していません。</li>
 </ul>
 <p>サブスクライバーは、1 つの組織のエージェントからデータを受信します。複数の組織のエージェントのデータを同じシステムに配信するには、組織ごとにサブスクライバーを 1 つ作成します。</p>
 <h2 id="create-the-subscriber">サブスクライバーを作成する</h2>
-<ol>
-<li><strong>Settings &gt; General</strong> を開きます。</li>
-<li><strong>Subscribers</strong> の行で <strong>Manage</strong> をクリックします。 <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/settings-data-subscribers-light.png#only-light" /></li>
-<li><strong>Add subscriber</strong> をクリックします。 <img alt="Subscribers list" src="../../../../img/v26-1-3/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../../img/v26-1-3/subscribers-list-light.png#only-light" /></li>
-<li><strong>Name</strong> を 100 文字以内で入力します。たとえば、受信側システムの名前を入力します。</li>
-<li><strong>Organisation</strong> を選択します。リストには、MQTT エージェントを持つ組織が表示されます。どの組織にも属さないエージェントの場合は、<strong>No organisation</strong> を選択します。</li>
-<li><strong>Agents</strong> で、サブスクライバーがデータを受信するエージェントをすべて選択します。</li>
-<li><strong>Message format</strong> を選択します。</li>
-<li><strong>Continue</strong> をクリックします。</li>
-</ol>
-<p>App はサブスクライバーを作成し、<strong>Client certificate</strong> のステップを開きます。</p>
+<p>手順は、このページ上部のガイドにあります。 App では、<strong>サブスクライバー</strong> の行とサブスクライバーの一覧は次のように表示されます。</p>
+<p><img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/ja/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/ja/settings-data-subscribers-light.png#only-light" /></p>
+<p><img alt="Subscribers list" src="../../../../img/v26-1-3/ja/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../../img/v26-1-3/ja/subscribers-list-light.png#only-light" /></p>
+<p>App は、サブスクライバーの名前を証明書ファイルの名前に使います。<code>my-system</code> の場合は <code>my-system.crt</code> になります。<strong>組織</strong> のリストには、MQTT エージェントを持つ組織が表示されます。</p>
+<p>App はサブスクライバーを作成し、<strong>クライアント証明書</strong> のステップを開きます。</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>App では、作成後にサブスクライバーのエージェントやメッセージ形式を変更することはできません。変更するには、サブスクライバーを削除して追加し直します。後から MQTT に設定したエージェントは、既存のサブスクライバーには追加されません。</p>
@@ -4999,18 +5050,18 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Upload a CSR</strong> (推奨)</td>
+<td><strong>CSR をアップロード</strong> (推奨)</td>
 <td>受信側システム上。秘密鍵がそこから外に出ることはありません。</td>
 <td>システムの所有者が証明書署名要求を作成できる場合。</td>
 </tr>
 <tr>
-<td><strong>Generate key and certificate</strong></td>
+<td><strong>鍵と証明書を生成</strong></td>
 <td>Scurid Server 上。ダウンロードできるのは 1 回だけです。</td>
 <td>テストなどで、すぐに使える証明書が必要な場合。</td>
 </tr>
 </tbody>
 </table>
-<p>どちらの場合も、<strong>Valid for</strong> で証明書の有効期間を <strong>30 days</strong>、<strong>90 days</strong>、<strong>1 year</strong>、<strong>2 years</strong>、<strong>3 years</strong> から選択します。デフォルトは 1 年です。</p>
+<p>どちらの場合も、<strong>有効期間</strong> で証明書の有効期間を <strong>30 日</strong>、<strong>90 日</strong>、<strong>1 年</strong>、<strong>2 年</strong>、<strong>3 年</strong> から選択します。デフォルトは 1 年です。</p>
 <h2 id="upload-a-csr">CSR をアップロードする</h2>
 <ol>
 <li>
@@ -5022,22 +5073,22 @@
 <p>サーバーは CSR のサブジェクトを置き換えるため、そこに指定する名前は何でもかまいません。使用できる鍵は、ECDSA P-256、P-384、P-521、2048 ビット以上の RSA、および Ed25519 です。</p>
 </li>
 <li>
-<p>App で <strong>Upload a CSR</strong> を選択します。</p>
+<p>App で <strong>CSR をアップロード</strong> を選択します。</p>
 </li>
-<li><strong>Choose file</strong> をクリックして <code>my-system.csr</code> を選択するか、その内容を貼り付けます。</li>
-<li><strong>Valid for</strong> を選択します。</li>
-<li><strong>Issue certificate</strong> をクリックします。</li>
-<li><strong>Save certificate</strong> と <strong>Save Scurid CA</strong> をクリックします。</li>
-<li><strong>Done</strong> をクリックします。</li>
+<li><strong>ファイルを選択</strong> をクリックして <code>my-system.csr</code> を選択するか、その内容を貼り付けます。</li>
+<li><strong>有効期間</strong> を選択します。</li>
+<li><strong>証明書を発行</strong> をクリックします。</li>
+<li><strong>証明書を保存</strong> と <strong>Scurid CA を保存</strong> をクリックします。</li>
+<li><strong>完了</strong> をクリックします。</li>
 </ol>
 <p>証明書と <code>scurid-ca.pem</code> を受信側システムの所有者に送ります。秘密鍵 <code>my-system.key</code> は受信側システムに残ります。</p>
 <h2 id="generate-a-key-and-certificate">鍵と証明書を生成する</h2>
 <ol>
-<li><strong>Generate key and certificate</strong> を選択します。</li>
-<li><strong>Valid for</strong> を選択します。</li>
-<li><strong>Issue certificate</strong> をクリックします。</li>
-<li><strong>Save certificate</strong>、<strong>Save private key</strong>、<strong>Save Scurid CA</strong> をクリックします。</li>
-<li><strong>Done</strong> をクリックします。</li>
+<li><strong>鍵と証明書を生成</strong> を選択します。</li>
+<li><strong>有効期間</strong> を選択します。</li>
+<li><strong>証明書を発行</strong> をクリックします。</li>
+<li><strong>証明書を保存</strong>、<strong>秘密鍵を保存</strong>、<strong>Scurid CA を保存</strong> をクリックします。</li>
+<li><strong>完了</strong> をクリックします。</li>
 </ol>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -5045,7 +5096,7 @@
 </div>
 <p>3 つのファイルを、安全な経路で受信側システムの所有者に渡します。</p>
 <h3 id="what-the-receiving-system-needs">受信側システムに必要なもの</h3>
-<p><strong>Certificate issued</strong> 画面の <strong>Connect</strong> に、必要なものがすべて表示されます。</p>
+<p><strong>証明書を発行しました</strong> 画面の <strong>接続</strong> に、必要なものがすべて表示されます。</p>
 <table>
 <thead>
 <tr>
@@ -5056,15 +5107,15 @@
 <tbody>
 <tr>
 <td>アドレス</td>
-<td>画面の <strong>Address</strong>、および <strong>Settings &gt; General</strong> の <strong>Customer data address</strong>。</td>
+<td>画面の <strong>アドレス</strong>、および <strong>設定 &gt; 一般</strong> の <strong>顧客データアドレス</strong>。</td>
 </tr>
 <tr>
 <td>トピック</td>
-<td>画面の <strong>Topic</strong>。例: <code>scurid/v1/data/&lt;organization&gt;/#</code>。</td>
+<td>画面の <strong>トピック</strong>。例: <code>scurid/v1/data/&lt;organization&gt;/#</code>。</td>
 </tr>
 <tr>
 <td>Scurid CA 証明書</td>
-<td><code>scurid-ca.pem</code>。<strong>Settings &gt; General</strong> の <strong>Scurid CA certificate</strong> の行からもダウンロードできます。</td>
+<td><code>scurid-ca.pem</code>。<strong>設定 &gt; 一般</strong> の <strong>Scurid CA 証明書</strong> の行からもダウンロードできます。</td>
 </tr>
 <tr>
 <td>クライアント証明書</td>
@@ -5078,17 +5129,17 @@
 </table>
 <p>続けて <a href="../connect-client/">MQTT クライアントを接続する</a>に進みます。</p>
 <h2 id="renew-or-revoke-a-certificate">証明書を更新または失効させる</h2>
-<p><strong>Settings &gt; General &gt; Subscribers</strong> からサブスクライバーを開きます。<strong>Certificate</strong> カードには、現在の証明書の状態が表示されます。たとえば、<strong>Valid until</strong> と日付、<strong>Expires in</strong> と日数、<strong>Expired</strong>、<strong>No certificate</strong> などです。</p>
+<p><strong>設定 &gt; 一般 &gt; サブスクライバー</strong> からサブスクライバーを開きます。<strong>証明書</strong> カードには、現在の証明書の状態が表示されます。たとえば、<strong><em>日付</em> まで有効</strong>、<strong><em>日数</em> 日後に期限切れ</strong>、<strong>期限切れ</strong>、<strong>証明書なし</strong> などです。</p>
 <p>更新するには:</p>
 <ol>
-<li><strong>Renew</strong> をクリックします。</li>
+<li><strong>更新</strong> をクリックします。</li>
 <li>最初の証明書を発行したときと同じように、新しい CSR をアップロードするか、新しい鍵を生成します。</li>
-<li><strong>Issue certificate</strong> をクリックします。</li>
+<li><strong>証明書を発行</strong> をクリックします。</li>
 </ol>
 <p>以前の証明書は有効期限が切れるまで引き続き使用できるため、受信側システムはダウンタイムなしで新しい証明書に切り替えられます。</p>
-<p>秘密鍵を紛失した場合などに証明書を失効させるには、証明書を更新し、<strong>Issue certificate</strong> をクリックする前に <strong>Revoke the current certificates now</strong> を選択します。失効した証明書を使用している接続は、ただちに切断されます。</p>
+<p>秘密鍵を紛失した場合などに証明書を失効させるには、証明書を更新し、<strong>証明書を発行</strong> をクリックする前に <strong>現在の証明書を今すぐ失効させる</strong> を選択します。失効した証明書を使用している接続は、ただちに切断されます。</p>
 <h2 id="disable-or-delete-a-subscriber">サブスクライバーを無効化または削除する</h2>
-<p><strong>Settings &gt; General &gt; Subscribers</strong> からサブスクライバーを開きます。</p>
+<p><strong>設定 &gt; 一般 &gt; サブスクライバー</strong> からサブスクライバーを開きます。</p>
 <table>
 <thead>
 <tr>
@@ -5098,11 +5149,11 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Disable</strong></td>
-<td>サブスクライバーはただちに切断され、接続できなくなります。証明書は有効なままです。レコードは<a href="../delivery-and-retention/">保持期間</a>の範囲内で、そのサブスクライバーを待ち続けます。再び接続できるようにするには、<strong>Enable</strong> をクリックします。</td>
+<td><strong>無効にする</strong></td>
+<td>サブスクライバーはただちに切断され、接続できなくなります。証明書は有効なままです。レコードは<a href="../delivery-and-retention/">保持期間</a>の範囲内で、そのサブスクライバーを待ち続けます。再び接続できるようにするには、<strong>有効にする</strong> をクリックします。</td>
 </tr>
 <tr>
-<td><strong>Delete</strong></td>
+<td><strong>削除</strong></td>
 <td>サブスクライバーとその配信位置が削除され、証明書は使用できなくなります。この操作は元に戻せません。</td>
 </tr>
 </tbody>
@@ -5120,10 +5171,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5148,6 +5204,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

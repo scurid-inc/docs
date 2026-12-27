@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4769,7 +4771,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4900,11 +4904,50 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="install-the-scurid-edge-agent">Installér Scurid Edge Agent</h1>
-<p>Installér Edge Agent på en enhed, og peg den mod din Scurid Server. Når du er færdig, kører agenten, den har oprettet sin identitet, og den afventer godkendelse i appen.</p>
+<p>Installér Edge Agent på en enhed, peg den mod din Scurid Server, og godkend den i appen.</p>
+<ol>
+<li><strong>Find agenten.</strong> Når agenten er startet på enheden, skal du gå til <strong>Agenter</strong> i Scurid App og vælge <strong>Afventer</strong>. Agenten vises under det navn, du angav med <code>-name</code>.</li>
+<li><strong>Åbn agenten.</strong> <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på agenten for at åbne den.</li>
+<li><strong>Godkend agenten.</strong> <span class="sg-d">Klik på <strong>Godkend</strong>.</span><span class="sg-p">Tryk på <strong>Agenthandlinger</strong> og derefter på <strong>Godkend</strong>.</span></li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 3"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Godkendt"},
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Godkendt"}]}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "Ingen organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 3"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "0xA93d52F0…6b0C8 · Afventer", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "gateway01", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 0}],
+   "phone": {"crumb": "Agenter   /   gateway01", "title": "Agenthandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}]}]}}
+]}
+</script>
+
+<p>Guiden ovenfor viser den sidste del, som du udfører i appen. Inden da skal du installere og starte agenten på enheden med trinnene nedenfor.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Du skal bruge adressen og porten til din Scurid Server, for eksempel <code>scurid.example.com:443</code>.</li>
@@ -4990,6 +5033,7 @@
 <p>Lad terminalen stå åben. Agenten stopper, når du lukker den, medmindre du kører den som en tjeneste.</p>
 </li>
 </ol>
+<p>I standardtilstanden, <code>-mode auto</code>, starter den upgrade manager, der kører ved siden af agenten, agenten igen, hvis den stopper uventet, for eksempel efter et nedbrud. En agent, du selv stopper, startes ikke igen. Dette gælder ikke på Windows.</p>
 <p>Dette er de flag, du med størst sandsynlighed får brug for at sætte. Se <a href="../../agent/flags/">Agentflag</a> for resten.</p>
 <table>
 <thead>
@@ -5144,10 +5188,9 @@ sudo<span class="w"> </span>systemctl<span class="w"> </span>start<span class="w
 <ol>
 <li>Se på agentens output eller filerne i dens logmappe. Ved opstart logger agenten sine build-oplysninger og en linje, der begynder med <code>Runtime flags:</code>, med de værdier, den kører med.</li>
 <li>Kontrollér, at store-mappen nu indeholder <code>config.yaml</code>. Agenten skriver sin identitet dertil ved første start.</li>
-<li>Gå til <strong>Agents</strong> i Scurid App, og vælg <strong>Pending</strong>. Agenten vises under det navn, du angav med <code>-name</code>.</li>
-<li>Åbn agenten, og klik på <strong>Approve</strong>.</li>
+<li>Godkend agenten i Scurid App. Trinnene står i guiden øverst på denne side.</li>
 </ol>
-<p>Efter godkendelsen flyttes agenten til listen <strong>Approved</strong>. Se <a href="../approve-devices/">Godkend, tilbagekald og genverificér enheder</a>.</p>
+<p>Efter godkendelsen flyttes agenten til listen <strong>Godkendt</strong>. Se <a href="../approve-devices/">Godkend, tilbagekald og genverificér enheder</a>.</p>
 <p>Hvis agenten ikke dukker op, skal du kontrollere, at enheden kan nå adressen i <code>-spaaddr</code>, og at servercertifikatet er udstedt til den vært. Ved hver start forsøger agenten at registrere sig op til ti gange og venter ét <code>-syncrate</code>-interval mellem forsøgene. Genstart den, når du har rettet forbindelsen. Den registrerer sig igen med den samme identitet.</p>
 <h2 id="upgrade-the-agent">Opgradér agenten</h2>
 <p>Du kan udrulle nye agentversioner fra appen. Se <a href="../../operations/ota-updates/">Over-the-air-opdateringer</a>.</p>
@@ -5170,10 +5213,15 @@ sudo<span class="w"> </span>systemctl<span class="w"> </span>start<span class="w
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5198,6 +5246,8 @@ sudo<span class="w"> </span>systemctl<span class="w"> </span>start<span class="w
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

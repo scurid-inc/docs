@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4784,7 +4786,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4921,10 +4925,66 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="notifications">Notifikationer</h1>
+<p>Læs appens live-notifikationer i notifikationscenteret, og gå til den agent eller identitet, de handler om.</p>
+<ol>
+<li><strong>Åbn notifikationscenteret.</strong> Klik på klokkeikonet. Tallet på klokken er antallet af ulæste notifikationer.</li>
+<li><strong>Vis kun ulæste.</strong> Klik på <strong>Ulæste</strong> for kun at se ulæste notifikationer. Klik på <strong>Alle</strong> for at se dem alle igen.</li>
+<li><strong>Læs en notifikation.</strong> Klik på en notifikation. Detaljevisningen viser hele beskeden, og hvornår det skete.</li>
+<li><strong>Gå til agenten.</strong> Klik på <strong>Åbn agent →</strong> eller <strong>Åbn identitet →</strong> i detaljevisningen.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "buttons", "items": [{"label": "Notifikationer", "hl": true}]},
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}]},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifikationer", "body": [
+     {"t": "tabs", "items": ["Alle", "Ulæste"], "on": 0, "hl": 1},
+     {"t": "text", "text": "I DAG", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "Agent afventer gennemgang", "value": "Lige nu"},
+       {"label": "Agent godkendt", "value": "12 min. siden"}]}],
+    "actions": [{"label": "Markér alle som læst"}, {"label": "Sæt bannere på pause"}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifikationer", "body": [
+     {"t": "tabs", "items": ["Alle", "Ulæste"], "on": 1},
+     {"t": "text", "text": "I DAG", "muted": true},
+     {"t": "rows", "chevron": false, "items": [
+       {"label": "Agent afventer gennemgang", "value": "Lige nu", "hl": true},
+       {"label": "Agent godkendt", "value": "12 min. siden"}]}],
+    "actions": [{"label": "Markér alle som læst"}, {"label": "Sæt bannere på pause"}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"}]}],
+   "dialog": {"title": "Notifikationer", "body": [
+     {"t": "text", "text": "Agent afventer gennemgang"},
+     {"t": "text", "text": "Lige nu", "muted": true},
+     {"t": "text", "text": "Læst-status ændrer ikke hændelsen eller opgaven.", "muted": true}],
+    "actions": [{"label": "Tilbage til notifikationer"}, {"label": "Åbn agent →", "hl": true}]}}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
@@ -4936,10 +4996,8 @@
 <li>Du bruger en installeret Scurid App. Live-notifikationer er ikke tilgængelige i en webudgave af appen.</li>
 </ul>
 <h2 id="notification-center">Notifikationscenter</h2>
-<ol>
-<li>Klik på klokkeikonet. Tallet på klokken er antallet af ulæste notifikationer.</li>
-</ol>
-<p>Panelet <strong>Notifications</strong> åbnes med den nyeste notifikation øverst, grupperet under <strong>TODAY</strong> og <strong>EARLIER</strong>. Det gemmer de 50 seneste notifikationer.</p>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p>Når du klikker på klokkeikonet, åbnes panelet <strong>Notifikationer</strong> med den nyeste notifikation øverst, grupperet under <strong>I DAG</strong> og <strong>TIDLIGERE</strong>. Det gemmer de 50 seneste notifikationer.</p>
 <table>
 <thead>
 <tr>
@@ -4950,7 +5008,7 @@
 <tbody>
 <tr>
 <td>Se kun ulæste notifikationer</td>
-<td>Klik på <strong>Unread</strong>. Klik på <strong>All</strong> for at se dem alle igen.</td>
+<td>Klik på <strong>Ulæste</strong>. Klik på <strong>Alle</strong> for at se dem alle igen.</td>
 </tr>
 <tr>
 <td>Læse en enkelt notifikation</td>
@@ -4958,16 +5016,16 @@
 </tr>
 <tr>
 <td>Gå til agenten eller identiteten</td>
-<td>Klik på <strong>Open agent →</strong> eller <strong>Open identity →</strong> i detaljevisningen.</td>
+<td>Klik på <strong>Åbn agent →</strong> eller <strong>Åbn identitet →</strong> i detaljevisningen.</td>
 </tr>
 <tr>
 <td>Markere alt som læst</td>
-<td>Klik på <strong>Mark all read</strong>.</td>
+<td>Klik på <strong>Markér alle som læst</strong>.</td>
 </tr>
 </tbody>
 </table>
 <p>Når du markerer en notifikation som læst, ændrer det kun, hvordan den vises for dig. Det godkender, afviser eller ændrer ikke noget. En enhed, der venter på gennemgang, venter stadig.</p>
-<p>Hvis detaljevisningen viser <strong>Agent unavailable</strong> eller <strong>Identity unavailable</strong>, kunne agenten eller identiteten ikke åbnes. Den er ikke længere tilgængelig for dig, eller den kunne ikke indlæses. Klik på <strong>Retry</strong> for at prøve igen.</p>
+<p>Hvis detaljevisningen viser <strong>Agenten er ikke tilgængelig</strong> eller <strong>Identiteten er ikke tilgængelig</strong>, kunne agenten eller identiteten ikke åbnes. Den er ikke længere tilgængelig for dig, eller den kunne ikke indlæses. Klik på <strong>Prøv igen</strong> for at prøve igen.</p>
 <h2 id="notification-types">Notifikationstyper</h2>
 <h3 id="agents-and-identities">Agenter og identiteter</h3>
 <table>
@@ -4979,59 +5037,59 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent review pending</strong></td>
+<td><strong>Agent afventer gennemgang</strong></td>
 <td>En agent har registreret sig og venter på gennemgang.</td>
 </tr>
 <tr>
-<td><strong>Agent approved</strong></td>
+<td><strong>Agent godkendt</strong></td>
 <td>En agent er blevet godkendt og kan oprette forbindelse.</td>
 </tr>
 <tr>
-<td><strong>Agent rejected</strong></td>
+<td><strong>Agent afvist</strong></td>
 <td>En agent er blevet afvist.</td>
 </tr>
 <tr>
-<td><strong>Agent revoked</strong></td>
+<td><strong>Agent tilbagekaldt</strong></td>
 <td>En agent er blevet tilbagekaldt og kan ikke længere oprette forbindelse.</td>
 </tr>
 <tr>
-<td><strong>Agent verified</strong></td>
+<td><strong>Agent verificeret</strong></td>
 <td>En agent har bestået identitetsverificeringen.</td>
 </tr>
 <tr>
-<td><strong>Agent updated</strong></td>
+<td><strong>Agent opdateret</strong></td>
 <td>En agents identitetspost er blevet opdateret.</td>
 </tr>
 <tr>
-<td><strong>Agent removed</strong></td>
+<td><strong>Agent fjernet</strong></td>
 <td>En agent er blevet fjernet fra serveren.</td>
 </tr>
 <tr>
-<td><em>Navn</em> <strong>rotated its identity</strong></td>
+<td><em>Navn</em> <strong>har roteret sin identitet</strong></td>
 <td>En agent har erstattet sin identitet med en ny.</td>
 </tr>
 <tr>
-<td><strong>Identity review pending</strong></td>
+<td><strong>Identitet afventer gennemgang</strong></td>
 <td>En enhedsidentitet venter på gennemgang.</td>
 </tr>
 <tr>
-<td><strong>Identity approved</strong></td>
+<td><strong>Identitet godkendt</strong></td>
 <td>En identitet er blevet godkendt.</td>
 </tr>
 <tr>
-<td><strong>Identity rejected</strong></td>
+<td><strong>Identitet afvist</strong></td>
 <td>En identitet er blevet afvist eller tilbagekaldt.</td>
 </tr>
 <tr>
-<td><strong>Identity verified</strong></td>
+<td><strong>Identitet verificeret</strong></td>
 <td>En identitet har bestået verificeringen.</td>
 </tr>
 <tr>
-<td><strong>Identity updated</strong></td>
+<td><strong>Identitet opdateret</strong></td>
 <td>En identitets post er blevet opdateret.</td>
 </tr>
 <tr>
-<td><strong>Identity removed</strong></td>
+<td><strong>Identitet fjernet</strong></td>
 <td>En identitet er blevet fjernet fra serveren.</td>
 </tr>
 </tbody>
@@ -5047,15 +5105,15 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>SSH connected</strong></td>
+<td><strong>SSH forbundet</strong></td>
 <td>Din SSH-session til en agent er blevet oprettet.</td>
 </tr>
 <tr>
-<td><strong>SSH disconnected</strong></td>
+<td><strong>SSH afbrudt</strong></td>
 <td>Din SSH-session til en agent er afsluttet.</td>
 </tr>
 <tr>
-<td><strong>SSH Status:</strong> <em>status</em></td>
+<td><strong>SSH-status:</strong> <em>status</em></td>
 <td>En agents SSH-status har ændret sig.</td>
 </tr>
 </tbody>
@@ -5072,46 +5130,46 @@
 </thead>
 <tbody>
 <tr>
-<td><em>Agent</em> <strong>stopped uploading</strong></td>
+<td><em>Agent</em> <strong>er holdt op med at uploade</strong></td>
 <td>Der venter poster på agenten, og serveren har ikke bekræftet nogen i 5 minutter, eller agenten har ikke rapporteret i 2 minutter.</td>
 </tr>
 <tr>
-<td><em>Agent</em> <strong>data refused</strong></td>
+<td><strong>Data fra</strong> <em>agent</em> <strong>blev afvist</strong></td>
 <td>Serveren afviser agentens poster, for eksempel på grund af deres signatur eller datastruktur.</td>
 </tr>
 <tr>
-<td><em>Agent</em> <strong>outbox nearly full</strong></td>
+<td><strong>Udbakken på</strong> <em>agent</em> <strong>er næsten fuld</strong></td>
 <td>Agentens buffer med ikke-sendte poster er mindst 80 % fuld.</td>
 </tr>
 <tr>
-<td><em>Abonnent</em> <strong>is behind on</strong> <em>agent</em></td>
+<td><em>Abonnent</em> <strong>er bagud med</strong> <em>agent</em></td>
 <td>En abonnent er mere end 5 minutter bagud med agentens data.</td>
 </tr>
 <tr>
-<td><em>Agent</em> <strong>records expire unread</strong></td>
+<td><strong>Poster fra</strong> <em>agent</em> <strong>udløber ulæst</strong></td>
 <td>Poster, der venter på en abonnent, har brugt mere end 80 % af opbevaringsperioden.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="server">Server</h3>
-<p>Administratorer modtager også serveradvarsler, for eksempel <strong>Server disk 90% full</strong> eller <strong>Agents above normal capacity</strong>. Se <a href="../server-performance/#server-alerts">Serveradvarsler</a>.</p>
+<p>Administratorer modtager også serveradvarsler, for eksempel <strong>Serverdisken er 90 % fuld</strong> eller <strong>Agenter over normal kapacitet</strong>. Se <a href="../server-performance/#server-alerts">Serveradvarsler</a>.</p>
 <h2 id="banners">Bannere</h2>
 <p>En ny notifikation glider ind som et banner i 4 sekunder. Så længe du holder markøren over et banner, bliver det stående.</p>
 <ul>
-<li>Når flere notifikationer kommer samtidig, opsummerer ét banner dem, for eksempel <strong>3 new notifications</strong>.</li>
+<li>Når flere notifikationer kommer samtidig, opsummerer ét banner dem, for eksempel <strong>3 nye notifikationer</strong>.</li>
 <li>Appen lader der gå mindst 15 sekunder mellem to bannere.</li>
 <li>Der vises ingen bannere, mens notifikationscenteret er åbent.</li>
 <li>Klik på lukkeikonet for at lukke et banner før tid.</li>
 </ul>
-<p>Et banner for en agent eller identitet har et <strong>Open agent →</strong>- eller <strong>Open identity →</strong>-link.</p>
+<p>Et banner for en agent eller identitet har et <strong>Åbn agent →</strong>- eller <strong>Åbn identitet →</strong>-link.</p>
 <h2 id="pause-banners">Sæt bannere på pause</h2>
 <p>Sæt bannere på pause, når du ikke vil forstyrres. Antallet af ulæste og notifikationscenteret bliver fortsat opdateret.</p>
 <ol>
 <li>Åbn notifikationscenteret, eller vent på et banner.</li>
-<li>Klik på <strong>Pause banners</strong>.</li>
-<li>Vælg <strong>15 minutes</strong>, <strong>1 hour</strong> eller <strong>Until I turn them on</strong>.</li>
+<li>Klik på <strong>Sæt bannere på pause</strong>.</li>
+<li>Vælg <strong>15 minutter</strong>, <strong>1 time</strong> eller <strong>Indtil jeg slår dem til</strong>.</li>
 </ol>
-<p>Åbn notifikationscenteret, og klik på <strong>Resume banners</strong> for at slå bannere til igen.</p>
+<p>Åbn notifikationscenteret, og klik på <strong>Genoptag bannere</strong> for at slå bannere til igen.</p>
 <p>Notifikationer, der kommer under en pause, vises ikke som bannere bagefter. Du finder dem i notifikationscenteret.</p>
 
 
@@ -5120,10 +5178,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5148,6 +5211,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

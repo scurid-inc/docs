@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4728,7 +4730,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4826,50 +4830,156 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="organizations">Organisationer</h1>
-<p>Med Scurid Server og App kan du oprette organisationer.</p>
+<p>Opret en organisation for at gruppere enheder og begrænse, hvor mange identiteter hver agent kan have.</p>
+<ol>
+<li><strong>Åbn Organisationer.</strong> <span class="sg-d">Klik på <strong>Organisationer</strong> i menuen <strong>Indstillinger</strong>.</span><span class="sg-p">Tryk på <strong>Organisationer</strong> på fanen <strong>Administrer</strong>.</span></li>
+<li><strong>Tilføj en organisation.</strong> <span class="sg-d">Klik på <strong>Tilføj organisation</strong>.</span><span class="sg-p">Tryk på <strong>Ny organisation</strong>.</span></li>
+<li><strong>Giv den et navn.</strong> Indtast <span class="sg-d"><strong>Organisationsnavn</strong></span><span class="sg-p"><strong>Navn</strong></span>. Brug kun bogstaver og tal.</li>
+<li><strong>Begræns hver agent.</strong> Indtast i <span class="sg-d"><strong>Maks. identiteter pr. agent</strong></span><span class="sg-p"><strong>Maks. identiteter pr. agent</strong></span> det maksimale antal identiteter, der kan oprettes for en enkelt agent.</li>
+<li><strong>Begræns organisationen.</strong> Indtast i <strong>Maks. antal identiteter</strong> det maksimale antal identiteter, der kan oprettes i denne organisation.</li>
+<li><strong>Opret den.</strong> <span class="sg-d">Klik på <strong>Opret organisation</strong>.</span><span class="sg-p">Tryk på <strong>Opret organisation</strong>.</span> Organisationen er oprettet og kan ses på listen over eksisterende organisationer.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agenter 2/100 · Maks./agent 10"}]}],
+   "phone": {"title": "Administrer", "status": null, "body": [
+    {"t": "text", "text": "Personer og tilladelser", "muted": true},
+    {"t": "rows", "items": [{"label": "Brugere"}, {"label": "Roller"}]},
+    {"t": "text", "text": "Arbejdsområde", "muted": true},
+    {"t": "rows", "items": [{"label": "Organisationer", "hl": true}]}]}},
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true, "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "TestSite", "value": "Agenter 2/100 · Maks./agent 10"}]}],
+   "phone": {"crumb": "Administrer", "status": null, "body": [
+    {"t": "field", "placeholder": "Søg i organisationer"},
+    {"t": "rows", "items": [{"label": "TestSite"}]},
+    {"t": "buttons", "items": [{"label": "Ny organisation", "primary": true, "hl": true}]}]}},
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
+   "dialog": {"title": "Opret en ny organisation", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organisationsnavn", "hl": true},
+    {"t": "field", "placeholder": "Maks. identiteter pr. agent"},
+    {"t": "field", "placeholder": "Maks. antal identiteter"}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret organisation", "primary": true}]},
+   "phone": {"crumb": "Administrer   /   Organisationer", "title": "Ny organisation", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Navn", "value": "AssemblyFloor", "hl": true},
+    {"t": "field", "label": "Maks. identiteter pr. agent"},
+    {"t": "field", "label": "Maks. antal identiteter"},
+    {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
+   "dialog": {"title": "Opret en ny organisation", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organisationsnavn"},
+    {"t": "field", "value": "10", "placeholder": "Maks. identiteter pr. agent", "hl": true},
+    {"t": "field", "placeholder": "Maks. antal identiteter"}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret organisation", "primary": true}]},
+   "phone": {"crumb": "Administrer   /   Organisationer", "title": "Ny organisation", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Navn", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Maks. identiteter pr. agent", "value": "10", "hl": true},
+    {"t": "field", "label": "Maks. antal identiteter"},
+    {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
+   "dialog": {"title": "Opret en ny organisation", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organisationsnavn"},
+    {"t": "field", "value": "10", "placeholder": "Maks. identiteter pr. agent"},
+    {"t": "field", "value": "100", "placeholder": "Maks. antal identiteter", "hl": true}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret organisation", "primary": true}]},
+   "phone": {"crumb": "Administrer   /   Organisationer", "title": "Ny organisation", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Navn", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Maks. identiteter pr. agent", "value": "10"},
+    {"t": "field", "label": "Maks. antal identiteter", "value": "100", "hl": true},
+    {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true}]}]}},
+  {"nav": "Organizations", "title": "Organisationer", "status": "BETA", "body": [
+    {"t": "text", "text": "Administrer dine organisationer.", "muted": true},
+    {"t": "buttons", "items": [{"label": "Tilføj organisation", "primary": true}]}],
+   "dialog": {"title": "Opret en ny organisation", "body": [
+    {"t": "field", "value": "AssemblyFloor", "placeholder": "Organisationsnavn"},
+    {"t": "field", "value": "10", "placeholder": "Maks. identiteter pr. agent"},
+    {"t": "field", "value": "100", "placeholder": "Maks. antal identiteter"}],
+    "actions": [{"label": "Annuller"}, {"label": "Opret organisation", "primary": true, "hl": true}]},
+   "phone": {"crumb": "Administrer   /   Organisationer", "title": "Ny organisation", "status": null, "dialog": null, "body": [
+    {"t": "field", "label": "Navn", "value": "AssemblyFloor"},
+    {"t": "field", "label": "Maks. identiteter pr. agent", "value": "10"},
+    {"t": "field", "label": "Maks. antal identiteter", "value": "100"},
+    {"t": "buttons", "items": [{"label": "Opret organisation", "primary": true, "hl": true}]}]}}
+]}
+</script>
+
 <h3 id="pre-requisites">Forudsætninger</h3>
 <ol>
 <li>Sørg for, at du har installeret og konfigureret Scurid Server og App.</li>
 <li>Sørg for, at brugeren er onboardet.</li>
 </ol>
 <h2 id="creating-an-organization">Opret en organisation</h2>
-<ol>
-<li>Åbn Scurid App, og log ind med den passphrase, du oprettede under onboardingen. <img alt="onboarding-proces" src="../../../img/v23-0-2/login.png" /></li>
-<li>Klik på <code>Organizations</code> og derefter på <code>Add Organization</code> <img alt="onboarding-proces" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="onboarding-proces" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-<li>Udfyld de påkrævede oplysninger, og klik på <code>Create Organization</code>. <img alt="organisation" src="../../../img/v26-1-3/org-add-dialog-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-add-dialog-light.png#only-light" /></li>
-<li>Organisationen er oprettet og kan ses på listen over eksisterende organisationer. <img alt="organisation" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side. Før du går i gang, skal du åbne Scurid App og logge ind med den passphrase, du oprettede under onboardingen.</p>
+<p><img alt="onboarding-proces" src="../../../img/v23-0-2/login.png" /></p>
+<p><img alt="onboarding-proces" src="../../../img/v26-1-3/da/orgs-list-dark.png#only-dark" /> <img alt="onboarding-proces" src="../../../img/v26-1-3/da/orgs-list-light.png#only-light" /></p>
+<p><img alt="organisation" src="../../../img/v26-1-3/da/org-add-dialog-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-add-dialog-light.png#only-light" /></p>
+<table>
+<thead>
+<tr>
+<th>Felt</th>
+<th>Accepteret værdi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Organisationsnavn</strong></td>
+<td>Kun bogstaver og tal, uden mellemrum.</td>
+</tr>
+<tr>
+<td><strong>Maks. identiteter pr. agent</strong></td>
+<td>Et helt tal større end 0 og ikke større end <strong>Maks. antal identiteter</strong>.</td>
+</tr>
+<tr>
+<td><strong>Maks. antal identiteter</strong></td>
+<td>Et helt tal større end 0 og ikke mindre end <strong>Maks. identiteter pr. agent</strong>.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="add-device-to-organization">Føj en enhed til en organisation</h2>
 <ol>
-<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/orgs-list-light.png#only-light" /></li>
-<li>Klik på <code>Add Device</code> <img alt="organisation" src="../../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-devices-light.png#only-light" /></li>
+<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-light.png#only-light" /></li>
+<li>Klik på <code>Tilføj enhed</code> <img alt="organisation" src="../../../img/v26-1-3/da/org-devices-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-devices-light.png#only-light" /></li>
 <li>Søg efter den enhed, der skal tilføjes, i søgefeltet.</li>
-<li>Vælg enheden, og klik på <code>Add Selected</code>. <img alt="organisation" src="../../../img/v26-1-3/org-add-device-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-add-device-light.png#only-light" /></li>
-<li>Enheden er nu føjet til organisationen. <img alt="organisation" src="../../../img/v26-1-3/org-devices-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-devices-light.png#only-light" />!</li>
+<li>Vælg enheden, og klik på <code>Tilføj valgte</code>. <img alt="organisation" src="../../../img/v26-1-3/da/org-add-device-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-add-device-light.png#only-light" /></li>
+<li>Enheden er nu føjet til organisationen. <img alt="organisation" src="../../../img/v26-1-3/da/org-devices-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-devices-light.png#only-light" />!</li>
 </ol>
 <h2 id="check-identities-allotment-status">Se status for tildeling af identiteter</h2>
 <ol>
-<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li>Klik på <code>Identities Overview</code> <img alt="organisation" src="../../../img/v26-1-3/org-identities-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-identities-light.png#only-light" /></li>
+<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-light.png#only-light" />.</li>
+<li>Klik på <code>Identitetsoversigt</code> <img alt="organisation" src="../../../img/v26-1-3/da/org-identities-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-identities-light.png#only-light" /></li>
 </ol>
 <h2 id="update-maximum-identities-limit-for-each-agent">Opdatér grænsen for antal identiteter pr. agent</h2>
 <ol>
-<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li>Klik på <code>Settings</code> <img alt="organisation" src="../../../img/v26-1-3/org-settings-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-settings-light.png#only-light" /></li>
+<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-light.png#only-light" />.</li>
+<li>Klik på <code>Indstillinger</code> <img alt="organisation" src="../../../img/v26-1-3/da/org-settings-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-settings-light.png#only-light" /></li>
 <li>Opdatér antallet.</li>
-<li>Klik på knappen  <code>Save</code> nederst til højre.</li>
+<li>Klik på knappen  <code>Gem</code> nederst til højre.</li>
 <li>Grænsen for identiteter pr. agent er nu opdateret!</li>
 </ol>
 <h2 id="delete-organization">Slet en organisation</h2>
 <ol>
-<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/orgs-list-light.png#only-light" />.</li>
-<li>Klik på <code>Settings</code> <img alt="organisation" src="../../../img/v26-1-3/org-settings-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/org-settings-light.png#only-light" /></li>
-<li>Klik på knappen <code>Delete Organization</code>.</li>
-<li>Klik på knappen <code>Delete</code>.</li>
+<li>Vælg en organisation på listen over organisationer. <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/orgs-list-light.png#only-light" />.</li>
+<li>Klik på <code>Indstillinger</code> <img alt="organisation" src="../../../img/v26-1-3/da/org-settings-dark.png#only-dark" /> <img alt="organisation" src="../../../img/v26-1-3/da/org-settings-light.png#only-light" /></li>
+<li>Klik på knappen <code>Slet organisation</code>.</li>
+<li>Klik på knappen <code>Slet</code>.</li>
 <li>Organisationen er slettet!</li>
 </ol>
 
@@ -4879,10 +4989,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4907,6 +5022,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

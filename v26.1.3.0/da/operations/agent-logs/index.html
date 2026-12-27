@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4773,7 +4775,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4899,26 +4903,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="collect-logs-from-an-agent">Indsaml logge fra en agent</h1>
-<p>Få en agent til at uploade sine logfiler til serveren, og søg i og læs dem derefter i appen. Du kan også anmode om de seneste linjer fra en kørende agent uden at vente på næste upload.</p>
+<p>Få en agent til at uploade sine logfiler til serveren, og søg i og læs dem derefter i appen.</p>
+<ol>
+<li><strong>Åbn agenten.</strong> Gå til <strong>Agenter</strong> i appen, og åbn agenten.</li>
+<li><strong>Åbn fanen Logge.</strong> Åbn fanen <strong>Logge</strong>.</li>
+<li><strong>Aktivér upload af logge.</strong> Slå <strong>Aktivér logupload</strong> til.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 0, "hl": 2}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 2},
+    {"t": "switch", "label": "Aktivér logupload", "on": true, "hl": true},
+    {"t": "switch", "label": "Slet logge efter upload", "on": false},
+    {"t": "field", "label": "Antal logge", "value": "50"}]}
+]}
+</script>
+
+<p>Du kan også anmode om de seneste linjer fra en kørende agent uden at vente på næste upload.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Agenten er godkendt og forbundet til serveren.</li>
 <li>Agenten skriver sine logge til en mappe. Standarden er <code>./log</code>. Start agenten med <code>-log</code> for at ændre den.</li>
 </ul>
 <h2 id="enable-log-upload">Aktivér upload af logge</h2>
-<ol>
-<li>Gå til <strong>Agents</strong> i appen, og åbn agenten.</li>
-<li>Åbn fanen <strong>Logs</strong>.</li>
-<li>Slå <strong>Enable log uploads</strong> til.</li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
 <p>Agenten anvender indstillingen, næste gang den synkroniserer med serveren, og starter derefter en upload.</p>
 <h3 id="what-the-agent-uploads">Hvad agenten uploader</h3>
 <ul>
 <li>Agenten uploader de logfiler, den er færdig med at skrive, med de ældste først. Den springer den nyeste fil over, fordi den stadig skriver til den. Den fil bliver uploadet, når agenten har påbegyndt en nyere.</li>
+<li>I <code>-mode auto</code> skriver upgrade manageren sin egen logfil ved siden af agentens. Den indeholder hentnings- og installationstrinnene for en over-the-air-opdatering. Agenten uploader den ikke, mens upgrade manageren stadig skriver til den. Efter en opdatering uploades hele filen, når den nye agent er startet.</li>
 <li>Første gang uploader agenten de 2 seneste færdige filer og ignorerer ældre. Start agenten med <code>-loguploadbacktrack</code> for at ændre antallet.</li>
 <li>Derefter uploader agenten igen hver 6. time. Start agenten med <code>-loguploadinterval</code> for at ændre intervallet.</li>
 <li>Agenten springer en upload over, når enheden er optaget: CPU- eller hukommelsesforbruget er på 80 % eller derover, eller en SSH-session, en filhentning eller en signeringsoperation er i gang. Den prøver igen ved næste interval.</li>
@@ -4956,25 +4985,25 @@
 <h2 id="request-the-latest-logs">Anmod om de seneste logge</h2>
 <p>Brug dette til at læse, hvad en kørende agent senest har logget, herunder linjer fra den fil, den stadig skriver til.</p>
 <ol>
-<li>Find <strong>Download logs</strong> på fanen <strong>Logs</strong>.</li>
-<li>Angiv antallet af linjer, fra 1 til 100, i <strong>Log count</strong>. Standarden er 50.</li>
-<li>Klik på hentningsikonet, <strong>Download latest logs</strong>.</li>
+<li>Find <strong>Download logge</strong> på fanen <strong>Logge</strong>.</li>
+<li>Angiv antallet af linjer, fra 1 til 100, i <strong>Antal logge</strong>. Standarden er 50.</li>
+<li>Klik på hentningsikonet, <strong>Download seneste logge</strong>.</li>
 </ol>
-<p>En <strong>Success</strong>-meddelelse bekræfter, at anmodningen er sendt. Listen opdateres efter 10 sekunder.</p>
-<p>Hvis du ser <strong>Failed</strong>, skal du kontrollere, at agenten er forbundet, og prøve igen.</p>
+<p>En <strong>Udført</strong>-meddelelse bekræfter, at anmodningen er sendt. Listen opdateres efter 10 sekunder.</p>
+<p>Hvis du ser <strong>Mislykkedes</strong>, skal du kontrollere, at agenten er forbundet, og prøve igen.</p>
 <h2 id="search-and-read-log-lines">Søg i og læs loglinjer</h2>
 <ol>
-<li>Vælg <strong>24h</strong>, <strong>7d</strong> eller <strong>30d</strong> under <strong>Time Period</strong>. Standarden er de seneste 24 timer.</li>
-<li>Skriv i <strong>Search logs by specific log or log file name</strong> for at filtrere.</li>
-<li>Klik på en post for at folde den ud og læse dens linjer. Hver post viser sin <strong>Event Time</strong> i UTC.</li>
-<li>Klik på <strong>Load more</strong> ved en lang post for at læse flere linjer.</li>
+<li>Vælg <strong>24h</strong>, <strong>7d</strong> eller <strong>30d</strong> under <strong>Tidsperiode</strong>. Standarden er de seneste 24 timer.</li>
+<li>Skriv i <strong>Søg i logge efter log eller logfilnavn</strong> for at filtrere.</li>
+<li>Klik på en post for at folde den ud og læse dens linjer. Hver post viser sin <strong>Hændelsestidspunkt</strong> i UTC.</li>
+<li>Klik på <strong>Indlæs flere</strong> ved en lang post for at læse flere linjer.</li>
 </ol>
-<p>Klik på opdateringsikonet, <strong>Refresh logs</strong>, for at genindlæse listen.</p>
-<p>Hvis listen viser <strong>No logs found for this agent.</strong>, har agenten ikke uploadet logge i den valgte periode.</p>
+<p>Klik på opdateringsikonet, <strong>Opdater logge</strong>, for at genindlæse listen.</p>
+<p>Hvis listen viser <strong>Ingen logge fundet for denne agent.</strong>, har agenten ikke uploadet logge i den valgte periode.</p>
 <h2 id="delete-logs-after-upload">Slet logge efter upload</h2>
 <p>For at frigøre diskplads på enheden kan agenten slette hver logfil, når den har uploadet den.</p>
 <ol>
-<li>Slå <strong>Delete logs after upload</strong> til på fanen <strong>Logs</strong>.</li>
+<li>Slå <strong>Slet logge efter upload</strong> til på fanen <strong>Logge</strong>.</li>
 </ol>
 <p>Agenten anvender indstillingen, næste gang den synkroniserer med serveren. Den sletter kun filer, den har uploadet. Den beholder den fil, den stadig skriver til, og de ældre filer, der blev udeladt ved den første upload.</p>
 <h2 id="related">Relateret</h2>
@@ -4988,10 +5017,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5016,6 +5050,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

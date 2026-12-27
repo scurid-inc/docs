@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4767,7 +4769,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4887,15 +4891,51 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="update-agents-over-the-air">エージェントを OTA でアップデートする</h1>
+<p>App から、Edge Agent の新しいリリースをデバイスに展開します。</p>
+<ol>
+<li><strong>アップデートページを開く.</strong> <strong>設定 &gt; OTAアップデート</strong> に移動します。</li>
+<li><strong>エージェントを選択.</strong> アップデートする各エージェントのチェックボックスをオンにします。一覧のすべてのエージェントを選択するには、<strong>すべて選択</strong> をクリックします。</li>
+<li><strong>リリースを選ぶ.</strong> 任意: <strong>ターゲットバージョン</strong> で、エージェントのリリースを選びます。選ばない場合、App はエージェントに一致する最新のリリースを使用します。</li>
+<li><strong>適用する.</strong> <strong>適用</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "最新のエージェントリリース: v26.1.3.0"},
+    {"t": "table", "mono": false, "head": ["エージェント名", "バージョン", "ターゲットバージョン"], "rows": [
+      ["Line 01 Rover", "v26.1.2.0", "v26.1.3.0"],
+      ["Inspection arm", "v26.1.2.0", "v26.1.3.0"],
+      ["Ground station", "v26.1.3.0", "最新"]]}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "buttons", "items": [{"label": "すべて選択"}], "note": "2 件のエージェントを選択中"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "select", "label": "ターゲットバージョン", "value": "v26.1.3.0", "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "select", "label": "ターゲットバージョン", "value": "v26.1.3.0"}]},
+  {"nav": "Over the air update", "body": [
+    {"t": "text", "text": "デプロイワークフロー"},
+    {"t": "text", "text": "デプロイ: 即時", "muted": true},
+    {"t": "buttons", "items": [{"label": "スケジュール"}, {"label": "適用", "primary": true, "hl": true}], "note": "2 件のエージェントを選択中"}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">実験的機能</p>
 <p>この機能は実験的なものであり、予告なく変更される場合があります。</p>
 </div>
-<p>App から、Edge Agent の新しいリリースをデバイスに展開します。エージェントと対象のリリースを選ぶと、各エージェントがリリースをダウンロードし、自身のバイナリを置き換えて再起動します。</p>
+<p>エージェントと対象のリリースを選ぶと、各エージェントがリリースをダウンロードし、自身のバイナリを置き換えて再起動します。</p>
 <h2 id="before-you-begin">始める前に</h2>
 <ul>
 <li>エージェントがデフォルトのモード <code>-mode auto</code> で動作していること。このモードでは、エージェントは自身と並行してアップグレードマネージャーを起動し、これがアップデートを実行します。</li>
@@ -4919,8 +4959,8 @@
 <h2 id="check-agent-versions">エージェントのバージョンを確認する</h2>
 <ol>
 <li>
-<p>App で <strong>Settings &gt; Over the air update</strong> に移動します。</p>
-<p>上部の <strong>Latest Agent Release</strong> には、サーバーが把握している最新のリリースが表示されます。リリースの一覧を再読み込みするには、<strong>Refresh</strong> をクリックします。</p>
+<p>App で <strong>設定 &gt; OTAアップデート</strong> に移動します。</p>
+<p>上部の <strong>最新のエージェントリリース</strong> には、サーバーが把握している最新のリリースが表示されます。リリースの一覧を再読み込みするには、<strong>更新</strong> をクリックします。</p>
 </li>
 <li>
 <p>表を確認します。各行が 1 つのエージェントです。</p>
@@ -4933,33 +4973,33 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent Name</strong></td>
+<td><strong>エージェント名</strong></td>
 <td>エージェントの名前。</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>組織</strong></td>
 <td>エージェントが所属する組織。</td>
 </tr>
 <tr>
-<td><strong>Version</strong></td>
+<td><strong>バージョン</strong></td>
 <td>エージェントが現在実行しているバージョンと、登録時のバージョン。</td>
 </tr>
 <tr>
-<td><strong>Last Seen</strong></td>
+<td><strong>最終確認</strong></td>
 <td>エージェントが最後に接続した日時。</td>
 </tr>
 <tr>
-<td><strong>Target Version</strong></td>
+<td><strong>ターゲットバージョン</strong></td>
 <td>このエージェントにデプロイできるリリース、またはアップデートのステータス。</td>
 </tr>
 </tbody>
 </table>
 </li>
 <li>
-<p>一覧を絞り込むには、<strong>Find and Scope</strong> を使用します。<strong>Search by agent, DID, organization or version</strong> に入力するか、<strong>Organizations</strong> でフィルターします。すべてのフィルターを解除するには、<strong>Reset filters</strong> をクリックします。</p>
+<p>一覧を絞り込むには、<strong>検索と絞り込み</strong> を使用します。<strong>エージェント、DID、組織、バージョンで検索</strong> に入力するか、<strong>組織</strong> でフィルターします。すべてのフィルターを解除するには、<strong>フィルターをリセット</strong> をクリックします。</p>
 </li>
 </ol>
-<p><strong>Target Version</strong> には、次のいずれかが表示されます。</p>
+<p><strong>ターゲットバージョン</strong> には、次のいずれかが表示されます。</p>
 <table>
 <thead>
 <tr>
@@ -4969,7 +5009,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>最新</strong></td>
 <td>このエージェント向けの、より新しいリリースはありません。</td>
 </tr>
 <tr>
@@ -4977,46 +5017,42 @@
 <td>エージェントのオペレーティングシステムとアーキテクチャに一致する、より新しいリリース。</td>
 </tr>
 <tr>
-<td><strong>Configured</strong></td>
+<td><strong>設定済み</strong></td>
 <td>アップデートが割り当てられており、エージェントはまだ開始していません。</td>
 </tr>
 <tr>
-<td><strong>OTA in progress</strong></td>
+<td><strong>OTA 実行中</strong></td>
 <td>エージェントがアップデートを適用中、または以前のバージョンに戻している最中です。</td>
 </tr>
 </tbody>
 </table>
-<p>行内のステータスバッジには、エージェントが最後に報告した内容が表示されます。<strong>OTA configured</strong>、<strong>OTA applying</strong>、<strong>OTA applied</strong>、<strong>OTA rolling back</strong>、<strong>OTA rolled back</strong>、<strong>OTA failed</strong> のいずれかです。エラーを確認するには、<strong>OTA failed</strong> にカーソルを合わせます。</p>
-<p>エージェントが実行しているオペレーティングシステムとアーキテクチャを App が判別できない場合は、より新しいリリースがすべて表示され、適切なものを自分で選択するよう求められます。<strong>Select all</strong> はそのようなエージェントを選択しません。</p>
+<p>行内のステータスバッジには、エージェントが最後に報告した内容が表示されます。<strong>OTA 設定済み</strong>、<strong>OTA 適用中</strong>、<strong>OTA 適用済み</strong>、<strong>OTA ロールバック中</strong>、<strong>OTA ロールバック済み</strong>、<strong>OTA 失敗</strong> のいずれかです。エラーを確認するには、<strong>OTA 失敗</strong> にカーソルを合わせます。</p>
+<p>エージェントが実行しているオペレーティングシステムとアーキテクチャを App が判別できない場合は、より新しいリリースがすべて表示され、適切なものを自分で選択するよう求められます。<strong>すべて選択</strong> はそのようなエージェントを選択しません。</p>
 <h2 id="deploy-a-release">リリースをデプロイする</h2>
-<ol>
-<li><strong>Settings &gt; Over the air update</strong> に移動します。</li>
-<li>アップデートする各エージェントのチェックボックスをオンにします。一覧のすべてのエージェントを選択するには、<strong>Select all</strong> をクリックします。</li>
-<li>任意: <strong>Target Version</strong> で、エージェントのリリースを選びます。選ばない場合、App はエージェントに一致する最新のリリースを使用します。オペレーティングシステムとアーキテクチャを App が判別できないエージェントについては、リリースを自分で選ぶ必要があります。</li>
-<li><strong>Apply</strong> をクリックします。</li>
-</ol>
-<p>App は <strong>OTA configuration applied to N agent(s).</strong> と表示して確認し、その後、エージェントが開始、完了、または失敗するたびに進行状況を報告します。</p>
-<p>すでにアップデートが割り当てられているエージェントや、アップデートの途中にあるエージェントはスキップされます。一致するリリースがないエージェントもスキップされます。オペレーティングシステムとアーキテクチャを App が判別できず、リリースを選んでいないエージェントも同様です。App はこれらを <strong>Skipped N agent(s) due to binary mismatch.</strong> と報告します。</p>
-<p>エージェントが完了すると、その行に <strong>OTA applied</strong> と表示され、<strong>Version</strong> に新しいバージョンが表示されます。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>オペレーティングシステムとアーキテクチャを App が判別できないエージェントについては、<strong>ターゲットバージョン</strong> でリリースを自分で選ぶ必要があります。</p>
+<p>App は <strong>N 件のエージェントに OTA 設定を適用しました。</strong> と表示して確認し、その後、エージェントが開始、完了、または失敗するたびに進行状況を報告します。</p>
+<p>すでにアップデートが割り当てられているエージェントや、アップデートの途中にあるエージェントはスキップされます。一致するリリースがないエージェントもスキップされます。オペレーティングシステムとアーキテクチャを App が判別できず、リリースを選んでいないエージェントも同様です。App はこれらを <strong>バイナリの不一致により N 件のエージェントをスキップしました。</strong> と報告します。</p>
+<p>エージェントが完了すると、その行に <strong>OTA 適用済み</strong> と表示され、<strong>バージョン</strong> に新しいバージョンが表示されます。</p>
 <h2 id="schedule-a-deployment">デプロイをスケジュールする</h2>
-<p>デフォルトでは、<strong>Deployment Workflow</strong> に <strong>Deployment: Immediate</strong> と表示され、エージェントはアップデートを読み取るとすぐに開始します。</p>
+<p>デフォルトでは、<strong>デプロイワークフロー</strong> に <strong>デプロイ: 即時</strong> と表示され、エージェントはアップデートを読み取るとすぐに開始します。</p>
 <ol>
-<li><strong>Deployment Workflow</strong> で <strong>Schedule</strong> をクリックします。</li>
+<li><strong>デプロイワークフロー</strong> で <strong>スケジュール</strong> をクリックします。</li>
 <li>日付を選び、続けて時刻を選びます。</li>
-<li>エージェントを選択し、<strong>Apply</strong> をクリックします。</li>
+<li>エージェントを選択し、<strong>適用</strong> をクリックします。</li>
 </ol>
 <p>エージェントはアップデート構成をすぐに受け取り、スケジュールした時刻にアップデートを開始します。</p>
-<p><strong>Apply</strong> をクリックする前に即時デプロイに戻すには、<strong>Schedule</strong> の横にある <strong>Clear</strong> をクリックします。</p>
+<p><strong>適用</strong> をクリックする前に即時デプロイに戻すには、<strong>スケジュール</strong> の横にある <strong>クリア</strong> をクリックします。</p>
 <h2 id="clear-an-update-configuration">アップデート構成をクリアする</h2>
-<p>エージェントがまだ開始していないアップデートは、取り消すことができます。その行には <strong>Configured</strong> と表示されています。</p>
+<p>エージェントがまだ開始していないアップデートは、取り消すことができます。その行には <strong>設定済み</strong> と表示されています。</p>
 <ol>
-<li>エージェントの行で、<strong>Configured</strong> の横にあるクリアアイコンをクリックします。</li>
-<li><strong>Clear OTA Configuration</strong> で <strong>Clear</strong> をクリックします。</li>
+<li>エージェントの行で、<strong>設定済み</strong> の横にあるクリアアイコンをクリックします。</li>
+<li><strong>OTA 設定をクリア</strong> で <strong>クリア</strong> をクリックします。</li>
 </ol>
-<p>エージェントはアップデートの指示を受け取らなくなります。行に <strong>OTA in progress</strong> と表示されている間は、アップデートをクリアできません。</p>
+<p>エージェントはアップデートの指示を受け取らなくなります。行に <strong>OTA 実行中</strong> と表示されている間は、アップデートをクリアできません。</p>
 <h2 id="rollback">ロールバック</h2>
-<p><strong>Rollback to Previous Version</strong> は <strong>Deployment Workflow</strong> に表示されますが、一時的に利用できません。App からロールバックを開始することはできません。</p>
-<p>アップデートの適用中に失敗した場合、エージェントは引き続き自動的に元のバージョンに戻ります。その場合、行には <strong>OTA rolled back</strong> または <strong>OTA failed</strong> と表示されます。</p>
+<p><strong>以前のバージョンにロールバック</strong> は <strong>デプロイワークフロー</strong> に表示されますが、一時的に利用できません。App からロールバックを開始することはできません。</p>
+<p>アップデートの適用中に失敗した場合、エージェントは引き続き自動的に元のバージョンに戻ります。その場合、行には <strong>OTA ロールバック済み</strong> または <strong>OTA 失敗</strong> と表示されます。</p>
 <p>エージェントを自分で古いリリースに移行するには、そのリリースをデバイスにインストールします。<a href="../../devices/install-edge-agent/">Edge Agent をインストールする</a>を参照してください。</p>
 <h2 id="related">関連項目</h2>
 <ul>
@@ -5029,10 +5065,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5057,6 +5098,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

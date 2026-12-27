@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4709,7 +4711,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4785,19 +4789,47 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="view-stored-device-data">保存されたデータを表示する</h1>
 <p>エージェントについてデータベースに保存されているレコードの数と、署名の検証に失敗したレコードを確認します。</p>
+<ol>
+<li><strong>デバイスデータを開く.</strong> <strong>データ &gt; デバイスデータ</strong> を開きます。</li>
+<li><strong>データベースエントリを開く.</strong> <strong>データベースエントリ</strong> タブを選択します。</li>
+<li><strong>エージェントを選ぶ.</strong> 右側のリストからエージェントを選択します。</li>
+<li><strong>期間を選ぶ.</strong> 左側の日付範囲ピッカーで期間を選択します。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 0, "hl": 1}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true}]},
+    {"t": "select", "value": "Line 01 Rover", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "データベースエントリ総数:", "value": "1204"},
+      {"label": "有効なエントリ:", "value": "1204"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 1},
+    {"t": "buttons", "items": [{"label": "2026-12-13 - 2026-12-27", "primary": true, "hl": true}]},
+    {"t": "select", "value": "Line 01 Rover"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "データベースエントリ総数:", "value": "1204"},
+      {"label": "有効なエントリ:", "value": "1204"}]}]}
+]}
+</script>
+
 <p>このページでは、データを SQL または NoSQL データベースに保存するエージェントを扱います。MQTT に配信するエージェントについては、<a href="../monitor-data-flow/">データフローを監視する</a>を参照してください。</p>
 <h2 id="open-device-data">Device Data を開く</h2>
-<ol>
-<li><strong>Data &gt; Device Data</strong> を開きます。</li>
-<li><strong>Database entries</strong> タブを選択します。</li>
-<li>右側のリストからエージェントを選択します。</li>
-<li>左側の日付範囲ピッカーで期間を選択します。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
 <p>新しいエントリを読み込むには、エージェントリストの横にある更新ボタンをクリックします。</p>
 <h2 id="database-entries">データベースエントリ</h2>
 <p>カウンターは、選択したエージェントと期間を対象とします。</p>
@@ -4810,21 +4842,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Total Database Entries</strong></td>
+<td><strong>データベースエントリ総数</strong></td>
 <td>エージェントについて保存されたすべての行。</td>
 </tr>
 <tr>
-<td><strong>Valid Entries</strong></td>
+<td><strong>有効なエントリ</strong></td>
 <td>エージェントのアイデンティティに対して署名を検証できた行。</td>
 </tr>
 <tr>
-<td><strong>Invalid Entries</strong></td>
+<td><strong>無効なエントリ</strong></td>
 <td>署名を検証できなかった行。</td>
 </tr>
 </tbody>
 </table>
 <h2 id="invalid-entries">無効なエントリ</h2>
-<p>無効なエントリがある場合は、<strong>Invalid Entries</strong> の下に一覧表示されます。エントリを展開すると詳細を確認できます。</p>
+<p>無効なエントリがある場合は、<strong>無効なエントリ</strong> の下に一覧表示されます。エントリを展開すると詳細を確認できます。</p>
 <table>
 <thead>
 <tr>
@@ -4834,23 +4866,23 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Row Number</strong></td>
+<td><strong>行番号</strong></td>
 <td>データベース内での行の番号。</td>
 </tr>
 <tr>
-<td><strong>Full Entry Data</strong></td>
+<td><strong>エントリの全データ</strong></td>
 <td>保存されたままのデータ。</td>
 </tr>
 <tr>
-<td><strong>Signature</strong></td>
+<td><strong>署名</strong></td>
 <td>行と一緒に送信された署名。</td>
 </tr>
 <tr>
-<td><strong>Data Collection Timestamp</strong></td>
+<td><strong>データ収集タイムスタンプ</strong></td>
 <td>エージェントがデータを収集した日時。</td>
 </tr>
 <tr>
-<td><strong>Time Updated on Server</strong></td>
+<td><strong>サーバーでの更新時刻</strong></td>
 <td>サーバーが行を保存した日時。</td>
 </tr>
 </tbody>
@@ -4868,10 +4900,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4896,6 +4933,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

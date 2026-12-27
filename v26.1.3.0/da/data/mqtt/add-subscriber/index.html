@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4783,7 +4785,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4931,34 +4935,83 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="add-a-subscriber">Tilføj en abonnent</h1>
+<p>Opret en abonnent for hvert system, der skal modtage enhedsdata, og udsted et klientcertifikat til den.</p>
+<ol>
+<li><strong>Åbn de generelle indstillinger.</strong> Åbn <strong>Indstillinger &gt; Generelt</strong>.</li>
+<li><strong>Administrér abonnenter.</strong> Klik på <strong>Administrer</strong> i rækken <strong>Abonnenter</strong>.</li>
+<li><strong>Tilføj en abonnent.</strong> Klik på <strong>Tilføj abonnent</strong>.</li>
+<li><strong>Giv den et navn.</strong> Indtast et <strong>Navn</strong> på op til 100 tegn, for eksempel navnet på det modtagende system.</li>
+<li><strong>Vælg organisationen.</strong> Vælg <strong>Organisation</strong>. Vælg <strong>Ingen organisation</strong> for agenter, der ikke tilhører nogen.</li>
+<li><strong>Vælg agenterne.</strong> Vælg under <strong>Agenter</strong> alle de agenter, hvis data abonnenten skal modtage.</li>
+<li><strong>Vælg formatet.</strong> Vælg <strong>Meddelelsesformat</strong>.</li>
+<li><strong>Fortsæt.</strong> Klik på <strong>Fortsæt</strong>. Appen opretter abonnenten og åbner trinnet <strong>Klientcertifikat</strong>.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "Generelt", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Adresse til kundedata", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Dataopbevaring", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Abonnenter", "action": "Administrer"}]}]},
+  {"nav": "General", "title": "Generelt", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Adresse til kundedata", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Dataopbevaring", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "Abonnenter", "action": "Administrer", "hl": true}]}]},
+  {"nav": "General", "crumb": "Generelt", "title": "Abonnenter", "body": [
+    {"t": "buttons", "items": [{"label": "Tilføj abonnent", "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Plant historian", "value": "Assembly floor · 2 agenter"}]}]},
+  {"nav": "General", "crumb": "Generelt   /   Abonnenter", "title": "Tilføj abonnent", "body": [
+    {"t": "field", "label": "Navn", "value": "my-system", "hl": true},
+    {"t": "select", "label": "Organisation", "placeholder": "Vælg"},
+    {"t": "select", "label": "Meddelelsesformat", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "Generelt   /   Abonnenter", "title": "Tilføj abonnent", "body": [
+    {"t": "field", "label": "Navn", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor", "hl": true},
+    {"t": "select", "label": "Meddelelsesformat", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "Generelt   /   Abonnenter", "title": "Tilføj abonnent", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "text", "text": "Agenter", "muted": true},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "General", "crumb": "Generelt   /   Abonnenter", "title": "Tilføj abonnent", "body": [
+    {"t": "field", "label": "Navn", "value": "my-system"},
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Meddelelsesformat", "value": "Protobuf", "hl": true}]},
+  {"nav": "General", "crumb": "Generelt   /   Abonnenter", "title": "Tilføj abonnent", "body": [
+    {"t": "select", "label": "Organisation", "value": "Assembly floor"},
+    {"t": "select", "label": "Meddelelsesformat", "value": "Protobuf"},
+    {"t": "buttons", "items": [{"label": "Fortsæt", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.</p>
 </div>
-<p>Opret en abonnent for hvert system, der skal modtage enhedsdata, og udsted et klientcertifikat til den. Til sidst har du de filer og indstillinger, som systemet skal bruge for at forbinde.</p>
+<p>Til sidst har du de filer og indstillinger, som systemet skal bruge for at forbinde.</p>
 <h2 id="before-you-begin">Før du begynder</h2>
 <ul>
 <li>Du er logget ind i Scurid App som administrator. Andre brugere ser ikke disse indstillinger.</li>
 <li>Mindst én godkendt agent har <strong>MQTT</strong> som datadestination. Se <a href="../../storage-destinations/">Vælg hvor enhedsdata sendes hen</a>.</li>
-<li><strong>Settings &gt; General</strong> viser rækken <strong>Customer data address</strong>. Hvis ikke, tilbyder serveren ikke MQTT-levering.</li>
+<li>Agenterne er i den organisation, som abonnenten er til. Se <a href="../../../app/organisation/#add-device-to-organization">Føj en enhed til en organisation</a>.</li>
+<li><strong>Indstillinger &gt; Generelt</strong> viser rækken <strong>Adresse til kundedata</strong>. Hvis ikke, tilbyder serveren ikke MQTT-levering.</li>
 </ul>
 <p>En abonnent modtager data fra agenter i én organisation. Hvis agenter fra flere organisationer skal leveres til samme system, skal du oprette én abonnent pr. organisation.</p>
 <h2 id="create-the-subscriber">Opret abonnenten</h2>
-<ol>
-<li>Åbn <strong>Settings &gt; General</strong>.</li>
-<li>Klik på <strong>Manage</strong> i rækken <strong>Subscribers</strong>. <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/settings-data-subscribers-light.png#only-light" /></li>
-<li>Klik på <strong>Add subscriber</strong>. <img alt="Subscribers list" src="../../../../img/v26-1-3/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../../img/v26-1-3/subscribers-list-light.png#only-light" /></li>
-<li>Indtast et <strong>Name</strong> på op til 100 tegn, for eksempel navnet på det modtagende system.</li>
-<li>Vælg <strong>Organisation</strong>. Listen indeholder de organisationer, der har MQTT-agenter. Vælg <strong>No organisation</strong> for agenter, der ikke tilhører nogen.</li>
-<li>Vælg under <strong>Agents</strong> alle de agenter, hvis data abonnenten skal modtage.</li>
-<li>Vælg <strong>Message format</strong>.</li>
-<li>Klik på <strong>Continue</strong>.</li>
-</ol>
-<p>Appen opretter abonnenten og åbner trinnet <strong>Client certificate</strong>.</p>
+<p>Trinnene står i guiden øverst på denne side. I appen ser rækken <strong>Abonnenter</strong> og listen over abonnenter sådan ud:</p>
+<p><img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/da/settings-data-subscribers-dark.png#only-dark" /> <img alt="Subscribers row in General settings" src="../../../../img/v26-1-3/da/settings-data-subscribers-light.png#only-light" /></p>
+<p><img alt="Subscribers list" src="../../../../img/v26-1-3/da/subscribers-list-dark.png#only-dark" /> <img alt="Subscribers list" src="../../../../img/v26-1-3/da/subscribers-list-light.png#only-light" /></p>
+<p>Appen navngiver certifikatfilerne efter abonnentens navn: <code>my-system</code> giver <code>my-system.crt</code>. Listen <strong>Organisation</strong> indeholder de organisationer, der har MQTT-agenter.</p>
+<p>Hvis en agent mangler på listen, skal du kontrollere, at dens datadestination er <strong>MQTT</strong>, og at den er i den organisation, du har valgt. Åbn derefter <strong>Enheder &gt; Agenter</strong>, så appen indlæser alle agenter, og tilføj abonnenten igen.</p>
+<p>Appen opretter abonnenten og åbner trinnet <strong>Klientcertifikat</strong>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Appen kan ikke ændre en abonnents agenter eller meddelelsesformat, efter at den er oprettet. Hvis du vil ændre dem, skal du slette abonnenten og tilføje den igen. Agenter, du senere sætter til MQTT, føjes ikke til eksisterende abonnenter.</p>
@@ -4999,18 +5052,18 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Upload a CSR</strong> (anbefales)</td>
+<td><strong>Upload en CSR</strong> (anbefales)</td>
 <td>På det modtagende system. Den forlader det aldrig.</td>
 <td>Systemets ejer kan oprette en certifikatsigneringsanmodning.</td>
 </tr>
 <tr>
-<td><strong>Generate key and certificate</strong></td>
+<td><strong>Generér nøgle og certifikat</strong></td>
 <td>På Scurid Server. Du henter den én gang.</td>
 <td>Du har brug for et fungerende certifikat med det samme, for eksempel til en test.</td>
 </tr>
 </tbody>
 </table>
-<p>I begge tilfælde vælger du, hvor længe certifikatet er gyldigt, i <strong>Valid for</strong>: <strong>30 days</strong>, <strong>90 days</strong>, <strong>1 year</strong>, <strong>2 years</strong> eller <strong>3 years</strong>. Standarden er 1 år.</p>
+<p>I begge tilfælde vælger du, hvor længe certifikatet er gyldigt, i <strong>Gyldigt i</strong>: <strong>30 dage</strong>, <strong>90 days</strong>, <strong>1 year</strong>, <strong>2 years</strong> eller <strong>3 years</strong>. Standarden er 1 år.</p>
 <h2 id="upload-a-csr">Upload en CSR</h2>
 <ol>
 <li>
@@ -5022,22 +5075,22 @@
 <p>Serveren erstatter CSR'ens subject, så det navn, du angiver der, er uden betydning. Accepterede nøgler er ECDSA P-256, P-384 og P-521, RSA med 2048 bit eller mere samt Ed25519.</p>
 </li>
 <li>
-<p>Vælg <strong>Upload a CSR</strong> i appen.</p>
+<p>Vælg <strong>Upload en CSR</strong> i appen.</p>
 </li>
-<li>Klik på <strong>Choose file</strong>, og vælg <code>my-system.csr</code>, eller indsæt dens indhold.</li>
-<li>Vælg <strong>Valid for</strong>.</li>
-<li>Klik på <strong>Issue certificate</strong>.</li>
-<li>Klik på <strong>Save certificate</strong> og <strong>Save Scurid CA</strong>.</li>
-<li>Klik på <strong>Done</strong>.</li>
+<li>Klik på <strong>Vælg fil</strong>, og vælg <code>my-system.csr</code>, eller indsæt dens indhold.</li>
+<li>Vælg <strong>Gyldigt i</strong>.</li>
+<li>Klik på <strong>Udsted certifikat</strong>.</li>
+<li>Klik på <strong>Gem certifikat</strong> og <strong>Gem Scurid CA</strong>.</li>
+<li>Klik på <strong>Færdig</strong>.</li>
 </ol>
 <p>Send certifikatet og <code>scurid-ca.pem</code> til ejeren af det modtagende system. Den private nøgle <code>my-system.key</code> bliver der.</p>
 <h2 id="generate-a-key-and-certificate">Generér en nøgle og et certifikat</h2>
 <ol>
-<li>Vælg <strong>Generate key and certificate</strong>.</li>
-<li>Vælg <strong>Valid for</strong>.</li>
-<li>Klik på <strong>Issue certificate</strong>.</li>
-<li>Klik på <strong>Save certificate</strong>, <strong>Save private key</strong> og <strong>Save Scurid CA</strong>.</li>
-<li>Klik på <strong>Done</strong>.</li>
+<li>Vælg <strong>Generér nøgle og certifikat</strong>.</li>
+<li>Vælg <strong>Gyldigt i</strong>.</li>
+<li>Klik på <strong>Udsted certifikat</strong>.</li>
+<li>Klik på <strong>Gem certifikat</strong>, <strong>Gem privat nøgle</strong> og <strong>Gem Scurid CA</strong>.</li>
+<li>Klik på <strong>Færdig</strong>.</li>
 </ol>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -5045,7 +5098,7 @@
 </div>
 <p>Overdrag de tre filer til ejeren af det modtagende system via en sikker kanal.</p>
 <h3 id="what-the-receiving-system-needs">Det skal det modtagende system bruge</h3>
-<p>Skærmbilledet <strong>Certificate issued</strong> viser det hele under <strong>Connect</strong>:</p>
+<p>Skærmbilledet <strong>Certifikat udstedt</strong> viser det hele under <strong>Opret forbindelse</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -5056,15 +5109,15 @@
 <tbody>
 <tr>
 <td>Adresse</td>
-<td><strong>Address</strong> på skærmbilledet og <strong>Customer data address</strong> i <strong>Settings &gt; General</strong>.</td>
+<td><strong>Adresse</strong> på skærmbilledet og <strong>Adresse til kundedata</strong> i <strong>Indstillinger &gt; Generelt</strong>.</td>
 </tr>
 <tr>
 <td>Topic</td>
-<td><strong>Topic</strong> på skærmbilledet, for eksempel <code>scurid/v1/data/&lt;organization&gt;/#</code>.</td>
+<td><strong>Emne</strong> på skærmbilledet, for eksempel <code>scurid/v1/data/&lt;organization&gt;/#</code>.</td>
 </tr>
 <tr>
 <td>Scurid CA-certifikat</td>
-<td><code>scurid-ca.pem</code>. Du kan også hente det i <strong>Settings &gt; General</strong> i rækken <strong>Scurid CA certificate</strong>.</td>
+<td><code>scurid-ca.pem</code>. Du kan også hente det i <strong>Indstillinger &gt; Generelt</strong> i rækken <strong>Scurid CA-certifikat</strong>.</td>
 </tr>
 <tr>
 <td>Klientcertifikat</td>
@@ -5078,17 +5131,17 @@
 </table>
 <p>Fortsæt med <a href="../connect-client/">Forbind en MQTT-klient</a>.</p>
 <h2 id="renew-or-revoke-a-certificate">Forny eller tilbagekald et certifikat</h2>
-<p>Åbn abonnenten fra <strong>Settings &gt; General &gt; Subscribers</strong>. Kortet <strong>Certificate</strong> viser status for det aktuelle certifikat, for eksempel <strong>Valid until</strong> en dato, <strong>Expires in</strong> et antal dage, <strong>Expired</strong> eller <strong>No certificate</strong>.</p>
+<p>Åbn abonnenten fra <strong>Indstillinger &gt; Generelt &gt; Abonnenter</strong>. Kortet <strong>Certifikat</strong> viser status for det aktuelle certifikat, for eksempel <strong>Gyldigt til</strong> en dato, <strong>Udløber om</strong> et antal dage, <strong>Udløbet</strong> eller <strong>Intet certifikat</strong>.</p>
 <p>Sådan fornyer du:</p>
 <ol>
-<li>Klik på <strong>Renew</strong>.</li>
+<li>Klik på <strong>Forny</strong>.</li>
 <li>Upload en ny CSR, eller generér en ny nøgle, som da du udstedte det første certifikat.</li>
-<li>Klik på <strong>Issue certificate</strong>.</li>
+<li>Klik på <strong>Udsted certifikat</strong>.</li>
 </ol>
 <p>Det tidligere certifikat bliver ved med at virke, indtil det udløber, så det modtagende system kan skifte til det nye uden nedetid.</p>
-<p>Hvis du vil tilbagekalde, for eksempel efter at en privat nøgle er gået tabt, skal du forny certifikatet og vælge <strong>Revoke the current certificates now</strong>, inden du klikker på <strong>Issue certificate</strong>. Forbindelser, der bruger et tilbagekaldt certifikat, lukkes med det samme.</p>
+<p>Hvis du vil tilbagekalde, for eksempel efter at en privat nøgle er gået tabt, skal du forny certifikatet og vælge <strong>Tilbagekald de nuværende certifikater nu</strong>, inden du klikker på <strong>Udsted certifikat</strong>. Forbindelser, der bruger et tilbagekaldt certifikat, lukkes med det samme.</p>
 <h2 id="disable-or-delete-a-subscriber">Deaktivér eller slet en abonnent</h2>
-<p>Åbn abonnenten fra <strong>Settings &gt; General &gt; Subscribers</strong>.</p>
+<p>Åbn abonnenten fra <strong>Indstillinger &gt; Generelt &gt; Abonnenter</strong>.</p>
 <table>
 <thead>
 <tr>
@@ -5098,11 +5151,11 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Disable</strong></td>
-<td>Abonnenten afbrydes med det samme og kan ikke forbinde. Dens certifikater forbliver gyldige. Poster bliver ved med at vente på den, op til <a href="../delivery-and-retention/">opbevaringsperioden</a>. Klik på <strong>Enable</strong> for at lade den forbinde igen.</td>
+<td><strong>Deaktiver</strong></td>
+<td>Abonnenten afbrydes med det samme og kan ikke forbinde. Dens certifikater forbliver gyldige. Poster bliver ved med at vente på den, op til <a href="../delivery-and-retention/">opbevaringsperioden</a>. Klik på <strong>Aktivér</strong> for at lade den forbinde igen.</td>
 </tr>
 <tr>
-<td><strong>Delete</strong></td>
+<td><strong>Slet</strong></td>
 <td>Abonnenten og dens leveringsposition fjernes, og dens certifikater holder op med at virke. Dette kan ikke fortrydes.</td>
 </tr>
 </tbody>
@@ -5120,10 +5173,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5148,6 +5206,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         

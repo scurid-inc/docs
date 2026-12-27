@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4742,7 +4744,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4851,23 +4855,52 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="monitor-data-flow">データフローを監視する</h1>
+<p>各エージェントのデータがサーバーとサブスクライバーに届いているかどうか、届いていない場合はどこで滞っているかを確認します。</p>
+<ol>
+<li><strong>デバイスデータを開く.</strong> <strong>データ &gt; デバイスデータ</strong> を開きます。</li>
+<li><strong>データフローを開く.</strong> <strong>データフロー</strong> タブを選択します。</li>
+<li><strong>エージェントで絞り込む.</strong> 1 つのエージェントだけを表示するには、<strong>エージェント</strong> で選択します。デフォルトは <strong>すべてのエージェント</strong> です。</li>
+<li><strong>ストリームを開く.</strong> ストリームをクリックすると、エージェントから各サブスクライバーまでのレコードをたどれます。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 0}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 0, "hl": 3}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 3},
+    {"t": "select", "label": "エージェント", "value": "すべてのエージェント", "hl": true},
+    {"t": "text", "text": "ストリーム", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "正常に流れています"},
+      {"label": "Inspection arm · my_sensor v1", "value": "アイドル"}]}]},
+  {"nav": "Device Data", "title": "デバイスデータ", "body": [
+    {"t": "tabs", "items": ["映像バッチ", "データベースエントリ", "MQTT配信", "データフロー"], "on": 3},
+    {"t": "select", "label": "エージェント", "value": "すべてのエージェント"},
+    {"t": "text", "text": "ストリーム", "muted": true},
+    {"t": "rows", "items": [
+      {"label": "Line 01 Rover · my_sensor v1", "value": "正常に流れています", "hl": true},
+      {"label": "Inspection arm · my_sensor v1", "value": "アイドル"}]}]}
+]}
+</script>
+
 <div class="admonition warning">
 <p class="admonition-title">ベータ</p>
 <p>v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。</p>
 </div>
-<p>各エージェントのデータがサーバーとサブスクライバーに届いているかどうか、届いていない場合はどこで滞っているかを確認します。</p>
 <p>データフローは、送信先が MQTT のエージェントを対象とします。<strong>ストリーム</strong>とは、1 つのエージェントが、データ構造の 1 つのバージョンについて送信するレコードのことです。データをデータベースに保存するエージェントについては、<a href="../view-device-data/">保存されたデータを表示する</a>を参照してください。</p>
 <h2 id="open-data-flow">Data flow を開く</h2>
 <p>管理者である必要があります。</p>
-<ol>
-<li><strong>Data &gt; Device Data</strong> を開きます。</li>
-<li><strong>Data flow</strong> タブを選択します。</li>
-<li>1 つのエージェントだけを表示するには、<strong>Agent</strong> で選択します。デフォルトは <strong>All agents</strong> です。</li>
-</ol>
+<p>手順は、このページ上部のガイドにあります。</p>
 <p>ビューは、開いている間自動的に更新されます。上部のタイルには、表示中のストリームの概要が示されます。</p>
 <table>
 <thead>
@@ -4878,25 +4911,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Streams</strong></td>
+<td><strong>ストリーム</strong></td>
 <td>ストリームの数と、そのうち流れているもの、バッファリング中のもの、アイドル状態のものの数。</td>
 </tr>
 <tr>
-<td><strong>Need attention</strong></td>
+<td><strong>要対応</strong></td>
 <td>対処が必要な状態のストリーム: 停滞、アウトボックスがいっぱい、拒否、遅延、オフライン、期限切れ間近。</td>
 </tr>
 <tr>
-<td><strong>Stored · 24 h</strong></td>
+<td><strong>保存済み · 24時間</strong></td>
 <td>過去 24 時間にサーバーが保存したレコード数とペイロードのバイト数。</td>
 </tr>
 <tr>
-<td><strong>Waiting on agents</strong></td>
+<td><strong>エージェントで待機中</strong></td>
 <td>エージェントのアウトボックスにあり、サーバーがまだ確認していないレコード。</td>
 </tr>
 </tbody>
 </table>
 <h2 id="stream-states">ストリームの状態</h2>
-<p><strong>Streams</strong> リストの各ストリームには、状態が 1 つあります。複数の状態が当てはまる場合、App はこの表で最初に該当するものを表示します。</p>
+<p><strong>ストリーム</strong> リストの各ストリームには、状態が 1 つあります。複数の状態が当てはまる場合、App はこの表で最初に該当するものを表示します。</p>
 <table>
 <thead>
 <tr>
@@ -4907,47 +4940,47 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Outbox full</strong></td>
+<td><strong>アウトボックスが満杯</strong></td>
 <td>エージェントのアウトボックスの使用率が 95% 以上です。エージェントはデバイスからの新しいデータを拒否します。</td>
 <td>エージェントが未送信分をアップロードできるように、サーバーへの接続を復旧します。</td>
 </tr>
 <tr>
-<td><strong>Stalled at agent</strong></td>
+<td><strong>エージェントで停滞</strong></td>
 <td>レコードがエージェント上で待機していて、サーバーが 5 分間 1 つも確認していないか、レコードが待機したままエージェントからの報告が止まりました。</td>
 <td>エージェントが実行中で、サーバーに到達できることを確認します。</td>
 </tr>
 <tr>
-<td><strong>Rejecting</strong></td>
+<td><strong>拒否中</strong></td>
 <td>過去 5 分間にレコードが拒否されました。サーバーによる拒否 (署名、データ構造、または署名が必須なのに署名なし) か、行がデータ構造に適合しないことによるエージェントの拒否です。</td>
-<td>デバイスが送信する内容を、エージェントの<a href="../schemas/">データ構造</a>および <strong>Sign records</strong> の設定と比較します。</td>
+<td>デバイスが送信する内容を、エージェントの<a href="../schemas/">データ構造</a>および <strong>レコードに署名する</strong> の設定と比較します。</td>
 </tr>
 <tr>
-<td><strong>Retention at risk</strong></td>
+<td><strong>保持期限切れの恐れ</strong></td>
 <td>サブスクライバーの最も古い待機中レコードが、保持期間の 80% を経過しました。サブスクライバーが追いつかなければ、未読のまま期限切れになります。</td>
 <td>サブスクライバーをオンラインに戻すか、新しいレコードについて<a href="../mqtt/delivery-and-retention/#set-the-retention-period">保持期間を延長</a>します。</td>
 </tr>
 <tr>
-<td><strong>Subscriber offline</strong></td>
+<td><strong>サブスクライバーがオフライン</strong></td>
 <td>サブスクライバーが切断されていて、レコードがそのサブスクライバーを待っています。</td>
 <td>サブスクライバーの MQTT クライアントを再接続します。</td>
 </tr>
 <tr>
-<td><strong>Subscriber lagging</strong></td>
+<td><strong>サブスクライバー遅延</strong></td>
 <td>接続中のサブスクライバーが 5 分を超えて遅れています。</td>
 <td>クライアントがメッセージに確認応答を返し、流量に追いついていることを確認します。</td>
 </tr>
 <tr>
-<td><strong>Buffering on agent</strong></td>
+<td><strong>エージェントでバッファ中</strong></td>
 <td>レコードがエージェントのアウトボックスで待機していて、アップロードが進行しています。</td>
 <td>対処は不要です。障害の後では正常な状態です。</td>
 </tr>
 <tr>
-<td><strong>Flowing</strong></td>
+<td><strong>正常に流れています</strong></td>
 <td>過去 5 分間にレコードが到着し、上記のいずれにも該当しません。</td>
 <td>対処は不要です。</td>
 </tr>
 <tr>
-<td><strong>Idle</strong></td>
+<td><strong>アイドル</strong></td>
 <td>待機中のレコードがなく、5 分間何も到着していません。</td>
 <td>データが届くはずの場合を除き、対処は不要です。</td>
 </tr>
@@ -4965,24 +4998,24 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Agent</strong></td>
+<td><strong>エージェント</strong></td>
 <td>エージェントのアウトボックスで待機中のレコード、最も古いレコードの経過時間、アウトボックスの使用率。アウトボックスを報告しないエージェントの場合は <em>no report from this agent</em> と表示されます。</td>
 </tr>
 <tr>
-<td><strong>Server</strong></td>
+<td><strong>サーバー</strong></td>
 <td>過去 5 分間の 1 秒あたりの保存レコード数、過去 24 時間に保存されたレコード数、拒否されたレコード数。</td>
 </tr>
 <tr>
-<td><strong>Data log</strong></td>
+<td><strong>データログ</strong></td>
 <td>サーバーがサブスクライバー向けに現在保持しているレコード、最も古いレコードの経過時間、保持期間。</td>
 </tr>
 <tr>
-<td><strong>Subscribers</strong></td>
+<td><strong>サブスクライバー</strong></td>
 <td>このエージェントのサブスクライバーの数と、そのうち最新の状態のもの、オフラインのものの数。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Subscribers</strong> カードには、ストリームの各サブスクライバーがバッジ付きで一覧表示されます。</p>
+<p><strong>サブスクライバー</strong> カードには、ストリームの各サブスクライバーがバッジ付きで一覧表示されます。</p>
 <table>
 <thead>
 <tr>
@@ -4992,27 +5025,27 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Up to date</strong></td>
+<td><strong>最新</strong></td>
 <td>接続中で、保存されたすべてのレコードに確認応答を返しています。</td>
 </tr>
 <tr>
-<td><strong>Behind</strong></td>
+<td><strong>遅延</strong></td>
 <td>接続中で、まだ確認応答を返していないレコードがあります。行には、その件数と、最も古いレコードの期限切れ時刻が表示されます。</td>
 </tr>
 <tr>
-<td><strong>Offline</strong></td>
+<td><strong>オフライン</strong></td>
 <td>接続されていません。</td>
 </tr>
 </tbody>
 </table>
 <p>各行には、サブスクライバーが確認応答を返した最大の <code>seq</code>、配信レート、確認応答がなかったために再送されたレコードの数も表示されます。</p>
-<p><strong>Records stored</strong> チャートには、過去 <strong>2 days</strong>、<strong>7 days</strong>、または <strong>30 days</strong> に保存されたレコードが表示されます。その下には、過去 24 時間の合計として、保存されたレコード、拒否されたレコード、2 回送信されたレコードの数が表示されます。2 回送信されたレコードとは、再接続後にエージェントが再度アップロードした重複レコードのことです。サーバーはこれらを破棄します。</p>
+<p><strong>保存されたレコード</strong> チャートには、過去 <strong>2日</strong>、<strong>7日</strong>、または <strong>30日</strong> に保存されたレコードが表示されます。その下には、過去 24 時間の合計として、保存されたレコード、拒否されたレコード、2 回送信されたレコードの数が表示されます。2 回送信されたレコードとは、再接続後にエージェントが再度アップロードした重複レコードのことです。サーバーはこれらを破棄します。</p>
 <h2 id="subscriber-delivery">サブスクライバーへの配信</h2>
-<p><strong>MQTT delivery</strong> タブには、同じデータがサブスクライバーの視点で表示されます。</p>
+<p><strong>MQTT配信</strong> タブには、同じデータがサブスクライバーの視点で表示されます。</p>
 <ol>
-<li><strong>Data &gt; Device Data</strong> を開きます。</li>
-<li><strong>MQTT delivery</strong> タブを選択します。</li>
-<li><strong>Subscriber</strong> でサブスクライバーを選択します。</li>
+<li><strong>データ &gt; デバイスデータ</strong> を開きます。</li>
+<li><strong>MQTT配信</strong> タブを選択します。</li>
+<li><strong>サブスクライバー</strong> でサブスクライバーを選択します。</li>
 </ol>
 <p>ヘッダーには、サブスクライバーが接続中かどうかと証明書の状態が表示され、接続中のサブスクライバーについてはアドレスと MQTT バージョンも表示されます。</p>
 <table>
@@ -5024,28 +5057,28 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Last delivered</strong></td>
+<td><strong>最終配信</strong></td>
 <td>サブスクライバーが最後にレコードに確認応答を返した日時。</td>
 </tr>
 <tr>
-<td><strong>Waiting</strong></td>
+<td><strong>待機中</strong></td>
 <td>サブスクライバー向けに保存され、まだ確認応答が返されていないレコード。</td>
 </tr>
 <tr>
-<td><strong>Today</strong></td>
+<td><strong>今日</strong></td>
 <td>UTC の午前 0 時以降に確認応答が返されたレコード数とペイロードのバイト数。</td>
 </tr>
 <tr>
-<td><strong>Rate</strong></td>
+<td><strong>レート</strong></td>
 <td>過去 5 分間の 1 秒あたりのレコード数。</td>
 </tr>
 <tr>
-<td><strong>Skipped</strong></td>
+<td><strong>スキップ</strong></td>
 <td>先に期限切れになったか、アップロード時に拒否されたために、サブスクライバーが受信しなかったレコード。サーバーの起動以降の数です。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Recent data</strong> には、サブスクライバーのエージェントの最新レコードが新しい順に一覧表示されます。各レコードには、取得時刻、エージェント、データ構造、<code>seq</code>、ペイロードと、2 つのバッジが表示されます。</p>
+<p><strong>最近のデータ</strong> には、サブスクライバーのエージェントの最新レコードが新しい順に一覧表示されます。各レコードには、取得時刻、エージェント、データ構造、<code>seq</code>、ペイロードと、2 つのバッジが表示されます。</p>
 <table>
 <thead>
 <tr>
@@ -5055,21 +5088,21 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Verified</strong>、<strong>Unsigned</strong>、または <strong>Signature invalid</strong></td>
+<td><strong>検証済み</strong>、<strong>署名なし</strong>、または <strong>署名が無効</strong></td>
 <td>レコードの署名をチェックした結果。</td>
 </tr>
 <tr>
-<td><strong>Delivered</strong> または <strong>Waiting</strong></td>
+<td><strong>配信済み</strong> または <strong>待機中</strong></td>
 <td>サブスクライバーがレコードに確認応答を返したかどうか。</td>
 </tr>
 </tbody>
 </table>
 <p>レコードをクリックすると、ペイロード全体とトピックを確認できます。</p>
 <h2 id="one-agents-delivery">1 つのエージェントの配信</h2>
-<p>データの送信先が MQTT のエージェントでは、エージェントの <strong>Overview</strong> タブで、デバイスから各サブスクライバーまでのレコードの流れを確認できます。このタブでは、サブスクライバーは <strong>Customer systems</strong> と表示されます。</p>
+<p>データの送信先が MQTT のエージェントでは、エージェントの <strong>概要</strong> タブで、デバイスから各サブスクライバーまでのレコードの流れを確認できます。このタブでは、サブスクライバーは <strong>顧客システム</strong> と表示されます。</p>
 <ol>
-<li><strong>Devices &gt; Agents</strong> を開き、エージェントを選択します。</li>
-<li><strong>Overview</strong> タブを選択します。</li>
+<li><strong>デバイス &gt; エージェント</strong> を開き、エージェントを選択します。</li>
+<li><strong>概要</strong> タブを選択します。</li>
 </ol>
 <p>タブは、開いている間 10 秒ごとに更新されます。次の 3 つの表示のいずれかになります。</p>
 <table>
@@ -5082,25 +5115,25 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Data is flowing.</strong> または <strong>Online, no new data.</strong></td>
+<td><strong>データが流れています。</strong> または <strong>オンラインですが、新しいデータはありません。</strong></td>
 <td>エージェントがオンラインである。サーバーが直近 1 分以内にそのエージェントのレコードを保存したか、エージェントが直近 90 秒以内にアウトボックスを報告した。</td>
-<td><strong>Now</strong> (1 秒あたりに保存されたレコード数)、<strong>Delivered today</strong>、<strong>Waiting</strong> (エージェント上とサーバー上のレコードの合計)。その下に、エージェントからサーバーを経て各サブスクライバーに至る経路、<strong>Streams</strong> の一覧、<strong>Stored · last 24 hours</strong>。</td>
+<td><strong>現在</strong> (1 秒あたりに保存されたレコード数)、<strong>本日の配信</strong>、<strong>待機中</strong> (エージェント上とサーバー上のレコードの合計)。その下に、エージェントからサーバーを経て各サブスクライバーに至る経路、<strong>ストリーム</strong> の一覧、<strong>保存 · 過去24時間</strong>。</td>
 </tr>
 <tr>
-<td><em>N</em> <strong>records not yet delivered.</strong></td>
+<td><strong><em>N</em>件のレコードが未配信です。</strong></td>
 <td>エージェントがオフラインで、エージェント上またはサーバー上でレコードが待機している。</td>
-<td><strong>On the device</strong> と <strong>On the server</strong> (それぞれの場所で待機しているレコード)、<strong>Expires</strong> (最初の待機レコードが期限切れになるまでの時間)。その下に、エージェントと各サブスクライバーについて、レコードが待機している場所。</td>
+<td><strong>デバイス上</strong> と <strong>サーバー上</strong> (それぞれの場所で待機しているレコード)、<strong>有効期限</strong> (最初の待機レコードが期限切れになるまでの時間)。その下に、エージェントと各サブスクライバーについて、レコードが待機している場所。</td>
 </tr>
 <tr>
-<td><strong>All caught up.</strong></td>
+<td><strong>すべて配信済みです。</strong></td>
 <td>エージェントがオフラインで、待機しているレコードがない。</td>
-<td><strong>Stored · last 24 hours</strong>、<strong>Last record stored</strong>、<strong>Customer systems</strong>、<strong>Kept for customers</strong> (保持期間)。</td>
+<td><strong>保存 · 過去24時間</strong>、<strong>最後に保存されたレコード</strong>、<strong>顧客システム</strong>、<strong>顧客向け保持期間</strong> (保持期間)。</td>
 </tr>
 </tbody>
 </table>
-<p>オフライン時の 2 つの表示には、失われた (<strong>lost</strong>) レコードの数も表示されます。レコードが失われるのは、サーバーが確認する前にエージェントが破棄したとき、アウトボックスがいっぱいでエージェントが拒否したとき、または先に期限切れになったかアップロード時にサーバーが拒否したためにサブスクライバーが受信できなくなったときです。</p>
+<p>オフライン時の 2 つの表示には、失われた (<strong>損失</strong>) レコードの数も表示されます。レコードが失われるのは、サーバーが確認する前にエージェントが破棄したとき、アウトボックスがいっぱいでエージェントが拒否したとき、または先に期限切れになったかアップロード時にサーバーが拒否したためにサブスクライバーが受信できなくなったときです。</p>
 <h2 id="alerts">アラート</h2>
-<p>サーバーは、ストリームが次のいずれかの状態になるとアラートを発行し、その状態が解消されるとアラートを解除します。それぞれの変化は、Scurid App に通知として 1 回表示されます。通知のソースは <strong>Device Data</strong> です。</p>
+<p>サーバーは、ストリームが次のいずれかの状態になるとアラートを発行し、その状態が解消されるとアラートを解除します。それぞれの変化は、Scurid App に通知として 1 回表示されます。通知のソースは <strong>デバイスデータ</strong> です。</p>
 <table>
 <thead>
 <tr>
@@ -5137,7 +5170,7 @@
 </tr>
 </tbody>
 </table>
-<p>切断されたサブスクライバーは、ビューでは <strong>Subscriber offline</strong> と表示されますが、それ自体では通知を発行しません。切断されたままの場合は、データが失われる前に <em>records expire unread</em> の通知が届きます。</p>
+<p>切断されたサブスクライバーは、ビューでは <strong>サブスクライバーがオフライン</strong> と表示されますが、それ自体では通知を発行しません。切断されたままの場合は、データが失われる前に <em>records expire unread</em> の通知が届きます。</p>
 <p><a href="../../operations/notifications/">通知</a>を参照してください。</p>
 <h2 id="prometheus-metrics">Prometheus メトリクス</h2>
 <p>サーバーは、次のメトリクスを <code>/metrics</code> エンドポイントで公開します。スクレイプの方法については、<a href="../../monitoring/">サーバーメトリクス</a>を参照してください。</p>
@@ -5214,10 +5247,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5242,6 +5280,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4753,7 +4755,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4873,11 +4877,33 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="choose-where-device-data-goes">データの保存先を選ぶ</h1>
-<p>各エージェントは、SQL データベース、NoSQL データベース、MQTT サブスクライバーのいずれか 1 つの送信先にデータを送信します。送信先は Scurid App でエージェントごとに設定します。</p>
+<p>エージェントのデータの送信先を、SQL データベース、NoSQL データベース、MQTT サブスクライバーのいずれかに設定します。</p>
+<ol>
+<li><strong>エージェントを開く.</strong> <strong>デバイス &gt; エージェント</strong> を開き、エージェントを選択します。</li>
+<li><strong>データストレージを開く.</strong> <strong>データストレージ</strong> タブを開きます。</li>
+<li><strong>送信先を選ぶ.</strong> <strong>データの送信先</strong> で、<strong>SQL</strong>、<strong>NoSQL</strong>、<strong>MQTT</strong> のいずれかを選択します。</li>
+<li><strong>フィールドを入力.</strong> 選択した送信先に応じてフィールドを入力します。<strong>MQTT</strong> の場合は、<strong>データスキーマテンプレート</strong> とその <strong>バージョン</strong> を選択します。</li>
+<li><strong>保存する.</strong> <strong>更新</strong> をクリックします。</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [{"t": "chips", "items": ["承認済み   3", "保留中   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル", "コンテキスト", "データストレージ"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル", "コンテキスト", "データストレージ"], "on": 5}, {"t": "text", "text": "データの送信先"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "tabs", "items": ["概要", "一般情報", "ログ", "ファイル", "コンテキスト", "データストレージ"], "on": 5}, {"t": "text", "text": "データの送信先"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "データスキーマテンプレート", "value": "my_sensor", "hl": true}, {"t": "select", "label": "バージョン", "value": "v1 · 最新"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "承認済み", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "データスキーマテンプレート", "value": "my_sensor"}, {"t": "switch", "label": "レコードに署名する", "on": true}, {"t": "buttons", "items": [{"label": "更新", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+<p>送信先は Scurid App でエージェントごとに設定します。</p>
 <h2 id="destinations-at-a-glance">送信先の概要</h2>
 <table>
 <thead>
@@ -4919,12 +4945,12 @@
 <h2 id="configure-storage-on-the-server">サーバーでストレージを設定する</h2>
 <p>データベースを送信先にするには、まずそのデータベースへの接続が必要です。MQTT にはストレージの設定は不要です。</p>
 <ol>
-<li><strong>Settings &gt; Storage</strong> を開きます。</li>
-<li>使用するデータベースのカードで、<strong>Self-hosted</strong> または <strong>Cloud-hosted</strong> をクリックします。</li>
+<li><strong>設定 &gt; ストレージ</strong> を開きます。</li>
+<li>使用するデータベースのカードで、<strong>セルフホスト</strong> または <strong>クラウドホスト</strong> をクリックします。</li>
 <li>以下の説明に従って接続情報を入力します。</li>
 </ol>
 <h2 id="cockroachdb">CockroachDB</h2>
-<p><strong>CockroachDB</strong> カードで <strong>Self-hosted</strong> をクリックし、次の項目を入力します。</p>
+<p><strong>CockroachDB</strong> カードで <strong>セルフホスト</strong> をクリックし、次の項目を入力します。</p>
 <table>
 <thead>
 <tr>
@@ -4934,30 +4960,30 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>データベース名</strong></td>
 <td>デバイスデータを保存するデータベース。</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>データベース URL</strong></td>
 <td>データベースのアドレス。</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>ユーザー名</strong></td>
 <td>データベースのユーザー。</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>パスワード</strong></td>
 <td>そのユーザーのパスワード。</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>エイリアス/名前</strong></td>
 <td>App でこの接続に付ける名前。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Save</strong> をクリックします。</p>
+<p><strong>保存</strong> をクリックします。</p>
 <h2 id="mongodb">MongoDB</h2>
-<p><strong>MongoDB</strong> カードで <strong>Self-hosted</strong> をクリックし、次の項目を入力します。</p>
+<p><strong>MongoDB</strong> カードで <strong>セルフホスト</strong> をクリックし、次の項目を入力します。</p>
 <table>
 <thead>
 <tr>
@@ -4967,43 +4993,43 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database Name</strong></td>
+<td><strong>データベース名</strong></td>
 <td>デバイスデータを保存するデータベース。</td>
 </tr>
 <tr>
-<td><strong>Database Url</strong></td>
+<td><strong>データベース URL</strong></td>
 <td>データベースのアドレス。</td>
 </tr>
 <tr>
-<td><strong>Username</strong></td>
+<td><strong>ユーザー名</strong></td>
 <td>データベースのユーザー。</td>
 </tr>
 <tr>
-<td><strong>Password</strong></td>
+<td><strong>パスワード</strong></td>
 <td>そのユーザーのパスワード。</td>
 </tr>
 <tr>
-<td><strong>Alias/Name</strong></td>
+<td><strong>エイリアス/名前</strong></td>
 <td>App でこの接続に付ける名前。</td>
 </tr>
 <tr>
-<td><strong>Max Pool Size</strong></td>
+<td><strong>最大プールサイズ</strong></td>
 <td>サーバーが開く接続の最大数。</td>
 </tr>
 <tr>
-<td><strong>ConnectTimeout (ms)</strong></td>
+<td><strong>接続タイムアウト (ms)</strong></td>
 <td>サーバーが接続を待つ時間 (ミリ秒)。</td>
 </tr>
 <tr>
-<td><strong>Auth Source</strong></td>
+<td><strong>認証ソース</strong></td>
 <td>ユーザーを保持するデータベース。例: <code>admin</code>。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Save</strong> をクリックします。</p>
+<p><strong>保存</strong> をクリックします。</p>
 <h2 id="influxdb">InfluxDB</h2>
 <p>InfluxDB の接続は、名前付きの構成として管理されます。エージェントには 1 つの構成を割り当てます。</p>
-<p><strong>InfluxDB</strong> カードで <strong>Self-hosted</strong> をクリックし、<strong>Create new configuration</strong> を選択して、次の項目を入力します。</p>
+<p><strong>InfluxDB</strong> カードで <strong>セルフホスト</strong> をクリックし、<strong>新しい設定を作成</strong> を選択して、次の項目を入力します。</p>
 <table>
 <thead>
 <tr>
@@ -5013,45 +5039,41 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Database URL</strong></td>
+<td><strong>データベース URL</strong></td>
 <td>InfluxDB サーバーのアドレス。</td>
 </tr>
 <tr>
-<td><strong>Server Token</strong></td>
+<td><strong>サーバートークン</strong></td>
 <td>InfluxDB の API トークン。</td>
 </tr>
 <tr>
-<td><strong>Config Name</strong></td>
+<td><strong>設定名</strong></td>
 <td>この構成の名前。名前は一意です。</td>
 </tr>
 <tr>
-<td><strong>Bucket Name</strong></td>
+<td><strong>バケット名</strong></td>
 <td>書き込み先のバケット。</td>
 </tr>
 <tr>
-<td><strong>Organization</strong></td>
+<td><strong>組織</strong></td>
 <td>InfluxDB の組織。</td>
 </tr>
 <tr>
-<td><strong>Retention Period Hours</strong></td>
+<td><strong>保持期間（時間）</strong></td>
 <td>InfluxDB がデータを保持する時間 (時間単位)。</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Add configuration</strong> をクリックします。</p>
+<p><strong>設定を追加</strong> をクリックします。</p>
 <h2 id="cloud-hosted-databases">クラウドホスト型データベース</h2>
 <div class="admonition note">
 <p class="admonition-title">ドラフト</p>
 <p>このセクションは現在作成中です。</p>
 </div>
 <h2 id="set-the-destination-for-an-agent">エージェントの送信先を設定する</h2>
-<ol>
-<li>エージェントのデータの<a href="../schemas/">データ構造を定義</a>します。InfluxDB ではデータ構造を使用しません。</li>
-<li><strong>Devices &gt; Agents</strong> を開き、エージェントを選択します。</li>
-<li><strong>Data Storage</strong> タブを開きます。</li>
-<li><strong>Data Destination</strong> で、<strong>SQL</strong>、<strong>NoSQL</strong>、<strong>MQTT</strong> のいずれかを選択します。</li>
-<li>
-<p>選択した送信先に応じてフィールドを入力します。</p>
+<p>手順は、このページ上部のガイドにあります。</p>
+<p>送信先を設定する前に、エージェントのデータの<a href="../schemas/">データ構造を定義</a>します。InfluxDB ではデータ構造を使用しません。</p>
+<p>入力するフィールドは、選択した送信先によって異なります。</p>
 <table>
 <thead>
 <tr>
@@ -5062,32 +5084,27 @@
 <tbody>
 <tr>
 <td><strong>SQL</strong></td>
-<td><strong>Database Name</strong>: CockroachDB。<strong>Hosted Location</strong>: <strong>Cloud</strong> または <strong>On Premise</strong>。<strong>Data Schema Template</strong>: 構造を 1 つ。<strong>Data Storage Name</strong>: テーブル名。</td>
+<td><strong>データベース名</strong>: CockroachDB。<strong>ホスティング場所</strong>: <strong>クラウド</strong> または <strong>オンプレミス</strong>。<strong>データスキーマテンプレート</strong>: 構造を 1 つ。<strong>データストレージ名</strong>: テーブル名。</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>、MongoDB</td>
-<td><strong>Database Name</strong>: MongoDB。<strong>Data Schema Template</strong>: 構造を 1 つ以上。<strong>Data Storage Name</strong>: 1 つ以上の名前 (カンマ区切り)。</td>
+<td><strong>データベース名</strong>: MongoDB。<strong>データスキーマテンプレート</strong>: 構造を 1 つ以上。<strong>データストレージ名</strong>: 1 つ以上の名前 (カンマ区切り)。</td>
 </tr>
 <tr>
 <td><strong>NoSQL</strong>、InfluxDB</td>
-<td><strong>Database Name</strong>: InfluxDB。<strong>Configuration Name</strong>: 書き込み先の InfluxDB 構成。</td>
+<td><strong>データベース名</strong>: InfluxDB。<strong>構成名</strong>: 書き込み先の InfluxDB 構成。</td>
 </tr>
 <tr>
 <td><strong>MQTT</strong></td>
-<td><strong>Data Schema Template</strong>: 構造 1 つとその <strong>Version</strong>。<strong>Sign records</strong>: デフォルトでオン。</td>
+<td><strong>データスキーマテンプレート</strong>: 構造 1 つとその <strong>バージョン</strong>。<strong>レコードに署名する</strong>: デフォルトでオン。</td>
 </tr>
 </tbody>
 </table>
-</li>
-<li>
-<p><strong>Update</strong> をクリックします。</p>
-</li>
-</ol>
-<p><strong>Data Storage Name</strong> には、英字、数字、<code>_</code> を使用できます。</p>
-<p>送信先がデータベースの場合、<strong>Update</strong> をクリックした後は設定を変更できません。MQTT の場合は、後から別の構造やバージョンを選択したり、<strong>Sign records</strong> をオンまたはオフに切り替えたりできます。エージェントは再起動なしで変更を反映します。</p>
+<p><strong>データストレージ名</strong> には、英字、数字、<code>_</code> を使用できます。</p>
+<p>送信先がデータベースの場合、<strong>更新</strong> をクリックした後は設定を変更できません。MQTT の場合は、後から別の構造やバージョンを選択したり、<strong>レコードに署名する</strong> をオンまたはオフに切り替えたりできます。エージェントは再起動なしで変更を反映します。</p>
 <p>エージェントを MQTT に設定したら、そのデータを受信するために<a href="../mqtt/add-subscriber/">サブスクライバーを追加</a>します。</p>
 <h2 id="signed-and-unsigned-records">署名付きレコードと署名なしレコード</h2>
-<p><strong>MQTT。</strong> <strong>Sign records</strong> がオンの場合、エージェントは自身の DID のキーですべてのレコードに署名し、サブスクライバーは<a href="../mqtt/verify-signatures/">署名を検証</a>できます。サーバーは、そのエージェントからの署名なしレコードを拒否します。署名なしでレコードを配信するには、スイッチをオフにします。その場合もレコードにはペイロードのダイジェスト、シーケンス番号、取得時刻が含まれますが、どのデバイスが送信したかは証明されません。</p>
+<p><strong>MQTT。</strong> <strong>レコードに署名する</strong> がオンの場合、エージェントは自身の DID のキーですべてのレコードに署名し、サブスクライバーは<a href="../mqtt/verify-signatures/">署名を検証</a>できます。サーバーは、そのエージェントからの署名なしレコードを拒否します。署名なしでレコードを配信するには、スイッチをオフにします。その場合もレコードにはペイロードのダイジェスト、シーケンス番号、取得時刻が含まれますが、どのデバイスが送信したかは証明されません。</p>
 <p><strong>データベース。</strong> エージェントはすべての行に署名します。サーバーは行を保存するときに署名をチェックします。ただし、InfluxDB に保存する行はチェックしません。署名を検証できない行は保存され、無効なエントリとしてカウントされて、App ログに報告されます (エージェントごとに 1 日 1 回まで)。<a href="../view-device-data/">保存されたデータを表示する</a>を参照してください。このような行を拒否するには、<code>-data-reject-invalid-signatures</code> を指定してサーバーを起動します。<a href="../../server/flags/">サーバーフラグ</a>を参照してください。</p>
 
 
@@ -5096,10 +5113,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5124,6 +5146,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="フッター" >
         

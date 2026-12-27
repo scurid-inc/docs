@@ -498,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2521,6 +2523,28 @@
     <span class="md-ellipsis">
       
         Ved stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Når forbindelsen mislykkes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Før du opretter forbindelse
       
     </span>
   </a>
@@ -4790,7 +4814,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4836,6 +4862,28 @@
     <span class="md-ellipsis">
       
         Ved stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#when-the-connection-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Når forbindelsen mislykkes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-connect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Før du opretter forbindelse
       
     </span>
   </a>
@@ -4933,10 +4981,57 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
+
+<div class="sg">
 <h1 id="ssh-feature-in-scurid">SSH-funktionen i Scurid</h1>
+<p>Åbn en SSH-terminal på en enhed fra dens agentside i Scurid App.</p>
+<ol>
+<li><strong>Åbn agenten.</strong> Åbn en godkendt agent i <strong>Agenter</strong>. Kontrollér, at den er online: Agentsiden viser, hvornår den sidst var forbundet.</li>
+<li><strong>Start SSH.</strong> Klik på SSH-ikonet i agentens sidehoved. App'en starter SSH-forbindelsen og åbner en dialogboks, der viser den aktuelle tilstand.</li>
+<li><strong>Brug terminalen.</strong> Når tilstanden er <strong>Forbundet</strong>, åbnes terminalen i dialogboksen.</li>
+<li><strong>Skjul dialogboksen.</strong> Klik på <strong>Skjul</strong> for at lukke dialogboksen og beholde SSH-forbindelsen. Klik på SSH-ikonet for at åbne terminalen igen.</li>
+<li><strong>Afbryd forbindelsen.</strong> Klik på <strong>Afbryd</strong> for at lukke SSH-forbindelsen.</li>
+</ol>
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Ikke forbundet", "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 0}]},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Forbundet"}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "SSH-terminal - Line 01 Rover   ·   Skriftstørrelse: 16", "muted": true},
+     {"t": "text", "text": "Åbner terminal...", "mono": true, "hl": true}],
+    "actions": [{"label": "Skjul"}, {"label": "Tjek status"}, {"label": "Afbryd"}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Forbundet"}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "Åbner terminal...", "mono": true},
+     {"t": "text", "text": "Skjul bevarer forbindelsen. Afbryd lukker den.", "muted": true}],
+    "actions": [{"label": "Skjul", "hl": true}, {"label": "Tjek status"}, {"label": "Afbryd"}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Forbundet"}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Logge", "Filer"], "on": 0}],
+   "dialog": {"title": "SSH · Line 01 Rover", "body": [
+     {"t": "text", "text": "Åbner terminal...", "mono": true},
+     {"t": "text", "text": "Skjul bevarer forbindelsen. Afbryd lukker den.", "muted": true}],
+    "actions": [{"label": "Skjul"}, {"label": "Tjek status"}, {"label": "Afbryd", "hl": true}]}}
+]}
+</script>
+
 <p>Scurid har en indbygget SSH-funktion, der kan startes direkte fra agenten. Funktionen er en integreret del af Scurid og afhænger ikke af tredjepartsintegrationer, hvilket giver en sikker og enkel oplevelse.</p>
 <div class="admonition info">
 <p class="admonition-title">Oplysninger om forbindelse og autentificering</p>
@@ -4947,30 +5042,72 @@
 </ul>
 </div>
 <h2 id="ssh-state-flow">SSH-tilstandsforløb</h2>
-<p>Når SSH anmodes om eller stoppes, gennemløber forbindelsen følgende tilstande:</p>
+<p>SSH-dialogboksen og etiketten ved siden af SSH-ikonet viser SSH-forbindelsens tilstand.</p>
 <h3 id="when-started">Ved start</h3>
-<ul>
-<li><strong>Requested</strong>: Angiver, at agenten har modtaget en anmodning om at starte en SSH-forbindelse.</li>
-<li><strong>Starting</strong>: Scurid Server og agenten begynder at forhandle om porten og opsætte reverse SSH.</li>
-<li><strong>Tunnel ready</strong>: Forhandlingerne er afsluttet, og SSH-forbindelsen er oprettet.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Tilstand</th>
+<th>Betydning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kontrollerer status</strong></td>
+<td>App'en kontrollerer den aktuelle tunnel, før den opretter forbindelse.</td>
+</tr>
+<tr>
+<td><strong>Anmoder om SSH</strong></td>
+<td>App'en anmoder Scurid Server om en tunnel.</td>
+</tr>
+<tr>
+<td><strong>Venter på agent</strong></td>
+<td>App'en venter på, at agenten åbner sin tunnel.</td>
+</tr>
+<tr>
+<td><strong>Opretter forbindelse</strong></td>
+<td>App'en opretter forbindelse til SSH-gatewayen.</td>
+</tr>
+<tr>
+<td><strong>Godkender</strong></td>
+<td>SSH-forbindelsen bliver autentificeret.</td>
+</tr>
+<tr>
+<td><strong>Åbner terminal</strong></td>
+<td>Terminalens shell bliver åbnet.</td>
+</tr>
+<tr>
+<td><strong>Forbundet</strong></td>
+<td>Terminalen er åben.</td>
+</tr>
+</tbody>
+</table>
+<p>Mens App'en opretter forbindelse, viser dialogboksen tilstanden og det antal sekunder, den har varet.</p>
 <h3 id="when-stopping">Ved stop</h3>
 <ul>
-<li><strong>Closing</strong>: Når brugeren anmoder om at lukke SSH-forbindelsen, sætter interne workflows og tilstandsopdateringer nedlukningen i gang.</li>
-<li><strong>Disconnected</strong>: SSH-forbindelsen er helt lukket.</li>
+<li><strong>Afbryder forbindelse</strong>: App'en venter på, at Scurid Server bekræfter afbrydelsen.</li>
+<li><strong>Afbrudt</strong>: SSH-forbindelsen er lukket.</li>
+</ul>
+<h3 id="when-the-connection-fails">Når forbindelsen mislykkes</h3>
+<p>Tilstanden er <strong>Forbindelsen mislykkedes</strong> eller <strong>Timeout</strong>. Klik på <strong>Tjek status</strong> og derefter på <strong>Prøv igen</strong>.</p>
+<h3 id="before-you-connect">Før du opretter forbindelse</h3>
+<p>Før du starter en forbindelse fra denne App, viser etiketten den tilstand, som Scurid Server rapporterer for agentens tunnel: <strong>Ikke forbundet</strong>, <strong>Anmodet</strong>, <strong>Starter</strong>, <strong>Tunnel klar</strong>, <strong>Lukker</strong>, <strong>Afbrudt</strong> eller <strong>Forbindelsen mislykkedes</strong>.</p>
+<ul>
+<li><strong>Anmodet</strong>: Angiver, at agenten har modtaget en anmodning om at starte en SSH-forbindelse.</li>
+<li><strong>Starter</strong>: Scurid Server og agenten begynder at forhandle om porten og opsætte reverse SSH.</li>
+<li><strong>Tunnel klar</strong>: Tunnelen på serveren er klar. Klik på <strong>Forbind</strong> for at åbne en terminal.</li>
+<li><strong>Lukker</strong>: Når brugeren anmoder om at lukke SSH-forbindelsen, sætter interne workflows og tilstandsopdateringer nedlukningen i gang.</li>
 </ul>
 <h2 id="security-and-control">Sikkerhed og kontrol</h2>
 <p>Selvom brugerne starter SSH-anmodninger fra agenten, er det agenten, der opretter reverse SSH-forbindelsen til serveren. Denne tilgang giver fuld kontrol og sikkerhed, da enhedens IP-adresse aldrig eksponeres på internettet.</p>
 <h2 id="how-to-start-an-ssh-tunnel">Sådan starter du en SSH-tunnel</h2>
-<ol>
-<li>Start Scurid App.</li>
-<li>Gå til agentkortet <img alt="page4" src="../../../img/v26-1-3/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../../img/v26-1-3/agents-card-light.png#only-light" /></li>
-<li>Sørg for, at agenten er online og forbundet til Scurid Server. Det kan du se på agentkortet, som viser den seneste forbindelsestilstand.</li>
-<li>Klik på SSH-ikonet øverst. App'en starter SSH-forbindelsen og åbner en dialogboks, der viser den aktuelle tilstand. <img alt="page5" src="../../../img/v25-1-2-x/img5.png" /></li>
-<li>Når SSH-tunnelen er klar, får du vist en CLI. <img alt="page6" src="../../../img/v25-1-2-x/img6.png" /></li>
-<li>Du kan lukke og genåbne agentkortet uden at lukke SSH-forbindelsen.</li>
-<li>Klik på <strong>Disconnect</strong> for at lukke SSH-forbindelsen korrekt.<img alt="page7" src="../../../img/v25-1-2-x/img7.png" /></li>
-</ol>
+<p>Trinnene står i guiden øverst på denne side.</p>
+<p><img alt="page4" src="../../../img/v26-1-3/da/agents-card-dark.png#only-dark" /> <img alt="page4" src="../../../img/v26-1-3/da/agents-card-light.png#only-light" /></p>
+<p><img alt="page5" src="../../../img/v25-1-2-x/img5.png" /></p>
+<p><img alt="page6" src="../../../img/v25-1-2-x/img6.png" /></p>
+<p><img alt="page7" src="../../../img/v25-1-2-x/img7.png" /></p>
+<p>SSH-ikonet vises kun for godkendte agenter.</p>
+<p>Mens App'en opretter forbindelse, eller terminalen er åben, har dialogboksen knappen <strong>Skjul</strong>. <strong>Skjul</strong> bevarer forbindelsen, så du kan lukke og genåbne agentkortet uden at lukke SSH-forbindelsen. <strong>Afbryd</strong> lukker den.</p>
 <h2 id="additional-configuration-and-notifications">Yderligere konfiguration og notifikationer</h2>
 <h3 id="notification">Notifikation</h3>
 <ul>
@@ -4984,7 +5121,7 @@
 <h2 id="troubleshooting-ssh-connections">Fejlfinding af SSH-forbindelser</h2>
 <ul>
 <li>Hvis det tager lang tid at oprette SSH-forbindelsen, kan det skyldes, at agenten ikke er tilgængelig, at agenten er offline, eller at netværksforbindelsen er ustabil.</li>
-<li>Klik blot på <strong>Disconnect</strong>, og prøv at oprette forbindelsen igen.</li>
+<li>Klik blot på <strong>Afbryd</strong>, og prøv at oprette forbindelsen igen.</li>
 </ul>
 
 
@@ -4993,10 +5130,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -5021,6 +5163,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Sidefod" >
         
