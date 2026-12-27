@@ -59,6 +59,8 @@
     
       <link rel="stylesheet" href="../../../stylesheets/scurid.css">
     
+      <link rel="stylesheet" href="../../../stylesheets/guide.css">
+    
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -4731,16 +4733,16 @@
 </ul>
 <h2 id="access-app-logs">App ログにアクセスする</h2>
 <ol>
-<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/logs_menu.png" /></li>
-<li><strong>App</strong> をクリックします <img alt="App ログ" src="../../../img/app_log.png" /></li>
-<li>App ログは、次のログレベルに分類されます <img alt="ログレベル" src="../../../img/app_log_options.png" /></li>
-<li>ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます <img alt="ウィジェット" src="../../../img/logdatetime_widget.png" /></li>
+<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
+<li><strong>App</strong> をクリックします <img alt="App ログ" src="../../../img/v26-1-3/app-log-dark.png#only-dark" /> <img alt="App ログ" src="../../../img/v26-1-3/app-log-light.png#only-light" /></li>
+<li>App ログは、次のログレベルに分類されます <img alt="ログレベル" src="../../../img/v26-1-3/app-log-levels-dark.png#only-dark" /> <img alt="ログレベル" src="../../../img/v26-1-3/app-log-levels-light.png#only-light" /></li>
+<li>ログは直近 7 日間の移動ウィンドウで自動的に絞り込まれます。この範囲は日時ウィジェットで調整できます <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
 </ol>
 <h2 id="access-identity-logs">アイデンティティログにアクセスする</h2>
 <ol>
-<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/logs_menu.png" /></li>
-<li>Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます <img alt="アイデンティティログ" src="../../../img/identity_log.png" /></li>
-<li>日時ウィジェットを使って、ログの範囲を調整できます <img alt="ウィジェット" src="../../../img/logdatetime_widget.png" /></li>
+<li>App を起動し、左側から Logs メニューにアクセスします <img alt="ログ" src="../../../img/v26-1-3/logs-menu-dark.png#only-dark" /> <img alt="ログ" src="../../../img/v26-1-3/logs-menu-light.png#only-light" /></li>
+<li>Logs メニューの Identity オプションをクリックすると、過去 14 日間のアイデンティティログが一覧表示されます <img alt="アイデンティティログ" src="../../../img/v26-1-3/identity-log-dark.png#only-dark" /> <img alt="アイデンティティログ" src="../../../img/v26-1-3/identity-log-light.png#only-light" /></li>
+<li>日時ウィジェットを使って、ログの範囲を調整できます <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-dark.png#only-dark" /> <img alt="ウィジェット" src="../../../img/v26-1-3/log-edit-time-light.png#only-light" /></li>
 <li>アイデンティティログには、アイデンティティに対して実行されたすべてのアイデンティティワークフローアクションが含まれます。各アクションは、Platform アイデンティティを使って署名されます。これは、各お客様の Scurid バックエンドのデプロイに紐づく一意のアイデンティティです。</li>
 <li>つまり、アイデンティティログは、特別な設定をしなくても最初から改ざんを検知できます。 </li>
 </ol>
@@ -4889,6 +4891,8 @@
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../javascripts/guide.js"></script>
       
     
   </body>

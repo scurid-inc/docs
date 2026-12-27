@@ -59,6 +59,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/scurid.css">
     
+      <link rel="stylesheet" href="../../stylesheets/guide.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -94,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#view-an-agents-runtime-flags" class="md-skip">
+        <a href="#view-runtime-flags" class="md-skip">
           Skip to content
         </a>
       
@@ -496,7 +498,9 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4682,7 +4686,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -4758,15 +4764,120 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
 
 
 
-<h1 id="view-an-agents-runtime-flags">View an agent's runtime flags</h1>
+
+<div class="sg" data-platform="desktop" data-step="1">
+<div class="sg__text">
+<h1 id="view-runtime-flags">View runtime flags</h1>
+<p>Check how an approved Edge Agent started without signing in to the device.</p>
+<ol class="sg__steps">
+<li class="is-on"><button type="button" class="sg__step" aria-current="step"><span class="sg__num">01</span><span class="sg__name">Open an agent</span><span class="sg__how">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</span></button></li>
+<li><button type="button" class="sg__step"><span class="sg__num">02</span><span class="sg__name">Find Flags</span><span class="sg__how"><span class="sg-d">Click</span><span class="sg-p">Tap</span> <strong>Flags</strong> below the agent’s name to see its last reported settings.</span></button></li>
+<li><button type="button" class="sg__step"><span class="sg__num">03</span><span class="sg__name">Check the interval</span><span class="sg__how">Read <strong>syncrate</strong>. In this example, the agent checks in every 10 seconds.</span></button></li>
+</ol>
+<p aria-live="polite" class="sg__now">In <strong>Agents</strong>, select Line 01 Rover from the approved list.</p>
+<div class="sg__nav"><button type="button" class="sg__back" disabled>Back</button><button type="button" class="sg__next" data-restart="Start again">Next step   →</button></div>
+</div>
+<div class="sg__panel">
+<div class="sg__in">
+<div class="sg__bar">
+<div aria-label="Preview" class="sg__plat" role="group"><button type="button" data-platform="desktop" aria-pressed="true">Desktop</button><button type="button" data-platform="phone" aria-pressed="false">iPhone</button></div>
+<span class="sg__sample">Sample data</span>
+</div>
+<div aria-hidden="true" class="sg__stage">
+<div class="sg-app sg-app--desktop is-on" data-app="desktop">
+<div class="sg-win__bar"><i></i><i></i><i></i><span>Scurid</span></div>
+<div class="sg-win__body">
+<div class="sg-side">
+<div class="sg-side__logo"></div><em>Devices</em><span class="is-on">Agents</span><span>Identities</span><em>Data</em><span>Device Data</span><span>File Transfer</span></div>
+<div class="sg-screens">
+<div class="sg-screen is-on" data-screen="1">
+<div class="sg-title">Agents</div>
+<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
+<div class="sg-agents">
+<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
+</div>
+</div>
+<div class="sg-screen" data-screen="2">
+<div class="sg-loc">Agents</div>
+<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
+<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
+<div class="sg-list">
+<div>Overview</div>
+<div>General info</div>
+<div>Context</div>
+</div>
+</div>
+<div class="sg-screen" data-screen="3">
+<div class="sg-loc">Agents   /   Line 01 Rover</div>
+<div class="sg-title">Runtime flags</div>
+<div class="sg-table">
+<div><span>FLAG</span><span>VALUE</span></div>
+<div><span>address</span><span>localhost</span></div>
+<div><span>name</span><span>line01-rover</span></div>
+<div><span>port</span><span>:4040</span></div>
+<div class="sg-hl"><span>syncrate</span><span>10s</span></div>
+</div>
+<div class="sg-stamp">Last reported   09:40 UTC</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sg-app sg-app--phone" data-app="phone">
+<div class="sg-phone__display">
+<div class="sg-phone__status"><span>9:41</span><i></i><b></b></div>
+<div class="sg-screens">
+<div class="sg-screen is-on" data-screen="1">
+<div class="sg-title">Agents</div>
+<div class="sg-filter"><b>Approved   3</b><span>Pending   0</span></div>
+<div class="sg-agents">
+<div class="sg-agent sg-hl" data-go="2"><i></i><span><b>Line 01 Rover</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Inspection arm</b><small>Assembly floor</small></span></div>
+<div class="sg-agent"><i></i><span><b>Ground station</b><small>Test site</small></span></div>
+</div>
+</div>
+<div class="sg-screen" data-screen="2">
+<div class="sg-loc">Agents</div>
+<div class="sg-title">Line 01 Rover<span class="sg-status">Approved</span></div>
+<div class="sg-head"><span class="sg-flags sg-hl" data-go="3">Flags</span><span>Scurid Edge Agent</span></div>
+<div class="sg-list">
+<div>Overview</div>
+<div>General info</div>
+<div>Context</div>
+</div>
+</div>
+<div class="sg-screen" data-screen="3">
+<div class="sg-loc">Agents   /   Line 01 Rover</div>
+<div class="sg-title">Runtime flags</div>
+<div class="sg-table">
+<div><span>FLAG</span><span>VALUE</span></div>
+<div><span>address</span><span>localhost</span></div>
+<div><span>name</span><span>line01-rover</span></div>
+<div><span>port</span><span>:4040</span></div>
+<div class="sg-hl"><span>syncrate</span><span>10s</span></div>
+</div>
+<div class="sg-stamp">Last reported   09:40 UTC</div>
+</div>
+</div>
+<div class="sg-phone__tabs">
+<div><span class="is-on">Agents</span><span>Identities</span><span>Manage</span><span>Settings</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Beta</p>
 <p>Available in v26.1.3 beta builds. Details can change before general availability.</p>
 </div>
-<p>See the flags an Edge Agent is currently running with, as reported by the agent itself. Use this to confirm how a device was started without logging in to it.</p>
+<p>The flags are reported by the agent itself, so you see how the device was started.</p>
 <h2 id="before-you-begin">Before you begin</h2>
 <ul>
 <li>The agent must be approved. An agent reports its flags only after approval.</li>
@@ -4780,6 +4891,8 @@
 <p>A <strong>Runtime flags</strong> panel opens with a table of <strong>FLAG</strong> and <strong>VALUE</strong>, sorted by flag name. The panel is read-only. To change a flag, restart the agent on the device with the new value.</p>
 <p>Click <strong>Flags</strong> again or the close button to close the panel.</p>
 <p>On iPhone and iPad, open the agent from the <strong>Agents</strong> tab and tap <strong>Flags</strong>.</p>
+<p><img alt="Agent details" src="../../img/v26-1-3/ios-agent-detail-dark.png#only-dark" width="260" /><img alt="Agent details" src="../../img/v26-1-3/ios-agent-detail-light.png#only-light" width="260" />
+<img alt="Runtime flags" src="../../img/v26-1-3/ios-agent-flags-dark.png#only-dark" width="260" /><img alt="Runtime flags" src="../../img/v26-1-3/ios-agent-flags-light.png#only-light" width="260" /></p>
 <h2 id="what-is-reported">What is reported</h2>
 <p>The agent reports every command-line flag it accepts, with the value in effect. Flags you did not set are listed with their default value. An empty value is shown as <code>""</code>.</p>
 <p>For example:</p>
@@ -4854,10 +4967,15 @@
 
 
 
+  
+  
+
 
 
   
 
+
+  
 
 
 
@@ -4882,6 +5000,8 @@
         <footer class="md-footer">
   
     
+      
+        
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
@@ -4992,6 +5112,8 @@
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/guide.js"></script>
       
     
   </body>

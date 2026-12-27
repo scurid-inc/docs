@@ -59,6 +59,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/scurid.css">
     
+      <link rel="stylesheet" href="../../stylesheets/guide.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -4923,9 +4925,9 @@
 <p>Once the agent is installed and successfully run on an IoT hardware, it will send out on-boarding request which can be reviewed either via <code>Scurid App</code> or <code>Scurid Backend's APIs</code>  </p>
 <h3 id="scurid-app">Scurid App</h3>
 <ol>
-<li>Launch the app to review the pending agents <img alt="pending agents" src="../../img/pendingagents.png" width="800" /></li>
+<li>Launch the app to review the pending agents <img alt="pending agents" src="../../img/v26-1-3/agents-pending-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-pending-light.png#only-light" width="800" /></li>
 <li>Select the agent to review and approve. Notice along with the agent identity - it also sends out the related hardware details <img alt="pending agents" src="../../img/pendingAgentDetails.png" width="800" /> </li>
-<li>Once approved, agent will be available for use via the approved list <img alt="pending agents" src="../../img/approvedagent.png" width="800" /></li>
+<li>Once approved, agent will be available for use via the approved list <img alt="pending agents" src="../../img/v26-1-3/agents-card-dark.png#only-dark" width="800" /> <img alt="pending agents" src="../../img/v26-1-3/agents-card-light.png#only-light" width="800" /></li>
 </ol>
 <h3 id="scurid-backends-apis">Scurid backend's APIs</h3>
 <p>Backend exposes following set of Agent ID related workflow APIs under <code>PlatformAPIv2</code> which can be integrated into your own IoT platform or Analytics platform </p>
@@ -4953,8 +4955,8 @@ By default, this is disabled - requiring manual approval of the identities. </p>
 <p>To enable automatic identity approval, enable required configuration in the ID subsystem, which can be accessed via </p>
 <h4 id="option-1-enable-via-apps-ui">Option 1 : Enable via App's UI</h4>
 <ol>
-<li>Navigate to the <code>Settings</code> page <img alt="general settings" src="../../img/generalsettings.png" width="800" /></li>
-<li>Switch to Identity and enable the <code>Auto Approve</code> setting <img alt="id settings" src="../../img/identitiesAutoApproveOn.png" width="800" /> </li>
+<li>Navigate to the <code>Settings</code> page <img alt="general settings" src="../../img/v26-1-3/settings-general-dark.png#only-dark" width="800" /> <img alt="general settings" src="../../img/v26-1-3/settings-general-light.png#only-light" width="800" /></li>
+<li>Switch to Identity and enable the <code>Auto Approve</code> setting <img alt="id settings" src="../../img/v26-1-3/settings-identity-dark.png#only-dark" width="800" /> <img alt="id settings" src="../../img/v26-1-3/settings-identity-light.png#only-light" width="800" /> </li>
 </ol>
 <h4 id="option-2-enable-via-backend-apis">Option 2 : Enable via Backend APIs</h4>
 <ol>
@@ -5110,6 +5112,8 @@ By default, this is disabled - requiring manual approval of the identities. </p>
     
     
       <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/guide.js"></script>
       
     
   </body>
