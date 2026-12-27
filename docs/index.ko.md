@@ -4,102 +4,121 @@ hide:
   - toc
 ---
 
+<div class="scurid-home" markdown>
+<div class="scurid-hero" markdown>
+<div class="scurid-hero__text" markdown>
+
 # Scurid 문서 { #scurid-documentation }
 
 모든 디바이스에 검증 가능한 ID를 부여하고, 이 ID로 디바이스의 데이터, 비디오 및 액세스를 보호합니다.
 
-## 여기서 시작하세요 { #start-here }
+[시작하기](quickstart-overview.md){ .md-button } [제품별로 살펴보기](#browse-by-product){ .scurid-hero__more }
 
-<div class="grid cards" markdown>
+</div>
+<div class="scurid-hero__card" markdown>
 
--   **첫 번째 디바이스 온보딩**
+<p class="scurid-eyebrow">첫 번째 디바이스 온보딩</p>
 
-    ---
+1. [배포 옵션](deployment-options.md)
+2. [App을 서버에 연결](app/update_app_startup_config.md)
+3. [Edge Agent 설치](devices/install-edge-agent.md)
+4. [승인, 폐기 및 재검증](devices/approve-devices.md)
 
-    서버, App, Edge Agent를 설치한 다음 디바이스를 승인합니다.
+</div>
+<div class="scurid-pano" markdown>
 
-    [빠른 시작](quickstart-overview.md)
+![](img/home/in-orbit-light.png#only-light)
+![](img/home/in-orbit-dark.png#only-dark)
 
--   **디바이스 데이터를 시스템으로 전달**
-
-    ---
-
-    서명된 디바이스 데이터를 MQTT로 수신합니다.
-
-    [MQTT로 데이터 수신](data/mqtt/index.md)
-
--   **디바이스에 원격으로 접속**
-
-    ---
-
-    디바이스 주소를 노출하지 않고 SSH 세션을 엽니다.
-
-    [원격 액세스](app/ssh.md)
-
+</div>
 </div>
 
 ## 제품별로 살펴보기 { #browse-by-product }
 
-<div class="grid cards" markdown>
+<div class="scurid-links" markdown>
+<div markdown>
 
--   **디바이스 및 ID**
+### [시작하기](quickstart-overview.md)
 
-    ---
+- [Scurid 작동 방식](get-started/how-scurid-works.md)
+- [배포 옵션](deployment-options.md)
+- [용어집](glossary.md)
 
-    Edge Agent, 승인, ID 수명 주기, 교체 및 태그.
+</div>
+<div markdown>
 
-    [디바이스 및 ID](devices/index.md)
+### [디바이스 및 ID](devices/index.md)
 
--   **사용자 및 조직**
+- [Edge Agent 설치](devices/install-edge-agent.md)
+- [승인, 폐기 및 재검증](devices/approve-devices.md)
+- [ID 교체](devices/identity-rotation.md)
 
-    ---
+</div>
+<div markdown>
 
-    조직, 팀 구성원, 디바이스 사용자 및 역할.
+### [사용자 및 조직](access/index.md)
 
-    [사용자 및 조직](access/index.md)
+- [조직](app/organisation.md)
+- [팀 구성원 및 디바이스 사용자](app/users.md)
+- [역할](app/user_group_mgmt.md)
 
--   **데이터**
+</div>
+<div markdown>
 
-    ---
+### [데이터](data/index.md)
 
-    데이터 구조, 저장 대상, MQTT 전달 및 서명 검증.
+- [디바이스에서 데이터 전송](data/send-device-data.md)
+- [MQTT로 데이터 수신](data/mqtt/index.md)
+- [서명 검증](data/mqtt/verify-signatures.md)
 
-    [데이터](data/index.md)
+</div>
+<div markdown>
 
--   **비디오**
+### [비디오](video/index.md)
 
-    ---
+- [카메라 연결](video/camera-setup.md)
+- [라이브 비디오 보기](video/live-view.md)
+- [비디오 증거 검증](video/evidence.md)
 
-    카메라 캡처, 검증 가능한 증거, 재생 및 RTSPS 액세스.
+</div>
+<div markdown>
 
-    [비디오](video/index.md)
+### [운영](operations/index.md)
 
--   **운영**
+- [디바이스에 SSH 연결](app/ssh.md)
+- [OTA 업데이트](operations/ota-updates.md)
+- [파일 관리](app/file_management.md)
 
-    ---
+</div>
+<div markdown>
 
-    원격 액세스, 파일, 업데이트, 로그 및 모니터링.
+### [연동](integrate/index.md)
 
-    [운영](operations/index.md)
+- [PTC ThingWorx](integration/integration-thingworx.md)
+- [Eclipse hawkBit](integrate/hawkbit.md)
+- [Microsoft Azure IoT](integrate/azure-iot.md)
 
--   **연동**
+</div>
+<div markdown>
 
-    ---
+### [레퍼런스](reference/index.md)
 
-    ThingWorx, hawkBit, Azure IoT, MicroScurid-C 및 Scurid Appliance.
+- [API](api/index.md)
+- [이벤트 카탈로그](reference/events.md)
+- [포트](reference/ports.md)
 
-    [연동](integrate/index.md)
+</div>
+<div markdown>
 
--   **레퍼런스**
+### [변경 로그](releasenotes/releasenotes.md)
 
-    ---
+- [릴리스 노트](releasenotes/releasenotes.md)
 
-    API, MQTT 토픽, 이벤트, 플래그 및 포트.
-
-    [레퍼런스](reference/index.md)
-
+</div>
 </div>
 
 ## 도움이 필요하신가요? { #need-help }
 
 [지원팀에 문의](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
+
+</div>

@@ -166,3 +166,108 @@
 :lang(ja) { --md-text-font: "Aileron", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Meiryo"; --scurid-serif: "Happy Times", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
 :lang(ko) { --md-text-font: "Aileron", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR"; --scurid-serif: "Happy Times", "AppleMyungjo", "Noto Serif KR", "Batang", serif; }
 :lang(ja) .md-typeset, :lang(ko) .md-typeset { letter-spacing: 0; line-height: 1.8; }
+
+/* Home page ("In orbit"): headline and first-device steps, a panorama, then link columns.
+   Sizes are the Figma design's pixels at the theme's 20px rem. */
+.scurid-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.325fr) minmax(0, 1fr);
+  column-gap: 4.1rem;
+  row-gap: 2.1rem;
+  align-items: center;
+  padding: 2.4rem 0 0;
+}
+/* 62px, not the design's 68px: Happy Times sets wider than the Figma stand-in, and the title stays on one line */
+.md-typeset .scurid-hero h1 { font-size: 3.1rem; line-height: 1.024; letter-spacing: -0.0045em; margin: 0; }
+.md-typeset .scurid-hero__text > p:first-of-type { font-size: 0.98rem; line-height: 1.52; color: var(--md-typeset-color); margin: 1rem 0 0; }
+.md-typeset .scurid-hero__text > p:last-of-type { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.6rem; margin: 1.55rem 0 0; }
+.md-typeset .scurid-hero__text .md-button { font-size: 0.8rem; margin: 0; }
+.md-typeset .scurid-hero__more { font-size: 0.8rem; font-weight: 600; color: var(--scurid-heading); text-decoration: none; }
+.md-typeset .scurid-hero__more::after { content: "\2192"; font-size: 1rem; font-weight: 400; margin-left: 0.3rem; }
+.md-typeset .scurid-hero__more:hover { color: var(--scurid-heading); text-decoration: underline; }
+
+.scurid-hero__card { border: 1px solid var(--scurid-border); border-radius: 4px; padding: 1.15rem 1.25rem 0.5rem; }
+.md-typeset .scurid-eyebrow {
+  font-family: var(--md-code-font), monospace;
+  font-size: 0.625rem;
+  line-height: 1.45;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 0.65rem;
+}
+.md-typeset .scurid-hero__card ol { list-style: none; counter-reset: scurid-step; margin: 0; padding: 0; }
+.md-typeset .scurid-hero__card ol li {
+  counter-increment: scurid-step;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 2.35rem;
+  margin: 0;
+  border-top: 1px solid var(--scurid-border);
+}
+.md-typeset .scurid-hero__card ol li::before {
+  content: "0" counter(scurid-step);
+  font-family: var(--md-code-font), monospace;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .scurid-hero__card a { flex: 1; display: flex; justify-content: space-between; align-items: center; gap: 0.7rem; font-size: 0.8rem; line-height: 1.35; text-decoration: none; color: var(--scurid-heading); }
+.md-typeset .scurid-hero__card a::after { content: "\2197"; font-size: 0.85rem; color: var(--md-default-fg-color--light); }
+.md-typeset .scurid-hero__card a:hover { color: var(--scurid-heading); text-decoration: underline; }
+.md-typeset .scurid-hero__card a:hover::after { color: var(--scurid-heading); }
+
+/* Panorama: 3:1 artwork, top edge fixed, bottom clipped to 3.164:1; multiplied onto the light page, screened onto the dark */
+.scurid-pano { grid-column: 1 / -1; aspect-ratio: 3.164 / 1; overflow: hidden; border-bottom: 1px solid var(--scurid-border); }
+.md-typeset .scurid-pano p { margin: 0; }
+/* no display here: the theme hides the image of the other colour scheme with display */
+.md-typeset .scurid-pano img { vertical-align: top; width: 100%; height: auto; mix-blend-mode: multiply; }
+[data-md-color-scheme="slate"] .md-typeset .scurid-pano img { mix-blend-mode: screen; }
+
+.md-typeset .scurid-home > h2 { font-size: 1.85rem; line-height: 1.055; letter-spacing: -0.008em; margin: 3.1rem 0 0; }
+.scurid-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.9rem 2.35rem; margin: 1.5rem 0 0; }
+.md-typeset .scurid-links h3 { font-family: var(--scurid-serif); font-weight: 400; font-size: 1.35rem; line-height: 1.07; letter-spacing: -0.011em; margin: 0; padding-top: 1.1rem; border-top: 1px solid var(--scurid-border); }
+.md-typeset .scurid-links h3 a { color: var(--scurid-heading); text-decoration: none; }
+.md-typeset .scurid-links ul { list-style: none; margin: 0.7rem 0 0; padding: 0; }
+.md-typeset .scurid-links ul li { margin: 0 0 0.35rem; font-size: 0.8rem; line-height: 1.5; }
+.md-typeset .scurid-links ul a { color: var(--md-typeset-color); text-decoration: none; }
+.md-typeset .scurid-links a:hover { color: var(--scurid-heading); text-decoration: underline; }
+.md-typeset .scurid-home > h2 + p { margin: 1rem 0 2rem; }
+.md-typeset .scurid-home > h2 + p .md-button { font-size: 0.8rem; }
+
+@media screen and (max-width: 59.9844em) {
+  .scurid-hero { grid-template-columns: minmax(0, 1fr); row-gap: 1.25rem; padding-top: 1.2rem; }
+  .md-typeset .scurid-hero h1 { font-size: 1.65rem; line-height: 1.05; }
+  .md-typeset .scurid-hero__text > p:first-of-type { font-size: 0.85rem; margin-top: 0.9rem; }
+  .md-typeset .scurid-hero__text > p:last-of-type { gap: 0.55rem; margin-top: 1.15rem; }
+  .md-typeset .scurid-hero__text .md-button { font-size: 0.7rem; padding: 0.625em 1.3em; }
+  .md-typeset .scurid-hero__more { font-size: 0.7rem; }
+  /* the panorama sits between the text and the steps, edge to edge */
+  .scurid-hero__text { order: 1; }
+  .scurid-pano { order: 2; margin-inline: calc(50% - 50vw); }
+  .scurid-hero__card { order: 3; padding: 0.95rem 0.85rem 0.4rem; }
+  .md-typeset .scurid-home > h2 { font-size: 1.6rem; margin-top: 2.2rem; }
+  .scurid-links { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1.1rem; }
+}
+
+
+/* Buttons in running text, on every page but the home page: a filled block beside a sentence
+   reads as a mistake, so they are shown as a link with an arrow. Filled buttons are for the
+   home page's own actions. */
+.md-content:not(:has(.scurid-home)) .md-typeset .md-button,
+.md-content:not(:has(.scurid-home)) .md-typeset .md-button:hover,
+.md-content:not(:has(.scurid-home)) .md-typeset .md-button:focus {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: inherit;
+  font-weight: 600;
+  color: var(--scurid-heading);
+  text-decoration: underline;
+  text-decoration-color: var(--scurid-link-underline);
+  text-underline-offset: 0.2em;
+}
+.md-content:not(:has(.scurid-home)) .md-typeset .md-button::after { content: "\00a0\2197"; font-weight: 400; display: inline-block; text-decoration: none; }
+.md-content:not(:has(.scurid-home)) .md-typeset .md-button:hover { text-decoration-color: currentColor; }

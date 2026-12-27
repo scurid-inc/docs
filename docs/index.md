@@ -4,102 +4,121 @@ hide:
   - toc
 ---
 
-# Scurid documentation
+<div class="scurid-home" markdown>
+<div class="scurid-hero" markdown>
+<div class="scurid-hero__text" markdown>
+
+# Scurid documentation { #scurid-documentation }
 
 Give every device an identity you can verify, and use it to secure the device's data, video and access.
 
-## Start here
-
-<div class="grid cards" markdown>
-
--   **Onboard your first device**
-
-    ---
-
-    Install the server, the App and an Edge Agent, then approve the device.
-
-    [Quickstart](quickstart-overview.md)
-
--   **Deliver device data to your systems**
-
-    ---
-
-    Receive signed device data over MQTT.
-
-    [Receive data over MQTT](data/mqtt/index.md)
-
--   **Reach a device remotely**
-
-    ---
-
-    Open an SSH session without exposing the device's address.
-
-    [Remote access](app/ssh.md)
+[Get started](quickstart-overview.md){ .md-button } [Browse by product](#browse-by-product){ .scurid-hero__more }
 
 </div>
+<div class="scurid-hero__card" markdown>
 
-## Browse by product
+<p class="scurid-eyebrow">Onboard your first device</p>
 
-<div class="grid cards" markdown>
-
--   **Devices & identity**
-
-    ---
-
-    Edge Agent, approval, identity lifecycle, rotation and tags.
-
-    [Devices & identity](devices/index.md)
-
--   **Users & organizations**
-
-    ---
-
-    Organizations, team members, device users and roles.
-
-    [Users & organizations](access/index.md)
-
--   **Data**
-
-    ---
-
-    Data structures, storage destinations, MQTT delivery and signature verification.
-
-    [Data](data/index.md)
-
--   **Video**
-
-    ---
-
-    Camera capture, verifiable evidence, playback and RTSPS access.
-
-    [Video](video/index.md)
-
--   **Operations**
-
-    ---
-
-    Remote access, files, updates, logs and monitoring.
-
-    [Operations](operations/index.md)
-
--   **Integrate**
-
-    ---
-
-    ThingWorx, hawkBit, Azure IoT, MicroScurid-C and the Scurid Appliance.
-
-    [Integrate](integrate/index.md)
-
--   **Reference**
-
-    ---
-
-    APIs, MQTT topics, events, flags and ports.
-
-    [Reference](reference/index.md)
+1. [Deployment options](deployment-options.md)
+2. [Connect the App to a server](app/update_app_startup_config.md)
+3. [Install the Edge Agent](devices/install-edge-agent.md)
+4. [Approve, revoke and re-verify](devices/approve-devices.md)
 
 </div>
+<div class="scurid-pano" markdown>
 
-## Need help?
+![](img/home/in-orbit-light.png#only-light)
+![](img/home/in-orbit-dark.png#only-dark)
+
+</div>
+</div>
+
+## Browse by product { #browse-by-product }
+
+<div class="scurid-links" markdown>
+<div markdown>
+
+### [Get started](quickstart-overview.md)
+
+- [How Scurid works](get-started/how-scurid-works.md)
+- [Deployment options](deployment-options.md)
+- [Glossary](glossary.md)
+
+</div>
+<div markdown>
+
+### [Devices & identity](devices/index.md)
+
+- [Install the Edge Agent](devices/install-edge-agent.md)
+- [Approve, revoke and re-verify](devices/approve-devices.md)
+- [Rotate identities](devices/identity-rotation.md)
+
+</div>
+<div markdown>
+
+### [Users & organizations](access/index.md)
+
+- [Organizations](app/organisation.md)
+- [Team members and device users](app/users.md)
+- [Roles](app/user_group_mgmt.md)
+
+</div>
+<div markdown>
+
+### [Data](data/index.md)
+
+- [Send data from a device](data/send-device-data.md)
+- [Receive data over MQTT](data/mqtt/index.md)
+- [Verify signatures](data/mqtt/verify-signatures.md)
+
+</div>
+<div markdown>
+
+### [Video](video/index.md)
+
+- [Connect a camera](video/camera-setup.md)
+- [Watch live video](video/live-view.md)
+- [Verify video evidence](video/evidence.md)
+
+</div>
+<div markdown>
+
+### [Operations](operations/index.md)
+
+- [SSH to a device](app/ssh.md)
+- [Over-the-air updates](operations/ota-updates.md)
+- [File management](app/file_management.md)
+
+</div>
+<div markdown>
+
+### [Integrate](integrate/index.md)
+
+- [PTC ThingWorx](integration/integration-thingworx.md)
+- [Eclipse hawkBit](integrate/hawkbit.md)
+- [Microsoft Azure IoT](integrate/azure-iot.md)
+
+</div>
+<div markdown>
+
+### [Reference](reference/index.md)
+
+- [API](api/index.md)
+- [Event catalogue](reference/events.md)
+- [Ports](reference/ports.md)
+
+</div>
+<div markdown>
+
+### [Changelog](releasenotes/releasenotes.md)
+
+- [Release notes](releasenotes/releasenotes.md)
+
+</div>
+</div>
+
+## Need help? { #need-help }
 
 [Contact support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
+
+</div>

@@ -4,102 +4,121 @@ hide:
   - toc
 ---
 
+<div class="scurid-home" markdown>
+<div class="scurid-hero" markdown>
+<div class="scurid-hero__text" markdown>
+
 # Scurid ドキュメント { #scurid-documentation }
 
 すべてのデバイスに検証可能なアイデンティティを付与し、それを使ってデバイスのデータ、ビデオ、アクセスを保護します。
 
-## まずはここから { #start-here }
+[はじめに](quickstart-overview.md){ .md-button } [製品別に探す](#browse-by-product){ .scurid-hero__more }
 
-<div class="grid cards" markdown>
+</div>
+<div class="scurid-hero__card" markdown>
 
--   **最初のデバイスをオンボーディングする**
+<p class="scurid-eyebrow">最初のデバイスをオンボーディングする</p>
 
-    ---
+1. [デプロイ方式](deployment-options.md)
+2. [App をサーバーに接続する](app/update_app_startup_config.md)
+3. [Edge Agent をインストールする](devices/install-edge-agent.md)
+4. [承認・失効・再検証](devices/approve-devices.md)
 
-    サーバー、App、Edge Agent をインストールし、デバイスを承認します。
+</div>
+<div class="scurid-pano" markdown>
 
-    [クイックスタート](quickstart-overview.md)
+![](img/home/in-orbit-light.png#only-light)
+![](img/home/in-orbit-dark.png#only-dark)
 
--   **デバイスデータを自社システムに配信する**
-
-    ---
-
-    署名付きのデバイスデータを MQTT で受信します。
-
-    [MQTT でデータを受信する](data/mqtt/index.md)
-
--   **デバイスにリモートで接続する**
-
-    ---
-
-    デバイスのアドレスを公開せずに SSH セッションを開きます。
-
-    [リモートアクセス](app/ssh.md)
-
+</div>
 </div>
 
 ## 製品別に探す { #browse-by-product }
 
-<div class="grid cards" markdown>
+<div class="scurid-links" markdown>
+<div markdown>
 
--   **デバイスとアイデンティティ**
+### [はじめに](quickstart-overview.md)
 
-    ---
+- [Scurid の仕組み](get-started/how-scurid-works.md)
+- [デプロイ方式](deployment-options.md)
+- [用語集](glossary.md)
 
-    Edge Agent、承認、アイデンティティのライフサイクル、ローテーション、タグ。
+</div>
+<div markdown>
 
-    [デバイスとアイデンティティ](devices/index.md)
+### [デバイスとアイデンティティ](devices/index.md)
 
--   **ユーザーと組織**
+- [Edge Agent をインストールする](devices/install-edge-agent.md)
+- [承認・失効・再検証](devices/approve-devices.md)
+- [アイデンティティをローテーションする](devices/identity-rotation.md)
 
-    ---
+</div>
+<div markdown>
 
-    組織、チームメンバー、デバイスユーザー、ロール。
+### [ユーザーと組織](access/index.md)
 
-    [ユーザーと組織](access/index.md)
+- [組織](app/organisation.md)
+- [チームメンバーとデバイスユーザー](app/users.md)
+- [ロール](app/user_group_mgmt.md)
 
--   **データ**
+</div>
+<div markdown>
 
-    ---
+### [データ](data/index.md)
 
-    データ構造、保存先、MQTT 配信、署名の検証。
+- [デバイスからデータを送信する](data/send-device-data.md)
+- [MQTT でデータを受信する](data/mqtt/index.md)
+- [署名を検証する](data/mqtt/verify-signatures.md)
 
-    [データ](data/index.md)
+</div>
+<div markdown>
 
--   **ビデオ**
+### [ビデオ](video/index.md)
 
-    ---
+- [カメラを接続する](video/camera-setup.md)
+- [ライブビデオを見る](video/live-view.md)
+- [ビデオ証拠を検証する](video/evidence.md)
 
-    カメラ映像の取り込み、検証可能な証拠、再生、RTSPS アクセス。
+</div>
+<div markdown>
 
-    [ビデオ](video/index.md)
+### [運用](operations/index.md)
 
--   **運用**
+- [デバイスに SSH 接続する](app/ssh.md)
+- [OTA アップデート](operations/ota-updates.md)
+- [ファイル管理](app/file_management.md)
 
-    ---
+</div>
+<div markdown>
 
-    リモートアクセス、ファイル、アップデート、ログ、監視。
+### [連携](integrate/index.md)
 
-    [運用](operations/index.md)
+- [PTC ThingWorx](integration/integration-thingworx.md)
+- [Eclipse hawkBit](integrate/hawkbit.md)
+- [Microsoft Azure IoT](integrate/azure-iot.md)
 
--   **連携**
+</div>
+<div markdown>
 
-    ---
+### [リファレンス](reference/index.md)
 
-    ThingWorx、hawkBit、Azure IoT、MicroScurid-C、Scurid Appliance。
+- [API](api/index.md)
+- [イベントカタログ](reference/events.md)
+- [ポート](reference/ports.md)
 
-    [連携](integrate/index.md)
+</div>
+<div markdown>
 
--   **リファレンス**
+### [変更履歴](releasenotes/releasenotes.md)
 
-    ---
+- [リリースノート](releasenotes/releasenotes.md)
 
-    API、MQTT トピック、イベント、フラグ、ポート。
-
-    [リファレンス](reference/index.md)
-
+</div>
 </div>
 
 ## お困りですか? { #need-help }
 
 [サポートに問い合わせる](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
+
+</div>

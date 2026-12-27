@@ -4,102 +4,121 @@ hide:
   - toc
 ---
 
+<div class="scurid-home" markdown>
+<div class="scurid-hero" markdown>
+<div class="scurid-hero__text" markdown>
+
 # Scurid-dokumentation { #scurid-documentation }
 
 Giv hver enhed en identitet, du kan verificere, og brug den til at sikre enhedens data, video og adgang.
 
-## Start her { #start-here }
+[Kom i gang](quickstart-overview.md){ .md-button } [Gennemse efter produkt](#browse-by-product){ .scurid-hero__more }
 
-<div class="grid cards" markdown>
+</div>
+<div class="scurid-hero__card" markdown>
 
--   **Onboard din første enhed**
+<p class="scurid-eyebrow">Onboard din første enhed</p>
 
-    ---
+1. [Installationsmuligheder](deployment-options.md)
+2. [Forbind appen til en server](app/update_app_startup_config.md)
+3. [Installér Edge Agent](devices/install-edge-agent.md)
+4. [Godkend, tilbagekald og genverificér](devices/approve-devices.md)
 
-    Installér serveren, appen og en Edge Agent, og godkend derefter enheden.
+</div>
+<div class="scurid-pano" markdown>
 
-    [Hurtig start](quickstart-overview.md)
+![](img/home/in-orbit-light.png#only-light)
+![](img/home/in-orbit-dark.png#only-dark)
 
--   **Levér enhedsdata til dine systemer**
-
-    ---
-
-    Modtag signerede enhedsdata via MQTT.
-
-    [Modtag data via MQTT](data/mqtt/index.md)
-
--   **Få fjernadgang til en enhed**
-
-    ---
-
-    Åbn en SSH-session uden at eksponere enhedens adresse.
-
-    [Fjernadgang](app/ssh.md)
-
+</div>
 </div>
 
 ## Gennemse efter produkt { #browse-by-product }
 
-<div class="grid cards" markdown>
+<div class="scurid-links" markdown>
+<div markdown>
 
--   **Enheder og identitet**
+### [Kom i gang](quickstart-overview.md)
 
-    ---
+- [Sådan fungerer Scurid](get-started/how-scurid-works.md)
+- [Installationsmuligheder](deployment-options.md)
+- [Ordliste](glossary.md)
 
-    Edge Agent, godkendelse, identitetens livscyklus, rotation og tags.
+</div>
+<div markdown>
 
-    [Enheder og identitet](devices/index.md)
+### [Enheder og identitet](devices/index.md)
 
--   **Brugere og organisationer**
+- [Installér Edge Agent](devices/install-edge-agent.md)
+- [Godkend, tilbagekald og genverificér](devices/approve-devices.md)
+- [Rotér identiteter](devices/identity-rotation.md)
 
-    ---
+</div>
+<div markdown>
 
-    Organisationer, teammedlemmer, enhedsbrugere og roller.
+### [Brugere og organisationer](access/index.md)
 
-    [Brugere og organisationer](access/index.md)
+- [Organisationer](app/organisation.md)
+- [Teammedlemmer og enhedsbrugere](app/users.md)
+- [Roller](app/user_group_mgmt.md)
 
--   **Data**
+</div>
+<div markdown>
 
-    ---
+### [Data](data/index.md)
 
-    Datastrukturer, lagringsdestinationer, MQTT-levering og signaturverificering.
+- [Send data fra en enhed](data/send-device-data.md)
+- [Modtag data via MQTT](data/mqtt/index.md)
+- [Verificér signaturer](data/mqtt/verify-signatures.md)
 
-    [Data](data/index.md)
+</div>
+<div markdown>
 
--   **Video**
+### [Video](video/index.md)
 
-    ---
+- [Tilslut et kamera](video/camera-setup.md)
+- [Se live-video](video/live-view.md)
+- [Verificér videobevis](video/evidence.md)
 
-    Kameraoptagelse, verificerbart bevismateriale, afspilning og RTSPS-adgang.
+</div>
+<div markdown>
 
-    [Video](video/index.md)
+### [Drift](operations/index.md)
 
--   **Drift**
+- [SSH til en enhed](app/ssh.md)
+- [Over-the-air-opdateringer](operations/ota-updates.md)
+- [Filhåndtering](app/file_management.md)
 
-    ---
+</div>
+<div markdown>
 
-    Fjernadgang, filer, opdateringer, logge og overvågning.
+### [Integrér](integrate/index.md)
 
-    [Drift](operations/index.md)
+- [PTC ThingWorx](integration/integration-thingworx.md)
+- [Eclipse hawkBit](integrate/hawkbit.md)
+- [Microsoft Azure IoT](integrate/azure-iot.md)
 
--   **Integrér**
+</div>
+<div markdown>
 
-    ---
+### [Reference](reference/index.md)
 
-    ThingWorx, hawkBit, Azure IoT, MicroScurid-C og Scurid Appliance.
+- [API](api/index.md)
+- [Hændelseskatalog](reference/events.md)
+- [Porte](reference/ports.md)
 
-    [Integrér](integrate/index.md)
+</div>
+<div markdown>
 
--   **Reference**
+### [Ændringslog](releasenotes/releasenotes.md)
 
-    ---
+- [Udgivelsesnoter](releasenotes/releasenotes.md)
 
-    API'er, MQTT-topics, hændelser, flag og porte.
-
-    [Reference](reference/index.md)
-
+</div>
 </div>
 
 ## Brug for hjælp? { #need-help }
 
 [Kontakt support](https://scurid.atlassian.net/servicedesk/customer/portal/){ .md-button }
+
+</div>
