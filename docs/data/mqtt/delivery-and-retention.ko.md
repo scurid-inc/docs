@@ -1,9 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # 전달 및 보존 { #delivery-and-retention }
+
+Scurid Server가 구독자에게 레코드를 전달하는 방식과, 연결되지 않은 구독자를 위해 레코드가 대기하는 기간을 설정하는 방법을 설명합니다.
+
+1. **일반 설정 열기.** **설정 > 일반**을 엽니다.
+2. **일수 입력.** **데이터 보존**에 1에서 90 사이의 일수를 입력합니다.
+3. **저장.** **저장**을 클릭합니다.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "일반", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "고객 데이터 주소", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "데이터 보존", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "구독자", "action": "관리"}]},
+    {"t": "buttons", "items": [{"label": "저장", "primary": true}]}]},
+  {"nav": "General", "title": "일반", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "고객 데이터 주소", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "데이터 보존", "value": "30", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "구독자", "action": "관리"}]},
+    {"t": "buttons", "items": [{"label": "저장", "primary": true}]}]},
+  {"nav": "General", "title": "일반", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "고객 데이터 주소", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "데이터 보존", "value": "30"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "구독자", "action": "관리"}]},
+    {"t": "buttons", "items": [{"label": "저장", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "베타"
     v26.1.3 베타 빌드에서 사용할 수 있습니다. 정식 출시 전에 세부 사항이 변경될 수 있습니다.
 
-Scurid Server가 구독자에게 레코드를 전달하는 방식과, 연결되지 않은 구독자를 위해 레코드가 대기하는 기간을 설명합니다.
+위 단계는 보존 기간을 설정합니다. 보존 기간의 역할은 [보존](#retention)을 참조하세요.
 
 ## 전달 보장 { #delivery-guarantees }
 
@@ -23,15 +64,15 @@ QoS 0으로 구독하면 최대 한 번 전달됩니다. 즉, 레코드는 전�
 
 비활성화된 구독자도 구독자로 간주됩니다. 레코드는 만료될 때까지 해당 구독자를 계속 기다립니다.
 
-`seq`에 공백이 있으면 레코드가 전달되기 전에 만료되었거나, 에이전트가 업로드할 때 서버가 거부했다는 의미입니다. 공백은 누락된 데이터로 취급하세요. App은 구독자별로 이러한 레코드의 수를 **Skipped**로 표시하며, 레코드가 만료되기 전에 경고합니다. [데이터 흐름 모니터링](../monitor-data-flow.md)을 참조하세요.
+`seq`에 공백이 있으면 레코드가 전달되기 전에 만료되었거나, 에이전트가 업로드할 때 서버가 거부했다는 의미입니다. 공백은 누락된 데이터로 취급하세요. App은 구독자별로 이러한 레코드의 수를 **건너뜀**으로 표시하며, 레코드가 만료되기 전에 경고합니다. [데이터 흐름 모니터링](../monitor-data-flow.md)을 참조하세요.
 
 ## 보존 기간 설정 { #set-the-retention-period }
 
 관리자 권한이 필요합니다.
 
-1. **Settings > General**을 엽니다.
-2. **Data retention**에 1에서 90 사이의 일수를 입력합니다. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
-3. **Save**를 클릭합니다.
+단계는 이 페이지 상단의 가이드에 있습니다.
+
+![Data retention in General settings](../../img/v26-1-3/ko/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/ko/settings-data-subscribers-light.png#only-light)
 
 새 기간은 그 이후에 저장되는 레코드에 적용됩니다. 이미 서버에 있는 레코드는 저장될 때의 기간을 유지합니다.
 

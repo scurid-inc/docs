@@ -1,6 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Scurid Edge Agent 설치 { #install-the-scurid-edge-agent }
 
-디바이스에 Edge Agent를 설치하고 Scurid Server를 가리키도록 설정합니다. 작업을 마치면 에이전트가 실행 중이고, 자체 ID를 생성했으며, App에서 승인을 기다리는 상태가 됩니다.
+디바이스에 Edge Agent를 설치하고 Scurid Server를 가리키도록 설정한 다음 App에서 승인합니다.
+
+1. **에이전트 찾기.** 디바이스에서 에이전트가 시작된 후 Scurid App에서 **에이전트**로 이동하여 **대기 중**을 선택합니다. 에이전트는 `-name`에 전달한 이름으로 나열됩니다.
+2. **에이전트 열기.** 에이전트를 <span class="sg-d">클릭</span><span class="sg-p">탭</span>하여 엽니다.
+3. **에이전트 승인.** <span class="sg-d">**승인**을 클릭합니다.</span><span class="sg-p">**에이전트 작업**을 탭한 다음 **승인**을 탭합니다.</span>
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 3"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 승인됨"},
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 승인됨"}]}]}},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 3", "대기 중: 1", "폐기됨: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "조직 없음", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 3"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "0xA93d52F0…6b0C8 · 대기 중", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "에이전트", "title": "gateway01", "status": "대기 중", "body": [
+    {"t": "buttons", "items": [{"label": "승인", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["개요", "일반 정보", "컨텍스트"], "on": 0}],
+   "phone": {"crumb": "에이전트   /   gateway01", "title": "에이전트 작업", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "승인", "hl": true}]}]}}
+]}
+</script>
+
+위 가이드는 App에서 수행하는 마지막 부분을 보여 줍니다. 그 전에 아래 단계에 따라 디바이스에 에이전트를 설치하고 시작하세요.
 
 ## 시작하기 전에 { #before-you-begin }
 
@@ -189,10 +233,9 @@ Scurid 소프트웨어를 다운로드하면 [서비스 계약](https://www.scur
 
 1. 에이전트의 출력 또는 로그 디렉터리의 파일을 확인합니다. 시작 시 에이전트는 빌드 정보와 함께, 실행에 사용 중인 값을 나열하는 `Runtime flags:`로 시작하는 줄을 기록합니다.
 2. 스토어 디렉터리에 `config.yaml`이 생성되었는지 확인합니다. 에이전트는 처음 시작할 때 이 파일에 ID를 기록합니다.
-3. Scurid App에서 **Agents**로 이동하여 **Pending**을 선택합니다. 에이전트는 `-name`에 전달한 이름으로 나열됩니다.
-4. 에이전트를 열고 **Approve**를 클릭합니다.
+3. Scurid App에서 에이전트를 승인합니다. 단계는 이 페이지 상단의 가이드에 있습니다.
 
-승인 후 에이전트는 **Approved** 목록으로 이동합니다. [디바이스 승인, 폐기 및 재검증](approve-devices.md)을 참조하세요.
+승인 후 에이전트는 **승인됨** 목록으로 이동합니다. [디바이스 승인, 폐기 및 재검증](approve-devices.md)을 참조하세요.
 
 에이전트가 나타나지 않으면 디바이스에서 `-spaaddr`의 주소에 접근할 수 있는지, 서버 인증서에 해당 호스트가 명시되어 있는지 확인하세요. 에이전트는 시작할 때마다 최대 10회까지 등록을 시도하며, 시도 사이에 `-syncrate` 간격만큼 대기합니다. 연결 문제를 해결한 후 에이전트를 다시 시작하세요. 에이전트는 동일한 ID로 다시 등록합니다.
 

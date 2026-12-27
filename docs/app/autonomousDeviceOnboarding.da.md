@@ -1,3 +1,57 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# Onboard enheder automatisk { #onboard-devices-automatically }
+
+Godkend en ny Edge Agent i appen, og lad derefter serveren godkende de identiteter, som agenten registrerer.
+
+1. **Vis afventende agenter.** Når agenten er startet på enheden, skal du gå til **Agenter** og vælge **Afventer**.
+2. **Åbn agenten.** Vælg den agent, der skal gennemgås. Sammen med sin identitet sender agenten også de tilhørende hardwareoplysninger.
+3. **Godkend agenten.** <span class="sg-d">Klik på **Godkend**.</span><span class="sg-p">Tryk på **Agenthandlinger** og derefter på **Godkend**.</span> Agenten findes derefter på listen **Godkendt**.
+4. **Åbn identitetsindstillingerne.** <span class="sg-d">Gå til **Indstillinger > Identitet**.</span><span class="sg-p">Åbn fanen **Indstillinger**, og tryk på **Identitetsgodkendelse**.</span>
+5. **Slå Automatisk godkendelse til.** Slå **Automatisk godkendelse** til. Nye identiteter fra godkendte agenter godkendes derefter uden manuel gennemgang.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Godkendt"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · Godkendt"}]}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Tilbagekaldt: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Ingen organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Afventer", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 0}],
+   "phone": {"crumb": "Agenter   /   Line 01 Rover", "title": "Agenthandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}]}]}},
+  {"nav": "Identity", "title": "Identitet", "body": [
+    {"t": "switch", "label": "Automatisk godkendelse", "on": false}],
+   "phone": {"title": "Indstillinger", "body": [
+    {"t": "rows", "items": [{"label": "Serverforbindelse"}, {"label": "Identitetsgodkendelse", "hl": true}, {"label": "Server"}]}]}},
+  {"nav": "Identity", "title": "Identitet", "body": [
+    {"t": "switch", "label": "Automatisk godkendelse", "on": true, "hl": true}],
+   "phone": {"crumb": "Indstillinger", "title": "Identitetsgodkendelse"}}
+]}
+</script>
+
 Agent-frameworket gør det som en del af kernefunktionaliteten muligt for dine enheder selv at generere en identitet og anmode om handlinger i identitetsworkflowet.
 
 ## Funktioner { #features }
@@ -18,9 +72,13 @@ Agent-frameworket gør det som en del af kernefunktionaliteten muligt for dine e
 Når agenten er installeret og kører korrekt på IoT-hardware, sender den en onboarding-anmodning, som kan gennemgås enten via `Scurid App` eller `Scurid Backend's APIs`  
 
 ### Scurid App { #scurid-app }
-1. Start appen for at gennemgå de afventende agenter ![afventende agenter](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
-2. Vælg den agent, der skal gennemgås og godkendes. Bemærk, at agenten sammen med sin identitet også sender de tilhørende hardwareoplysninger ![afventende agenter](../img/pendingAgentDetails.png){ width=800 } 
-3. Når agenten er godkendt, er den klar til brug på listen over godkendte agenter ![afventende agenter](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
+Trinnene står i guiden øverst på denne side.
+
+![afventende agenter](../img/v26-1-3/da/agents-pending-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/da/agents-pending-light.png#only-light){ width=800 }
+
+![afventende agenter](../img/pendingAgentDetails.png){ width=800 }
+
+![afventende agenter](../img/v26-1-3/da/agents-card-dark.png#only-dark){ width=800 } ![afventende agenter](../img/v26-1-3/da/agents-card-light.png#only-light){ width=800 }
 
 
 ### Scurid-backendens API'er { #scurid-backends-apis }
@@ -43,8 +101,11 @@ Som standard er dette slået fra, så identiteterne skal godkendes manuelt.
 
 For at slå automatisk godkendelse af identiteter til skal du aktivere den nødvendige konfiguration i ID-subsystemet, som kan tilgås via 
 #### Mulighed 1 : Aktivér via appens brugerflade { #option-1-enable-via-apps-ui }
-1. Gå til siden `Settings` ![generelle indstillinger](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![generelle indstillinger](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
-2. Skift til Identity, og slå indstillingen `Auto Approve` til ![id-indstillinger](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![id-indstillinger](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
+Trinnene står i guiden øverst på denne side.
+
+![generelle indstillinger](../img/v26-1-3/da/settings-general-dark.png#only-dark){ width=800 } ![generelle indstillinger](../img/v26-1-3/da/settings-general-light.png#only-light){ width=800 }
+
+![id-indstillinger](../img/v26-1-3/da/settings-identity-dark.png#only-dark){ width=800 } ![id-indstillinger](../img/v26-1-3/da/settings-identity-light.png#only-light){ width=800 }
 
 #### Mulighed 2 : Aktivér via backendens API'er { #option-2-enable-via-backend-apis }
 1. API-endpointgruppen `Subsystems`, som indeholder to API'er

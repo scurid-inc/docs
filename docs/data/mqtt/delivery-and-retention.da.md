@@ -1,9 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Levering og opbevaring { #delivery-and-retention }
+
+Hvordan Scurid Server leverer poster til en abonnent, og hvordan du angiver, hvor længe poster venter på en abonnent, der ikke er forbundet.
+
+1. **Åbn de generelle indstillinger.** Åbn **Indstillinger > Generelt**.
+2. **Indtast antallet af dage.** Indtast antallet af dage, fra 1 til 90, i **Dataopbevaring**.
+3. **Gem.** Klik på **Gem**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "Generelt", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Adresse til kundedata", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Dataopbevaring", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Abonnenter", "action": "Administrer"}]},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true}]}]},
+  {"nav": "General", "title": "Generelt", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Adresse til kundedata", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Dataopbevaring", "value": "30", "hl": true},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Abonnenter", "action": "Administrer"}]},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true}]}]},
+  {"nav": "General", "title": "Generelt", "body": [
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Adresse til kundedata", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "Dataopbevaring", "value": "30"},
+    {"t": "rows", "chevron": false, "items": [
+      {"label": "Abonnenter", "action": "Administrer"}]},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
 
-Hvordan Scurid Server leverer poster til en abonnent, og hvor længe poster venter på en abonnent, der ikke er forbundet.
+Trinnene ovenfor angiver opbevaringsperioden. Se [Opbevaring](#retention) for, hvad den gør.
 
 ## Leveringsgarantier { #delivery-guarantees }
 
@@ -23,15 +64,15 @@ Poster venter på abonnenter i en opbevaringsperiode på 1 til 90 dage. Standard
 
 En deaktiveret abonnent tæller som en abonnent: Poster bliver ved med at vente på den, indtil de udløber.
 
-Et hul i `seq` betyder, at en post udløb, før den blev leveret, eller blev afvist af serveren, da agenten uploadede den. Betragt et hul som manglende data. Appen viser antallet af sådanne poster for en abonnent som **Skipped** og advarer, inden poster udløber. Se [Overvåg dataflow](../monitor-data-flow.md).
+Et hul i `seq` betyder, at en post udløb, før den blev leveret, eller blev afvist af serveren, da agenten uploadede den. Betragt et hul som manglende data. Appen viser antallet af sådanne poster for en abonnent som **Sprunget over** og advarer, inden poster udløber. Se [Overvåg dataflow](../monitor-data-flow.md).
 
 ## Angiv opbevaringsperioden { #set-the-retention-period }
 
 Du skal være administrator.
 
-1. Åbn **Settings > General**.
-2. Indtast antallet af dage, fra 1 til 90, i **Data retention**. ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
-3. Klik på **Save**.
+Trinnene står i guiden øverst på denne side.
+
+![Data retention in General settings](../../img/v26-1-3/da/settings-data-subscribers-dark.png#only-dark) ![Data retention in General settings](../../img/v26-1-3/da/settings-data-subscribers-light.png#only-light)
 
 Den nye periode gælder for poster, der gemmes fra da af. Poster, der allerede ligger på serveren, beholder den periode, de blev gemt med.
 

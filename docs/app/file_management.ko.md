@@ -1,3 +1,53 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# 파일 관리 { #file-management }
+
+컴퓨터의 파일 폴더를 하나 이상의 에이전트로 전송합니다.
+
+1. **파일 전송 열기.** 왼쪽 메뉴의 **데이터** 아래에서 **파일 전송**을 엽니다.
+2. **폴더 선택.** **찾아보기**를 클릭하여 **파일 위치**를 지정합니다.
+3. **다운로드 경로 설정.** **에이전트의 다운로드 경로**를 입력한 다음 필요에 따라 **경로 자동 생성**과 **파일 유지**를 설정합니다.
+4. **에이전트 선택.** **일괄 전송할 에이전트 선택:**에서 에이전트를 선택합니다.
+5. **전송 시작.** **일괄 파일 전송 시작**을 클릭합니다. **업로드 대기 중** 카드가 3초 동안 카운트다운한 다음 업로드가 시작됩니다.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "File Transfer", "title": "파일 전송", "body": [
+    {"t": "field", "placeholder": "파일 위치"},
+    {"t": "field", "placeholder": "에이전트의 다운로드 경로"},
+    {"t": "switch", "label": "경로 자동 생성", "on": false},
+    {"t": "switch", "label": "파일 유지", "on": false}]},
+  {"nav": "File Transfer", "title": "파일 전송", "body": [
+    {"t": "field", "placeholder": "파일 위치"},
+    {"t": "buttons", "items": [{"label": "찾아보기", "hl": true}]},
+    {"t": "field", "placeholder": "에이전트의 다운로드 경로"}]},
+  {"nav": "File Transfer", "title": "파일 전송", "body": [
+    {"t": "field", "label": "파일 위치", "value": "/home/operator/packages"},
+    {"t": "field", "label": "에이전트의 다운로드 경로", "value": "/opt/scurid/packages", "hl": true},
+    {"t": "switch", "label": "경로 자동 생성", "on": true},
+    {"t": "switch", "label": "파일 유지", "on": false}]},
+  {"nav": "File Transfer", "title": "파일 전송", "body": [
+    {"t": "text", "text": "일괄 전송할 에이전트 선택:"},
+    {"t": "field", "placeholder": "DID 또는 이름으로 에이전트 검색"},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "File Transfer", "title": "파일 전송", "body": [
+    {"t": "text", "text": "일괄 전송할 에이전트 선택:"},
+    {"t": "check", "label": "Line 01 Rover", "on": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false},
+    {"t": "buttons", "items": [{"label": "일괄 파일 전송 시작", "primary": true, "hl": true}]}]}
+]}
+</script>
+
 Scurid를 사용하면 파일 다운로드, 업로드 및 삭제를 포함하여 디바이스의 파일을 관리할 수 있습니다. 파일 관리 API는 단순하고 효율적으로 설계되어 디바이스의 파일을 원활하게 다룰 수 있습니다.
 Scurid Edge Agent는 동기화 주기에 따라 서버에서 디바이스로 파일을 자동으로 다운로드합니다.
 
@@ -13,12 +63,16 @@ Scurid Edge Agent는 동기화 주기에 따라 서버에서 디바이스로 파
     - 선택한 경로 아래의 하위 폴더는 지원되지 않습니다. 하위 폴더를 전송해야 하는 경우 미리 압축해야 합니다.
     - 빈 파일은 지원되지 않습니다.
 
-
 ## 파일 업로드 { #uploading-files }
-1. 왼쪽 메뉴의 **Data** 아래에서 **File Transfer**를 엽니다 ![로그](../img/v26-1-3/file-transfer-dark.png#only-dark) ![로그](../img/v26-1-3/file-transfer-light.png#only-light)
-2. **Browse**를 클릭하여 **File location**을 지정하고 **Download path on agent**를 입력한 다음 필요에 따라 **Automatic path creation**과 **File persistence**를 설정합니다.
-3. **Select Agents for Bulk Transfer:**에서 에이전트를 선택하고 **Start Bulk File Transfer**를 클릭합니다.
-4. 업로드가 시작되면 로그와 UI 모두에서 진행 상황을 추적할 수 있습니다 ![로그](../img/v25-1-2-x/page3.png)
+단계는 이 페이지 상단의 가이드에 있습니다.
+
+![로그](../img/v26-1-3/ko/file-transfer-dark.png#only-dark) ![로그](../img/v26-1-3/ko/file-transfer-light.png#only-light)
+
+업로드가 시작되면 로그와 UI 모두에서 진행 상황을 추적할 수 있습니다.
+
+![로그](../img/v25-1-2-x/page3.png)
+
+**파일 전송** 페이지의 모든 옵션과 메시지는 [여러 에이전트에 파일 전송](../operations/bulk-file-transfer.md)을 참조하세요.
 
 ## 구성에 따라 동작이 어떻게 달라지나요? { #how-does-the-behaviour-change-with-different-configurations }
 

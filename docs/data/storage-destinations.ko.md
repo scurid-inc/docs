@@ -1,6 +1,33 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # 디바이스 데이터 대상 선택 { #choose-where-device-data-goes }
 
-각 에이전트는 SQL 데이터베이스, NoSQL 데이터베이스 또는 MQTT 구독자 중 하나의 대상으로 데이터를 전송합니다. 대상은 Scurid App에서 에이전트별로 설정합니다.
+에이전트가 데이터를 전송할 대상을 SQL 데이터베이스, NoSQL 데이터베이스 또는 MQTT 구독자 중에서 설정합니다.
+
+1. **에이전트 열기.** **디바이스 > 에이전트**를 열고 에이전트를 선택합니다.
+2. **데이터 스토리지 열기.** **데이터 스토리지** 탭을 엽니다.
+3. **대상 선택.** **데이터 대상**에서 **SQL**, **NoSQL** 또는 **MQTT**를 선택합니다.
+4. **필드 입력.** 선택한 항목에 맞는 필드를 입력합니다. **MQTT**의 경우 **데이터 스키마 템플릿**과 해당 **버전**을 선택합니다.
+5. **저장.** **업데이트**를 클릭합니다.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [{"t": "chips", "items": ["승인됨   3", "대기 중   0"], "on": 0}, {"t": "cards", "items": [{"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true}, {"name": "Inspection arm", "sub": "Assembly floor"}, {"name": "Ground station", "sub": "Test site"}]}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 0, "hl": 5}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 5}, {"t": "text", "text": "데이터 대상"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": -1, "hl": 2}]},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "tabs", "items": ["개요", "일반 정보", "로그", "파일", "컨텍스트", "데이터 스토리지"], "on": 5}, {"t": "text", "text": "데이터 대상"}, {"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "데이터 스키마 템플릿", "value": "my_sensor", "hl": true}, {"t": "select", "label": "버전", "value": "v1 · 최신"}]},
+  {"nav": "Agents", "title": "Line 01 Rover", "status": "승인됨", "body": [{"t": "chips", "items": ["SQL", "NoSQL", "MQTT"], "on": 2}, {"t": "select", "label": "데이터 스키마 템플릿", "value": "my_sensor"}, {"t": "switch", "label": "레코드 서명", "on": true}, {"t": "buttons", "items": [{"label": "업데이트", "primary": true, "hl": true}]}]}
+]}
+</script>
+
+대상은 Scurid App에서 에이전트별로 설정합니다.
 
 ## 대상 한눈에 보기 { #destinations-at-a-glance }
 
@@ -17,57 +44,57 @@
 
 데이터베이스 대상을 사용하려면 먼저 해당 데이터베이스에 대한 연결이 필요합니다. MQTT에는 스토리지 구성이 필요하지 않습니다.
 
-1. **Settings > Storage**를 엽니다.
-2. 사용할 데이터베이스의 카드에서 **Self-hosted** 또는 **Cloud-hosted**를 클릭합니다.
+1. **설정 > 스토리지**를 엽니다.
+2. 사용할 데이터베이스의 카드에서 **자체 호스팅** 또는 **클라우드 호스팅**을 클릭합니다.
 3. 아래 설명에 따라 연결 정보를 입력합니다.
 
 ## CockroachDB { #cockroachdb }
 
-**CockroachDB** 카드에서 **Self-hosted**를 클릭하고 다음을 입력합니다.
+**CockroachDB** 카드에서 **자체 호스팅**을 클릭하고 다음을 입력합니다.
 
 | 필드 | 설명 |
 |---|---|
-| **Database Name** | 디바이스 데이터를 저장할 데이터베이스. |
-| **Database Url** | 데이터베이스의 주소. |
-| **Username** | 데이터베이스 사용자. |
-| **Password** | 해당 사용자의 비밀번호. |
-| **Alias/Name** | App에서 이 연결에 사용할 이름. |
+| **데이터베이스 이름** | 디바이스 데이터를 저장할 데이터베이스. |
+| **데이터베이스 URL** | 데이터베이스의 주소. |
+| **사용자 이름** | 데이터베이스 사용자. |
+| **비밀번호** | 해당 사용자의 비밀번호. |
+| **별칭/이름** | App에서 이 연결에 사용할 이름. |
 
-**Save**를 클릭합니다.
+**저장**을 클릭합니다.
 
 ## MongoDB { #mongodb }
 
-**MongoDB** 카드에서 **Self-hosted**를 클릭하고 다음을 입력합니다.
+**MongoDB** 카드에서 **자체 호스팅**을 클릭하고 다음을 입력합니다.
 
 | 필드 | 설명 |
 |---|---|
-| **Database Name** | 디바이스 데이터를 저장할 데이터베이스. |
-| **Database Url** | 데이터베이스의 주소. |
-| **Username** | 데이터베이스 사용자. |
-| **Password** | 해당 사용자의 비밀번호. |
-| **Alias/Name** | App에서 이 연결에 사용할 이름. |
-| **Max Pool Size** | 서버가 여는 최대 연결 수. |
-| **ConnectTimeout (ms)** | 서버가 연결을 기다리는 시간(밀리초). |
-| **Auth Source** | 사용자가 들어 있는 데이터베이스. 예: `admin`. |
+| **데이터베이스 이름** | 디바이스 데이터를 저장할 데이터베이스. |
+| **데이터베이스 URL** | 데이터베이스의 주소. |
+| **사용자 이름** | 데이터베이스 사용자. |
+| **비밀번호** | 해당 사용자의 비밀번호. |
+| **별칭/이름** | App에서 이 연결에 사용할 이름. |
+| **최대 풀 크기** | 서버가 여는 최대 연결 수. |
+| **연결 시간 제한(ms)** | 서버가 연결을 기다리는 시간(밀리초). |
+| **인증 소스** | 사용자가 들어 있는 데이터베이스. 예: `admin`. |
 
-**Save**를 클릭합니다.
+**저장**을 클릭합니다.
 
 ## InfluxDB { #influxdb }
 
 InfluxDB 연결은 이름이 지정된 구성입니다. 에이전트에는 하나의 구성이 할당됩니다.
 
-**InfluxDB** 카드에서 **Self-hosted**를 클릭하고 **Create new configuration**을 선택한 후 다음을 입력합니다.
+**InfluxDB** 카드에서 **자체 호스팅**을 클릭하고 **새 구성 만들기**를 선택한 후 다음을 입력합니다.
 
 | 필드 | 설명 |
 |---|---|
-| **Database URL** | InfluxDB 서버의 주소. |
-| **Server Token** | InfluxDB API 토큰. |
-| **Config Name** | 이 구성의 이름. 이름은 고유해야 합니다. |
-| **Bucket Name** | 기록할 버킷. |
-| **Organization** | InfluxDB 조직. |
-| **Retention Period Hours** | InfluxDB가 데이터를 보관하는 기간(시간). |
+| **데이터베이스 URL** | InfluxDB 서버의 주소. |
+| **서버 토큰** | InfluxDB API 토큰. |
+| **구성 이름** | 이 구성의 이름. 이름은 고유해야 합니다. |
+| **버킷 이름** | 기록할 버킷. |
+| **조직** | InfluxDB 조직. |
+| **보존 기간(시간)** | InfluxDB가 데이터를 보관하는 기간(시간). |
 
-**Add configuration**을 클릭합니다.
+**구성 추가**를 클릭합니다.
 
 ## 클라우드 호스팅 데이터베이스 { #cloud-hosted-databases }
 
@@ -76,29 +103,27 @@ InfluxDB 연결은 이름이 지정된 구성입니다. 에이전트에는 하�
 
 ## 에이전트의 대상 설정 { #set-the-destination-for-an-agent }
 
-1. 에이전트의 데이터에 대한 [데이터 구조를 정의](schemas.md)합니다. InfluxDB는 데이터 구조를 사용하지 않습니다.
-2. **Devices > Agents**를 열고 에이전트를 선택합니다.
-3. **Data Storage** 탭을 엽니다.
-4. **Data Destination**에서 **SQL**, **NoSQL** 또는 **MQTT**를 선택합니다.
-5. 선택한 항목에 맞는 필드를 입력합니다.
+단계는 이 페이지 상단의 가이드에 있습니다.
 
-    | 대상 | 필드 |
-    |---|---|
-    | **SQL** | **Database Name**: CockroachDB. **Hosted Location**: **Cloud** 또는 **On Premise**. **Data Schema Template**: 구조 하나. **Data Storage Name**: 테이블 이름. |
-    | **NoSQL**, MongoDB | **Database Name**: MongoDB. **Data Schema Template**: 하나 이상의 구조. **Data Storage Name**: 쉼표로 구분된 하나 이상의 이름. |
-    | **NoSQL**, InfluxDB | **Database Name**: InfluxDB. **Configuration Name**: 기록할 InfluxDB 구성. |
-    | **MQTT** | **Data Schema Template**: 구조 하나와 해당 **Version**. **Sign records**: 기본적으로 켜져 있습니다. |
+대상을 설정하기 전에 에이전트의 데이터에 대한 [데이터 구조를 정의](schemas.md)합니다. InfluxDB는 데이터 구조를 사용하지 않습니다.
 
-6. **Update**를 클릭합니다.
+필드는 선택한 대상에 따라 다릅니다:
 
-**Data Storage Name**에는 문자, 숫자, `_`를 사용할 수 있습니다.
+| 대상 | 필드 |
+|---|---|
+| **SQL** | **데이터베이스 이름**: CockroachDB. **호스팅 위치**: **클라우드** 또는 **온프레미스**. **데이터 스키마 템플릿**: 구조 하나. **데이터 스토리지 이름**: 테이블 이름. |
+| **NoSQL**, MongoDB | **데이터베이스 이름**: MongoDB. **데이터 스키마 템플릿**: 하나 이상의 구조. **데이터 스토리지 이름**: 쉼표로 구분된 하나 이상의 이름. |
+| **NoSQL**, InfluxDB | **데이터베이스 이름**: InfluxDB. **구성 이름**: 기록할 InfluxDB 구성. |
+| **MQTT** | **데이터 스키마 템플릿**: 구조 하나와 해당 **버전**. **레코드 서명**: 기본적으로 켜져 있습니다. |
 
-데이터베이스 대상의 경우 **Update**를 클릭한 후에는 설정을 변경할 수 없습니다. MQTT의 경우 나중에 다른 구조나 버전을 선택하고 **Sign records**를 켜거나 끌 수 있습니다. 에이전트는 재시작 없이 변경 사항을 적용합니다.
+**데이터 스토리지 이름**에는 문자, 숫자, `_`를 사용할 수 있습니다.
+
+데이터베이스 대상의 경우 **업데이트**를 클릭한 후에는 설정을 변경할 수 없습니다. MQTT의 경우 나중에 다른 구조나 버전을 선택하고 **레코드 서명**을 켜거나 끌 수 있습니다. 에이전트는 재시작 없이 변경 사항을 적용합니다.
 
 에이전트를 MQTT로 설정한 후에는 데이터를 수신할 [구독자를 추가](mqtt/add-subscriber.md)합니다.
 
 ## 서명된 레코드와 서명되지 않은 레코드 { #signed-and-unsigned-records }
 
-**MQTT.** **Sign records**가 켜져 있으면 에이전트는 모든 레코드를 자신의 DID 키로 서명하며, 구독자는 [서명을 검증](mqtt/verify-signatures.md)할 수 있습니다. 서버는 해당 에이전트의 서명되지 않은 레코드를 거부합니다. 서명 없이 레코드를 전달하려면 스위치를 끕니다. 이 경우에도 레코드에는 페이로드의 다이제스트, 시퀀스 번호, 캡처 시간이 담기지만, 어느 디바이스가 보냈는지는 증명하지 못합니다.
+**MQTT.** **레코드 서명**이 켜져 있으면 에이전트는 모든 레코드를 자신의 DID 키로 서명하며, 구독자는 [서명을 검증](mqtt/verify-signatures.md)할 수 있습니다. 서버는 해당 에이전트의 서명되지 않은 레코드를 거부합니다. 서명 없이 레코드를 전달하려면 스위치를 끕니다. 이 경우에도 레코드에는 페이로드의 다이제스트, 시퀀스 번호, 캡처 시간이 담기지만, 어느 디바이스가 보냈는지는 증명하지 못합니다.
 
 **데이터베이스.** 에이전트는 모든 행에 서명합니다. 서버는 행을 저장할 때 서명을 검사합니다. 단, InfluxDB에 저장하는 행은 검사하지 않습니다. 서명이 검증되지 않는 행은 저장되고, 잘못된 항목으로 집계되며, 앱 로그에 보고됩니다(에이전트당 하루 최대 한 번). [저장된 디바이스 데이터 보기](view-device-data.md)를 참조하세요. 이러한 행을 거부하려면 서버를 `-data-reject-invalid-signatures`로 시작하세요. [서버 플래그](../server/flags.md)를 참조하세요.

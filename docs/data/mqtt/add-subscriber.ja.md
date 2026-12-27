@@ -1,30 +1,87 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # サブスクライバーを追加する { #add-a-subscriber }
+
+デバイスデータを受信するシステムごとにサブスクライバーを作成し、クライアント証明書を発行します。
+
+1. **一般設定を開く.** **設定 > 一般** を開きます。
+2. **サブスクライバーを管理.** **サブスクライバー** の行で **管理** をクリックします。
+3. **サブスクライバーを追加.** **サブスクライバーを追加** をクリックします。
+4. **名前を付ける.** **名前** を 100 文字以内で入力します。たとえば、受信側システムの名前を入力します。
+5. **組織を選ぶ.** **組織** を選択します。どの組織にも属さないエージェントの場合は、**組織なし** を選択します。
+6. **エージェントを選択.** **エージェント** で、サブスクライバーがデータを受信するエージェントをすべて選択します。
+7. **形式を選ぶ.** **メッセージ形式** を選択します。
+8. **続行する.** **続行** をクリックします。App はサブスクライバーを作成し、**クライアント証明書** のステップを開きます。
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "General", "title": "一般", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "顧客データアドレス", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "データ保持期間", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "サブスクライバー", "action": "管理"}]}]},
+  {"nav": "General", "title": "一般", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "顧客データアドレス", "value": "mqtts://scurid.example.com:8883"}]},
+    {"t": "field", "label": "データ保持期間", "value": "7"},
+    {"t": "rows", "chevron": false, "items": [{"label": "サブスクライバー", "action": "管理", "hl": true}]}]},
+  {"nav": "General", "crumb": "一般", "title": "サブスクライバー", "body": [
+    {"t": "buttons", "items": [{"label": "サブスクライバーを追加", "hl": true}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Plant historian", "value": "Assembly floor · 2 件のエージェント"}]}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system", "hl": true},
+    {"t": "select", "label": "組織", "placeholder": "選択"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system"},
+    {"t": "select", "label": "組織", "value": "Assembly floor", "hl": true},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "text", "text": "エージェント", "muted": true},
+    {"t": "check", "label": "Line 01 Rover", "on": true, "hl": true},
+    {"t": "check", "label": "Inspection arm", "on": true},
+    {"t": "check", "label": "Ground station", "on": false}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "field", "label": "名前", "value": "my-system"},
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf", "hl": true}]},
+  {"nav": "General", "crumb": "一般   /   サブスクライバー", "title": "サブスクライバーを追加", "body": [
+    {"t": "select", "label": "組織", "value": "Assembly floor"},
+    {"t": "select", "label": "メッセージ形式", "value": "Protobuf"},
+    {"t": "buttons", "items": [{"label": "続行", "primary": true, "hl": true}]}]}
+]}
+</script>
 
 !!! warning "ベータ"
     v26.1.3 ベータビルドで利用できます。詳細は一般提供までに変更される可能性があります。
 
-デバイスデータを受信するシステムごとにサブスクライバーを作成し、クライアント証明書を発行します。手順を終えると、そのシステムが接続するために必要なファイルと設定がそろいます。
+手順を終えると、そのシステムが接続するために必要なファイルと設定がそろいます。
 
 ## 始める前に { #before-you-begin }
 
 - 管理者として Scurid App にサインインしていること。他のユーザーにはこれらの設定は表示されません。
 - データの送信先が **MQTT** の承認済みエージェントが 1 つ以上あること。[データの保存先を選ぶ](../storage-destinations.md)を参照してください。
-- **Settings > General** に **Customer data address** の行が表示されていること。表示されていない場合、サーバーは MQTT 配信を提供していません。
+- **設定 > 一般** に **顧客データアドレス** の行が表示されていること。表示されていない場合、サーバーは MQTT 配信を提供していません。
 
 サブスクライバーは、1 つの組織のエージェントからデータを受信します。複数の組織のエージェントのデータを同じシステムに配信するには、組織ごとにサブスクライバーを 1 つ作成します。
 
 ## サブスクライバーを作成する { #create-the-subscriber }
 
-1. **Settings > General** を開きます。
-2. **Subscribers** の行で **Manage** をクリックします。 ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/settings-data-subscribers-light.png#only-light)
-3. **Add subscriber** をクリックします。 ![Subscribers list](../../img/v26-1-3/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/subscribers-list-light.png#only-light)
-4. **Name** を 100 文字以内で入力します。たとえば、受信側システムの名前を入力します。
-5. **Organisation** を選択します。リストには、MQTT エージェントを持つ組織が表示されます。どの組織にも属さないエージェントの場合は、**No organisation** を選択します。
-6. **Agents** で、サブスクライバーがデータを受信するエージェントをすべて選択します。
-7. **Message format** を選択します。
-8. **Continue** をクリックします。
+手順は、このページ上部のガイドにあります。 App では、**サブスクライバー** の行とサブスクライバーの一覧は次のように表示されます。
 
-App はサブスクライバーを作成し、**Client certificate** のステップを開きます。
+![Subscribers row in General settings](../../img/v26-1-3/ja/settings-data-subscribers-dark.png#only-dark) ![Subscribers row in General settings](../../img/v26-1-3/ja/settings-data-subscribers-light.png#only-light)
+
+![Subscribers list](../../img/v26-1-3/ja/subscribers-list-dark.png#only-dark) ![Subscribers list](../../img/v26-1-3/ja/subscribers-list-light.png#only-light)
+
+App は、サブスクライバーの名前を証明書ファイルの名前に使います。`my-system` の場合は `my-system.crt` になります。**組織** のリストには、MQTT エージェントを持つ組織が表示されます。
+
+App はサブスクライバーを作成し、**クライアント証明書** のステップを開きます。
 
 !!! note
     App では、作成後にサブスクライバーのエージェントやメッセージ形式を変更することはできません。変更するには、サブスクライバーを削除して追加し直します。後から MQTT に設定したエージェントは、既存のサブスクライバーには追加されません。
@@ -46,10 +103,10 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
 
 | オプション | 秘密鍵が作成される場所 | 適した用途 |
 |---|---|---|
-| **Upload a CSR** (推奨) | 受信側システム上。秘密鍵がそこから外に出ることはありません。 | システムの所有者が証明書署名要求を作成できる場合。 |
-| **Generate key and certificate** | Scurid Server 上。ダウンロードできるのは 1 回だけです。 | テストなどで、すぐに使える証明書が必要な場合。 |
+| **CSR をアップロード** (推奨) | 受信側システム上。秘密鍵がそこから外に出ることはありません。 | システムの所有者が証明書署名要求を作成できる場合。 |
+| **鍵と証明書を生成** | Scurid Server 上。ダウンロードできるのは 1 回だけです。 | テストなどで、すぐに使える証明書が必要な場合。 |
 
-どちらの場合も、**Valid for** で証明書の有効期間を **30 days**、**90 days**、**1 year**、**2 years**、**3 years** から選択します。デフォルトは 1 年です。
+どちらの場合も、**有効期間** で証明書の有効期間を **30 日**、**90 日**、**1 年**、**2 年**、**3 年** から選択します。デフォルトは 1 年です。
 
 ## CSR をアップロードする { #upload-a-csr }
 
@@ -63,22 +120,22 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
 
     サーバーは CSR のサブジェクトを置き換えるため、そこに指定する名前は何でもかまいません。使用できる鍵は、ECDSA P-256、P-384、P-521、2048 ビット以上の RSA、および Ed25519 です。
 
-2. App で **Upload a CSR** を選択します。
-3. **Choose file** をクリックして `my-system.csr` を選択するか、その内容を貼り付けます。
-4. **Valid for** を選択します。
-5. **Issue certificate** をクリックします。
-6. **Save certificate** と **Save Scurid CA** をクリックします。
-7. **Done** をクリックします。
+2. App で **CSR をアップロード** を選択します。
+3. **ファイルを選択** をクリックして `my-system.csr` を選択するか、その内容を貼り付けます。
+4. **有効期間** を選択します。
+5. **証明書を発行** をクリックします。
+6. **証明書を保存** と **Scurid CA を保存** をクリックします。
+7. **完了** をクリックします。
 
 証明書と `scurid-ca.pem` を受信側システムの所有者に送ります。秘密鍵 `my-system.key` は受信側システムに残ります。
 
 ## 鍵と証明書を生成する { #generate-a-key-and-certificate }
 
-1. **Generate key and certificate** を選択します。
-2. **Valid for** を選択します。
-3. **Issue certificate** をクリックします。
-4. **Save certificate**、**Save private key**、**Save Scurid CA** をクリックします。
-5. **Done** をクリックします。
+1. **鍵と証明書を生成** を選択します。
+2. **有効期間** を選択します。
+3. **証明書を発行** をクリックします。
+4. **証明書を保存**、**秘密鍵を保存**、**Scurid CA を保存** をクリックします。
+5. **完了** をクリックします。
 
 !!! warning
     秘密鍵が表示されるのは 1 回だけです。Scurid はコピーを保持しません。紛失した場合は、新しい証明書を発行してください。
@@ -87,13 +144,13 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
 
 ### 受信側システムに必要なもの { #what-the-receiving-system-needs }
 
-**Certificate issued** 画面の **Connect** に、必要なものがすべて表示されます。
+**証明書を発行しました** 画面の **接続** に、必要なものがすべて表示されます。
 
 | 項目 | 確認できる場所 |
 |---|---|
-| アドレス | 画面の **Address**、および **Settings > General** の **Customer data address**。 |
-| トピック | 画面の **Topic**。例: `scurid/v1/data/<organization>/#`。 |
-| Scurid CA 証明書 | `scurid-ca.pem`。**Settings > General** の **Scurid CA certificate** の行からもダウンロードできます。 |
+| アドレス | 画面の **アドレス**、および **設定 > 一般** の **顧客データアドレス**。 |
+| トピック | 画面の **トピック**。例: `scurid/v1/data/<organization>/#`。 |
+| Scurid CA 証明書 | `scurid-ca.pem`。**設定 > 一般** の **Scurid CA 証明書** の行からもダウンロードできます。 |
 | クライアント証明書 | 保存した `.crt` ファイル。 |
 | 秘密鍵 | CSR の手順で作成した `my-system.key`、または保存した `.key` ファイル。 |
 
@@ -101,26 +158,26 @@ App はサブスクライバーを作成し、**Client certificate** のステ�
 
 ## 証明書を更新または失効させる { #renew-or-revoke-a-certificate }
 
-**Settings > General > Subscribers** からサブスクライバーを開きます。**Certificate** カードには、現在の証明書の状態が表示されます。たとえば、**Valid until** と日付、**Expires in** と日数、**Expired**、**No certificate** などです。
+**設定 > 一般 > サブスクライバー** からサブスクライバーを開きます。**証明書** カードには、現在の証明書の状態が表示されます。たとえば、**<em>日付</em> まで有効**、**<em>日数</em> 日後に期限切れ**、**期限切れ**、**証明書なし** などです。
 
 更新するには:
 
-1. **Renew** をクリックします。
+1. **更新** をクリックします。
 2. 最初の証明書を発行したときと同じように、新しい CSR をアップロードするか、新しい鍵を生成します。
-3. **Issue certificate** をクリックします。
+3. **証明書を発行** をクリックします。
 
 以前の証明書は有効期限が切れるまで引き続き使用できるため、受信側システムはダウンタイムなしで新しい証明書に切り替えられます。
 
-秘密鍵を紛失した場合などに証明書を失効させるには、証明書を更新し、**Issue certificate** をクリックする前に **Revoke the current certificates now** を選択します。失効した証明書を使用している接続は、ただちに切断されます。
+秘密鍵を紛失した場合などに証明書を失効させるには、証明書を更新し、**証明書を発行** をクリックする前に **現在の証明書を今すぐ失効させる** を選択します。失効した証明書を使用している接続は、ただちに切断されます。
 
 ## サブスクライバーを無効化または削除する { #disable-or-delete-a-subscriber }
 
-**Settings > General > Subscribers** からサブスクライバーを開きます。
+**設定 > 一般 > サブスクライバー** からサブスクライバーを開きます。
 
 | 操作 | 効果 |
 |---|---|
-| **Disable** | サブスクライバーはただちに切断され、接続できなくなります。証明書は有効なままです。レコードは[保持期間](delivery-and-retention.md)の範囲内で、そのサブスクライバーを待ち続けます。再び接続できるようにするには、**Enable** をクリックします。 |
-| **Delete** | サブスクライバーとその配信位置が削除され、証明書は使用できなくなります。この操作は元に戻せません。 |
+| **無効にする** | サブスクライバーはただちに切断され、接続できなくなります。証明書は有効なままです。レコードは[保持期間](delivery-and-retention.md)の範囲内で、そのサブスクライバーを待ち続けます。再び接続できるようにするには、**有効にする** をクリックします。 |
+| **削除** | サブスクライバーとその配信位置が削除され、証明書は使用できなくなります。この操作は元に戻せません。 |
 
 ## 関連項目 { #see-also }
 

@@ -1,9 +1,47 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Se en agents runtime-flag { #view-an-agents-runtime-flags }
+
+Kontrollér, hvordan en godkendt Edge Agent blev startet, uden at logge ind på enheden.
+
+1. **Åbn en agent.** Vælg Line 01 Rover på listen over godkendte agenter i **Agenter**.
+2. **Find Flag.** <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på **Flag** under agentens navn for at se dens senest rapporterede indstillinger.
+3. **Kontrollér intervallet.** Aflæs **syncrate**. I dette eksempel checker agenten ind hvert 10. sekund.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Tilbagekaldt: 0"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 0", "Godkendt 3"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor", "hl": true},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "Line 01 Rover", "status": "Godkendt", "body": [
+    {"t": "buttons", "items": [{"label": "Flag", "icon": "flag", "hl": true}], "note": "Scurid Edge Agent"},
+    {"t": "rows", "items": [{"label": "Overblik", "bold": true}, {"label": "Generelle oplysninger"}, {"label": "Kontekst"}]}]},
+  {"nav": "Agents", "crumb": "Agenter   /   Line 01 Rover", "title": "Runtime-flag", "body": [
+    {"t": "table", "head": ["FLAG", "VÆRDI"], "rows": [["address", "localhost"], ["name", "line01-rover"], ["port", ":4040"], ["syncrate", "10s"]], "hl": 3}],
+   "stamp": "Senest rapporteret   09:40 UTC"}
+]}
+</script>
 
 !!! warning "Beta"
     Tilgængelig i v26.1.3 beta-builds. Detaljer kan ændre sig inden den generelle udgivelse.
 
-Se de flag, en Edge Agent aktuelt kører med, som agenten selv rapporterer dem. Brug det til at bekræfte, hvordan en enhed blev startet, uden at logge ind på den.
+Flagene rapporteres af agenten selv, så du ser, hvordan enheden blev startet.
 
 ## Før du begynder { #before-you-begin }
 
@@ -12,14 +50,14 @@ Se de flag, en Edge Agent aktuelt kører med, som agenten selv rapporterer dem. 
 
 ## Åbn runtime-flagene { #open-the-runtime-flags }
 
-1. Gå til **Agents**, og åbn agenten.
-2. Klik på **Flags** i headeren under agentens navn.
+1. Gå til **Agenter**, og åbn agenten.
+2. Klik på **Flag** i headeren under agentens navn.
 
-Panelet **Runtime flags** åbnes med en tabel med **FLAG** og **VALUE**, sorteret efter flagnavn. Panelet er skrivebeskyttet. Hvis du vil ændre et flag, skal du genstarte agenten på enheden med den nye værdi.
+Panelet **Runtime-flag** åbnes med en tabel med **FLAG** og **VÆRDI**, sorteret efter flagnavn. Panelet er skrivebeskyttet. Hvis du vil ændre et flag, skal du genstarte agenten på enheden med den nye værdi.
 
-Klik på **Flags** igen eller på lukkeknappen for at lukke panelet.
+Klik på **Flag** igen eller på lukkeknappen for at lukke panelet.
 
-På iPhone og iPad skal du åbne agenten fra fanen **Agents** og trykke på **Flags**.
+På iPhone og iPad skal du åbne agenten fra fanen **Agenter** og trykke på **Flag**.
 
 ![Agent details](../img/v26-1-3/ios-agent-detail-dark.png#only-dark){ width=260 }![Agent details](../img/v26-1-3/ios-agent-detail-light.png#only-light){ width=260 }
 ![Runtime flags](../img/v26-1-3/ios-agent-flags-dark.png#only-dark){ width=260 }![Runtime flags](../img/v26-1-3/ios-agent-flags-light.png#only-light){ width=260 }
@@ -46,9 +84,9 @@ Linjen nederst i panelet viser, hvornår agenten senest rapporterede, i UTC.
 
 | Panelet viser | Betydning |
 |---|---|
-| **Last reported** med dato og klokkeslæt | Værdierne stammer fra agentens seneste rapport. |
-| **No flag report yet** og **Awaiting first report** | Serveren har ingen rapport fra denne agent. Agenten kan være offline, endnu ikke godkendt eller køre en version, der ikke rapporterer flag. |
-| **No flags defined** | Agenten rapporterede en tom liste. |
+| **Senest rapporteret** med dato og klokkeslæt | Værdierne stammer fra agentens seneste rapport. |
+| **Ingen flagrapport endnu** og **Afventer første rapport** | Serveren har ingen rapport fra denne agent. Agenten kan være offline, endnu ikke godkendt eller køre en version, der ikke rapporterer flag. |
+| **Ingen flag defineret** | Agenten rapporterede en tom liste. |
 
 ## Hvornår værdierne opdateres { #when-the-values-update }
 

@@ -1,6 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Installér Scurid Edge Agent { #install-the-scurid-edge-agent }
 
-Installér Edge Agent på en enhed, og peg den mod din Scurid Server. Når du er færdig, kører agenten, den har oprettet sin identitet, og den afventer godkendelse i appen.
+Installér Edge Agent på en enhed, peg den mod din Scurid Server, og godkend den i appen.
+
+1. **Find agenten.** Når agenten er startet på enheden, skal du gå til **Agenter** i Scurid App og vælge **Afventer**. Agenten vises under det navn, du angav med `-name`.
+2. **Åbn agenten.** <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på agenten for at åbne den.
+3. **Godkend agenten.** <span class="sg-d">Klik på **Godkend**.</span><span class="sg-p">Tryk på **Agenthandlinger** og derefter på **Godkend**.</span>
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 3"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · Godkendt"},
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · Godkendt"}]}]}},
+  {"nav": "Agents", "title": "Agenter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 1", "Tilbagekaldt: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "Ingen organisation", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 3"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "0xA93d52F0…6b0C8 · Afventer", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "Agenter", "title": "gateway01", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Overblik", "Generelle oplysninger", "Kontekst"], "on": 0}],
+   "phone": {"crumb": "Agenter   /   gateway01", "title": "Agenthandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}]}]}}
+]}
+</script>
+
+Guiden ovenfor viser den sidste del, som du udfører i appen. Inden da skal du installere og starte agenten på enheden med trinnene nedenfor.
 
 ## Før du begynder { #before-you-begin }
 
@@ -63,6 +107,8 @@ Ved at hente Scurid-software accepterer du [serviceaftalen](https://www.scurid.c
         ```
 
 3. Lad terminalen stå åben. Agenten stopper, når du lukker den, medmindre du kører den som en tjeneste.
+
+I standardtilstanden, `-mode auto`, starter den upgrade manager, der kører ved siden af agenten, agenten igen, hvis den stopper uventet, for eksempel efter et nedbrud. En agent, du selv stopper, startes ikke igen. Dette gælder ikke på Windows.
 
 Dette er de flag, du med størst sandsynlighed får brug for at sætte. Se [Agentflag](../agent/flags.md) for resten.
 
@@ -189,10 +235,9 @@ Hvis du vil nå agentens lokale API fra en anden container, skal du også angive
 
 1. Se på agentens output eller filerne i dens logmappe. Ved opstart logger agenten sine build-oplysninger og en linje, der begynder med `Runtime flags:`, med de værdier, den kører med.
 2. Kontrollér, at store-mappen nu indeholder `config.yaml`. Agenten skriver sin identitet dertil ved første start.
-3. Gå til **Agents** i Scurid App, og vælg **Pending**. Agenten vises under det navn, du angav med `-name`.
-4. Åbn agenten, og klik på **Approve**.
+3. Godkend agenten i Scurid App. Trinnene står i guiden øverst på denne side.
 
-Efter godkendelsen flyttes agenten til listen **Approved**. Se [Godkend, tilbagekald og genverificér enheder](approve-devices.md).
+Efter godkendelsen flyttes agenten til listen **Godkendt**. Se [Godkend, tilbagekald og genverificér enheder](approve-devices.md).
 
 Hvis agenten ikke dukker op, skal du kontrollere, at enheden kan nå adressen i `-spaaddr`, og at servercertifikatet er udstedt til den vært. Ved hver start forsøger agenten at registrere sig op til ti gange og venter ét `-syncrate`-interval mellem forsøgene. Genstart den, når du har rettet forbindelsen. Den registrerer sig igen med den samme identitet.
 

@@ -1,13 +1,44 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Verificér videobevis { #verify-video-evidence }
+
+Find en batch, inspicér en frame og dens signerede bevis, og læs det Merkle-bevis, der knytter framen til batchens rod.
+
+1. **Åbn Enhedsdata.** Åbn **Enhedsdata** i appen.
+2. **Vælg agenten.** Vælg den agent, der ejer kameraet, under **Agent**.
+3. **Åbn en batch.** Bliv på fanen **Videobatches**, og klik på batchens række.
+4. **Se framene.** Klik på **Vis frames**.
+5. **Åbn en frame.** Find framen på framelisten, og åbn den.
+6. **Inspicér beviset.** Klik på **Undersøg Merkle-bevis**.
+7. **Læs stien.** **Inklusionssti** viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover"}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "select", "label": "Agent", "value": "Line 01 Rover", "hl": true}, {"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "table", "mono": false, "head": ["Batch-ID", "Blade", "Rodhash"], "hl": 0, "rows": [["batch-0412", "1024", "9f2c41a07b…5d3e1a"], ["batch-0413", "1024", "c07d19e2a4…81b0f6"], ["batch-0414", "311", "4e8a35f1d0…a92c7d"]]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Batch batch-0412"}, {"t": "text", "text": "Gemt commitment", "muted": true}, {"t": "text", "text": "9f2c41a07b6e58d3c1a94f0e27b8d6a5134c7e90ab2f6d18e4c35b7a905d3e1a", "mono": true}, {"t": "buttons", "items": [{"label": "Kopiér rodhash"}, {"label": "Vis frames", "primary": true, "hl": true}]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Frames · batch-0412"}, {"t": "table", "mono": false, "head": ["Frame", "Blad", "Optaget (UTC)"], "hl": 0, "rows": [["Frame 1", "0", "02 Mar 2026, 08:00:00.000"], ["Frame 2", "1", "02 Mar 2026, 08:00:00.040"], ["Frame 3", "2", "02 Mar 2026, 08:00:00.080"]]}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Frame 1"}, {"t": "rows", "chevron": false, "items": [{"label": "Optaget (UTC)", "value": "02 Mar 2026, 08:00:00.000"}, {"label": "Bladindeks · nulbaseret", "value": "0"}]}, {"t": "buttons", "items": [{"label": "Undersøg Merkle-bevis", "primary": true, "hl": true}]}, {"t": "text", "text": "Blad 0 af 1,024 · Batch batch-0412", "muted": true}]},
+  {"nav": "Device Data", "title": "Enhedsdata", "body": [{"t": "tabs", "items": ["Videobatches", "Optagede sessioner", "Livevisning", "Databaseposter"], "on": 0}, {"t": "text", "text": "Merkle-bevis"}, {"t": "text", "text": "Inklusionssti", "muted": true}, {"t": "rows", "chevron": false, "items": [{"label": "Gemt rod · 1,024 blade"}, {"label": "Søskende 1"}, {"label": "Blad 0", "hl": true}]}]}
+]}
+</script>
 
 !!! warning "Beta"
     Tilgængelig i betabuilds af v26.1.3. Detaljer kan ændre sig inden den generelle udgivelse.
 
-Optagede frames signeres på enheden og committes i batches med en Merkle-rod, så du kan bevise, at en frame blev optaget og ikke er blevet ændret. Denne side viser, hvordan du finder en batch, inspicerer en frame og dens signerede bevis og læser det Merkle-bevis, der knytter framen til batchens rod.
+Optagede frames signeres på enheden og committes i batches med en Merkle-rod, så du kan bevise, at en frame blev optaget og ikke er blevet ændret.
 
 ## Før du begynder { #before-you-begin }
 
-- Et kamera er tilsluttet, og **Forward captured video** er slået til. Se [Tilslut et kamera](camera-setup.md).
+- Et kamera er tilsluttet, og **Videresend optaget video** er slået til. Se [Tilslut et kamera](camera-setup.md).
 - Agenten har sendt video til Scurid Server.
 
 ## Sådan fungerer videobevis { #how-video-evidence-works }
@@ -36,98 +67,95 @@ Hvad beviset beviser, og hvad det ikke beviser:
 
 ## Videobatches { #video-batches }
 
-1. Åbn **Device Data** i appen.
-2. Vælg den agent, der ejer kameraet, under **Agent**.
-3. Bliv på fanen **Video batches**.
+Trinnene står i guiden øverst på denne side. Trin 1 til 3 åbner en batch.
 
 Listen viser de committede batches for agenten, sorteret efter batch-id.
 
 | Kolonne | Betydning |
 |---|---|
-| **Batch ID** | Batchens identifikator. |
-| **Leaves** | Antallet af frames i batchen. |
-| **Algorithm** | Merkle-algoritmen, `RFC6962_SHA256_V1`. |
-| **Root hash** | Batchens Merkle-rod, forkortet. |
+| **Batch-ID** | Batchens identifikator. |
+| **Blade** | Antallet af frames i batchen. |
+| **Algoritme** | Merkle-algoritmen, `RFC6962_SHA256_V1`. |
+| **Rodhash** | Batchens Merkle-rod, forkortet. |
 
-Klik på **Refresh** for at indlæse batches, der er committet, siden du åbnede siden. Hvis indlæsningen stopper undervejs, beholder appen de batches, den har modtaget, og viser **Batch loading interrupted** med knappen **Retry**.
+Klik på **Opdater** for at indlæse batches, der er committet, siden du åbnede siden. Hvis indlæsningen stopper undervejs, beholder appen de batches, den har modtaget, og viser **Indlæsning af batches afbrudt** med knappen **Prøv igen**.
 
 Klik på en batchs række for at åbne den. Batchsiden viser:
 
-- **Stored commitment**: den fulde **Root hash**. Klik på **Copy root hash** for at kopiere den.
-- **Batch information**: antallet af blade, **Algorithm**, **Agent DID** og **Batch ID**.
+- **Gemt commitment**: den fulde **Rodhash**. Klik på **Kopiér rodhash** for at kopiere den.
+- **Batchoplysninger**: antallet af blade, **Algoritme**, **Agent-DID** og **Batch-ID**.
 
 Kun committede batches vises. Video, som serveren har modtaget, men endnu ikke committet, er ikke med på listen.
 
 ## Inspicér en frame { #inspect-a-frame }
 
-1. Åbn en batch, og klik på **View frames**.
-2. Find framen på framelisten. Listen er sorteret efter bladindeks og viser **Frame**, **Leaf**, **Captured (UTC)**, **Size** og **Encoding**.
-3. Åbn framen.
+Trinnene står i guiden øverst på denne side. Trin 4 og 5 åbner en frame.
+
+Framelisten er sorteret efter bladindeks og viser **Frame**, **Blad**, **Optaget (UTC)**, **Størrelse** og **Kodning**.
 
 Framesiden har to dele.
 
-**Frame metadata**
+**Framemetadata**
 
 | Felt | Betydning |
 |---|---|
-| **Frame ID** | Serverens identifikator for framen. |
-| **Captured at (UTC)** | Det optagelsestidspunkt, agenten har signeret. |
-| **Encoding** | Framens codec. |
-| **Encoded size** | Størrelsen på den kodede frame i bytes. |
-| **Frame number** | Framens sekvensnummer. |
-| **Leaf index · zero-based** | Framens position i batchens Merkle-træ. |
-| **Agent DID** | Den identitet, der signerede framen. |
-| **Batch ID** | Den batch, der indeholder framen. |
+| **Frame-ID** | Serverens identifikator for framen. |
+| **Optaget (UTC)** | Det optagelsestidspunkt, agenten har signeret. |
+| **Kodning** | Framens codec. |
+| **Kodet størrelse** | Størrelsen på den kodede frame i bytes. |
+| **Framenummer** | Framens sekvensnummer. |
+| **Bladindeks · nulbaseret** | Framens position i batchens Merkle-træ. |
+| **Agent-DID** | Den identitet, der signerede framen. |
+| **Batch-ID** | Den batch, der indeholder framen. |
 
-**Frame evidence**
+**Bevismateriale for frame**
 
 | Felt | Betydning |
 |---|---|
-| **Frame digest · SHA-256** | Framens digest. |
-| **Signature** | Om der blev leveret en signatur sammen med framen. |
-| **Signed evidence** | Størrelsen på den signerede beviskonvolut. |
+| **Framedigest · SHA-256** | Framens digest. |
+| **Signatur** | Om der blev leveret en signatur sammen med framen. |
+| **Signeret bevismateriale** | Størrelsen på den signerede beviskonvolut. |
 
-Klik på **View raw evidence** for at vise den oprindelige signaturværdi og den signerede beviskonvolut i Base64.
+Klik på **Vis rå bevismateriale** for at vise den oprindelige signaturværdi og den signerede beviskonvolut i Base64.
 
-Brug **Previous** og **Next** til at bladre gennem batchens frames. **Batch position** viser, hvor du er.
+Brug **Forrige** og **Næste** til at bladre gennem batchens frames. **Position i batch** viser, hvor du er.
 
 ### Forhåndsvisning af frame { #frame-preview }
 
-**Frame preview** er kun til visning. Den er ikke en del af beviset. Serveren laver en forhåndsvisning for JPEG- og PNG-frames, hvilket omfatter video fra MJPEG-kameraer. For andre codecs, såsom H.264 og H.265, melder appen, at der ikke er nogen forhåndsvisning. Metadata og bevis vises stadig.
+**Forhåndsvisning af frame** er kun til visning. Den er ikke en del af beviset. Serveren laver en forhåndsvisning for JPEG- og PNG-frames, hvilket omfatter video fra MJPEG-kameraer. For andre codecs, såsom H.264 og H.265, melder appen, at der ikke er nogen forhåndsvisning. Metadata og bevis vises stadig.
 
 ## Se et Merkle-bevis { #view-a-merkle-proof }
 
-1. Åbn en frame.
-2. Klik på **Inspect Merkle proof**.
+Trinnene står i guiden øverst på denne side. Trin 6 og 7 åbner beviset for en frame.
 
-**Inclusion path** viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.
+**Inklusionssti** viser stien fra framens blad til batchens rod. Vælg en node for at se dens detaljer.
 
 | Node | Hvad den viser |
 |---|---|
-| **Leaf input** | **Leaf index · zero-based**, **Leaf hash · hexadecimal** og **Signed evidence envelope**. Klik på **View raw evidence** for at vise konvolutten i Base64. |
-| **Sibling** | **Sibling hash** og **Sibling position** (til venstre eller højre for den aktuelle node). Søskendenoder vises fra bunden af træet til toppen. |
-| **Intermediate node** | Det punkt, hvor den aktuelle sti kombineres med en søskendenode. Beviset indeholder ikke denne hash. Den beregner du selv. |
-| **Stored root** | **Root hash · hexadecimal**, **Algorithm**, **Leaf count** og **Batch ID**. |
+| **Bladinput** | **Bladindeks · nulbaseret**, **Bladhash · hexadecimal** og **Signeret beviskuvert**. Klik på **Vis rå bevismateriale** for at vise konvolutten i Base64. |
+| **Søskende** | **Søskendehash** og **Søskendes position** (til venstre eller højre for den aktuelle node). Søskendenoder vises fra bunden af træet til toppen. |
+| **Mellemnode** | Det punkt, hvor den aktuelle sti kombineres med en søskendenode. Beviset indeholder ikke denne hash. Den beregner du selv. |
+| **Gemt rod** | **Rodhash · hexadecimal**, **Algoritme**, **Antal blade** og **Batch-ID**. |
 
 Sådan kontrollerer du selv beviset:
 
 1. Beregn bladhashen ud fra den signerede beviskonvolut.
-2. Beregn forælderhashen for hver søskendenode, nedefra og op. Placér søskendenoden til venstre eller højre som vist i **Sibling position**.
-3. Sammenlign den endelige hash med **Stored root**. De skal være ens.
+2. Beregn forælderhashen for hver søskendenode, nedefra og op. Placér søskendenoden til venstre eller højre som vist i **Søskendes position**.
+3. Sammenlign den endelige hash med **Gemt rod**. De skal være ens.
 
-**Inspect Merkle proof** er kun tilgængelig for en frame, der tilhører en batch og har signeret bevis.
+**Undersøg Merkle-bevis** er kun tilgængelig for en frame, der tilhører en batch og har signeret bevis.
 
 ## Slet en batch { #delete-a-batch }
 
 Når du sletter en batch, fjernes batchens commitment og alle gemte frames i batchen. Det kan ikke fortrydes. Agenten kan ikke oprette en slettet batch igen.
 
 1. Åbn batchen.
-2. Klik på **Delete batch**.
-3. Kontrollér batch-id'et og **Agent DID** i bekræftelsesdialogen.
-4. Klik på **Delete batch**.
+2. Klik på **Slet batch**.
+3. Kontrollér batch-id'et og **Agent-DID** i bekræftelsesdialogen.
+4. Klik på **Slet batch**.
 
 Hold vinduet åbent, indtil serveren svarer. Derefter forsvinder batchen fra listen.
 
-Du kan også slette fra framelisten: Klik på **View frames**, vælg framene, og klik på **Delete selected**. En committet batch kan ikke slettes delvist. Du skal vælge alle dens frames, og batchens commitment fjernes sammen med dem.
+Du kan også slette fra framelisten: Klik på **Vis frames**, vælg framene, og klik på **Slet valgte**. En committet batch kan ikke slettes delvist. Du skal vælge alle dens frames, og batchens commitment fjernes sammen med dem.
 
 Committede rødder og framebeviser kan ikke redigeres.

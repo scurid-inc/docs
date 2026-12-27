@@ -1,3 +1,57 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# 디바이스 자동 온보딩 { #onboard-devices-automatically }
+
+App에서 새 Edge Agent를 승인한 다음, 에이전트가 등록하는 ID를 서버가 승인하도록 합니다.
+
+1. **대기 중인 에이전트 표시.** 디바이스에서 에이전트가 시작된 후 **에이전트**로 이동하여 **대기 중**을 선택합니다.
+2. **에이전트 열기.** 검토할 에이전트를 선택합니다. 에이전트는 ID와 함께 관련 하드웨어 세부 정보도 전송합니다.
+3. **에이전트 승인.** <span class="sg-d">**승인**을 클릭합니다.</span><span class="sg-p">**에이전트 작업**을 탭한 다음 **승인**을 탭합니다.</span> 그러면 에이전트를 **승인됨** 목록에서 사용할 수 있습니다.
+4. **아이덴티티 설정 열기.** <span class="sg-d">**설정 > 아이덴티티**로 이동합니다.</span><span class="sg-p">**설정** 탭을 열고 **아이덴티티 승인**을 탭합니다.</span>
+5. **자동 승인 켜기.** **자동 승인**을 켭니다. 그러면 승인된 에이전트의 새 ID가 수동 검토 없이 승인됩니다.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 2", "대기 중: 1", "폐기됨: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 승인됨"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · 승인됨"}]}]}},
+  {"nav": "Agents", "title": "에이전트", "body": [
+    {"t": "chips", "items": ["승인됨: 2", "대기 중: 1", "폐기됨: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "조직 없음", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["대기 중 1", "승인됨 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 대기 중", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "에이전트", "title": "Line 01 Rover", "status": "대기 중", "body": [
+    {"t": "buttons", "items": [{"label": "승인", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["개요", "일반 정보", "컨텍스트"], "on": 0}],
+   "phone": {"crumb": "에이전트   /   Line 01 Rover", "title": "에이전트 작업", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "승인", "hl": true}]}]}},
+  {"nav": "Identity", "title": "아이덴티티", "body": [
+    {"t": "switch", "label": "자동 승인", "on": false}],
+   "phone": {"title": "설정", "body": [
+    {"t": "rows", "items": [{"label": "서버 연결"}, {"label": "아이덴티티 승인", "hl": true}, {"label": "서버"}]}]}},
+  {"nav": "Identity", "title": "아이덴티티", "body": [
+    {"t": "switch", "label": "자동 승인", "on": true, "hl": true}],
+   "phone": {"crumb": "설정", "title": "아이덴티티 승인"}}
+]}
+</script>
+
 에이전트 프레임워크는 핵심 기능의 일부로, 디바이스가 스스로 ID를 생성하고 ID 워크플로 작업을 요청할 수 있게 합니다.
 
 ## 기능 { #features }
@@ -18,10 +72,13 @@
 에이전트가 IoT 하드웨어에 설치되어 성공적으로 실행되면 온보딩 요청을 보내며, 이 요청은 `Scurid App` 또는 `Scurid Backend's APIs`를 통해 검토할 수 있습니다.  
 
 ### Scurid App { #scurid-app }
-1. App을 실행하여 대기 중인 에이전트를 검토합니다 ![대기 중인 에이전트](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
-2. 검토하고 승인할 에이전트를 선택합니다. 에이전트는 ID와 함께 관련 하드웨어 세부 정보도 전송합니다 ![대기 중인 에이전트](../img/pendingAgentDetails.png){ width=800 } 
-3. 승인된 에이전트는 승인 목록에서 사용할 수 있습니다 ![대기 중인 에이전트](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
+단계는 이 페이지 상단의 가이드에 있습니다.
 
+![대기 중인 에이전트](../img/v26-1-3/ko/agents-pending-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/ko/agents-pending-light.png#only-light){ width=800 }
+
+![대기 중인 에이전트](../img/pendingAgentDetails.png){ width=800 }
+
+![대기 중인 에이전트](../img/v26-1-3/ko/agents-card-dark.png#only-dark){ width=800 } ![대기 중인 에이전트](../img/v26-1-3/ko/agents-card-light.png#only-light){ width=800 }
 
 ### Scurid 백엔드 API { #scurid-backends-apis }
 백엔드는 `PlatformAPIv2` 아래에 다음과 같은 에이전트 ID 관련 워크플로 API 세트를 제공하며, 자체 IoT 플랫폼이나 분석 플랫폼에 통합할 수 있습니다. 
@@ -43,8 +100,11 @@
 
 ID 자동 승인을 활성화하려면 ID 서브시스템에서 필요한 구성을 활성화합니다. 다음 방법으로 접근할 수 있습니다. 
 #### 옵션 1: App UI에서 활성화 { #option-1-enable-via-apps-ui }
-1. `Settings` 페이지로 이동합니다 ![일반 설정](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![일반 설정](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
-2. Identity로 전환하고 `Auto Approve` 설정을 활성화합니다 ![ID 설정](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![ID 설정](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
+단계는 이 페이지 상단의 가이드에 있습니다.
+
+![일반 설정](../img/v26-1-3/ko/settings-general-dark.png#only-dark){ width=800 } ![일반 설정](../img/v26-1-3/ko/settings-general-light.png#only-light){ width=800 }
+
+![ID 설정](../img/v26-1-3/ko/settings-identity-dark.png#only-dark){ width=800 } ![ID 설정](../img/v26-1-3/ko/settings-identity-light.png#only-light){ width=800 }
 
 #### 옵션 2: 백엔드 API로 활성화 { #option-2-enable-via-backend-apis }
 1. `Subsystems`라는 API 엔드포인트 그룹에 두 개의 API가 있습니다.

@@ -1,9 +1,56 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Overvåg enheder med Autonomous Edge { #monitor-devices-with-autonomous-edge }
+
+Slå Autonomous Edge til for en organisation, så dens enheder rapporterer anomalier til Enhedsovervågning-dashboardet i appen.
+
+1. **Åbn organisationen.** Gå til **Indstillinger > Organisationer** i appen, og åbn organisationen.
+2. **Kontrollér enhederne.** Kontrollér på fanen **Enheder**, at de enheder, du vil overvåge, står på listen. Klik på **Tilføj enhed** for at tilføje en.
+3. **Åbn AutonomousEdge.** Åbn fanen **AutonomousEdge**.
+4. **Slå det til.** Slå **Autonomous Edge Intelligence** til.
+5. **Gem.** Klik på **Gem**.
+6. **Bekræft.** Klik på **Bekræft** i **Aktivér Autonomous Edge Intelligence**.
+
+</div>
+<script type="application/json" class="sg-data">
+{"phone": false, "screens": [
+  {"nav": "Organizations", "title": "Organisationer", "body": [
+    {"t": "rows", "items": [{"label": "Assembly floor", "hl": true}, {"label": "Test site"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 0},
+    {"t": "buttons", "items": [{"label": "Tilføj enhed"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover", "hl": true}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 0, "hl": 3},
+    {"t": "buttons", "items": [{"label": "Tilføj enhed"}]},
+    {"t": "rows", "chevron": false, "items": [{"label": "Line 01 Rover"}, {"label": "Inspection arm"}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true, "hl": true},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true},
+    {"t": "buttons", "items": [{"label": "Gem", "primary": true, "hl": true}]}]},
+  {"nav": "Organizations", "crumb": "Organisationer", "title": "Assembly floor", "body": [
+    {"t": "tabs", "items": ["Enheder", "Identitetsoversigt", "Indstillinger", "AutonomousEdge"], "on": 3},
+    {"t": "switch", "label": "Autonomous Edge Intelligence", "on": true}],
+   "dialog": {"title": "Aktivér Autonomous Edge Intelligence", "body": [
+     {"t": "text", "text": "Er du sikker på, at du vil aktivere Autonomous Edge Intelligence for organisationen \"Assembly floor\"?"}],
+    "actions": [{"label": "Bekræft", "primary": true, "hl": true}]}}
+]}
+</script>
 
 !!! warning "Eksperimentel"
     Denne funktion er eksperimentel og kan ændre sig uden varsel.
 
-Autonomous Edge kører på enheden og lærer, hvordan normal adfærd ser ud for netop den enhed. Når CPU-, hukommelses- eller netværksaktiviteten afviger fra det normale, rejser den en anomali, klassificerer den og rapporterer den til Device Monitoring-dashboardet i appen.
+Autonomous Edge kører på enheden og lærer, hvordan normal adfærd ser ud for netop den enhed. Når CPU-, hukommelses- eller netværksaktiviteten afviger fra det normale, rejser den en anomali, klassificerer den og rapporterer den til Enhedsovervågning-dashboardet i appen.
 
 Detektionen kører på selve enheden. Resultaterne sendes over netværket, så dashboardet viser kun en enhed, mens enheden er forbundet.
 
@@ -12,7 +59,7 @@ Detektionen kører på selve enheden. Resultaterne sendes over netværket, så d
 - En Linux-enhed, der kører Scurid Edge Agent. Autonomous Edge understøttes kun på agenter, der kører på Linux.
 - Autonomous Edge installeret på enheden som tjenesten `autonomous-edge`. Agenten starter og stopper denne tjeneste.
 - Agenten er tildelt en organisation. Du slår Autonomous Edge til for en hel organisation, ikke for en enkelt enhed.
-- Scurid App på macOS for at læse dashboardet. På Linux og Windows er **Logs > Device** ikke tilgængelig.
+- Scurid App på macOS for at læse dashboardet. På Linux og Windows er **Logge > Enhed** ikke tilgængelig.
 
 ### Installér Autonomous Edge på enheden { #install-autonomous-edge-on-the-device }
 
@@ -34,14 +81,9 @@ Når Autonomous Edge starter første gang, tager den målinger på enheden for a
 
 ## Aktivér Autonomous Edge { #enable-autonomous-edge }
 
-1. Gå til **Settings > Organizations** i appen, og åbn organisationen.
-2. Kontrollér på fanen **Devices**, at de enheder, du vil overvåge, står på listen. Klik på **Add Device** for at tilføje en.
-3. Åbn fanen **AutonomousEdge**.
-4. Slå **Autonomous Edge Intelligence** til.
-5. Klik på **Save**.
-6. Klik på **Confirm** i **Enable Autonomous Edge Intelligence**.
+Trinnene står i guiden øverst på denne side.
 
-Hver agent i organisationen henter indstillingen, næste gang den synkroniserer med serveren, og starter tjenesten `autonomous-edge` på sin enhed. Fanen **AutonomousEdge** viser nu organisationens enheder med deres **Retrain**- og **Reset**-kontroller.
+Hver agent i organisationen henter indstillingen, næste gang den synkroniserer med serveren, og starter tjenesten `autonomous-edge` på sin enhed. Fanen **AutonomousEdge** viser nu organisationens enheder med deres **Genoptræn**- og **Nulstil**-kontroller.
 
 !!! note "Enheder, du tilføjer senere"
     Indstillingen anvendes på de enheder, der er i organisationen, når du gemmer. Når du har tilføjet en enhed til en organisation, hvor Autonomous Edge allerede er slået til, skal du slå **Autonomous Edge Intelligence** fra og gemme og derefter slå den til og gemme igen.
@@ -49,7 +91,7 @@ Hver agent i organisationen henter indstillingen, næste gang den synkroniserer 
 ### Slå Autonomous Edge fra { #turn-autonomous-edge-off }
 
 1. Slå **Autonomous Edge Intelligence** fra på fanen **AutonomousEdge**.
-2. Klik på **Save** og derefter på **Confirm**.
+2. Klik på **Gem** og derefter på **Bekræft**.
 
 Hver agent i organisationen stopper tjenesten `autonomous-edge` på sin enhed.
 
@@ -57,16 +99,16 @@ Hver agent i organisationen stopper tjenesten `autonomous-edge` på sin enhed.
 
 Dashboardet hostes af Scurid. Den computer, der kører appen, skal have internetadgang for at indlæse det.
 
-1. Gå til **Logs > Device** i appen på macOS.
-2. Første gang beder formularen **Grafana Login** om **Username** og **Password**. Angiv et brugernavn og en adgangskode efter eget valg. Serveren opretter dashboard-loginnet med dem og gemmer det.
-3. Klik på **Load Dashboard**.
+1. Gå til **Logge > Enhed** i appen på macOS.
+2. Første gang beder formularen **Grafana-login** om **Brugernavn** og **Adgangskode**. Angiv et brugernavn og en adgangskode efter eget valg. Serveren opretter dashboard-loginnet med dem og gemmer det.
+3. Klik på **Indlæs dashboard**.
 4. Vælg agenten i **agentDID**.
 
-Næste gang bruges det gemte login, og du klikker blot på **Load Dashboard**.
+Næste gang bruges det gemte login, og du klikker blot på **Indlæs dashboard**.
 
 Dashboardet åbner med den seneste time og opdateres hvert 5. sekund.
 
-Klik på **CleanUp** og derefter på **Delete** for at slette det gemte login og dashboardet. Det kan ikke fortrydes. Derefter kan du oprette et nyt login.
+Klik på **Ryd op** og derefter på **Slet** for at slette det gemte login og dashboardet. Det kan ikke fortrydes. Derefter kan du oprette et nyt login.
 
 ### Current Status { #current-status }
 
@@ -114,23 +156,23 @@ Hver anomali får én kategori.
 
 Gentræn en enhed, når dens normale adfærd har ændret sig, for eksempel efter at du har installeret ny software på den, og dashboardet bliver ved med at rapportere anomalier for adfærd, du forventer.
 
-Gentræning og nulstilling træder i kraft med det samme på den valgte enhed, uden at du klikker på **Save**. Brug dem kun, når det er nødvendigt.
+Gentræning og nulstilling træder i kraft med det samme på den valgte enhed, uden at du klikker på **Gem**. Brug dem kun, når det er nødvendigt.
 
 ### Gentræning { #retrain }
 
-1. Gå til **Settings > Organizations**, åbn organisationen, og åbn fanen **AutonomousEdge**.
-2. Slå **Retrain** til i enhedens række.
-3. Klik på **Start Retraining** i **Start Device Retraining**.
+1. Gå til **Indstillinger > Organisationer**, åbn organisationen, og åbn fanen **AutonomousEdge**.
+2. Slå **Genoptræn** til i enhedens række.
+3. Klik på **Start genoptræning** i **Start genoptræning af enhed**.
 
 Agenten sender anmodningen videre til Autonomous Edge, næste gang den synkroniserer med serveren. Autonomous Edge tager igen målinger på enheden og træner en ny model, mens den nuværende model fortsætter med at detektere. Derefter sammenligner den de to og skifter kun til den nye model, hvis den nye model accepteres. Ellers beholder den den nuværende.
 
-Kontakten **Retrain** forbliver slået til. For at sende en ny anmodning senere skal du slå den fra, bekræfte med **Stop Retraining** og slå den til igen.
+Kontakten **Genoptræn** forbliver slået til. For at sende en ny anmodning senere skal du slå den fra, bekræfte med **Stop genoptræning** og slå den til igen.
 
 ### Nulstilling { #reset }
 
-1. På fanen **AutonomousEdge** skal du i enhedens række vælge, hvad der skal nulstilles, ved siden af **Reset**: **Autoencoder**, **moving_average** eller **Both**.
+1. På fanen **AutonomousEdge** skal du i enhedens række vælge, hvad der skal nulstilles, ved siden af **Nulstil**: **Autoencoder**, **moving_average** eller **Both**.
 2. Slå kontakten ved siden af til.
-3. Klik på **Start Reset** i **Start Device Reset**.
+3. Klik på **Start nulstilling** i **Start nulstilling af enhed**.
 
 Agenten sender anmodningen videre til Autonomous Edge, næste gang den synkroniserer med serveren.
 
@@ -143,7 +185,7 @@ Agenten sender anmodningen videre til Autonomous Edge, næste gang den synkronis
 
 Dashboardet har ikke modtaget data fra enheden inden for de seneste 20 sekunder. Kontrollér følgende:
 
-1. **Autonomous Edge er slået til for organisationen.** På fanen **AutonomousEdge** er **Autonomous Edge Intelligence** slået til, og du har klikket på **Save**.
+1. **Autonomous Edge er slået til for organisationen.** På fanen **AutonomousEdge** er **Autonomous Edge Intelligence** slået til, og du har klikket på **Gem**.
 2. **Enheden var i organisationen, da du gemte.** Hvis du tilføjede den senere, skal du slå indstillingen fra og til igen som beskrevet i [Aktivér Autonomous Edge](#enable-autonomous-edge).
 3. **Agenten er forbundet.** Agenten henter kun indstillingen, når den synkroniserer med serveren.
 4. **Tjenesten kører på enheden.** Kør følgende på enheden:
@@ -157,17 +199,17 @@ Dashboardet har ikke modtaget data fra enheden inden for de seneste 20 sekunder.
 5. **Agenten kunne starte tjenesten.** Kig efter `autonomous-edge.service` i agentens log. Se [Indsaml logge fra en agent](agent-logs.md).
 6. **Enheden kan nå netværket.** Autonomous Edge detekterer uden forbindelse, men dashboardet viser kun de data, der når frem.
 
-### Logs > Device er nedtonet { #logs-device-is-greyed-out }
+### Logge > Enhed er nedtonet { #logs-device-is-greyed-out }
 
-Device Monitoring i appen er kun tilgængelig på macOS. På Linux og Windows er menupunktet deaktiveret.
+Enhedsovervågning i appen er kun tilgængelig på macOS. På Linux og Windows er menupunktet deaktiveret.
 
-### Load Dashboard viser en fejl { #load-dashboard-shows-an-error }
+### Indlæs dashboard viser en fejl { #load-dashboard-shows-an-error }
 
 | Meddelelse | Hvad du skal gøre |
 |---|---|
-| **Please provide both username and password.** | Udfyld begge felter. |
-| **No saved Grafana credentials found. Enter username/password first.** | Der findes endnu ikke noget dashboard-login. Angiv et brugernavn og en adgangskode, og klik på **Load Dashboard**. |
-| **Saved Grafana record is incomplete. Enter username/password and try again.** | Angiv et brugernavn og en adgangskode, og klik på **Load Dashboard** igen. |
+| **Angiv både brugernavn og adgangskode.** | Udfyld begge felter. |
+| **Der blev ikke fundet gemte Grafana-loginoplysninger. Indtast først brugernavn og adgangskode.** | Der findes endnu ikke noget dashboard-login. Angiv et brugernavn og en adgangskode, og klik på **Indlæs dashboard**. |
+| **Den gemte Grafana-post er ufuldstændig. Indtast brugernavn og adgangskode, og prøv igen.** | Angiv et brugernavn og en adgangskode, og klik på **Indlæs dashboard** igen. |
 
 ### Gentræning eller nulstilling har ingen effekt { #retrain-or-reset-has-no-effect }
 

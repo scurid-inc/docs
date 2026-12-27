@@ -1,3 +1,57 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# デバイスを自動的にオンボーディングする { #onboard-devices-automatically }
+
+App で新しい Edge Agent を承認し、そのエージェントが登録するアイデンティティをサーバーに承認させます。
+
+1. **保留中を表示.** デバイスでエージェントが起動したら、**エージェント** に移動して **保留中** を選択します。
+2. **エージェントを開く.** 確認するエージェントを選択します。エージェントはアイデンティティとともに、関連するハードウェアの詳細も送信します。
+3. **エージェントを承認.** <span class="sg-d">**承認** をクリックします。</span><span class="sg-p">**エージェントの操作**、**承認** の順にタップします。</span> 承認されたエージェントは、**承認済み** リストから利用できるようになります。
+4. **アイデンティティ設定を開く.** <span class="sg-d">**設定 > アイデンティティ** に移動します。</span><span class="sg-p">**設定** タブを開き、**アイデンティティの承認** をタップします。</span>
+5. **自動承認をオン.** **自動承認** をオンにします。以降、承認済みエージェントから届く新しいアイデンティティは、手動で確認しなくても承認されます。
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 2", "保留中: 1", "失効済み: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 承認済み"},
+      {"name": "Ground station", "sub": "0x90bF3a6C…d17B0 · 承認済み"}]}]}},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 2", "保留中: 1", "失効済み: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "組織なし", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 保留中", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "Line 01 Rover", "status": "保留中", "body": [
+    {"t": "buttons", "items": [{"label": "承認", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "コンテキスト"], "on": 0}],
+   "phone": {"crumb": "エージェント   /   Line 01 Rover", "title": "エージェントの操作", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "承認", "hl": true}]}]}},
+  {"nav": "Identity", "title": "アイデンティティ", "body": [
+    {"t": "switch", "label": "自動承認", "on": false}],
+   "phone": {"title": "設定", "body": [
+    {"t": "rows", "items": [{"label": "サーバー接続"}, {"label": "アイデンティティの承認", "hl": true}, {"label": "サーバー"}]}]}},
+  {"nav": "Identity", "title": "アイデンティティ", "body": [
+    {"t": "switch", "label": "自動承認", "on": true, "hl": true}],
+   "phone": {"crumb": "設定", "title": "アイデンティティの承認"}}
+]}
+</script>
+
 エージェントフレームワークは、中核機能の一部として、デバイス自身にアイデンティティを生成させ、アイデンティティワークフローのアクションを要求させることを可能にします。
 
 ## 特長 { #features }
@@ -18,10 +72,13 @@
 エージェントが IoT ハードウェアにインストールされ、正常に実行されると、オンボーディングリクエストが送信されます。このリクエストは `Scurid App` または `Scurid Backend's APIs` のいずれかで確認できます  
 
 ### Scurid App { #scurid-app }
-1. App を起動し、保留中のエージェントを確認します ![保留中のエージェント](../img/v26-1-3/agents-pending-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/agents-pending-light.png#only-light){ width=800 }
-2. 確認して承認するエージェントを選択します。エージェントアイデンティティとともに、関連するハードウェアの詳細も送信されていることに注目してください ![保留中のエージェント](../img/pendingAgentDetails.png){ width=800 } 
-3. 承認されたエージェントは、承認済みリストから利用できるようになります ![保留中のエージェント](../img/v26-1-3/agents-card-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/agents-card-light.png#only-light){ width=800 }
+手順は、このページ上部のガイドにあります。
 
+![保留中のエージェント](../img/v26-1-3/ja/agents-pending-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/ja/agents-pending-light.png#only-light){ width=800 }
+
+![保留中のエージェント](../img/pendingAgentDetails.png){ width=800 }
+
+![保留中のエージェント](../img/v26-1-3/ja/agents-card-dark.png#only-dark){ width=800 } ![保留中のエージェント](../img/v26-1-3/ja/agents-card-light.png#only-light){ width=800 }
 
 ### Scurid バックエンドの API { #scurid-backends-apis }
 バックエンドは、`PlatformAPIv2` の下に、エージェント ID に関連する次のワークフロー API 群を公開しています。これらは、お客様自身の IoT プラットフォームや分析プラットフォームに統合できます 
@@ -43,8 +100,11 @@
 
 アイデンティティの自動承認を有効にするには、ID サブシステムで必要な設定を有効にします。この設定には次の方法でアクセスできます 
 #### オプション 1 : App の UI で有効にする { #option-1-enable-via-apps-ui }
-1. `Settings` ページに移動します ![一般設定](../img/v26-1-3/settings-general-dark.png#only-dark){ width=800 } ![一般設定](../img/v26-1-3/settings-general-light.png#only-light){ width=800 }
-2. Identity に切り替え、`Auto Approve` 設定を有効にします ![ID 設定](../img/v26-1-3/settings-identity-dark.png#only-dark){ width=800 } ![ID 設定](../img/v26-1-3/settings-identity-light.png#only-light){ width=800 } 
+手順は、このページ上部のガイドにあります。
+
+![一般設定](../img/v26-1-3/ja/settings-general-dark.png#only-dark){ width=800 } ![一般設定](../img/v26-1-3/ja/settings-general-light.png#only-light){ width=800 }
+
+![ID 設定](../img/v26-1-3/ja/settings-identity-dark.png#only-dark){ width=800 } ![ID 設定](../img/v26-1-3/ja/settings-identity-light.png#only-light){ width=800 }
 
 #### オプション 2 : バックエンド API で有効にする { #option-2-enable-via-backend-apis }
 1. `Subsystems` という名前の API エンドポイントグループに、2 つの API が含まれています

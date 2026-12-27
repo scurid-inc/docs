@@ -1,6 +1,50 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
 # Scurid Edge Agent をインストールする { #install-the-scurid-edge-agent }
 
-デバイスに Edge Agent をインストールし、Scurid Server を指定します。完了すると、エージェントは実行中になり、自身のアイデンティティを作成して、App での承認を待つ状態になります。
+デバイスに Edge Agent をインストールし、Scurid Server を指定して、App で承認します。
+
+1. **エージェントを探す.** デバイスでエージェントが起動したら、Scurid App で **エージェント** に移動し、**保留中** を選択します。エージェントは、`-name` で渡した名前で一覧表示されます。
+2. **エージェントを開く.** エージェントを<span class="sg-d">クリック</span><span class="sg-p">タップ</span>して開きます。
+3. **エージェントを承認.** <span class="sg-d">**承認** をクリックします。</span><span class="sg-p">**エージェントの操作**、**承認** の順にタップします。</span>
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "Assembly floor"},
+      {"name": "Inspection arm", "sub": "Assembly floor"},
+      {"name": "Ground station", "sub": "Test site"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 3"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "Line 01 Rover", "sub": "0x7b3E90aC…41f2D · 承認済み"},
+      {"name": "Inspection arm", "sub": "0x4c1D07e2…9aE25 · 承認済み"}]}]}},
+  {"nav": "Agents", "title": "エージェント", "body": [
+    {"t": "chips", "items": ["承認済み: 3", "保留中: 1", "失効済み: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "組織なし", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["保留中 1", "承認済み 3"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "gateway01", "sub": "0xA93d52F0…6b0C8 · 保留中", "hl": true}]}]}},
+  {"nav": "Agents", "crumb": "エージェント", "title": "gateway01", "status": "保留中", "body": [
+    {"t": "buttons", "items": [{"label": "承認", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["概要", "一般情報", "コンテキスト"], "on": 0}],
+   "phone": {"crumb": "エージェント   /   gateway01", "title": "エージェントの操作", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "承認", "hl": true}]}]}}
+]}
+</script>
+
+上のガイドは、App で行う最後の部分を示しています。その前に、以下の手順でデバイスにエージェントをインストールして起動します。
 
 ## 始める前に { #before-you-begin }
 
@@ -189,10 +233,9 @@ Scurid ソフトウェアをダウンロードすると、[サービス契約](h
 
 1. エージェントの出力、またはログディレクトリ内のファイルを確認します。起動時に、エージェントはビルドの詳細と、実行中の値を列挙する `Runtime flags:` で始まる行をログに出力します。
 2. ストアディレクトリに `config.yaml` が作成されていることを確認します。エージェントは初回起動時に、ここにアイデンティティを書き込みます。
-3. Scurid App で **Agents** に移動し、**Pending** を選択します。エージェントは、`-name` で渡した名前で一覧表示されます。
-4. エージェントを開き、**Approve** をクリックします。
+3. Scurid App でエージェントを承認します。手順は、このページ上部のガイドにあります。
 
-承認後、エージェントは **Approved** リストに移動します。[デバイスの承認・失効・再検証](approve-devices.md)を参照してください。
+承認後、エージェントは **承認済み** リストに移動します。[デバイスの承認・失効・再検証](approve-devices.md)を参照してください。
 
 エージェントが表示されない場合は、デバイスが `-spaaddr` のアドレスに到達できること、およびサーバー証明書にそのホスト名が記載されていることを確認してください。エージェントは起動のたびに最大 10 回登録を試み、試行の間に `-syncrate` の間隔 1 回分だけ待機します。接続の問題を修正したら、エージェントを再起動してください。同じアイデンティティで再び登録します。
 

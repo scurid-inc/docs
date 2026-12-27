@@ -1,3 +1,70 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# Opret og registrér en identitet { #create-and-register-an-identity }
+
+Godkend den identitet, som en enhed har genereret og registreret, når du har gennemgået den enhedskontekst, der blev sendt med den.
+
+1. **Vis afventende identiteter.** Når enheden har registreret sin identitet (trin 1 og 2 nedenfor), skal du gå til **Identiteter** og vælge **Afventer**.
+2. **Åbn identiteten.** <span class="sg-d">Klik</span><span class="sg-p">Tryk</span> på den afventende identitet for at åbne den.
+3. **Gennemgå konteksten.** Åbn **Kontekst** for at gennemgå den enhedskontekst, der er knyttet til identiteten.
+4. **Godkend identiteten.** <span class="sg-d">Klik på **Godkend**.</span><span class="sg-p">Tryk på **Identitetshandlinger** og derefter på **Godkend**.</span>
+5. **Find den igen.** Gå tilbage til **Identiteter**, og vælg **Godkendt**. Identiteten står på listen over godkendte identiteter.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Identities", "title": "Identiteter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Afvist: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4"},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "0x3F2a91c7…b81D4", "sub": "Agent 0x7b3E90aC…41f2D · Godkendt"},
+      {"name": "0x8Ac40d1E…7c2F9", "sub": "Agent 0x7b3E90aC…41f2D · Godkendt"}]}]}},
+  {"nav": "Identities", "title": "Identiteter", "body": [
+    {"t": "chips", "items": ["Godkendt: 2", "Afventer: 1", "Afvist: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "rasp4-demo-id", "sub": "did:scurid:0xe8051e21…098b0", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 1", "Godkendt 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "0xe8051e21…098b0", "sub": "Agent 0x7b3E90aC…41f2D · Afventer", "hl": true}]}]}},
+  {"nav": "Identities", "crumb": "Identiteter", "title": "rasp4-demo-id", "status": "Afventer", "body": [
+    {"t": "tabs", "items": ["Generelle oplysninger", "Kontekst", "Yderligere oplysninger"], "on": 1, "hl": 1},
+    {"t": "text", "text": "macAddresses"},
+    {"t": "table", "mono": false, "head": ["mtu", "name"], "rows": [["1500", "eth0"]]}],
+   "phone": {"title": "Identitet", "body": [
+    {"t": "rows", "items": [{"label": "Identitetshandlinger"}]},
+    {"t": "rows", "items": [{"label": "Generelle oplysninger"}, {"label": "Kontekst", "hl": true}, {"label": "Yderligere oplysninger"}]}]}},
+  {"nav": "Identities", "crumb": "Identiteter", "title": "rasp4-demo-id", "status": "Afventer", "body": [
+    {"t": "buttons", "items": [{"label": "Afvis"}, {"label": "Godkend", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["Generelle oplysninger", "Kontekst", "Yderligere oplysninger"], "on": 1},
+    {"t": "text", "text": "macAddresses"},
+    {"t": "table", "mono": false, "head": ["mtu", "name"], "rows": [["1500", "eth0"]]}],
+   "phone": {"crumb": "Identiteter   /   Identitet", "title": "Identitetshandlinger", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Godkend", "hl": true}, {"label": "Afvis"}]}]}},
+  {"nav": "Identities", "title": "Identiteter", "body": [
+    {"t": "chips", "items": ["Godkendt: 3", "Afventer: 0", "Afvist: 0"], "on": 0, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "rasp4-demo-id", "sub": "did:scurid:0xe8051e21…098b0"},
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4"},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Afventer 0", "Godkendt 3"], "on": 1, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "0xe8051e21…098b0", "sub": "Agent 0x7b3E90aC…41f2D · Godkendt"},
+      {"name": "0x3F2a91c7…b81D4", "sub": "Agent 0x7b3E90aC…41f2D · Godkendt"}]}]}}
+]}
+</script>
+
 Denne vejledning giver et forenklet overblik over, hvordan du genererer og registrerer en enhedsidentitet med API'er og godkender den i Scurid Platform App.
 
 ## Trin 1. Generér en identitet { #step-1-generate-an-identity }
@@ -124,10 +191,14 @@ Med API'et `RegisterDeviceIdentity` kan IoT-softwaren på din enhed sende den ny
 
 ## Trin 3. Gennemgå den afventende identitet { #step-3-review-pending-identity }
 
-1. Gå til listen `Identities` > `Pending` i Scurid App for at gennemgå de afventende identiteter 
-2. Vælg den afventende identitet, der skal godkendes ![afventende identitet](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![afventende identitet](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
-3. Bemærk, at du kan gennemgå den enhedskontekst, der er knyttet til identiteten. Klik på **Approve**
-4. Når identiteten er godkendt, kan den ses på listen over godkendte identiteter ![godkendt identitet](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![godkendt identitet](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
-5. Enhedskonteksten, der registreres sammen med identiteten, hashes og bindes til hver identitet og fungerer som identitetens genesis-information. ![Enhedskontekst for godkendt ID](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![Enhedskontekst for godkendt ID](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
+Trinnene står i guiden øverst på denne side.
+
+![afventende identitet](img/v26-1-3/da/identities-pending-dark.png#only-dark){ width=800 } ![afventende identitet](img/v26-1-3/da/identities-pending-light.png#only-light){ width=800 }
+
+![godkendt identitet](img/v26-1-3/da/identities-approved-dark.png#only-dark){ width=800 } ![godkendt identitet](img/v26-1-3/da/identities-approved-light.png#only-light){ width=800 }
+
+Enhedskonteksten, der registreres sammen med identiteten, hashes og bindes til hver identitet og fungerer som identitetens genesis-information.
+
+![Enhedskontekst for godkendt ID](img/v26-1-3/da/identity-context-dark.png#only-dark){ width=800 } ![Enhedskontekst for godkendt ID](img/v26-1-3/da/identity-context-light.png#only-light){ width=800 }
 
 Når identiteten er godkendt, er dens workflow afsluttet, og den er klar til brug med en række forskellige platforme som f.eks. IoT- eller analyseplatforme.
