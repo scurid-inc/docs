@@ -28,6 +28,11 @@ The `ur-util` utility reads live signals from a UR controller and hands them to 
 
 You can try the whole flow without a robot: Universal Robots publishes a simulator, URSim, as a Docker image.
 
+There are two ways to connect a robot:
+
+- **The utility**, a Python script that runs on a computer next to the robot. Steps 1 to 6 below.
+- **The URCap**, an add-on that runs the Edge Agent on the robot controller itself. See [Run it on the robot with the URCap](#run-it-on-the-robot-with-the-urcap).
+
 ## How it works
 
 | Step | Where | What happens |
@@ -298,6 +303,181 @@ docker run --rm --network container:ursim-01 -v "$PWD":/ur:ro -w /ur python:3.12
 ```
 
 Replace `agent-01:4040` with the address of the Edge Agent for that simulator, and the DID with that agent's DID. The agent must be reachable from the `ur-fleet` network. Repeat the command for `ursim-02` with the second agent's address and DID.
+
+## Run it on the robot with the URCap
+
+A URCap is an add-on that you install on the robot's teach pendant. The Scurid URCap puts the Edge Agent on the robot controller itself, so you do not need a separate computer or the Python utility.
+
+The URCap contains three parts:
+
+| Part | What it does |
+|---|---|
+| A page in PolyScope | **Installation > URCaps > EDGE AGENT SCURID**. You enter the address of your Scurid Server and start or stop the two programs below. |
+| A daemon | A program that PolyScope keeps running on the controller. It reads the robot's signals over RTDE and hands each sample to the Edge Agent. |
+| The Scurid Edge Agent | Signs each sample with the robot's identity and sends it to your Scurid Server. |
+
+### How the URCap works
+
+| Step | Where | What happens |
+|---|---|---|
+| 1 | PolyScope | You press **Start Daemon**. PolyScope starts the daemon and starts it again if it stops. |
+| 2 | Daemon | You tick **Enable script execution**. The daemon starts the Edge Agent with the server address you entered. |
+| 3 | Scurid Edge Agent | On its first start the agent creates the robot's identity and registers with your Scurid Server. It then waits until you approve it in the Scurid App. |
+| 4 | Daemon | Once a second, reads a sample from the controller at `127.0.0.1:30004` and hands it to the agent at `localhost:4040`. |
+| 5 | Scurid Edge Agent | Signs the sample and sends it to the Scurid Server. |
+| 6 | Scurid Server | Stores the row in your database or delivers it to your MQTT subscribers. |
+
+The agent registers under the robot's name:
+
+- `ur-` followed by the robot's serial number, when the controller has the serial number file `/root/ur-serial`.
+- Otherwise the controller's host name.
+- Otherwise `ur-robot`.
+
+Each sample is sent as one field, `robot_data`, that holds the sample as JSON text. This is the same shape as the Python utility sends, so the URCap uses the data structure from [Step 1](#step-1-create-the-data-structure). The URCap sends these signals:
+
+| Signal | What it is |
+|---|---|
+| `actual_current` | The current of each of the six joints. |
+| `safety_mode` | The safety mode. |
+| `joint_temperatures` | The temperature of each of the six joints. |
+| `timestamp` | The controller's time for the sample. |
+| `actual_execution_time` | The controller's execution time for the sample. |
+| `runtime_state` | The state of the running program. |
+| `robot_mode` | The robot mode. |
+
+The signals and the rate of one sample a second are set in the daemon. There is no setting for them on the page.
+
+### The robot's identity
+
+Each robot gets its own identity, a decentralized identifier (DID) of the form `did:scurid:0x…`. See [Identity lifecycle](../devices/identity-lifecycle.md).
+
+- **Created on the robot.** The Edge Agent in the URCap generates the key pair on the controller the first time it starts. The keys are kept on the controller, in the URCap's own folder.
+- **Trusted only after you approve it.** The agent registers with the Scurid Server and stays **Pending** until someone approves it in the Scurid App. Until then the server answers the agent with `agent not approved`.
+- **Used to sign every sample.** The agent signs each sample with the robot's private key. The Scurid Server checks the signature of each record and counts it as **Valid** or **Invalid** on the agent's **Overview** tab.
+- **One robot, one identity.** Two robots never share an identity, so every stored row can be traced to the robot that sent it. Each row holds the robot's DID in `agent_did` and the signature in `agent_signature`.
+
+The agent's **General info** tab in the Scurid App shows the identity:
+
+![General info tab of a URCap robot agent, with its agent identity, platform identity, agent version and approval time](../img/v26-1-3/urcap-agent-identity-dark.png#only-dark) ![General info tab of a URCap robot agent, with its agent identity, platform identity, agent version and approval time](../img/v26-1-3/urcap-agent-identity-light.png#only-light)
+
+| Field | What it shows |
+|---|---|
+| **Agent Name** | The name the robot registered under. You can change it here. |
+| **Agent Identity** | The robot's DID. |
+| **Platform Identity** | The DID of the Scurid Server that approved the robot. |
+| **Agent Version** | The version of the Edge Agent in the URCap. |
+| **Last Confirmed Online** | When the Scurid Server last heard from the robot. |
+| **Approved on** | When the robot was approved. |
+| **Last Verified** | When the robot was last re-verified. **Unknown** until you re-verify it. |
+
+### Get the URCap
+
+The URCap is in the same private repository as the utility. To get access, [contact support](https://scurid.atlassian.net/servicedesk/customer/portal/). There are two files:
+
+| File | Use it for |
+|---|---|
+| `EdgeAgent-1.0-SNAPSHOT.urcap` | A robot. |
+| `com.SCURID.EdgeAgent.jar` | The URSim simulator. |
+
+!!! warning
+    The release `URCap-v0.1` registers the robot with your Scurid Server but does not send data. Ask for a build that is newer than `URCap-v0.1`.
+
+The URCap is marked as compatible with the e-Series and the CB3 series.
+
+### Install the URCap
+
+=== "URSim simulator"
+
+    1. Put `com.SCURID.EdgeAgent.jar` in an empty folder, for example `urcaps`.
+    2. Start the simulator with that folder mounted at `/urcaps`. The simulator installs every URCap it finds there:
+
+        ```shell
+        docker run --rm -it --platform linux/amd64 \
+          --hostname ur-cobot-1 \
+          -p 6080:6080 \
+          -v "$PWD/urcaps:/urcaps" \
+          universalrobots/ursim_e-series
+        ```
+
+        `--hostname` sets the name the agent registers under. Port 6080 is the simulator's screen.
+
+    3. Open `http://localhost:6080/vnc.html` in a browser and select **Connect**.
+
+=== "Real robot"
+
+    We have run the URCap in URSim only. On a robot, install it the way Universal Robots describes for any URCap:
+
+    1. Copy `EdgeAgent-1.0-SNAPSHOT.urcap` to a USB stick and plug the stick into the teach pendant.
+    2. In PolyScope, open the menu in the top right corner and select **Settings > System > URCaps**.
+    3. Select **+**, choose the file on the USB stick and select **Open**.
+    4. Select **Restart**.
+
+    The controller must be able to reach your Scurid Server on the port you enter, usually 443.
+
+### Connect the robot to your Scurid Server
+
+1. On the teach pendant, open **Installation > URCaps > EDGE AGENT SCURID**.
+
+    ![The EDGE AGENT SCURID page in PolyScope, with the server address field, Start Daemon, Stop Daemon and Enable script execution](../img/v26-1-3/urcap-page.png)
+
+2. Select the **Scurid Server Addres** field and enter your server's address and port, for example `scurid.example.com:443`.
+3. Select **Start Daemon**. **Stop Daemon** becomes available.
+4. Tick **Enable script execution**. The Edge Agent starts and registers with your Scurid Server.
+5. In the Scurid App, open **Devices > Agents**, select **Pending** and [approve the agent](../devices/approve-devices.md). If the new agent is not in the list, select the refresh button at the top right of the list.
+6. On the agent's **Data Storage** tab, [assign the data structure](../data/schemas.md#assign-a-structure-to-an-agent) from [Step 1](#step-1-create-the-data-structure) and [set the destination](../data/storage-destinations.md#set-the-destination-for-an-agent).
+
+!!! warning
+    Choose the destination with care. After you save it, the agent's destination cannot be changed.
+
+The robot sends samples from the moment the agent starts. The Scurid Server stores them only after the agent is approved and has a data structure and a destination. Samples sent before that are not stored.
+
+To stop sending, clear **Enable script execution**. To stop the daemon as well, select **Stop Daemon**.
+
+### See the data from the URCap
+
+Open the agent's **Overview** tab in the Scurid App. It shows how many records the robot sent, how many the Scurid Server found valid, and how many are stored:
+
+![Overview tab of a URCap robot agent with 160 records stored in CockroachDB](../img/v26-1-3/urcap-agent-overview-dark.png#only-dark) ![Overview tab of a URCap robot agent with 160 records stored in CockroachDB](../img/v26-1-3/urcap-agent-overview-light.png#only-light)
+
+If the count stays at 0, open **Logs > App** in the Scurid App. When the Scurid Server refuses a sample, it writes a line that starts with `SendWithUserDefinedFields refused data from agent`, followed by the reason.
+
+### Manage a fleet of robots
+
+Each robot runs its own URCap and registers as its own agent. In the Scurid App the fleet is a list of agents, one for each robot, that you manage from one place. Search the list by name or DID to find a robot:
+
+![Agents list with four approved URCap robot agents](../img/v26-1-3/urcap-agents-dark.png#only-dark) ![Agents list with four approved URCap robot agents](../img/v26-1-3/urcap-agents-light.png#only-light)
+
+| What you do | Where in the Scurid App | Effect |
+|---|---|---|
+| Let a robot in | **Devices > Agents > Pending**, then **Approve** | The Scurid Server accepts the robot. See [Approve a pending agent](../devices/approve-devices.md#approve-a-pending-agent). |
+| Approve many robots at once | **Devices > Agents**, tick the agents | See [Approve or revoke in bulk](../devices/approve-devices.md#approve-or-revoke-in-bulk). |
+| Name a robot | **General info > Agent Name** | The Agents list shows your name instead of the name the robot registered under. |
+| Give every robot the same data structure | **Data Storage** tab of each agent | All robots send the same record shape, so one table or one MQTT subscriber can take the whole fleet. |
+| Watch one robot | **Overview** tab of the agent | Records sent, valid, invalid and stored, for the last **24 h**, **7 d** or **30 d**. |
+| Check a robot again | **Reverify** on the agent's page | Updates **Last Verified**. See [Re-verify a device](../devices/approve-devices.md#re-verify-a-device). |
+| Take a robot out | **Revoke** on the agent's page | The Scurid Server no longer trusts the robot. This cannot be undone. See [Revoke a device](../devices/approve-devices.md#revoke-a-device). |
+| Group robots by site or customer | **Organization** tab of the agent | See [Organizations](../app/organisation.md). |
+
+Of these, we ran approving, naming, the data structure, the destination and the **Overview** with URCap robots. Revoking, re-verifying, bulk approval and organizations are the same actions as for any other agent.
+
+To try a fleet with URSim, start one simulator for each robot. Give each one its own `--hostname` and its own screen port, and repeat [Connect the robot to your Scurid Server](#connect-the-robot-to-your-scurid-server) on each screen:
+
+```shell
+docker run -d --name ursim-1 --hostname ur-cobot-1 --platform linux/amd64 \
+  -p 6081:6080 -v "$PWD/urcaps:/urcaps" universalrobots/ursim_e-series
+docker run -d --name ursim-2 --hostname ur-cobot-2 --platform linux/amd64 \
+  -p 6082:6080 -v "$PWD/urcaps:/urcaps" universalrobots/ursim_e-series
+```
+
+Each simulator uses a little over 1 GB of memory.
+
+### Things to know about the URCap
+
+- The URCap includes Scurid Edge Agent v24.0.0. This version does not report its runtime flags, so **Flags** on the agent's page shows **No flag report yet**.
+- Features that were added to the Edge Agent after v24.0.0, such as [identity rotation](../devices/identity-rotation.md) in v26.1.3, have not been run with the agent in the URCap.
+- The identity of the robot is stored on the controller, in the URCap's own folder. If you remove the URCap or replace the controller, the robot registers again as a new agent that you must approve.
+- The daemon talks to the Edge Agent on the controller itself, at `localhost:4040`.
+- If a sample cannot be sent, the daemon tries again. After several failures in a row it waits five seconds between tries.
 
 ## Things to know
 
