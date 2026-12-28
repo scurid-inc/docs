@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/"/>
@@ -11,7 +11,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/deployment-options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/deployment-options/"/>
@@ -20,7 +20,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/glossary/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/glossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/glossary/"/>
@@ -29,7 +29,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/identityContextEnabledFileTransfer/"/>
@@ -38,7 +38,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/monitoring/"/>
@@ -47,7 +47,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/quickstart-overview/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart-overview/"/>
@@ -56,7 +56,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -65,7 +65,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/access/"/>
@@ -74,7 +74,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/agent/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/agent/flags/"/>
@@ -83,7 +83,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/"/>
@@ -92,7 +92,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/authentication/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/authentication/"/>
@@ -101,7 +101,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/errors/"/>
@@ -110,7 +110,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/auth/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/auth/"/>
@@ -119,7 +119,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/certificate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/certificate/"/>
@@ -128,7 +128,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceContext/"/>
@@ -137,7 +137,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceData/"/>
@@ -146,7 +146,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/edgeAgent/"/>
@@ -155,7 +155,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/integration/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/integration/"/>
@@ -164,7 +164,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/logapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/logapi/"/>
@@ -173,7 +173,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/microscurid/"/>
@@ -182,7 +182,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platform-internals/"/>
@@ -191,7 +191,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapi/"/>
@@ -200,7 +200,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapiv2/"/>
@@ -209,7 +209,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/api/grpc/signature/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/signature/"/>
@@ -218,7 +218,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/autonomousDeviceOnboarding/"/>
@@ -227,7 +227,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/file_management/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/file_management/"/>
@@ -236,7 +236,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/log_features/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/log_features/"/>
@@ -245,7 +245,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/logs/"/>
@@ -254,7 +254,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/organisation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/organisation/"/>
@@ -263,7 +263,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/ssh/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/ssh/"/>
@@ -272,7 +272,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/update_app_startup_config/"/>
@@ -281,7 +281,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/user_group_mgmt/"/>
@@ -290,7 +290,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/app/users/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/app/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/users/"/>
@@ -299,7 +299,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/blog/blog-microscurid/"/>
@@ -308,7 +308,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/"/>
@@ -317,7 +317,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/monitor-data-flow/"/>
@@ -326,7 +326,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/schemas/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/schemas/"/>
@@ -335,7 +335,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/send-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/send-device-data/"/>
@@ -344,7 +344,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/storage-destinations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/storage-destinations/"/>
@@ -353,7 +353,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/view-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/view-device-data/"/>
@@ -362,7 +362,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/"/>
@@ -371,7 +371,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/add-subscriber/"/>
@@ -380,7 +380,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/connect-client/"/>
@@ -389,7 +389,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/delivery-and-retention/"/>
@@ -398,7 +398,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/first-record/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/first-record/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/first-record/"/>
@@ -407,7 +407,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/message-format/"/>
@@ -416,7 +416,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/verify-signatures/"/>
@@ -425,7 +425,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/"/>
@@ -434,7 +434,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/approve-devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/approve-devices/"/>
@@ -443,7 +443,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-lifecycle/"/>
@@ -452,7 +452,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/identity-rotation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-rotation/"/>
@@ -461,7 +461,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/install-edge-agent/"/>
@@ -470,7 +470,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/runtime-flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/runtime-flags/"/>
@@ -479,7 +479,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/devices/tags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/tags/"/>
@@ -488,7 +488,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/get-started/app-language/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/app-language/"/>
@@ -497,7 +497,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/how-scurid-works/"/>
@@ -506,7 +506,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/get-started/mobile-app/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/mobile-app/"/>
@@ -515,7 +515,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integrate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/"/>
@@ -524,7 +524,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integrate/appliance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/appliance/"/>
@@ -533,7 +533,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integrate/azure-iot/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/azure-iot/"/>
@@ -542,7 +542,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integrate/hawkbit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/hawkbit/"/>
@@ -551,7 +551,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integrate/universal-robots/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integrate/universal-robots/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/universal-robots/"/>
@@ -560,7 +560,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integration/integration-thingworx/"/>
@@ -569,7 +569,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/createIdentity/"/>
@@ -578,7 +578,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/gettingStartedMicroscurid/"/>
@@ -587,7 +587,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/registrationRequestOfIdentity/"/>
@@ -596,7 +596,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/setupTLS/"/>
@@ -605,7 +605,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/"/>
@@ -614,7 +614,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/agent-logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/agent-logs/"/>
@@ -623,7 +623,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/backups/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/backups/"/>
@@ -632,7 +632,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/bulk-file-transfer/"/>
@@ -641,7 +641,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/device-monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/device-monitoring/"/>
@@ -650,7 +650,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/notifications/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/notifications/"/>
@@ -659,7 +659,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/ota-updates/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/ota-updates/"/>
@@ -668,7 +668,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/operations/server-performance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/server-performance/"/>
@@ -677,7 +677,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-for-managed/"/>
@@ -686,7 +686,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-on-premise/"/>
@@ -695,7 +695,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/reference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/"/>
@@ -704,7 +704,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/reference/events/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/events/"/>
@@ -713,7 +713,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/mqtt-topics/"/>
@@ -722,7 +722,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/reference/ports/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/ports/"/>
@@ -731,7 +731,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/reference/server-config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/server-config/"/>
@@ -740,7 +740,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/releasenotes/releasenotes/"/>
@@ -749,7 +749,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/server/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/server/flags/"/>
@@ -758,7 +758,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/"/>
@@ -767,7 +767,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/camera-setup/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/camera-setup/"/>
@@ -776,7 +776,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/evidence/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/evidence/"/>
@@ -785,7 +785,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/live-view/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/live-view/"/>
@@ -794,7 +794,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/playback/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/playback/"/>
@@ -803,7 +803,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/publish/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/publish/"/>
@@ -812,7 +812,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/video/rtsps-access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/rtsps-access/"/>
@@ -821,7 +821,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/"/>
@@ -830,7 +830,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/deployment-options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/deployment-options/"/>
@@ -839,7 +839,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/glossary/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/glossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/glossary/"/>
@@ -848,7 +848,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/identityContextEnabledFileTransfer/"/>
@@ -857,7 +857,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/monitoring/"/>
@@ -866,7 +866,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/quickstart-overview/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart-overview/"/>
@@ -875,7 +875,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -884,7 +884,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/access/"/>
@@ -893,7 +893,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/agent/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/agent/flags/"/>
@@ -902,7 +902,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/"/>
@@ -911,7 +911,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/authentication/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/authentication/"/>
@@ -920,7 +920,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/errors/"/>
@@ -929,7 +929,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/auth/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/auth/"/>
@@ -938,7 +938,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/certificate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/certificate/"/>
@@ -947,7 +947,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceContext/"/>
@@ -956,7 +956,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceData/"/>
@@ -965,7 +965,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/edgeAgent/"/>
@@ -974,7 +974,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/integration/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/integration/"/>
@@ -983,7 +983,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/logapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/logapi/"/>
@@ -992,7 +992,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/microscurid/"/>
@@ -1001,7 +1001,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platform-internals/"/>
@@ -1010,7 +1010,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapi/"/>
@@ -1019,7 +1019,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapiv2/"/>
@@ -1028,7 +1028,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/api/grpc/signature/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/signature/"/>
@@ -1037,7 +1037,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/autonomousDeviceOnboarding/"/>
@@ -1046,7 +1046,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/file_management/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/file_management/"/>
@@ -1055,7 +1055,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/log_features/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/log_features/"/>
@@ -1064,7 +1064,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/logs/"/>
@@ -1073,7 +1073,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/organisation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/organisation/"/>
@@ -1082,7 +1082,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/ssh/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/ssh/"/>
@@ -1091,7 +1091,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/update_app_startup_config/"/>
@@ -1100,7 +1100,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/user_group_mgmt/"/>
@@ -1109,7 +1109,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/app/users/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/app/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/users/"/>
@@ -1118,7 +1118,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/blog/blog-microscurid/"/>
@@ -1127,7 +1127,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/"/>
@@ -1136,7 +1136,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/monitor-data-flow/"/>
@@ -1145,7 +1145,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/schemas/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/schemas/"/>
@@ -1154,7 +1154,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/send-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/send-device-data/"/>
@@ -1163,7 +1163,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/storage-destinations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/storage-destinations/"/>
@@ -1172,7 +1172,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/view-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/view-device-data/"/>
@@ -1181,7 +1181,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/"/>
@@ -1190,7 +1190,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/add-subscriber/"/>
@@ -1199,7 +1199,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/connect-client/"/>
@@ -1208,7 +1208,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/delivery-and-retention/"/>
@@ -1217,7 +1217,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/first-record/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/first-record/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/first-record/"/>
@@ -1226,7 +1226,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/message-format/"/>
@@ -1235,7 +1235,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/verify-signatures/"/>
@@ -1244,7 +1244,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/"/>
@@ -1253,7 +1253,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/approve-devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/approve-devices/"/>
@@ -1262,7 +1262,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-lifecycle/"/>
@@ -1271,7 +1271,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/identity-rotation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-rotation/"/>
@@ -1280,7 +1280,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/install-edge-agent/"/>
@@ -1289,7 +1289,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/runtime-flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/runtime-flags/"/>
@@ -1298,7 +1298,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/devices/tags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/tags/"/>
@@ -1307,7 +1307,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/get-started/app-language/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/app-language/"/>
@@ -1316,7 +1316,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/how-scurid-works/"/>
@@ -1325,7 +1325,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/get-started/mobile-app/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/mobile-app/"/>
@@ -1334,7 +1334,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integrate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/"/>
@@ -1343,7 +1343,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integrate/appliance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/appliance/"/>
@@ -1352,7 +1352,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integrate/azure-iot/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/azure-iot/"/>
@@ -1361,7 +1361,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integrate/hawkbit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/hawkbit/"/>
@@ -1370,7 +1370,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integrate/universal-robots/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integrate/universal-robots/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/universal-robots/"/>
@@ -1379,7 +1379,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integration/integration-thingworx/"/>
@@ -1388,7 +1388,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/createIdentity/"/>
@@ -1397,7 +1397,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/gettingStartedMicroscurid/"/>
@@ -1406,7 +1406,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/registrationRequestOfIdentity/"/>
@@ -1415,7 +1415,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/setupTLS/"/>
@@ -1424,7 +1424,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/"/>
@@ -1433,7 +1433,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/agent-logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/agent-logs/"/>
@@ -1442,7 +1442,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/backups/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/backups/"/>
@@ -1451,7 +1451,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/bulk-file-transfer/"/>
@@ -1460,7 +1460,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/device-monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/device-monitoring/"/>
@@ -1469,7 +1469,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/notifications/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/notifications/"/>
@@ -1478,7 +1478,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/ota-updates/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/ota-updates/"/>
@@ -1487,7 +1487,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/operations/server-performance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/server-performance/"/>
@@ -1496,7 +1496,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-for-managed/"/>
@@ -1505,7 +1505,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-on-premise/"/>
@@ -1514,7 +1514,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/reference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/"/>
@@ -1523,7 +1523,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/reference/events/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/events/"/>
@@ -1532,7 +1532,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/mqtt-topics/"/>
@@ -1541,7 +1541,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/reference/ports/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/ports/"/>
@@ -1550,7 +1550,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/reference/server-config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/server-config/"/>
@@ -1559,7 +1559,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/releasenotes/releasenotes/"/>
@@ -1568,7 +1568,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/server/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/server/flags/"/>
@@ -1577,7 +1577,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/"/>
@@ -1586,7 +1586,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/camera-setup/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/camera-setup/"/>
@@ -1595,7 +1595,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/evidence/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/evidence/"/>
@@ -1604,7 +1604,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/live-view/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/live-view/"/>
@@ -1613,7 +1613,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/playback/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/playback/"/>
@@ -1622,7 +1622,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/publish/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/publish/"/>
@@ -1631,7 +1631,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ja/video/rtsps-access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ja" href="https://docs.scurid.com/v26.1.3.0/ja/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/rtsps-access/"/>
@@ -1640,7 +1640,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/"/>
@@ -1649,7 +1649,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/deployment-options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/deployment-options/"/>
@@ -1658,7 +1658,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/glossary/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/glossary/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/glossary/"/>
@@ -1667,7 +1667,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/identityContextEnabledFileTransfer/"/>
@@ -1676,7 +1676,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/monitoring/"/>
@@ -1685,7 +1685,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/quickstart-overview/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart-overview/"/>
@@ -1694,7 +1694,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -1703,7 +1703,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/access/"/>
@@ -1712,7 +1712,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/agent/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/agent/flags/"/>
@@ -1721,7 +1721,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/"/>
@@ -1730,7 +1730,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/authentication/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/authentication/"/>
@@ -1739,7 +1739,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/errors/"/>
@@ -1748,7 +1748,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/auth/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/auth/"/>
@@ -1757,7 +1757,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/certificate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/certificate/"/>
@@ -1766,7 +1766,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceContext/"/>
@@ -1775,7 +1775,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/deviceData/"/>
@@ -1784,7 +1784,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/edgeAgent/"/>
@@ -1793,7 +1793,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/integration/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/integration/"/>
@@ -1802,7 +1802,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/logapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/logapi/"/>
@@ -1811,7 +1811,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/microscurid/"/>
@@ -1820,7 +1820,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platform-internals/"/>
@@ -1829,7 +1829,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapi/"/>
@@ -1838,7 +1838,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/platformapiv2/"/>
@@ -1847,7 +1847,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/api/grpc/signature/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/api/grpc/signature/"/>
@@ -1856,7 +1856,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/autonomousDeviceOnboarding/"/>
@@ -1865,7 +1865,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/file_management/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/file_management/"/>
@@ -1874,7 +1874,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/log_features/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/log_features/"/>
@@ -1883,7 +1883,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/logs/"/>
@@ -1892,7 +1892,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/organisation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/organisation/"/>
@@ -1901,7 +1901,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/ssh/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/ssh/"/>
@@ -1910,7 +1910,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/update_app_startup_config/"/>
@@ -1919,7 +1919,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/user_group_mgmt/"/>
@@ -1928,7 +1928,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/app/users/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/app/users/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/app/users/"/>
@@ -1937,7 +1937,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/blog/blog-microscurid/"/>
@@ -1946,7 +1946,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/"/>
@@ -1955,7 +1955,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/monitor-data-flow/"/>
@@ -1964,7 +1964,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/schemas/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/schemas/"/>
@@ -1973,7 +1973,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/send-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/send-device-data/"/>
@@ -1982,7 +1982,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/storage-destinations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/storage-destinations/"/>
@@ -1991,7 +1991,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/view-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/view-device-data/"/>
@@ -2000,7 +2000,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/"/>
@@ -2009,7 +2009,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/add-subscriber/"/>
@@ -2018,7 +2018,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/connect-client/"/>
@@ -2027,7 +2027,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/delivery-and-retention/"/>
@@ -2036,7 +2036,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/first-record/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/first-record/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/first-record/"/>
@@ -2045,7 +2045,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/message-format/"/>
@@ -2054,7 +2054,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/data/mqtt/verify-signatures/"/>
@@ -2063,7 +2063,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/"/>
@@ -2072,7 +2072,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/approve-devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/approve-devices/"/>
@@ -2081,7 +2081,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-lifecycle/"/>
@@ -2090,7 +2090,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/identity-rotation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/identity-rotation/"/>
@@ -2099,7 +2099,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/install-edge-agent/"/>
@@ -2108,7 +2108,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/runtime-flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/runtime-flags/"/>
@@ -2117,7 +2117,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/devices/tags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/devices/tags/"/>
@@ -2126,7 +2126,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/get-started/app-language/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/app-language/"/>
@@ -2135,7 +2135,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/how-scurid-works/"/>
@@ -2144,7 +2144,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/get-started/mobile-app/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/get-started/mobile-app/"/>
@@ -2153,7 +2153,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integrate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integrate/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/"/>
@@ -2162,7 +2162,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integrate/appliance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/appliance/"/>
@@ -2171,7 +2171,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integrate/azure-iot/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/azure-iot/"/>
@@ -2180,7 +2180,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integrate/hawkbit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/hawkbit/"/>
@@ -2189,7 +2189,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integrate/universal-robots/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integrate/universal-robots/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integrate/universal-robots/"/>
@@ -2198,7 +2198,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/integration/integration-thingworx/"/>
@@ -2207,7 +2207,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/createIdentity/"/>
@@ -2216,7 +2216,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/gettingStartedMicroscurid/"/>
@@ -2225,7 +2225,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/registrationRequestOfIdentity/"/>
@@ -2234,7 +2234,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/microscurid/setupTLS/"/>
@@ -2243,7 +2243,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/"/>
@@ -2252,7 +2252,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/agent-logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/agent-logs/"/>
@@ -2261,7 +2261,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/backups/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/backups/"/>
@@ -2270,7 +2270,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/bulk-file-transfer/"/>
@@ -2279,7 +2279,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/device-monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/device-monitoring/"/>
@@ -2288,7 +2288,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/notifications/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/notifications/"/>
@@ -2297,7 +2297,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/ota-updates/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/ota-updates/"/>
@@ -2306,7 +2306,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/operations/server-performance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/operations/server-performance/"/>
@@ -2315,7 +2315,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-for-managed/"/>
@@ -2324,7 +2324,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/quickstart/quickstart-on-premise/"/>
@@ -2333,7 +2333,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/reference/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/"/>
@@ -2342,7 +2342,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/reference/events/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/events/"/>
@@ -2351,7 +2351,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/mqtt-topics/"/>
@@ -2360,7 +2360,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/reference/ports/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/ports/"/>
@@ -2369,7 +2369,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/reference/server-config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/reference/server-config/"/>
@@ -2378,7 +2378,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/releasenotes/releasenotes/"/>
@@ -2387,7 +2387,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/server/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/server/flags/"/>
@@ -2396,7 +2396,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/"/>
@@ -2405,7 +2405,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/camera-setup/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/camera-setup/"/>
@@ -2414,7 +2414,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/evidence/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/evidence/"/>
@@ -2423,7 +2423,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/live-view/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/live-view/"/>
@@ -2432,7 +2432,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/playback/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/playback/"/>
@@ -2441,7 +2441,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/publish/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/publish/"/>
@@ -2450,7 +2450,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/ko/video/rtsps-access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ko" href="https://docs.scurid.com/v26.1.3.0/ko/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0da/video/rtsps-access/"/>
@@ -2459,7 +2459,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0"/>
@@ -2468,7 +2468,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/deployment-options/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/deployment-options/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0deployment-options/"/>
@@ -2477,7 +2477,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/glossary/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/glossary/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0glossary/"/>
@@ -2486,7 +2486,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/identityContextEnabledFileTransfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/identityContextEnabledFileTransfer/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0identityContextEnabledFileTransfer/"/>
@@ -2495,7 +2495,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/monitoring/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0monitoring/"/>
@@ -2504,7 +2504,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/quickstart-overview/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/quickstart-overview/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0quickstart-overview/"/>
@@ -2513,7 +2513,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/zero-trusttotrustedIdentityforyourIoTDevice/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/zero-trusttotrustedIdentityforyourIoTDevice/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0zero-trusttotrustedIdentityforyourIoTDevice/"/>
@@ -2522,7 +2522,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/access/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0access/"/>
@@ -2531,7 +2531,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/agent/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/agent/flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0agent/flags/"/>
@@ -2540,7 +2540,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/"/>
@@ -2549,7 +2549,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/authentication/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/authentication/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/authentication/"/>
@@ -2558,7 +2558,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/errors/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/errors/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/errors/"/>
@@ -2567,7 +2567,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/auth/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/auth/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/auth/"/>
@@ -2576,7 +2576,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/certificate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/certificate/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/certificate/"/>
@@ -2585,7 +2585,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/deviceContext/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/deviceContext/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/deviceContext/"/>
@@ -2594,7 +2594,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/deviceData/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/deviceData/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/deviceData/"/>
@@ -2603,7 +2603,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/edgeAgent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/edgeAgent/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/edgeAgent/"/>
@@ -2612,7 +2612,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/integration/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/integration/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/integration/"/>
@@ -2621,7 +2621,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/logapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/logapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/logapi/"/>
@@ -2630,7 +2630,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/microscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/microscurid/"/>
@@ -2639,7 +2639,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/platform-internals/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/platform-internals/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/platform-internals/"/>
@@ -2648,7 +2648,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/platformapi/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/platformapi/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/platformapi/"/>
@@ -2657,7 +2657,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/platformapiv2/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/platformapiv2/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/platformapiv2/"/>
@@ -2666,7 +2666,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/api/grpc/signature/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/api/grpc/signature/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0api/grpc/signature/"/>
@@ -2675,7 +2675,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/autonomousDeviceOnboarding/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/autonomousDeviceOnboarding/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/autonomousDeviceOnboarding/"/>
@@ -2684,7 +2684,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/file_management/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/file_management/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/file_management/"/>
@@ -2693,7 +2693,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/log_features/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/log_features/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/log_features/"/>
@@ -2702,7 +2702,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/logs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/logs/"/>
@@ -2711,7 +2711,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/organisation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/organisation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/organisation/"/>
@@ -2720,7 +2720,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/ssh/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/ssh/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/ssh/"/>
@@ -2729,7 +2729,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/update_app_startup_config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/update_app_startup_config/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/update_app_startup_config/"/>
@@ -2738,7 +2738,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/user_group_mgmt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/user_group_mgmt/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/user_group_mgmt/"/>
@@ -2747,7 +2747,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/app/users/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/app/users/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0app/users/"/>
@@ -2756,7 +2756,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/blog/blog-microscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/blog/blog-microscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0blog/blog-microscurid/"/>
@@ -2765,7 +2765,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/"/>
@@ -2774,7 +2774,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/monitor-data-flow/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/monitor-data-flow/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/monitor-data-flow/"/>
@@ -2783,7 +2783,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/schemas/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/schemas/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/schemas/"/>
@@ -2792,7 +2792,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/send-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/send-device-data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/send-device-data/"/>
@@ -2801,7 +2801,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/storage-destinations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/storage-destinations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/storage-destinations/"/>
@@ -2810,7 +2810,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/view-device-data/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/view-device-data/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/view-device-data/"/>
@@ -2819,7 +2819,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/"/>
@@ -2828,7 +2828,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/add-subscriber/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/add-subscriber/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/add-subscriber/"/>
@@ -2837,7 +2837,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/connect-client/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/connect-client/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/connect-client/"/>
@@ -2846,7 +2846,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/delivery-and-retention/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/delivery-and-retention/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/delivery-and-retention/"/>
@@ -2855,7 +2855,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/first-record/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/first-record/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/first-record/"/>
@@ -2864,7 +2864,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/message-format/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/message-format/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/message-format/"/>
@@ -2873,7 +2873,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/data/mqtt/verify-signatures/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/data/mqtt/verify-signatures/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0data/mqtt/verify-signatures/"/>
@@ -2882,7 +2882,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/"/>
@@ -2891,7 +2891,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/approve-devices/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/approve-devices/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/approve-devices/"/>
@@ -2900,7 +2900,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/identity-lifecycle/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/identity-lifecycle/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/identity-lifecycle/"/>
@@ -2909,7 +2909,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/identity-rotation/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/identity-rotation/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/identity-rotation/"/>
@@ -2918,7 +2918,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/install-edge-agent/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/install-edge-agent/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/install-edge-agent/"/>
@@ -2927,7 +2927,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/runtime-flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/runtime-flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/runtime-flags/"/>
@@ -2936,7 +2936,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/devices/tags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/devices/tags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0devices/tags/"/>
@@ -2945,7 +2945,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/get-started/app-language/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/get-started/app-language/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0get-started/app-language/"/>
@@ -2954,7 +2954,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/get-started/how-scurid-works/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/get-started/how-scurid-works/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0get-started/how-scurid-works/"/>
@@ -2963,7 +2963,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/get-started/mobile-app/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/get-started/mobile-app/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0get-started/mobile-app/"/>
@@ -2972,7 +2972,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integrate/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integrate/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integrate/"/>
@@ -2981,7 +2981,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integrate/appliance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integrate/appliance/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integrate/appliance/"/>
@@ -2990,7 +2990,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integrate/azure-iot/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integrate/azure-iot/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integrate/azure-iot/"/>
@@ -2999,7 +2999,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integrate/hawkbit/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integrate/hawkbit/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integrate/hawkbit/"/>
@@ -3008,7 +3008,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integrate/universal-robots/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integrate/universal-robots/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integrate/universal-robots/"/>
@@ -3017,7 +3017,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/integration/integration-thingworx/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/integration/integration-thingworx/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0integration/integration-thingworx/"/>
@@ -3026,7 +3026,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/microscurid/createIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/microscurid/createIdentity/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0microscurid/createIdentity/"/>
@@ -3035,7 +3035,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/microscurid/gettingStartedMicroscurid/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/microscurid/gettingStartedMicroscurid/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0microscurid/gettingStartedMicroscurid/"/>
@@ -3044,7 +3044,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/microscurid/registrationRequestOfIdentity/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/microscurid/registrationRequestOfIdentity/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0microscurid/registrationRequestOfIdentity/"/>
@@ -3053,7 +3053,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/microscurid/setupTLS/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/microscurid/setupTLS/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0microscurid/setupTLS/"/>
@@ -3062,7 +3062,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/"/>
@@ -3071,7 +3071,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/agent-logs/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/agent-logs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/agent-logs/"/>
@@ -3080,7 +3080,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/backups/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/backups/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/backups/"/>
@@ -3089,7 +3089,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/bulk-file-transfer/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/bulk-file-transfer/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/bulk-file-transfer/"/>
@@ -3098,7 +3098,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/device-monitoring/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/device-monitoring/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/device-monitoring/"/>
@@ -3107,7 +3107,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/notifications/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/notifications/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/notifications/"/>
@@ -3116,7 +3116,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/ota-updates/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/ota-updates/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/ota-updates/"/>
@@ -3125,7 +3125,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/operations/server-performance/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/operations/server-performance/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0operations/server-performance/"/>
@@ -3134,7 +3134,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/quickstart/quickstart-for-managed/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/quickstart/quickstart-for-managed/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0quickstart/quickstart-for-managed/"/>
@@ -3143,7 +3143,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/quickstart/quickstart-on-premise/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/quickstart/quickstart-on-premise/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0quickstart/quickstart-on-premise/"/>
@@ -3152,7 +3152,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/reference/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/reference/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0reference/"/>
@@ -3161,7 +3161,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/reference/events/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/reference/events/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0reference/events/"/>
@@ -3170,7 +3170,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/reference/mqtt-topics/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/reference/mqtt-topics/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0reference/mqtt-topics/"/>
@@ -3179,7 +3179,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/reference/ports/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/reference/ports/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0reference/ports/"/>
@@ -3188,7 +3188,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/reference/server-config/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/reference/server-config/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0reference/server-config/"/>
@@ -3197,7 +3197,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/releasenotes/releasenotes/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/releasenotes/releasenotes/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0releasenotes/releasenotes/"/>
@@ -3206,7 +3206,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/server/flags/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/server/flags/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0server/flags/"/>
@@ -3215,7 +3215,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/"/>
@@ -3224,7 +3224,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/camera-setup/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/camera-setup/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/camera-setup/"/>
@@ -3233,7 +3233,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/evidence/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/evidence/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/evidence/"/>
@@ -3242,7 +3242,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/live-view/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/live-view/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/live-view/"/>
@@ -3251,7 +3251,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/playback/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/playback/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/playback/"/>
@@ -3260,7 +3260,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/publish/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/publish/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/publish/"/>
@@ -3269,7 +3269,7 @@
     </url>
     <url>
         <loc>https://docs.scurid.com/v26.1.3.0/da/video/rtsps-access/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="da" href="https://docs.scurid.com/v26.1.3.0/da/video/rtsps-access/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.scurid.com/v26.1.3.0video/rtsps-access/"/>
