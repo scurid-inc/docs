@@ -19,7 +19,7 @@ Quickstart is designed to help you get started with Scurid platform. It covers t
 
 
 ### Downloads
-Navigate to [Getting Started](https://www.scurid.com/get-started) to download the latest version of Scurid software components. There are builds available for `linux`, `macos` and `windows` platforms for `Server`, `App` and for `Edge Agents` we have pre-built binaries for several IoT Edge hardware platforms. Download the appropriate build for your platform.
+Navigate to [Getting Started](https://www.scurid.com/get-started) to download the latest version of Scurid software components. You need a Scurid account to download: see [Sign up and set up your customer account](get-started/customer-account.md). There are builds available for `linux`, `macos` and `windows` platforms for `Server`, `App` and for `Edge Agents` we have pre-built binaries for several IoT Edge hardware platforms. Download the appropriate build for your platform.
 
 
 ??? info "Service Agreement"

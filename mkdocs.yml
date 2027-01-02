@@ -339,6 +339,7 @@ nav:
       - 'Overview': 'quickstart-overview.md'
       - 'How Scurid works': 'get-started/how-scurid-works.md'
       - 'Deployment options': 'deployment-options.md'
+      - 'Sign up and set up your account': 'get-started/customer-account.md'
       - 'Quickstart':
           - 'On-premise': 'quickstart/quickstart-on-premise.md'
           - 'Managed': 'quickstart/quickstart-for-managed.md'

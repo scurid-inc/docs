@@ -19,7 +19,7 @@ This page covers how to get started with Scurid Platform with on-premise deploym
 
 ### Downloads
 
-Navigate to [Getting Started](https://www.scurid.com/get-started) to download the latest version of Scurid software components.
+Navigate to [Getting Started](https://www.scurid.com/get-started) to download the latest version of Scurid software components. You need a Scurid account to download: see [Sign up and set up your customer account](../get-started/customer-account.md).
 
 ??? info "Service Agreement"
 
