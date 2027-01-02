@@ -39,14 +39,16 @@ This integration is for users who :
 Provide Server Address with port & Application Key to your locally installed Scurid App. Using this Scurid will establish REST API connection to create User and Application Key when a new device identity is approved on Scurid.
 
 ### Step 2: Install and run Scurid Edge agent 
-Scurid Edge agent is a small client designed to work on variety of edge platforms. Run Scurid Edge Agent with flag `-twxreg true`.
+Scurid Edge agent is a small client designed to work on variety of edge platforms. Run the Scurid Edge Agent and point it at your Scurid Server.
 
 ```shell
-$ ./scuridedgeagent-linux-arm7 -spaaddr <scuridServerAddress>:443 -twxreg true
+$ ./scuridedgeagent-linux-arm7 -spaaddr <scuridServerAddress>:443
 ```
 
+Then, in the Scurid App, open the agent and turn on ThingWorx on its **Integrations** tab.
+
 !!! note
-    `-twxreg` flag is `false` by default.
+    Earlier agent versions enabled ThingWorx with a `-twxreg` flag. That flag has been removed; ThingWorx is now enabled per agent from the App.
 
 Scurid Edge Agent will perform following automated tasks
 

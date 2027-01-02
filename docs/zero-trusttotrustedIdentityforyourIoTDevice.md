@@ -1,3 +1,70 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="sg" markdown>
+
+# Create and register an identity
+
+Approve the identity that a device generated and registered, after you review the device context sent with it.
+
+1. **Show pending identities.** After the device has registered its identity (Steps 1 and 2 below), go to **Identities** and select **Pending**.
+2. **Open the identity.** <span class="sg-d">Click</span><span class="sg-p">Tap</span> the pending identity to open it.
+3. **Review the context.** Open **Context** to review the device context attached to the identity.
+4. **Approve the identity.** <span class="sg-d">Click **Approve**.</span><span class="sg-p">Tap **Identity actions**, then **Approve**.</span>
+5. **Find it again.** Go back to **Identities** and select **Approved**. The identity is in the approved list.
+
+</div>
+<script type="application/json" class="sg-data">
+{"screens": [
+  {"nav": "Identities", "title": "Identities", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Rejected: 0"], "on": 0, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4"},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 1, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "0x3F2a91c7…b81D4", "sub": "Agent 0x7b3E90aC…41f2D · Approved"},
+      {"name": "0x8Ac40d1E…7c2F9", "sub": "Agent 0x7b3E90aC…41f2D · Approved"}]}]}},
+  {"nav": "Identities", "title": "Identities", "body": [
+    {"t": "chips", "items": ["Approved: 2", "Pending: 1", "Rejected: 0"], "on": 1},
+    {"t": "cards", "items": [
+      {"name": "rasp4-demo-id", "sub": "did:scurid:0xe8051e21…098b0", "hl": true}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 1", "Approved 2"], "on": 0},
+    {"t": "cards", "items": [
+      {"name": "0xe8051e21…098b0", "sub": "Agent 0x7b3E90aC…41f2D · Pending", "hl": true}]}]}},
+  {"nav": "Identities", "crumb": "Identities", "title": "rasp4-demo-id", "status": "Pending", "body": [
+    {"t": "tabs", "items": ["General info", "Context", "Additional info"], "on": 1, "hl": 1},
+    {"t": "text", "text": "macAddresses"},
+    {"t": "table", "mono": false, "head": ["mtu", "name"], "rows": [["1500", "eth0"]]}],
+   "phone": {"title": "Identity", "body": [
+    {"t": "rows", "items": [{"label": "Identity actions"}]},
+    {"t": "rows", "items": [{"label": "General info"}, {"label": "Context", "hl": true}, {"label": "Additional info"}]}]}},
+  {"nav": "Identities", "crumb": "Identities", "title": "rasp4-demo-id", "status": "Pending", "body": [
+    {"t": "buttons", "items": [{"label": "Reject"}, {"label": "Approve", "primary": true, "hl": true}]},
+    {"t": "tabs", "items": ["General info", "Context", "Additional info"], "on": 1},
+    {"t": "text", "text": "macAddresses"},
+    {"t": "table", "mono": false, "head": ["mtu", "name"], "rows": [["1500", "eth0"]]}],
+   "phone": {"crumb": "Identities   /   Identity", "title": "Identity actions", "status": "", "body": [
+    {"t": "rows", "chevron": false, "items": [{"label": "Approve", "hl": true}, {"label": "Reject"}]}]}},
+  {"nav": "Identities", "title": "Identities", "body": [
+    {"t": "chips", "items": ["Approved: 3", "Pending: 0", "Rejected: 0"], "on": 0, "hl": 0},
+    {"t": "cards", "items": [
+      {"name": "rasp4-demo-id", "sub": "did:scurid:0xe8051e21…098b0"},
+      {"name": "rover-camera", "sub": "did:scurid:0x3F2a91c7…b81D4"},
+      {"name": "rover-imu", "sub": "did:scurid:0x8Ac40d1E…7c2F9"}]}],
+   "phone": {"body": [
+    {"t": "chips", "items": ["Pending 0", "Approved 3"], "on": 1, "hl": 1},
+    {"t": "cards", "items": [
+      {"name": "0xe8051e21…098b0", "sub": "Agent 0x7b3E90aC…41f2D · Approved"},
+      {"name": "0x3F2a91c7…b81D4", "sub": "Agent 0x7b3E90aC…41f2D · Approved"}]}]}}
+]}
+</script>
+
 This tutorial provides a simplified overview on generating, approving device identity with APIs, and approving it using Scurid Platform App.
 
 ## Step 1. Generate an identity
@@ -124,10 +191,14 @@ Identity generation produces following public key e.g. `did:scurid:0xe8051e21cBa
 
 ## Step 3. Review pending identity
 
-1. Navigate to the Scurid App's `Identities` > `Pending` list to review the pending identities 
-2. Select the pending identity for the approval ![pending identity](img/pendingId_UI.png){ width=800 }
-3. Notice you can review the device context attached to the identity, click Allow
-4. Once approved this identity can be viewed in the approved list ![approved identity](img/approvedID.png){ width=800 }
-5. Device context, recorded together with the identity, is hashed and bound with each identity serving as identity's genesis information. ![Device context for approved ID](img/approvedid-devicectx.png){ width=800 }
+The steps are in the guide at the top of this page.
+
+![pending identity](img/v26-1-3/identities-pending-dark.png#only-dark){ width=800 } ![pending identity](img/v26-1-3/identities-pending-light.png#only-light){ width=800 }
+
+![approved identity](img/v26-1-3/identities-approved-dark.png#only-dark){ width=800 } ![approved identity](img/v26-1-3/identities-approved-light.png#only-light){ width=800 }
+
+Device context, recorded together with the identity, is hashed and bound with each identity serving as identity's genesis information.
+
+![Device context for approved ID](img/v26-1-3/identity-context-dark.png#only-dark){ width=800 } ![Device context for approved ID](img/v26-1-3/identity-context-light.png#only-light){ width=800 }
 
 Once approved, an identity's workflow is completed, and it is ready for use with variety of different platforms like IoT or Analytics platforms etc.

@@ -14,8 +14,8 @@ For this reason, the Scurid Desktop App allows you to configure the Scurid Serve
 ## To Configure the Scurid Desktop App
 
 1. Download and launch the Scurid App from [https://scurid.com/downloads](https://scurid.com/downloads).
-2. Click **Sign into an existing server**  
+2. Select the **Sign in** tab  
    ![Sign into an existing server](../img/v25-1-1-0/sign_into_existing_server.png)
-3. Enter the Scurid Server IP address and port, then click **Update**  
+3. If the server fields are not shown, click **Change server information**. Enter the Scurid Server IP address and port, then click **Update**  
    ![Update](../img/v25-1-1-0/server_port_update.png)
 4. Continue with the login process by entering your credentials.
